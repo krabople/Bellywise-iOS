@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "columns": [
+    [
+      "i:off-mustard-greens",
+      "mustard greens"
+    ],
+    [
+      "i:off-plantain-banana",
+      "plantain banana"
+    ]
+  ],
+  "method": "Whole root translations. Preserve mustard foliage versus seed/condiment and Musa cooking banana versus Plantago herb. Existing reviewed direct names are retained; existing published whole names keep priority in the compiler.",
+  "rows": [
+    "ar|أوراق الخردل|موز الطبخ (بلانتين)",
+    "bn|সরষের শাক|রান্নার কলা (প্ল্যান্টেন)",
+    "ca|fulles de mostassa|plàtan de cuinar",
+    "zh-CN|芥菜叶|烹调用大蕉",
+    "zh-TW|芥菜葉|烹調用大蕉",
+    "hr|listovi gorušice|banana za kuhanje (plantain)",
+    "cs|hořčičné listy|banán na vaření (plantain)",
+    "da|sennepsblade|madbanan",
+    "nl|mosterdblad|bakbanaan",
+    "fi|sinapinlehdet|ruokabanaani",
+    "fr|feuilles de moutarde|banane plantain",
+    "de|Senfblätter|Kochbanane",
+    "el|φύλλα μουστάρδας|μπανάνα μαγειρικής (plantain)",
+    "gu|સરસવનાં પાન|રસોઈમાં વપરાતું કેળું (પ્લાન્ટેન)",
+    "he|עלי חרדל|בננת בישול (פלנטיין)",
+    "hi|सरसों के पत्ते|पकाने वाला केला (प्लैन्टेन)",
+    "hu|mustárlevél|főzőbanán",
+    "id|daun mustard|pisang plantain untuk dimasak",
+    "it|foglie di senape|banana platano",
+    "ja|からし菜の葉|調理用バナナ（プランテン）",
+    "kn|ಸಾಸಿವೆ ಸೊಪ್ಪು|ಅಡುಗೆ ಬಾಳೆಹಣ್ಣು (ಪ್ಲಾಂಟೇನ್)",
+    "ko|겨자 잎|요리용 바나나(플랜테인)",
+    "ms|daun mustard|pisang plantain untuk dimasak",
+    "ml|കടുകില|പാചകത്തിനുള്ള വാഴക്ക (പ്ലാന്റെയ്ൻ)",
+    "mr|मोहरीची पाने|शिजवण्यासाठीचे केळे (प्लॅन्टेन)",
+    "no|sennepsblader|kokebanan",
+    "or|ସୋରିଷ ଶାଗ|ରାନ୍ଧିବା ପାଇଁ କଦଳୀ (ପ୍ଲାଣ୍ଟେନ୍)",
+    "pl|liście gorczycy|banan warzywny (plantain)",
+    "pt|folhas de mostarda|banana-da-terra",
+    "pa|ਸਰ੍ਹੋਂ ਦੇ ਪੱਤੇ|ਪਕਾਉਣ ਵਾਲਾ ਕੇਲਾ (ਪਲੈਂਟੇਨ)",
+    "ro|frunze de muștar|banană plantain pentru gătit",
+    "ru|листья горчицы|овощной банан (плантан)",
+    "sk|horčičné listy|banán na varenie (plantain)",
+    "sl|listi gorčice|banana za kuhanje (plantain)",
+    "es|hojas de mostaza|plátano macho para cocinar",
+    "sv|senapsblad|matbanan",
+    "ta|கடுகுக் கீரை|சமையல் வாழைக்காய் (பிளான்டெயின்)",
+    "te|ఆవ ఆకులు|వంట అరటి (ప్లాంటేన్)",
+    "th|ใบมัสตาร์ด|กล้วยแพลนเทนสำหรับปรุงอาหาร",
+    "tr|hardal yaprakları|pişirmelik muz (plantain)",
+    "uk|листя гірчиці|овочевий банан (плантан)",
+    "ur|سرسوں کے پتے|پکانے والا کیلا (پلانٹین)",
+    "vi|lá cải mù tạt|chuối plantain dùng để nấu ăn"
+  ]
+}

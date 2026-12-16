@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Whole named coffee drink types, scoped to actual frozen coffee-family source fields. Native culinary names/loanwords retain mocha, iced mocha and cappuccino as distinct drinks, without choosing ingredients, dairy type, sweetener, recipe quantities or caffeine content. Remaining milk/preparation/flavour qualifiers are mandatory; conflicting whole types hold. No brand translation or exposure graph changes.",
+  "mappings": [
+    {
+      "family": "coffee",
+      "field": "cafe mocha",
+      "term": "mochaCoffee"
+    },
+    {
+      "family": "coffee",
+      "field": "iced cafe mocha",
+      "term": "icedMochaCoffee"
+    },
+    {
+      "family": "coffee",
+      "field": "cappuccino",
+      "term": "cappuccinoCoffee"
+    }
+  ],
+  "sources": [
+    {
+      "key": "m:coffee cafe mocha",
+      "source": "Coffee, Cafe Mocha"
+    },
+    {
+      "key": "m:coffee cafe mocha nonfat",
+      "source": "Coffee, Cafe Mocha, nonfat"
+    },
+    {
+      "key": "m:coffee cafe mocha with non dairy milk",
+      "source": "Coffee, Cafe Mocha, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee cafe mocha decaffeinated",
+      "source": "Coffee, Cafe Mocha, decaffeinated"
+    },
+    {
+      "key": "m:coffee cafe mocha decaffeinated nonfat",
+      "source": "Coffee, Cafe Mocha, decaffeinated, nonfat"
+    },
+    {
+      "key": "m:coffee cafe mocha decaffeinated with non dairy milk",
+      "source": "Coffee, Cafe Mocha, decaffeinated, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee iced cafe mocha",
+      "source": "Coffee, Iced Cafe Mocha"
+    },
+    {
+      "key": "m:coffee iced cafe mocha nonfat",
+      "source": "Coffee, Iced Cafe Mocha, nonfat"
+    },
+    {
+      "key": "m:coffee iced cafe mocha with non dairy milk",
+      "source": "Coffee, Iced Cafe Mocha, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee iced cafe mocha decaffeinated",
+      "source": "Coffee, Iced Cafe Mocha, decaffeinated"
+    },
+    {
+      "key": "m:coffee iced cafe mocha decaffeinated nonfat",
+      "source": "Coffee, Iced Cafe Mocha, decaffeinated, nonfat"
+    },
+    {
+      "key": "m:coffee iced cafe mocha decaffeinated with non dairy milk",
+      "source": "Coffee, Iced Cafe Mocha, decaffeinated, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee cappuccino",
+      "source": "Coffee, Cappuccino"
+    },
+    {
+      "key": "m:coffee cappuccino nonfat",
+      "source": "Coffee, Cappuccino, nonfat"
+    },
+    {
+      "key": "m:coffee cappuccino with non dairy milk",
+      "source": "Coffee, Cappuccino, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee cappuccino decaffeinated",
+      "source": "Coffee, Cappuccino, decaffeinated"
+    },
+    {
+      "key": "m:coffee cappuccino decaffeinated nonfat",
+      "source": "Coffee, Cappuccino, decaffeinated, nonfat"
+    },
+    {
+      "key": "m:coffee cappuccino decaffeinated with non dairy milk",
+      "source": "Coffee, Cappuccino, decaffeinated, with non-dairy milk"
+    }
+  ]
+}

@@ -1,0 +1,5340 @@
+{
+  "schema": 1,
+  "authoredNames": 430,
+  "addedExactSourceKeys": 0,
+  "method": "Whole frozen food names, with only source/name/alias-source letter-case equivalents included. No broader food synonyms or word fragments inferred. Molasses not jaggery/honey; rice syrup not forced brown rice, agave not aloe, coconut sugar not coconut-flavoured sweets, coconut flour not coconut-milk powder; oils retain the named plant/seed without roasting/refining or free-from claims. Demerara remains a named sugar type without a country-of-production claim. Existing authored translations and ingredient/exposure IDs preserved.",
+  "rows": [
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "دبس السكر",
+      "appliedLabel": "دبس السكر",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "شراب الأرز",
+      "appliedLabel": "شراب الأرز",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "شراب الأغاف",
+      "appliedLabel": "شراب الأغاف",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "سكر جوز الهند",
+      "appliedLabel": "سكر جوز الهند",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "دقيق جوز الهند",
+      "appliedLabel": "دقيق جوز الهند",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "تمر هندي",
+      "appliedLabel": "تمر هندي",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "زيت السمسم",
+      "appliedLabel": "زيت السمسم",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "زيت الفول السوداني",
+      "appliedLabel": "زيت الفول السوداني",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "زيت بذور العنب",
+      "appliedLabel": "زيت بذور العنب",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "سكر ديميرارا",
+      "appliedLabel": "سكر ديميرارا",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "মোলাসেস",
+      "appliedLabel": "মোলাসেস",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "চালের সিরাপ",
+      "appliedLabel": "চালের সিরাপ",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "আগাভে সিরাপ",
+      "appliedLabel": "আগাভে সিরাপ",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "নারকেলের চিনি",
+      "appliedLabel": "নারকেলের চিনি",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "নারকেলের আটা",
+      "appliedLabel": "নারকেলের আটা",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "তেঁতুল",
+      "appliedLabel": "তেঁতুল",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "তিলের তেল",
+      "appliedLabel": "তিলের তেল",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "চিনাবাদামের তেল",
+      "appliedLabel": "চিনাবাদামের তেল",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "আঙুরবীজের তেল",
+      "appliedLabel": "আঙুরবীজের তেল",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ডেমেরারা চিনি",
+      "appliedLabel": "ডেমেরারা চিনি",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melassa",
+      "appliedLabel": "melassa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "xarop d’arròs",
+      "appliedLabel": "xarop d’arròs",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "xarop d’atzavara",
+      "appliedLabel": "xarop d’atzavara",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "sucre de coco",
+      "appliedLabel": "sucre de coco",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "farina de coco",
+      "appliedLabel": "farina de coco",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarinde",
+      "appliedLabel": "tamarinde",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "oli de sèsam",
+      "appliedLabel": "oli de sèsam",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "oli de cacauet",
+      "appliedLabel": "oli de cacauet",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "oli de llavor de raïm",
+      "appliedLabel": "oli de llavor de raïm",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "sucre demerara",
+      "appliedLabel": "sucre demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "糖蜜",
+      "appliedLabel": "糖蜜",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "米糖浆",
+      "appliedLabel": "米糖浆",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "龙舌兰糖浆",
+      "appliedLabel": "龙舌兰糖浆",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "椰子棕榈糖",
+      "appliedLabel": "椰子棕榈糖",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "椰子面粉",
+      "appliedLabel": "椰子面粉",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "罗望子",
+      "appliedLabel": "罗望子",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "芝麻油",
+      "appliedLabel": "芝麻油",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "花生油",
+      "appliedLabel": "花生油",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "葡萄籽油",
+      "appliedLabel": "葡萄籽油",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "德梅拉拉糖",
+      "appliedLabel": "德梅拉拉糖",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "糖蜜",
+      "appliedLabel": "糖蜜",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "米糖漿",
+      "appliedLabel": "米糖漿",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "龍舌蘭糖漿",
+      "appliedLabel": "龍舌蘭糖漿",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "椰子棕櫚糖",
+      "appliedLabel": "椰子棕櫚糖",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "椰子麵粉",
+      "appliedLabel": "椰子麵粉",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "羅望子",
+      "appliedLabel": "羅望子",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "芝麻油",
+      "appliedLabel": "芝麻油",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "花生油",
+      "appliedLabel": "花生油",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "葡萄籽油",
+      "appliedLabel": "葡萄籽油",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "德梅拉拉糖",
+      "appliedLabel": "德梅拉拉糖",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasa",
+      "appliedLabel": "melasa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rižin sirup",
+      "appliedLabel": "rižin sirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavin sirup",
+      "appliedLabel": "agavin sirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokosov šećer",
+      "appliedLabel": "kokosov šećer",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosovo brašno",
+      "appliedLabel": "kokosovo brašno",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sezamovo ulje",
+      "appliedLabel": "sezamovo ulje",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ulje kikirikija",
+      "appliedLabel": "ulje kikirikija",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ulje sjemenki grožđa",
+      "appliedLabel": "ulje sjemenki grožđa",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerara šećer",
+      "appliedLabel": "demerara šećer",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasa",
+      "appliedLabel": "melasa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rýžový sirup",
+      "appliedLabel": "rýžový sirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agávový sirup",
+      "appliedLabel": "agávový sirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokosový cukr",
+      "appliedLabel": "kokosový cukr",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosová mouka",
+      "appliedLabel": "kokosová mouka",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sezamový olej",
+      "appliedLabel": "sezamový olej",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "arašídový olej",
+      "appliedLabel": "arašídový olej",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "olej z hroznových semen",
+      "appliedLabel": "olej z hroznových semen",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "cukr demerara",
+      "appliedLabel": "cukr demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasse",
+      "appliedLabel": "melasse",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rissirup",
+      "appliedLabel": "rissirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavesirup",
+      "appliedLabel": "agavesirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokossukker",
+      "appliedLabel": "kokossukker",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosfibermel",
+      "appliedLabel": "kokosfibermel",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sesamolie",
+      "appliedLabel": "sesamolie",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "jordnøddeolie",
+      "appliedLabel": "jordnøddeolie",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "vindruekerneolie",
+      "appliedLabel": "vindruekerneolie",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerarasukker",
+      "appliedLabel": "demerarasukker",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasse",
+      "appliedLabel": "melasse",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rijststroop",
+      "appliedLabel": "rijststroop",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavesiroop",
+      "appliedLabel": "agavesiroop",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokossuiker",
+      "appliedLabel": "kokossuiker",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosmeel",
+      "appliedLabel": "kokosmeel",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarinde",
+      "appliedLabel": "tamarinde",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sesamolie",
+      "appliedLabel": "sesamolie",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "arachideolie",
+      "appliedLabel": "arachideolie",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "druivenpitolie",
+      "appliedLabel": "druivenpitolie",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerarasuiker",
+      "appliedLabel": "demerarasuiker",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melassi",
+      "appliedLabel": "melassi",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "riisisiirappi",
+      "appliedLabel": "riisisiirappi",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavesiirappi",
+      "appliedLabel": "agavesiirappi",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kookossokeri",
+      "appliedLabel": "kookossokeri",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kookosjauho",
+      "appliedLabel": "kookosjauho",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarindi",
+      "appliedLabel": "tamarindi",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "seesamiöljy",
+      "appliedLabel": "seesamiöljy",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "maapähkinäöljy",
+      "appliedLabel": "maapähkinäöljy",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "rypäleensiemenöljy",
+      "appliedLabel": "rypäleensiemenöljy",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerarasokeri",
+      "appliedLabel": "demerarasokeri",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "mélasse",
+      "appliedLabel": "mélasse",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sirop de riz",
+      "appliedLabel": "sirop de riz",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sirop d’agave",
+      "appliedLabel": "sirop d’agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "sucre de coco",
+      "appliedLabel": "sucre de coco",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "farine de coco",
+      "appliedLabel": "farine de coco",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarin",
+      "appliedLabel": "tamarin",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "huile de sésame",
+      "appliedLabel": "huile de sésame",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "huile d’arachide",
+      "appliedLabel": "huile d’arachide",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "huile de pépins de raisin",
+      "appliedLabel": "huile de pépins de raisin",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "sucre demerara",
+      "appliedLabel": "sucre demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "Melasse",
+      "appliedLabel": "Melasse",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "Reissirup",
+      "appliedLabel": "Reissirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "Agavendicksaft",
+      "appliedLabel": "Agavendicksaft",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "Kokoszucker",
+      "appliedLabel": "Kokoszucker",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "Kokosmehl",
+      "appliedLabel": "Kokosmehl",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "Tamarinde",
+      "appliedLabel": "Tamarinde",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "Sesamöl",
+      "appliedLabel": "Sesamöl",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "Erdnussöl",
+      "appliedLabel": "Erdnussöl",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "Traubenkernöl",
+      "appliedLabel": "Traubenkernöl",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "Demerara-Zucker",
+      "appliedLabel": "Demerara-Zucker",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "μελάσα",
+      "appliedLabel": "μελάσα",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "σιρόπι ρυζιού",
+      "appliedLabel": "σιρόπι ρυζιού",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "σιρόπι αγαύης",
+      "appliedLabel": "σιρόπι αγαύης",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ζάχαρη καρύδας",
+      "appliedLabel": "ζάχαρη καρύδας",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "αλεύρι καρύδας",
+      "appliedLabel": "αλεύρι καρύδας",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "ταμάρινδος",
+      "appliedLabel": "ταμάρινδος",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "σησαμέλαιο",
+      "appliedLabel": "σησαμέλαιο",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "αραχιδέλαιο",
+      "appliedLabel": "αραχιδέλαιο",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "έλαιο από κουκούτσια σταφυλιού",
+      "appliedLabel": "έλαιο από κουκούτσια σταφυλιού",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ζάχαρη ντεμεράρα",
+      "appliedLabel": "ζάχαρη ντεμεράρα",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "મોલાસિસ",
+      "appliedLabel": "મોલાસિસ",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ચોખાની ચાસણી",
+      "appliedLabel": "ચોખાની ચાસણી",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "અગાવેની ચાસણી",
+      "appliedLabel": "અગાવે સીરપ",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "નાળિયેરની ખાંડ",
+      "appliedLabel": "નાળિયેરની ખાંડ",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "નાળિયેરનો લોટ",
+      "appliedLabel": "નાળિયેરનો લોટ",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "આમલી",
+      "appliedLabel": "આમલી",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "તલનું તેલ",
+      "appliedLabel": "તલનું તેલ",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "મગફળીનું તેલ",
+      "appliedLabel": "મગફળીનું તેલ",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "દ્રાક્ષનાં બીજનું તેલ",
+      "appliedLabel": "દ્રાક્ષનાં બીજનું તેલ",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ડેમેરારા ખાંડ",
+      "appliedLabel": "ડેમેરારા ખાંડ",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "מולסה",
+      "appliedLabel": "מולסה",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "סירופ אורז",
+      "appliedLabel": "סירופ אורז",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "סירופ אגבה",
+      "appliedLabel": "סירופ אגבה",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "סוכר קוקוס",
+      "appliedLabel": "סוכר קוקוס",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "קמח קוקוס",
+      "appliedLabel": "קמח קוקוס",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "תמרהינדי",
+      "appliedLabel": "תמרהינדי",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "שמן שומשום",
+      "appliedLabel": "שמן שומשום",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "שמן בוטנים",
+      "appliedLabel": "שמן בוטנים",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "שמן זרעי ענבים",
+      "appliedLabel": "שמן זרעי ענבים",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "סוכר דמררה",
+      "appliedLabel": "סוכר דמררה",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "मोलासेस",
+      "appliedLabel": "मोलासेस",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "चावल का सिरप",
+      "appliedLabel": "चावल का सिरप",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "अगावे सिरप",
+      "appliedLabel": "अगावे सिरप",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "नारियल की चीनी",
+      "appliedLabel": "नारियल की चीनी",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "नारियल का आटा",
+      "appliedLabel": "नारियल का आटा",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "इमली",
+      "appliedLabel": "इमली",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "तिल का तेल",
+      "appliedLabel": "तिल का तेल",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "मूँगफली का तेल",
+      "appliedLabel": "मूँगफली का तेल",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "अंगूर के बीज का तेल",
+      "appliedLabel": "अंगूर के बीज का तेल",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "डेमेरारा चीनी",
+      "appliedLabel": "डेमेरारा चीनी",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasz",
+      "appliedLabel": "melasz",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rizsszirup",
+      "appliedLabel": "rizsszirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agávészirup",
+      "appliedLabel": "agávészirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kókuszcukor",
+      "appliedLabel": "kókuszcukor",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kókuszliszt",
+      "appliedLabel": "kókuszliszt",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "szezámolaj",
+      "appliedLabel": "szezámolaj",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "földimogyoró-olaj",
+      "appliedLabel": "földimogyoró-olaj",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "szőlőmagolaj",
+      "appliedLabel": "szőlőmagolaj",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerara cukor",
+      "appliedLabel": "demerara cukor",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "molase",
+      "appliedLabel": "molase",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sirop beras",
+      "appliedLabel": "sirop beras",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sirop agave",
+      "appliedLabel": "sirop agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "gula kelapa",
+      "appliedLabel": "gula kelapa",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "tepung kelapa",
+      "appliedLabel": "tepung kelapa",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "asam jawa",
+      "appliedLabel": "asam jawa",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "minyak wijen",
+      "appliedLabel": "minyak wijen",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "minyak kacang tanah",
+      "appliedLabel": "minyak kacang tanah",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "minyak biji anggur",
+      "appliedLabel": "minyak biji anggur",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "gula demerara",
+      "appliedLabel": "gula demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melassa",
+      "appliedLabel": "melassa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sciroppo di riso",
+      "appliedLabel": "sciroppo di riso",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sciroppo d’agave",
+      "appliedLabel": "sciroppo d’agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "zucchero di cocco",
+      "appliedLabel": "zucchero di cocco",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "farina di cocco",
+      "appliedLabel": "farina di cocco",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarindo",
+      "appliedLabel": "tamarindo",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "olio di sesamo",
+      "appliedLabel": "olio di sesamo",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "olio di arachidi",
+      "appliedLabel": "olio di arachidi",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "olio di vinaccioli",
+      "appliedLabel": "olio di vinaccioli",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "zucchero demerara",
+      "appliedLabel": "zucchero demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "糖蜜",
+      "appliedLabel": "糖蜜",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ライスシロップ",
+      "appliedLabel": "ライスシロップ",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "アガベシロップ",
+      "appliedLabel": "アガベシロップ",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ココナッツシュガー",
+      "appliedLabel": "ココナッツシュガー",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "ココナッツフラワー",
+      "appliedLabel": "ココナッツフラワー",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "タマリンド",
+      "appliedLabel": "タマリンド",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "ごま油",
+      "appliedLabel": "ごま油",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ピーナッツ油",
+      "appliedLabel": "ピーナッツ油",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "グレープシードオイル",
+      "appliedLabel": "グレープシードオイル",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "デメララシュガー",
+      "appliedLabel": "デメララシュガー",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "ಮೊಲಾಸಿಸ್",
+      "appliedLabel": "ಮೊಲಾಸಿಸ್",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ಅಕ್ಕಿಯ ಸಿರಪ್",
+      "appliedLabel": "ಅಕ್ಕಿಯ ಸಿರಪ್",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "ಅಗಾವೆ ಸಿರಪ್",
+      "appliedLabel": "ಅಗಾವೆ ಸಿರಪ್",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ತೆಂಗಿನ ಸಕ್ಕರೆ",
+      "appliedLabel": "ತೆಂಗಿನ ಸಕ್ಕರೆ",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "ತೆಂಗಿನ ಹಿಟ್ಟು",
+      "appliedLabel": "ತೆಂಗಿನ ಹಿಟ್ಟು",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "ಹುಣಸೆಹಣ್ಣು",
+      "appliedLabel": "ಹುಣಸೆಹಣ್ಣು",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "ಎಳ್ಳೆಣ್ಣೆ",
+      "appliedLabel": "ಎಳ್ಳೆಣ್ಣೆ",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+      "appliedLabel": "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ದ್ರಾಕ್ಷಿ ಬೀಜದ ಎಣ್ಣೆ",
+      "appliedLabel": "ದ್ರಾಕ್ಷಿ ಬೀಜದ ಎಣ್ಣೆ",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ಡೆಮೆರಾರಾ ಸಕ್ಕರೆ",
+      "appliedLabel": "ಡೆಮೆರಾರಾ ಸಕ್ಕರೆ",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "당밀",
+      "appliedLabel": "당밀",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "쌀 시럽",
+      "appliedLabel": "쌀 시럽",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "아가베 시럽",
+      "appliedLabel": "아가베 시럽",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "코코넛 설탕",
+      "appliedLabel": "코코넛 설탕",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "코코넛 가루",
+      "appliedLabel": "코코넛 가루",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "타마린드",
+      "appliedLabel": "타마린드",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "참기름",
+      "appliedLabel": "참기름",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "땅콩기름",
+      "appliedLabel": "땅콩기름",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "포도씨유",
+      "appliedLabel": "포도씨유",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "데메라라 설탕",
+      "appliedLabel": "데메라라 설탕",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "molases",
+      "appliedLabel": "molases",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sirap beras",
+      "appliedLabel": "sirap beras",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sirap agave",
+      "appliedLabel": "sirap agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "gula kelapa",
+      "appliedLabel": "gula kelapa",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "tepung kelapa",
+      "appliedLabel": "tepung kelapa",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "asam jawa",
+      "appliedLabel": "asam jawa",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "minyak bijan",
+      "appliedLabel": "minyak bijan",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "minyak kacang tanah",
+      "appliedLabel": "minyak kacang tanah",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "minyak biji anggur",
+      "appliedLabel": "minyak biji anggur",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "gula demerara",
+      "appliedLabel": "gula demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "मोलॅसिस",
+      "appliedLabel": "मोलॅसिस",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "तांदळाचा सिरप",
+      "appliedLabel": "तांदळाचा सिरप",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "अगावे सिरप",
+      "appliedLabel": "अगावे सिरप",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "नारळाची साखर",
+      "appliedLabel": "नारळाची साखर",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "नारळाचे पीठ",
+      "appliedLabel": "नारळाचे पीठ",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "चिंच",
+      "appliedLabel": "चिंच",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "तिळाचे तेल",
+      "appliedLabel": "तिळाचे तेल",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "शेंगदाण्याचे तेल",
+      "appliedLabel": "शेंगदाण्याचे तेल",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "द्राक्षाच्या बियांचे तेल",
+      "appliedLabel": "द्राक्षाच्या बियांचे तेल",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "डेमेरारा साखर",
+      "appliedLabel": "डेमेरारा साखर",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasse",
+      "appliedLabel": "melasse",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rissirup",
+      "appliedLabel": "rissirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavesirup",
+      "appliedLabel": "agavesirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokossukker",
+      "appliedLabel": "kokossukker",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosmel",
+      "appliedLabel": "kokosmel",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sesamolje",
+      "appliedLabel": "sesamolje",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "peanøttolje",
+      "appliedLabel": "peanøttolje",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "druekjerneolje",
+      "appliedLabel": "druekjerneolje",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerarasukker",
+      "appliedLabel": "demerarasukker",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "ମୋଲାସେସ୍",
+      "appliedLabel": "ମୋଲାସେସ୍",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ଚାଉଳ ସିରପ୍",
+      "appliedLabel": "ଚାଉଳ ସିରପ୍",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "ଆଗାଭେ ସିରପ୍",
+      "appliedLabel": "ଆଗାଭେ ସିରପ୍",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ନଡ଼ିଆ ଚିନି",
+      "appliedLabel": "ନଡ଼ିଆ ଚିନି",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "ନଡ଼ିଆର ଅଟା",
+      "appliedLabel": "ନଡ଼ିଆର ଅଟା",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "ତେନ୍ତୁଳି",
+      "appliedLabel": "ତେନ୍ତୁଳି",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "ରାଶି ତେଲ",
+      "appliedLabel": "ରାଶି ତେଲ",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ଚିନାବାଦାମ ତେଲ",
+      "appliedLabel": "ଚିନାବାଦାମ ତେଲ",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ଅଙ୍ଗୁର ମଞ୍ଜି ତେଲ",
+      "appliedLabel": "ଅଙ୍ଗୁର ମଞ୍ଜି ତେଲ",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ଡେମେରାରା ଚିନି",
+      "appliedLabel": "ଡେମେରାରା ଚିନି",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasa",
+      "appliedLabel": "melasa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "syrop ryżowy",
+      "appliedLabel": "syrop ryżowy",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "syrop z agawy",
+      "appliedLabel": "syrop z agawy",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "cukier kokosowy",
+      "appliedLabel": "cukier kokosowy",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "mąka kokosowa",
+      "appliedLabel": "mąka kokosowa",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamaryndowiec",
+      "appliedLabel": "tamaryndowiec",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "olej sezamowy",
+      "appliedLabel": "olej sezamowy",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "olej arachidowy",
+      "appliedLabel": "olej arachidowy",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "olej z pestek winogron",
+      "appliedLabel": "olej z pestek winogron",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "cukier demerara",
+      "appliedLabel": "cukier demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melaço",
+      "appliedLabel": "melaço",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "xarope de arroz",
+      "appliedLabel": "xarope de arroz",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "xarope de agave",
+      "appliedLabel": "xarope de agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "açúcar de coco",
+      "appliedLabel": "açúcar de coco",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "farinha de coco",
+      "appliedLabel": "farinha de coco",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarindo",
+      "appliedLabel": "tamarindo",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "óleo de sésamo",
+      "appliedLabel": "óleo de sésamo",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "óleo de amendoim",
+      "appliedLabel": "óleo de amendoim",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "óleo de grainha de uva",
+      "appliedLabel": "óleo de grainha de uva",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "açúcar demerara",
+      "appliedLabel": "açúcar demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasă",
+      "appliedLabel": "melasă",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sirop de orez",
+      "appliedLabel": "sirop de orez",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sirop de agave",
+      "appliedLabel": "sirop de agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "zahăr de cocos",
+      "appliedLabel": "zahăr de cocos",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "făină de cocos",
+      "appliedLabel": "făină de cocos",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "ulei de susan",
+      "appliedLabel": "ulei de susan",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ulei de arahide",
+      "appliedLabel": "ulei de arahide",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ulei din sâmburi de struguri",
+      "appliedLabel": "ulei din sâmburi de struguri",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "zahăr demerara",
+      "appliedLabel": "zahăr demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "меласса",
+      "appliedLabel": "меласса",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "рисовый сироп",
+      "appliedLabel": "рисовый сироп",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "сироп агавы",
+      "appliedLabel": "сироп агавы",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "кокосовый сахар",
+      "appliedLabel": "кокосовый сахар",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "кокосовая мука",
+      "appliedLabel": "кокосовая мука",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "тамаринд",
+      "appliedLabel": "тамаринд",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "кунжутное масло",
+      "appliedLabel": "кунжутное масло",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "арахисовое масло",
+      "appliedLabel": "арахисовое масло",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "масло виноградных косточек",
+      "appliedLabel": "масло виноградных косточек",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "сахар демерара",
+      "appliedLabel": "сахар демерара",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasa",
+      "appliedLabel": "melasa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ryžový sirup",
+      "appliedLabel": "ryžový sirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agávový sirup",
+      "appliedLabel": "agávový sirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokosový cukor",
+      "appliedLabel": "kokosový cukor",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosová múka",
+      "appliedLabel": "kokosová múka",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sezamový olej",
+      "appliedLabel": "sezamový olej",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "arašidový olej",
+      "appliedLabel": "arašidový olej",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "olej z hroznových jadierok",
+      "appliedLabel": "olej z hroznových jadierok",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "cukor demerara",
+      "appliedLabel": "cukor demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melasa",
+      "appliedLabel": "melasa",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rižev sirup",
+      "appliedLabel": "rižev sirup",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavin sirup",
+      "appliedLabel": "agavin sirup",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokosov sladkor",
+      "appliedLabel": "kokosov sladkor",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosova moka",
+      "appliedLabel": "kokosova moka",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sezamovo olje",
+      "appliedLabel": "sezamovo olje",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "arašidovo olje",
+      "appliedLabel": "arašidovo olje",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "olje grozdnih pečk",
+      "appliedLabel": "olje grozdnih pečk",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "sladkor demerara",
+      "appliedLabel": "sladkor demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melaza",
+      "appliedLabel": "melaza",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "sirope de arroz",
+      "appliedLabel": "sirope de arroz",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "sirope de agave",
+      "appliedLabel": "sirope de agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "azúcar de coco",
+      "appliedLabel": "azúcar de coco",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "harina de coco",
+      "appliedLabel": "harina de coco",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarindo",
+      "appliedLabel": "tamarindo",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "aceite de sésamo",
+      "appliedLabel": "aceite de sésamo",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "aceite de cacahuete",
+      "appliedLabel": "aceite de cacahuete",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "aceite de pepitas de uva",
+      "appliedLabel": "aceite de pepitas de uva",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "azúcar demerara",
+      "appliedLabel": "azúcar demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melass",
+      "appliedLabel": "melass",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "rissirap",
+      "appliedLabel": "rissirap",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agavesirap",
+      "appliedLabel": "agavesirap",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "kokossocker",
+      "appliedLabel": "kokossocker",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "kokosmjöl",
+      "appliedLabel": "kokosmjöl",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "tamarind",
+      "appliedLabel": "tamarind",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "sesamolja",
+      "appliedLabel": "sesamolja",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "jordnötsolja",
+      "appliedLabel": "jordnötsolja",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "druvkärnolja",
+      "appliedLabel": "druvkärnolja",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerarasocker",
+      "appliedLabel": "demerarasocker",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "മൊലാസസ്",
+      "appliedLabel": "മൊലാസസ്",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "അരി സിറപ്പ്",
+      "appliedLabel": "അരി സിറപ്പ്",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "അഗാവെ സിറപ്പ്",
+      "appliedLabel": "അഗാവെ സിറപ്പ്",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "തേങ്ങാ പഞ്ചസാര",
+      "appliedLabel": "തേങ്ങാ പഞ്ചസാര",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "തേങ്ങാ മാവ്",
+      "appliedLabel": "തേങ്ങാ മാവ്",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "പുളി",
+      "appliedLabel": "പുളി",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "എള്ളെണ്ണ",
+      "appliedLabel": "എള്ളെണ്ണ",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "നിലക്കടല എണ്ണ",
+      "appliedLabel": "നിലക്കടല എണ്ണ",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "മുന്തിരിക്കുരു എണ്ണ",
+      "appliedLabel": "മുന്തിരിക്കുരു എണ്ണ",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ഡെമെറാര പഞ്ചസാര",
+      "appliedLabel": "ഡെമെറാര പഞ്ചസാര",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "ਮੋਲਾਸਿਸ",
+      "appliedLabel": "ਮੋਲਾਸਿਸ",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "ਚੌਲਾਂ ਦਾ ਸਿਰਪ",
+      "appliedLabel": "ਚੌਲਾਂ ਦਾ ਸਿਰਪ",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "ਅਗਾਵੇ ਸਿਰਪ",
+      "appliedLabel": "ਅਗਾਵੇ ਸਿਰਪ",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ਨਾਰੀਅਲ ਦੀ ਖੰਡ",
+      "appliedLabel": "ਨਾਰੀਅਲ ਦੀ ਖੰਡ",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "ਨਾਰੀਅਲ ਦਾ ਆਟਾ",
+      "appliedLabel": "ਨਾਰੀਅਲ ਦਾ ਆਟਾ",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "ਇਮਲੀ",
+      "appliedLabel": "ਇਮਲੀ",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "ਤਿਲ ਦਾ ਤੇਲ",
+      "appliedLabel": "ਤਿਲ ਦਾ ਤੇਲ",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "ਮੂੰਗਫਲੀ ਦਾ ਤੇਲ",
+      "appliedLabel": "ਮੂੰਗਫਲੀ ਦਾ ਤੇਲ",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ਅੰਗੂਰ ਦੇ ਬੀਜਾਂ ਦਾ ਤੇਲ",
+      "appliedLabel": "ਅੰਗੂਰ ਦੇ ਬੀਜਾਂ ਦਾ ਤੇਲ",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ਡੇਮੇਰਾਰਾ ਖੰਡ",
+      "appliedLabel": "ਡੇਮੇਰਾਰਾ ਖੰਡ",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "மொலாசஸ்",
+      "appliedLabel": "மொலாசஸ்",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "அரிசி சிரப்",
+      "appliedLabel": "அரிசி சிரப்",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "அகாவே சிரப்",
+      "appliedLabel": "அகாவே சிரப்",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "தேங்காய்ச் சர்க்கரை",
+      "appliedLabel": "தேங்காய்ச் சர்க்கரை",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "தேங்காய் மாவு",
+      "appliedLabel": "தேங்காய் மாவு",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "புளி",
+      "appliedLabel": "புளி",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "எள்ளெண்ணெய்",
+      "appliedLabel": "எள்ளெண்ணெய்",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "நிலக்கடலை எண்ணெய்",
+      "appliedLabel": "நிலக்கடலை எண்ணெய்",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "திராட்சை விதை எண்ணெய்",
+      "appliedLabel": "திராட்சை விதை எண்ணெய்",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "டெமராரா சர்க்கரை",
+      "appliedLabel": "டெமராரா சர்க்கரை",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "మొలాసెస్",
+      "appliedLabel": "మొలాసెస్",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "బియ్యం సిరప్",
+      "appliedLabel": "బియ్యం సిరప్",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "అగావె సిరప్",
+      "appliedLabel": "అగావె సిరప్",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "కొబ్బరి చక్కెర",
+      "appliedLabel": "కొబ్బరి చక్కెర",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "కొబ్బరి పిండి",
+      "appliedLabel": "కొబ్బరి పిండి",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "చింతపండు",
+      "appliedLabel": "చింతపండు",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "నువ్వుల నూనె",
+      "appliedLabel": "నువ్వుల నూనె",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "వేరుశనగ నూనె",
+      "appliedLabel": "వేరుశనగ నూనె",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "ద్రాక్ష గింజల నూనె",
+      "appliedLabel": "ద్రాక్ష గింజల నూనె",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "డెమెరారా చక్కెర",
+      "appliedLabel": "డెమెరారా చక్కెర",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "กากน้ำตาล",
+      "appliedLabel": "กากน้ำตาล",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "น้ำเชื่อมข้าว",
+      "appliedLabel": "น้ำเชื่อมข้าว",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "น้ำเชื่อมอากาเว่",
+      "appliedLabel": "น้ำเชื่อมอากาเว่",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "น้ำตาลมะพร้าว",
+      "appliedLabel": "น้ำตาลมะพร้าว",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "แป้งมะพร้าว",
+      "appliedLabel": "แป้งมะพร้าว",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "มะขาม",
+      "appliedLabel": "มะขาม",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "น้ำมันงา",
+      "appliedLabel": "น้ำมันงา",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "น้ำมันถั่วลิสง",
+      "appliedLabel": "น้ำมันถั่วลิสง",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "น้ำมันเมล็ดองุ่น",
+      "appliedLabel": "น้ำมันเมล็ดองุ่น",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "น้ำตาลเดเมอรารา",
+      "appliedLabel": "น้ำตาลเดเมอรารา",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "melas",
+      "appliedLabel": "melas",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "pirinç şurubu",
+      "appliedLabel": "pirinç şurubu",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "agave şurubu",
+      "appliedLabel": "agave şurubu",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "Hindistan cevizi şekeri",
+      "appliedLabel": "Hindistan cevizi şekeri",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "Hindistan cevizi unu",
+      "appliedLabel": "Hindistan cevizi unu",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "demirhindi",
+      "appliedLabel": "demirhindi",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "susam yağı",
+      "appliedLabel": "susam yağı",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "yer fıstığı yağı",
+      "appliedLabel": "yer fıstığı yağı",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "üzüm çekirdeği yağı",
+      "appliedLabel": "üzüm çekirdeği yağı",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "demerara şekeri",
+      "appliedLabel": "demerara şekeri",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "меляса",
+      "appliedLabel": "меляса",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "рисовий сироп",
+      "appliedLabel": "рисовий сироп",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "сироп агави",
+      "appliedLabel": "сироп агави",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "кокосовий цукор",
+      "appliedLabel": "кокосовий цукор",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "кокосове борошно",
+      "appliedLabel": "кокосове борошно",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "тамаринд",
+      "appliedLabel": "тамаринд",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "кунжутна олія",
+      "appliedLabel": "кунжутна олія",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "арахісова олія",
+      "appliedLabel": "арахісова олія",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "олія виноградних кісточок",
+      "appliedLabel": "олія виноградних кісточок",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "цукор демерара",
+      "appliedLabel": "цукор демерара",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "مولاسس",
+      "appliedLabel": "مولاسس",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "چاول کا سیرپ",
+      "appliedLabel": "چاول کا سیرپ",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "اگاوے سیرپ",
+      "appliedLabel": "اگاوے سیرپ",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "ناریل کی شکر",
+      "appliedLabel": "ناریل کی شکر",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "ناریل کا آٹا",
+      "appliedLabel": "ناریل کا آٹا",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "املی",
+      "appliedLabel": "املی",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "تل کا تیل",
+      "appliedLabel": "تل کا تیل",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "مونگ پھلی کا تیل",
+      "appliedLabel": "مونگ پھلی کا تیل",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "انگور کے بیجوں کا تیل",
+      "appliedLabel": "انگور کے بیجوں کا تیل",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "ڈیمیرارا شکر",
+      "appliedLabel": "ڈیمیرارا شکر",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-molasses"
+      ],
+      "source": "molasses",
+      "authoredLabel": "mật rỉ đường",
+      "appliedLabel": "mật rỉ đường",
+      "reviewedExactSourceKeys": [
+        "molasses",
+        "Molasses"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-rice-syrup"
+      ],
+      "source": "rice syrup",
+      "authoredLabel": "siro gạo",
+      "appliedLabel": "siro gạo",
+      "reviewedExactSourceKeys": [
+        "rice syrup"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-agave-syrup"
+      ],
+      "source": "agave syrup",
+      "authoredLabel": "siro agave",
+      "appliedLabel": "siro agave",
+      "reviewedExactSourceKeys": [
+        "agave syrup"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-coconut-sugar"
+      ],
+      "source": "coconut sugar",
+      "authoredLabel": "đường dừa",
+      "appliedLabel": "đường dừa",
+      "reviewedExactSourceKeys": [
+        "coconut sugar"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-coconut-flour"
+      ],
+      "source": "coconut flour",
+      "authoredLabel": "bột dừa",
+      "appliedLabel": "bột dừa",
+      "reviewedExactSourceKeys": [
+        "coconut flour"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-tamarind"
+      ],
+      "source": "tamarind",
+      "authoredLabel": "me",
+      "appliedLabel": "me",
+      "reviewedExactSourceKeys": [
+        "tamarind",
+        "Tamarind"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-sesame-oil"
+      ],
+      "source": "sesame oil",
+      "authoredLabel": "dầu mè",
+      "appliedLabel": "dầu mè",
+      "reviewedExactSourceKeys": [
+        "sesame oil",
+        "Sesame oil"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-peanut-oil"
+      ],
+      "source": "peanut oil",
+      "authoredLabel": "dầu lạc",
+      "appliedLabel": "dầu lạc",
+      "reviewedExactSourceKeys": [
+        "peanut oil",
+        "Peanut oil"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-grape-seed-oil"
+      ],
+      "source": "grape seed oil",
+      "authoredLabel": "dầu hạt nho",
+      "appliedLabel": "dầu hạt nho",
+      "reviewedExactSourceKeys": [
+        "grape seed oil"
+      ]
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-demerara-sugar"
+      ],
+      "source": "demerara sugar",
+      "authoredLabel": "đường demerara",
+      "appliedLabel": "đường demerara",
+      "reviewedExactSourceKeys": [
+        "demerara sugar"
+      ]
+    }
+  ]
+}

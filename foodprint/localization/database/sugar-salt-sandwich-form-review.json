@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Complete frozen catalogue fields in finite source-verified families only. Sugar-free stays distinct from unsweetened/no added sugar, without numerical nutrient or suitability claims. Processing salt addition stays distinct from naturally occurring sodium. Sandwich form for cookies/crackers means two pieces with filling, without assuming cream, dairy or filling ingredients. Every other qualifier remains required. No product/diary parser or recipe/exposure changes.",
+  "mappings": [
+    {
+      "prefix": "pudding",
+      "field": "sugar free",
+      "term": "sugarFree"
+    },
+    {
+      "prefix": "cookie",
+      "field": "sandwich",
+      "term": "sandwichBiscuitForm"
+    },
+    {
+      "prefix": "cookie",
+      "field": "sugar free",
+      "term": "sugarFree"
+    },
+    {
+      "prefix": "cookie, peanut butter",
+      "field": "sugar free",
+      "term": "sugarFree"
+    },
+    {
+      "prefix": "crackers",
+      "field": "sandwich",
+      "term": "sandwichBiscuitForm"
+    },
+    {
+      "prefix": "candy",
+      "field": "sugar free",
+      "term": "sugarFree"
+    },
+    {
+      "prefix": "potatoes, french fried",
+      "field": "salt added in processing",
+      "term": "saltAddedProcessing"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "salt added in processing",
+      "term": "saltAddedProcessing"
+    },
+    {
+      "prefix": "cookies, peanut butter",
+      "field": "sugar free",
+      "term": "sugarFree"
+    },
+    {
+      "prefix": "cookies",
+      "field": "sugar free",
+      "term": "sugarFree"
+    }
+  ]
+}

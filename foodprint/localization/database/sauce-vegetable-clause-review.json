@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "rootNames": 2,
+  "method": "Whole fixed source clauses, scoped to reviewed generic pasta, egg and ravioli families. Every named constituent in positive AND lists is retained. Dark-green vegetables do not silently become leafy vegetables. Cream sauce remains cream sauce, not white sauce, cheese sauce or a manufactured brand. Negated vegetable clauses, poultry/seafood alternatives and other unknown fields remain held unless independently reviewed. Generic meat does not infer animal species. No actual meal ingredients, exposure IDs or user-input parsing changed.",
+  "mappings": [
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with tomatoes and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with cheese and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with cheese, tomatoes, and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with meat and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with meat, tomatoes, and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with cheese, meat, and dark-green vegetables"
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "with cheese, meat, tomatoes, and dark-green vegetables"
+    },
+    {
+      "prefix": "ravioli",
+      "field": "with cream sauce"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce and meat"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce, meat, and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce, and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce and meat"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce, meat, and added vegetables"
+    }
+  ]
+}

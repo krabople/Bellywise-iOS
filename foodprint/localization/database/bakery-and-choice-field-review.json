@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "method": "Whole-grain white retained as grain state plus colour; synonymous nonfat/fat-free retained as one state. Genuine alternatives stay OR, not two simultaneous preparations. Whole catalogue source fields only; no inferred ingredients or recipe/exposure edits.",
+  "mappings": [
+    {
+      "family": "bread",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:bread whole grain white",
+          "name": "bread whole grain white",
+          "source": "Bread, whole grain white"
+        },
+        {
+          "key": "m:bread whole grain white toasted",
+          "name": "bread whole grain white toasted",
+          "source": "Bread, whole grain white, toasted"
+        }
+      ]
+    },
+    {
+      "family": "bagel",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:bagel whole grain white",
+          "name": "bagel whole grain white",
+          "source": "Bagel, whole grain white"
+        }
+      ]
+    },
+    {
+      "family": "muffin, english",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:muffin english whole grain white",
+          "name": "muffin english whole grain white",
+          "source": "Muffin, English, whole grain white"
+        }
+      ]
+    },
+    {
+      "family": "roll",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:roll whole grain white",
+          "name": "roll whole grain white",
+          "source": "Roll, whole grain white"
+        },
+        {
+          "key": "m:roll whole grain white hot dog bun",
+          "name": "roll whole grain white hot dog bun",
+          "source": "Roll, whole grain white, hot dog bun"
+        },
+        {
+          "key": "m:roll whole grain white hamburger bun",
+          "name": "roll whole grain white hamburger bun",
+          "source": "Roll, whole grain white, hamburger bun"
+        }
+      ]
+    },
+    {
+      "family": "bagels",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:bagels whole grain white",
+          "name": "bagels whole grain white",
+          "source": "Bagels, whole grain white"
+        }
+      ]
+    },
+    {
+      "family": "rolls",
+      "field": "whole grain white",
+      "descriptor": [
+        "wholeGrain",
+        "white"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:rolls hamburger whole grain white calcium fortified",
+          "name": "rolls hamburger whole grain white calcium fortified",
+          "source": "Rolls, hamburger, whole grain white, calcium-fortified"
+        }
+      ]
+    },
+    {
+      "family": "cheese, cheddar",
+      "field": "nonfat or fat free",
+      "descriptor": "fatFree",
+      "sourceRows": [
+        {
+          "key": "m:cheese cheddar nonfat or fat free",
+          "name": "cheese cheddar nonfat or fat free",
+          "source": "Cheese, Cheddar, nonfat or fat free"
+        }
+      ]
+    },
+    {
+      "family": "cheese, mozzarella",
+      "field": "nonfat or fat free",
+      "descriptor": "fatFree",
+      "sourceRows": [
+        {
+          "key": "m:cheese mozzarella nonfat or fat free",
+          "name": "cheese mozzarella nonfat or fat free",
+          "source": "Cheese, Mozzarella, nonfat or fat free"
+        }
+      ]
+    },
+    {
+      "family": "cheese, swiss",
+      "field": "nonfat or fat free",
+      "descriptor": "fatFree",
+      "sourceRows": [
+        {
+          "key": "m:cheese swiss nonfat or fat free",
+          "name": "cheese swiss nonfat or fat free",
+          "source": "Cheese, Swiss, nonfat or fat free"
+        }
+      ]
+    },
+    {
+      "family": "cheese",
+      "field": "nonfat or fat free",
+      "descriptor": "fatFree",
+      "sourceRows": [
+        {
+          "key": "m:cheese american nonfat or fat free",
+          "name": "cheese american nonfat or fat free",
+          "source": "Cheese, American, nonfat or fat free"
+        }
+      ]
+    },
+    {
+      "family": "bread",
+      "field": "white or nfs",
+      "descriptor": {
+        "alternatives": [
+          "white",
+          "unspecified"
+        ]
+      },
+      "sourceRows": [
+        {
+          "key": "m:bread reduced calorie and or high fiber white or nfs",
+          "name": "bread reduced calorie and or high fiber white or nfs",
+          "source": "Bread, reduced calorie and/or high fiber, white or NFS"
+        },
+        {
+          "key": "m:bread reduced calorie and or high fiber white or nfs toasted",
+          "name": "bread reduced calorie and or high fiber white or nfs toasted",
+          "source": "Bread, reduced calorie and/or high fiber, white or NFS, toasted"
+        },
+        {
+          "key": "m:bread reduced calorie and or high fiber white or nfs with fruit and or nuts",
+          "name": "bread reduced calorie and or high fiber white or nfs with fruit and or nuts",
+          "source": "Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts"
+        },
+        {
+          "key": "m:bread reduced calorie and or high fiber white or nfs with fruit and or nuts toasted",
+          "name": "bread reduced calorie and or high fiber white or nfs with fruit and or nuts toasted",
+          "source": "Bread, reduced calorie and/or high fiber, white or NFS, with fruit and/or nuts, toasted"
+        }
+      ]
+    },
+    {
+      "family": "pretzels",
+      "field": "coated or flavored",
+      "descriptor": {
+        "alternatives": [
+          "coated",
+          "flavoured"
+        ]
+      },
+      "sourceRows": [
+        {
+          "key": "m:pretzels soft ready to eat coated or flavored",
+          "name": "pretzels soft ready to eat coated or flavored",
+          "source": "Pretzels, soft, ready-to-eat, coated or flavored"
+        },
+        {
+          "key": "m:pretzels soft from frozen coated or flavored",
+          "name": "pretzels soft from frozen coated or flavored",
+          "source": "Pretzels, soft, from frozen, coated or flavored"
+        },
+        {
+          "key": "m:pretzels soft gluten free coated or flavored",
+          "name": "pretzels soft gluten free coated or flavored",
+          "source": "Pretzels, soft, gluten free, coated or flavored"
+        }
+      ]
+    },
+    {
+      "family": "spinach",
+      "field": "chopped or leaf",
+      "descriptor": {
+        "alternatives": [
+          "chopped",
+          "leafForm"
+        ]
+      },
+      "sourceRows": [
+        {
+          "key": "m:spinach frozen chopped or leaf unprepared includes foods for usdas food distribution program",
+          "name": "spinach frozen chopped or leaf unprepared includes foods for usdas food distribution program",
+          "source": "Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)"
+        },
+        {
+          "key": "m:spinach frozen chopped or leaf cooked boiled drained without salt",
+          "name": "spinach frozen chopped or leaf cooked boiled drained without salt",
+          "source": "Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt"
+        },
+        {
+          "key": "m:spinach frozen chopped or leaf cooked boiled drained with salt",
+          "name": "spinach frozen chopped or leaf cooked boiled drained with salt",
+          "source": "Spinach, frozen, chopped or leaf, cooked, boiled, drained, with salt"
+        }
+      ]
+    },
+    {
+      "family": "pork",
+      "field": "blade (chops or roasts)",
+      "descriptor": [
+        "bladeRegion",
+        {
+          "alternatives": [
+            "porkChopCut",
+            "roastCut"
+          ]
+        }
+      ],
+      "sourceRows": [
+        {
+          "key": "m:pork fresh loin blade chops or roasts bone in separable lean and fat raw",
+          "name": "pork fresh loin blade chops or roasts bone in separable lean and fat raw",
+          "source": "Pork, fresh, loin, blade (chops or roasts), bone-in, separable lean and fat, raw"
+        },
+        {
+          "key": "m:pork fresh loin blade chops or roasts bone in separable lean only raw",
+          "name": "pork fresh loin blade chops or roasts bone in separable lean only raw",
+          "source": "Pork, fresh, loin, blade (chops or roasts), bone-in, separable lean only, raw"
+        },
+        {
+          "key": "m:pork fresh loin blade chops or roasts boneless separable lean and fat only raw",
+          "name": "pork fresh loin blade chops or roasts boneless separable lean and fat only raw",
+          "source": "Pork, fresh, loin, blade (chops or roasts), boneless, separable lean and fat only, raw"
+        },
+        {
+          "key": "m:pork fresh loin blade chops or roasts boneless separable lean only raw",
+          "name": "pork fresh loin blade chops or roasts boneless separable lean only raw",
+          "source": "Pork, fresh, loin, blade (chops or roasts), boneless, separable lean only, raw"
+        }
+      ]
+    },
+    {
+      "family": "pork",
+      "field": "sirloin (chops or roasts)",
+      "descriptor": [
+        "sirloin",
+        {
+          "alternatives": [
+            "porkChopCut",
+            "roastCut"
+          ]
+        }
+      ],
+      "sourceRows": [
+        {
+          "key": "m:pork fresh loin sirloin chops or roasts bone in separable lean only raw",
+          "name": "pork fresh loin sirloin chops or roasts bone in separable lean only raw",
+          "source": "Pork, fresh, loin, sirloin (chops or roasts), bone-in, separable lean only, raw"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops or roasts boneless separable lean only raw",
+          "name": "pork fresh loin sirloin chops or roasts boneless separable lean only raw",
+          "source": "Pork, fresh, loin, sirloin (chops or roasts), boneless, separable lean only, raw"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops or roasts bone in separable lean and fat raw",
+          "name": "pork fresh loin sirloin chops or roasts bone in separable lean and fat raw",
+          "source": "Pork, fresh, loin, sirloin (chops or roasts), bone-in, separable lean and fat, raw"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops or roasts boneless separable lean and fat raw",
+          "name": "pork fresh loin sirloin chops or roasts boneless separable lean and fat raw",
+          "source": "Pork, fresh, loin, sirloin (chops or roasts), boneless, separable lean and fat, raw"
+        }
+      ]
+    },
+    {
+      "family": "beef",
+      "field": "shoulder pot roast or steak",
+      "descriptor": [
+        "shoulder",
+        {
+          "alternatives": [
+            "braisingCut",
+            "steak"
+          ]
+        }
+      ],
+      "sourceRows": [
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat all grades raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat all grades raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean only, trimmed to 0\" fat, all grades, raw"
+        },
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat choice raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat choice raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw"
+        },
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat select raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean only trimmed to 0 fat select raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean only, trimmed to 0\" fat, select, raw"
+        },
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat choice raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat choice raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean and fat, trimmed to 0\" fat, choice, raw"
+        },
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat select raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat select raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean and fat, trimmed to 0\" fat, select, raw"
+        },
+        {
+          "key": "m:beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat all grades raw",
+          "name": "beef shoulder pot roast or steak boneless separable lean and fat trimmed to 0 fat all grades raw",
+          "source": "Beef, shoulder pot roast or steak, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw"
+        }
+      ]
+    }
+  ]
+}

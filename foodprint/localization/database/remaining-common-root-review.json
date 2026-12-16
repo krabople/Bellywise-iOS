@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "method": "Whole generic foods. Grapefruit is not pomelo; peach is not plum; seaweed is algae rather than seagrass. Japanese duck remains generic duck, without assuming domestic breed or changing eggs into meat. Source records and IDs unchanged.",
+  "rows": [
+    {
+      "lang": "sk",
+      "key": "i:off-seaweed",
+      "name": "seaweed",
+      "source": "seaweed",
+      "label": "morské riasy"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-seaweed",
+      "name": "seaweed",
+      "source": "seaweed",
+      "label": "సముద్ర శైవలం"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-seaweed",
+      "name": "seaweed",
+      "source": "seaweed",
+      "label": "سمندری کائی"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-taro",
+      "name": "taro",
+      "source": "taro",
+      "label": "taro"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-duck",
+      "name": "duck",
+      "source": "duck",
+      "label": "カモ（鴨）"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "ಪೀಚ್ ಹಣ್ಣು"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "ഗ്രേപ്ഫ്രൂട്ട് ജ്യൂസ്"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "പീച്ച് പഴം"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-kohlrabi",
+      "name": "kohlrabi",
+      "source": "kohlrabi",
+      "label": "നൂൽകോൽ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "ग्रेपफ्रूटचा रस"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "पीच फळ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "ਗ੍ਰੇਪਫਰੂਟ ਦਾ ਰਸ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "ਆੜੂ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-pineapple",
+      "name": "pineapple",
+      "source": "pineapple",
+      "label": "ਅਨਾਨਾਸ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "கிரேப்ஃப்ரூட் சாறு"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "பீச் பழம்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "పీచ్ పండు"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-taro",
+      "name": "taro",
+      "source": "taro",
+      "label": "చామదుంప"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-kohlrabi",
+      "name": "kohlrabi",
+      "source": "kohlrabi",
+      "label": "కోల్‌రాబీ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-kohlrabi",
+      "name": "kohlrabi",
+      "source": "kohlrabi",
+      "label": "گانٹھ گوبھی"
+    }
+  ]
+}

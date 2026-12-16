@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "method": "Reviewed whole source identities. Existing direct translations and published whole names are retained. Explicit young-cattle, young-sheep, poultry, leaf and pod distinctions; no banana meaning is inferred for the ambiguous plantain source.",
+  "records": {
+    "hi": {
+      "i:off-veal": "बछड़े का मांस",
+      "i:off-green-bean": "हरी फ्रेंच बीन्स",
+      "i:off-kale": "केल",
+      "i:off-brussels-sprouts": "ब्रसेल्स स्प्राउट्स",
+      "i:off-mustard-greens": "सरसों के पत्ते",
+      "i:off-chicken-breast": "मुर्गी के सीने का मांस",
+      "i:off-chicken-thigh": "मुर्गी की जांघ",
+      "i:off-chicken-wing": "मुर्गी का पंख",
+      "i:off-duck": "बतख का मांस"
+    },
+    "gu": {
+      "i:off-veal": "વાછરડાનું માંસ",
+      "i:off-green-bean": "લીલી ફણસી",
+      "i:off-kale": "કેલ",
+      "i:off-brussels-sprouts": "બ્રસેલ્સ સ્પ્રાઉટ્સ",
+      "i:off-mustard-greens": "સરસવનાં પાન",
+      "i:off-chicken-breast": "ચિકનની છાતીનું માંસ",
+      "i:off-chicken-thigh": "ચિકનની જાંઘ",
+      "i:off-chicken-wing": "ચિકનની પાંખ",
+      "i:off-duck": "બતકનું માંસ"
+    },
+    "bn": {
+      "i:off-veal": "বাছুরের মাংস",
+      "i:off-green-bean": "সবুজ ফ্রেঞ্চ বিনস",
+      "i:off-kale": "কেল",
+      "i:off-brussels-sprouts": "ব্রাসেলস স্প্রাউটস",
+      "i:off-mustard-greens": "সরষের শাক",
+      "i:off-chicken-breast": "মুরগির বুকের মাংস",
+      "i:off-chicken-thigh": "মুরগির ঊরু",
+      "i:off-chicken-wing": "মুরগির ডানা",
+      "i:off-duck": "হাঁসের মাংস"
+    },
+    "kn": {
+      "i:off-veal": "ಕರುವಿನ ಮಾಂಸ",
+      "i:off-green-bean": "ಹಸಿರು ಫ್ರೆಂಚ್ ಬೀನ್ಸ್",
+      "i:off-kale": "ಕೇಲ್",
+      "i:off-brussels-sprouts": "ಬ್ರಸೆಲ್ಸ್ ಸ್ಪ್ರೌಟ್ಸ್",
+      "i:off-mustard-greens": "ಸಾಸಿವೆ ಸೊಪ್ಪು",
+      "i:off-chicken-breast": "ಕೋಳಿಯ ಎದೆಯ ಮಾಂಸ",
+      "i:off-chicken-thigh": "ಕೋಳಿಯ ತೊಡೆ",
+      "i:off-chicken-wing": "ಕೋಳಿಯ ರೆಕ್ಕೆ",
+      "i:off-duck": "ಬಾತುಕೋಳಿ ಮಾಂಸ"
+    },
+    "ml": {
+      "i:off-veal": "കിടാവിറച്ചി",
+      "i:off-green-bean": "പച്ച ഫ്രഞ്ച് ബീൻസ്",
+      "i:off-kale": "കേൽ",
+      "i:off-brussels-sprouts": "ബ്രസൽസ് സ്പ്രൗട്ട്സ്",
+      "i:off-mustard-greens": "കടുകില",
+      "i:off-chicken-breast": "കോഴിയുടെ നെഞ്ചിറച്ചി",
+      "i:off-chicken-thigh": "കോഴിയുടെ തുട",
+      "i:off-chicken-wing": "കോഴിയുടെ ചിറക്",
+      "i:off-duck": "താറാവിറച്ചി"
+    },
+    "mr": {
+      "i:off-veal": "वासराचे मांस",
+      "i:off-green-bean": "हिरव्या फ्रेंच बीन्स",
+      "i:off-kale": "केल",
+      "i:off-brussels-sprouts": "ब्रसेल्स स्प्राउट्स",
+      "i:off-mustard-greens": "मोहरीची पाने",
+      "i:off-chicken-breast": "कोंबडीच्या छातीचे मांस",
+      "i:off-chicken-thigh": "कोंबडीची मांडी",
+      "i:off-chicken-wing": "कोंबडीचा पंख",
+      "i:off-duck": "बदकाचे मांस"
+    },
+    "or": {
+      "i:off-veal": "ବାଛୁରିର ମାଂସ",
+      "i:off-green-bean": "ସବୁଜ ଫ୍ରେଞ୍ଚ ବିନ୍ସ",
+      "i:off-kale": "କେଲ୍",
+      "i:off-brussels-sprouts": "ବ୍ରସେଲ୍ସ ସ୍ପ୍ରାଉଟ୍ସ",
+      "i:off-mustard-greens": "ସୋରିଷ ଶାଗ",
+      "i:off-chicken-breast": "କୁକୁଡ଼ା ଛାତିର ମାଂସ",
+      "i:off-chicken-thigh": "କୁକୁଡ଼ା ଜଙ୍ଘ",
+      "i:off-chicken-wing": "କୁକୁଡ଼ା ଡେଣା",
+      "i:off-duck": "ବତକ ମାଂସ",
+      "i:beef": "ଗୋମାଂସ",
+      "i:lamb": "ମେଣ୍ଢାଛୁଆର ମାଂସ",
+      "i:chicken": "କୁକୁଡ଼ା ମାଂସ",
+      "i:turkey": "ଟର୍କି ପକ୍ଷୀର ମାଂସ",
+      "i:pork": "ଘୁଷୁରି ମାଂସ",
+      "i:off-asparagus": "ଆସ୍ପାରାଗସ୍",
+      "i:cauliflower": "ଫୁଲକୋବି",
+      "i:broccoli": "ବ୍ରକୋଲି",
+      "i:cabbage": "ବନ୍ଧାକୋବି",
+      "i:bean": "ବିନ୍ସ",
+      "i:off-beetroot": "ବିଟ୍ରୁଟ୍",
+      "i:off-turnip": "ଶାଲଗମ"
+    },
+    "pa": {
+      "i:off-veal": "ਵੱਛੇ ਦਾ ਮਾਸ",
+      "i:off-green-bean": "ਹਰੀਆਂ ਫ੍ਰੈਂਚ ਬੀਨਜ਼",
+      "i:off-kale": "ਕੇਲ",
+      "i:off-brussels-sprouts": "ਬਰੱਸਲਜ਼ ਸਪ੍ਰਾਊਟਸ",
+      "i:off-mustard-greens": "ਸਰ੍ਹੋਂ ਦੇ ਪੱਤੇ",
+      "i:off-chicken-breast": "ਮੁਰਗੀ ਦੀ ਛਾਤੀ ਦਾ ਮਾਸ",
+      "i:off-chicken-thigh": "ਮੁਰਗੀ ਦਾ ਪੱਟ",
+      "i:off-chicken-wing": "ਮੁਰਗੀ ਦਾ ਖੰਭ",
+      "i:off-duck": "ਬੱਤਖ ਦਾ ਮਾਸ"
+    },
+    "ta": {
+      "i:off-veal": "கன்றிறைச்சி",
+      "i:off-green-bean": "பச்சை பிரெஞ்சு பீன்ஸ்",
+      "i:off-kale": "கேல்",
+      "i:off-brussels-sprouts": "பிரஸ்ஸல்ஸ் ஸ்பிரவுட்ஸ்",
+      "i:off-mustard-greens": "கடுகுக் கீரை",
+      "i:off-chicken-breast": "கோழி நெஞ்சிறைச்சி",
+      "i:off-chicken-thigh": "கோழித் தொடை",
+      "i:off-chicken-wing": "கோழிச் சிறகு",
+      "i:off-duck": "வாத்து இறைச்சி"
+    },
+    "te": {
+      "i:off-veal": "దూడ మాంసం",
+      "i:off-green-bean": "ఆకుపచ్చ ఫ్రెంచ్ బీన్స్",
+      "i:off-kale": "కేల్",
+      "i:off-brussels-sprouts": "బ్రస్సెల్స్ స్ప్రౌట్స్",
+      "i:off-mustard-greens": "ఆవ ఆకులు",
+      "i:off-chicken-breast": "కోడి ఛాతి మాంసం",
+      "i:off-chicken-thigh": "కోడి తొడ",
+      "i:off-chicken-wing": "కోడి రెక్క",
+      "i:off-duck": "బాతు మాంసం"
+    },
+    "ur": {
+      "i:off-veal": "بچھڑے کا گوشت",
+      "i:off-green-bean": "ہری فرنچ بینز",
+      "i:off-kale": "کیل",
+      "i:off-brussels-sprouts": "برسلز اسپراؤٹس",
+      "i:off-mustard-greens": "سرسوں کے پتے",
+      "i:off-chicken-breast": "مرغی کے سینے کا گوشت",
+      "i:off-chicken-thigh": "مرغی کی ران",
+      "i:off-chicken-wing": "مرغی کا پر",
+      "i:off-duck": "بطخ کا گوشت"
+    }
+  }
+}

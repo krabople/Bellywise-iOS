@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "sources": [
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS700SeriesDraft2020.pdf",
+    "https://www.ams.usda.gov/market-news/livestock-poultry-and-grain-meat-terms",
+    "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/ar/ar_rainbowtrout.htm"
+  ],
+  "method": "Context-reviewed complete food names. Frozen English source and canonical IDs retained. Whole-word replacement aliases prevent incorrect broader or different-food terms being restored on these rows. The same exact source food gets the same repair in ingredient/meal/group views. No recipe composition, medical advice or manufacturer product name changes.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-caribou",
+      "source": "caribou",
+      "name": "caribou",
+      "label": "الكاريبو",
+      "aliases": [],
+      "reason": "Caribou is not ibex."
+    },
+    {
+      "lang": "ar",
+      "key": "m:caribou",
+      "source": "Caribou",
+      "name": "caribou",
+      "label": "الكاريبو",
+      "aliases": [],
+      "reason": "Caribou is not ibex."
+    },
+    {
+      "lang": "ar",
+      "key": "g:caribou",
+      "source": "caribou",
+      "name": "caribou",
+      "label": "الكاريبو",
+      "aliases": [],
+      "reason": "Caribou is not ibex."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-caribou-meat",
+      "source": "caribou meat",
+      "name": "caribou meat",
+      "label": "لحم الكاريبو",
+      "aliases": [],
+      "reason": "The animal identity must remain caribou."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-lamb-sweetbread",
+      "source": "lamb sweetbread",
+      "name": "lamb sweetbread",
+      "label": "الغدة الزعترية للضأن",
+      "aliases": [
+        "سويت بريد الضأن"
+      ],
+      "reason": "Sweetbreads are glandular offal, not sweet bread. USDA lamb item2722 identifies thymus."
+    },
+    {
+      "lang": "ar",
+      "key": "g:lamb sweetbread",
+      "source": "lamb sweetbread",
+      "name": "lamb sweetbread",
+      "label": "الغدة الزعترية للضأن",
+      "aliases": [
+        "سويت بريد الضأن"
+      ],
+      "reason": "Sweetbreads are glandular offal, not sweet bread. USDA lamb item2722 identifies thymus."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-cooked-lamb-sweetbread",
+      "source": "Cooked lamb sweetbread",
+      "name": "Cooked lamb sweetbread",
+      "label": "الغدة الزعترية المطبوخة للضأن",
+      "aliases": [],
+      "reason": "Cooked state retained; no cooking method inferred."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "name": "cultured sour cream",
+      "label": "كريمة حامضة مخمّرة",
+      "aliases": [],
+      "reason": "Cultured is fermentation, not education."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "name": "kombucha culture",
+      "label": "مزرعة ميكروبية للكمبوتشا",
+      "aliases": [
+        "بادئ تخمير الكمبوتشا"
+      ],
+      "reason": "Food fermentation culture, not social culture; no species or viability assumption."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "name": "microbial culture",
+      "label": "مزرعة ميكروبية",
+      "aliases": [],
+      "reason": "Microbial culture, not social culture."
+    },
+    {
+      "lang": "ar",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "name": "microbial culture",
+      "label": "مزرعة ميكروبية",
+      "aliases": [],
+      "reason": "Microbial culture, not social culture."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "name": "rhizopus culture",
+      "label": "مزرعة فطر ريزوبس (Rhizopus)",
+      "aliases": [
+        "مزرعة فطر Rhizopus",
+        "مزرعة ريزوبس"
+      ],
+      "reason": "Rhizopus is a fungal genus, not plant roots or a social culture."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "name": "skyr cultures",
+      "label": "بادئات تخمير سكير (Skyr)",
+      "aliases": [
+        "بادئات تخمير سكير"
+      ],
+      "reason": "The named food Skyr is retained."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "name": "tempeh culture",
+      "label": "بادئ تخمير التمبيه",
+      "aliases": [],
+      "reason": "A fermentation starter for tempeh, not social culture."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "name": "yogurt culture",
+      "label": "بادئ تخمير الزبادي",
+      "aliases": [
+        "مزرعة ميكروبية للزبادي"
+      ],
+      "reason": "A yogurt starter, not social culture."
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-rainbow-trout",
+      "source": "rainbow trout",
+      "name": "rainbow trout",
+      "label": "تراوت قوس قزح",
+      "aliases": [
+        "السلمون المرقط القزحي"
+      ],
+      "reason": "The named rainbow trout species is retained rather than a generic salmon label."
+    },
+    {
+      "lang": "ar",
+      "key": "g:rainbow trout",
+      "source": "rainbow trout",
+      "name": "rainbow trout",
+      "label": "تراوت قوس قزح",
+      "aliases": [
+        "السلمون المرقط القزحي"
+      ],
+      "reason": "The named rainbow trout species is retained rather than a generic salmon label."
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-corn-tortilla",
+      "source": "corn tortilla",
+      "name": "corn tortilla",
+      "label": "コーントルティーヤ",
+      "aliases": [
+        "トウモロコシのトルティーヤ"
+      ],
+      "reason": "Corn remains explicit; generic tortilla can also refer to a wheat tortilla."
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-american-cheese",
+      "source": "american cheese",
+      "name": "american cheese",
+      "label": "fromage fondu de type américain",
+      "aliases": [
+        "fromage américain",
+        "fromage fondu américain"
+      ],
+      "reason": "Specific American-style cheese, not every processed cheese or a manufacturing-origin guarantee."
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-sweet-cherry",
+      "source": "sweet cherry",
+      "name": "sweet cherry",
+      "label": "cerise douce",
+      "aliases": [
+        "cerises douces",
+        "bigarreau",
+        "bigarreaux"
+      ],
+      "reason": "Broad sweet-cherry name; bigarreau remains a useful specific-variety search alias."
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-chinese-chestnut",
+      "source": "chinese chestnut",
+      "name": "chinese chestnut",
+      "label": "châtaigne chinoise",
+      "aliases": [
+        "châtaigne de Chine",
+        "châtaignes chinoises"
+      ],
+      "reason": "The edible nut, not a chestnut tree."
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-savoy-cabbage",
+      "source": "savoy cabbage",
+      "name": "savoy cabbage",
+      "label": "chou de Milan",
+      "aliases": [
+        "chou de Savoie",
+        "chou frisé de Milan",
+        "chou frisé"
+      ],
+      "reason": "Savoy identity remains explicit; the common ambiguous curly-cabbage alias can offer choices."
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-rice-wine",
+      "source": "rice wine",
+      "name": "rice wine",
+      "label": "vin de riz",
+      "aliases": [],
+      "reason": "Rice wine rather than an unspecified rice spirit."
+    }
+  ]
+}

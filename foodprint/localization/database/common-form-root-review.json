@@ -1,0 +1,313 @@
+{
+  "schema": 1,
+  "added": 51,
+  "method": "Complete generic food names, frozen to the source record. Cereal means the generic grain class, not a particular breakfast mixture. Paprika is not arbitrary chilli powder, broad bean is not hyacinth bean, thyme is not ajwain, grapefruit is not pomelo, and lime is not lemon. International native-script names are used where a vernacular would collapse these identities. No recipes, exposures or arbitrary text parsing changed.",
+  "rows": [
+    {
+      "lang": "gu",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ધાન્ય"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ಧಾನ್ಯ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ധാന്യം"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "धान्य"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ଶସ୍ୟ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ਅਨਾਜ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "தானியம்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ధాన్యం"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "serealia"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ธัญพืช"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "ngũ cốc"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-cereal",
+      "source": "cereal",
+      "label": "اناج"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-paprika",
+      "source": "paprika",
+      "label": "પાપ્રિકા"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-paprika",
+      "source": "paprika",
+      "label": "ପାପ୍ରିକା"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-mint",
+      "source": "Mint culinary herb",
+      "label": "ಪುದೀನಾ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-mint",
+      "source": "Mint culinary herb",
+      "label": "پودینہ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:lime",
+      "source": "Lime citrus fruit",
+      "label": "लाइम"
+    },
+    {
+      "lang": "te",
+      "key": "i:lime",
+      "source": "Lime citrus fruit",
+      "label": "లైమ్ పండు"
+    },
+    {
+      "lang": "or",
+      "key": "i:cocoa",
+      "source": "Cocoa",
+      "label": "କୋକୋ"
+    },
+    {
+      "lang": "or",
+      "key": "i:peppermint",
+      "source": "Peppermint",
+      "label": "ପେପରମିଣ୍ଟ"
+    },
+    {
+      "lang": "or",
+      "key": "i:rye",
+      "source": "Rye",
+      "label": "ରାଇ ଶସ୍ୟ"
+    },
+    {
+      "lang": "or",
+      "key": "i:buckwheat",
+      "source": "Buckwheat",
+      "label": "କୁଟୁ"
+    },
+    {
+      "lang": "or",
+      "key": "i:hazelnut",
+      "source": "Hazelnut",
+      "label": "ହେଜେଲନଟ୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-pomegranate",
+      "source": "pomegranate",
+      "label": "ଡାଳିମ୍ବ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-liquorice",
+      "source": "liquorice",
+      "label": "ଯଷ୍ଟିମଧୁ"
+    },
+    {
+      "lang": "or",
+      "key": "i:yeast",
+      "source": "Yeast",
+      "label": "ଇଷ୍ଟ"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-sorghum",
+      "source": "sorghum",
+      "label": "ข้าวฟ่าง"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sorghum",
+      "source": "sorghum",
+      "label": "ଜୁଆର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-broad-bean",
+      "source": "broad bean",
+      "label": "ફાવા બીન"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-broad-bean",
+      "source": "broad bean",
+      "label": "ಫಾವಾ ಬೀನ್ಸ್"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-broad-bean",
+      "source": "broad bean",
+      "label": "फावा बीन्स"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-broad-bean",
+      "source": "broad bean",
+      "label": "ଫାଭା ବିନ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-dill",
+      "source": "dill",
+      "label": "સુવા"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sunflower",
+      "source": "sunflower",
+      "label": "ସୂର୍ଯ୍ୟମୁଖୀ"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-thyme",
+      "source": "thyme",
+      "label": "tymian"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-thyme",
+      "source": "thyme",
+      "label": "થાઇમ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-thyme",
+      "source": "thyme",
+      "label": "थाइम"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-thyme",
+      "source": "thyme",
+      "label": "தைம்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-thyme",
+      "source": "thyme",
+      "label": "థైమ్"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-grapefruit",
+      "source": "grapefruit",
+      "label": "ഗ്രേപ്‌ഫ്രൂട്ട്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-grapefruit",
+      "source": "grapefruit",
+      "label": "ग्रेपफ्रूट"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-grapefruit",
+      "source": "grapefruit",
+      "label": "ਗ੍ਰੇਪਫਰੂਟ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-grapefruit",
+      "source": "grapefruit",
+      "label": "கிரேப்ஃப்ரூட்"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "મસાલો"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "ಮಸಾಲೆ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "സുഗന്ധവ്യഞ്ജനം"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "मसाला"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "ମସଲା"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "ਮਸਾਲਾ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "மசாலாப் பொருள்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-spice",
+      "source": "spice",
+      "label": "మసాలా దినుసు"
+    }
+  ]
+}

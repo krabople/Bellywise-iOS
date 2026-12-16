@@ -1,0 +1,1703 @@
+{
+  "schema": 1,
+  "candidateSha256": "fe0a7c5dcb878ed160b6eea839be30cb37b1cea9821bb43596ac4a187f7992e5",
+  "reviewed": 70,
+  "method": "All70 exact complete source case variants reviewed. Reuses only unanimous existing authored native values and frozen owners/source/aliases. No word, punctuation, qualifier, origin, species or food form removal; no new translations, IDs or exposure changes. Published names excluded.",
+  "rows": [
+    {
+      "language": "gu",
+      "source": "Rice",
+      "label": "ચોખા",
+      "existingSources": [
+        "rice"
+      ],
+      "owners": [
+        {
+          "key": "i:rice",
+          "name": "Rice",
+          "source": "Rice",
+          "aliasSources": {
+            "rice": "Rice",
+            "rice flour": "rice flour",
+            "brown rice": "brown rice",
+            "riceflour": "riceflour"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Buttermilk",
+      "label": "છાશ",
+      "existingSources": [
+        "buttermilk"
+      ],
+      "owners": [
+        {
+          "key": "i:buttermilk",
+          "name": "Buttermilk",
+          "source": "Buttermilk",
+          "aliasSources": {
+            "buttermilk": "Buttermilk",
+            "butter milk": "butter milk",
+            "sweet cream buttermilk": "sweet cream buttermilk"
+          }
+        },
+        {
+          "key": "m:buttermilk",
+          "name": "buttermilk",
+          "source": "Buttermilk",
+          "aliasSources": {
+            "buttermilk": "Buttermilk"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Whey",
+      "label": "વ્હે",
+      "existingSources": [
+        "whey"
+      ],
+      "owners": [
+        {
+          "key": "i:whey",
+          "name": "Whey",
+          "source": "Whey",
+          "aliasSources": {
+            "whey": "Whey",
+            "whey powder": "whey powder",
+            "milk whey": "milk whey",
+            "powdered whey": "powdered whey",
+            "milk whey powder": "milk whey powder"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Peanut",
+      "label": "મગફળી",
+      "existingSources": [
+        "peanut"
+      ],
+      "owners": [
+        {
+          "key": "i:peanut",
+          "name": "Peanut",
+          "source": "Peanut",
+          "aliasSources": {
+            "peanut": "Peanut",
+            "peanuts": "peanuts",
+            "groundnut": "groundnut",
+            "peanut butter": "peanut butter"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Sesame",
+      "label": "તલ",
+      "existingSources": [
+        "sesame"
+      ],
+      "owners": [
+        {
+          "key": "i:sesame",
+          "name": "Sesame",
+          "source": "Sesame",
+          "aliasSources": {
+            "sesame": "Sesame",
+            "tahini": "Tahini",
+            "sesame seeds": "Sesame seeds",
+            "sesame seed": "sesame seed",
+            "tahini paste": "tahini paste",
+            "sesame tahini": "sesame tahini",
+            "sesame butter": "sesame butter",
+            "sesame seed butter": "sesame seed butter"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Bell pepper",
+      "label": "શિમલા મરચું",
+      "existingSources": [
+        "bell pepper"
+      ],
+      "owners": [
+        {
+          "key": "i:pepper",
+          "name": "Bell pepper",
+          "source": "Bell pepper",
+          "aliasSources": {
+            "bell pepper": "Bell pepper",
+            "bell peppers": "bell peppers",
+            "capsicum": "capsicum",
+            "sweet pepper": "sweet pepper"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Lentils",
+      "label": "મસુર",
+      "existingSources": [
+        "lentils"
+      ],
+      "owners": [
+        {
+          "key": "i:lentil",
+          "name": "Lentils",
+          "source": "Lentils",
+          "aliasSources": {
+            "lentils": "Lentils",
+            "lentil": "lentil",
+            "masoor dal": "masoor dal",
+            "masur dal": "masur dal"
+          }
+        },
+        {
+          "key": "m:lentils nfs",
+          "name": "lentils nfs",
+          "source": "Lentils, NFS",
+          "aliasSources": {
+            "lentils nfs": "Lentils, NFS",
+            "lentils": "Lentils"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Alcohol",
+      "label": "ઇથેનોલ",
+      "existingSources": [
+        "alcohol"
+      ],
+      "owners": [
+        {
+          "key": "i:alcohol",
+          "name": "Alcohol",
+          "source": "Alcohol",
+          "aliasSources": {
+            "alcohol": "Alcohol",
+            "ethanol": "ethanol",
+            "pure alcohol": "pure alcohol"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "gu",
+      "source": "Brandy",
+      "label": "બ્રાન્ડી",
+      "existingSources": [
+        "brandy"
+      ],
+      "owners": [
+        {
+          "key": "i:off-brandy",
+          "name": "brandy",
+          "source": "brandy",
+          "aliasSources": {
+            "brandy": "Brandy"
+          }
+        },
+        {
+          "key": "m:vodka",
+          "name": "vodka",
+          "source": "vodka",
+          "aliasSources": {
+            "vodka": "vodka",
+            "gin": "Gin",
+            "rum": "Rum",
+            "whisky": "whisky",
+            "whiskey": "Whiskey",
+            "tequila": "Tequila",
+            "brandy": "Brandy"
+          }
+        },
+        {
+          "key": "m:brandy",
+          "name": "brandy",
+          "source": "Brandy",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "fr",
+      "source": "italian rice",
+      "label": "riz italien",
+      "existingSources": [
+        "Italian rice"
+      ],
+      "owners": [
+        {
+          "key": "i:off-rice-from-italy",
+          "name": "rice from Italy",
+          "source": "rice from Italy",
+          "aliasSources": {
+            "rice from italy": "rice from Italy",
+            "italian rice": "italian rice"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "fr",
+      "source": "shortbread cookies",
+      "label": "biscuits sablés écossais",
+      "existingSources": [
+        "Shortbread cookies"
+      ],
+      "owners": [
+        {
+          "key": "i:off-shortbread",
+          "name": "shortbread",
+          "source": "shortbread",
+          "aliasSources": {
+            "shortbread": "shortbread",
+            "shortbread cookie": "shortbread cookie",
+            "shortbread cookies": "shortbread cookies"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "hi",
+      "source": "Lactase",
+      "label": "लैक्टेज",
+      "existingSources": [
+        "lactase"
+      ],
+      "owners": [
+        {
+          "key": "i:off-lactase",
+          "name": "Lactase",
+          "source": "Lactase",
+          "aliasSources": {
+            "lactase": "Lactase",
+            "lactase enzyme": "lactase enzyme"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "buffalo wings",
+      "label": "ବଫାଲୋ ୱିଙ୍ଗସ୍",
+      "existingSources": [
+        "Buffalo wings"
+      ],
+      "owners": [
+        {
+          "key": "i:buffalo-wings",
+          "name": "Buffalo wings",
+          "source": "Buffalo wings",
+          "aliasSources": {
+            "buffalo wings": "buffalo wings",
+            "buffalo wing": "buffalo wing",
+            "buffalo chicken wings": "buffalo chicken wings",
+            "buffalo chicken wing": "buffalo chicken wing",
+            "hot wings": "hot wings",
+            "hot wing": "hot wing"
+          }
+        },
+        {
+          "key": "m:buffalo wings",
+          "name": "buffalo wings",
+          "source": "buffalo wings",
+          "aliasSources": {
+            "buffalo wings": "buffalo wings",
+            "buffalo chicken wings": "buffalo chicken wings",
+            "buffalo wing": "buffalo wing",
+            "chicken buffalo wings": "chicken buffalo wings",
+            "hot wings": "hot wings"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "chilli sauce",
+      "label": "ଚିଲି ସସ୍",
+      "existingSources": [
+        "Chilli sauce"
+      ],
+      "owners": [
+        {
+          "key": "i:chilli-sauce",
+          "name": "Chilli sauce",
+          "source": "Chilli sauce",
+          "aliasSources": {
+            "chilli sauce": "chilli sauce",
+            "chili sauce": "chili sauce",
+            "hot sauce": "hot sauce",
+            "sriracha": "sriracha",
+            "sweet chilli sauce": "sweet chilli sauce",
+            "sweet chili sauce": "sweet chili sauce"
+          }
+        },
+        {
+          "key": "m:chilli sauce",
+          "name": "chilli sauce",
+          "source": "chilli sauce",
+          "aliasSources": {
+            "chilli sauce": "chilli sauce",
+            "chili sauce": "chili sauce",
+            "hot chilli sauce": "hot chilli sauce",
+            "hot chili sauce": "hot chili sauce",
+            "hot sauce": "hot sauce",
+            "sriracha": "sriracha",
+            "sriracha sauce": "sriracha sauce"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Mozzarella",
+      "label": "ମୋଜ୍ଜରେଲା",
+      "existingSources": [
+        "mozzarella"
+      ],
+      "owners": [
+        {
+          "key": "i:mozzarella",
+          "name": "Mozzarella",
+          "source": "Mozzarella",
+          "aliasSources": {
+            "mozzarella": "mozzarella",
+            "mozzarella cheese": "mozzarella cheese",
+            "mozzarella soft cheese": "mozzarella soft cheese"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "yoghurt",
+      "label": "ଦହି (ୟୋଗର୍ଟ)",
+      "existingSources": [
+        "Yoghurt"
+      ],
+      "owners": [
+        {
+          "key": "i:yoghurt",
+          "name": "Yoghurt",
+          "source": "Yoghurt",
+          "aliasSources": {
+            "yoghurt": "yoghurt",
+            "yogurt": "yogurt",
+            "greek yoghurt": "greek yoghurt",
+            "greek yogurt": "greek yogurt",
+            "natural yoghurt": "natural yoghurt",
+            "yogourt": "yogourt",
+            "yoghourt": "yoghourt"
+          }
+        },
+        {
+          "key": "m:yoghurt",
+          "name": "yoghurt",
+          "source": "yoghurt",
+          "aliasSources": {
+            "yoghurt": "yoghurt",
+            "yogurt": "yogurt",
+            "greek yoghurt": "greek yoghurt",
+            "greek yogurt": "greek yogurt"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Cream",
+      "label": "କ୍ରୀମ",
+      "existingSources": [
+        "cream"
+      ],
+      "owners": [
+        {
+          "key": "i:cream",
+          "name": "Cream",
+          "source": "Cream",
+          "aliasSources": {
+            "cream": "Cream",
+            "single cream": "single cream",
+            "double cream": "double cream",
+            "milk cream": "milk cream"
+          }
+        },
+        {
+          "key": "m:cream ns as to light heavy or half and half",
+          "name": "cream ns as to light heavy or half and half",
+          "source": "Cream, NS as to light, heavy, or half and half",
+          "aliasSources": {
+            "cream ns as to light heavy or half and half": "Cream, NS as to light, heavy, or half and half",
+            "cream": "Cream"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Lactose",
+      "label": "ଲାକ୍ଟୋଜ୍",
+      "existingSources": [
+        "lactose"
+      ],
+      "owners": [
+        {
+          "key": "i:lactose",
+          "name": "Lactose",
+          "source": "Lactose",
+          "aliasSources": {
+            "lactose": "Lactose",
+            "milk sugar": "milk sugar",
+            "milk lactose": "milk lactose"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Peanut",
+      "label": "ଚିନାବାଦାମ",
+      "existingSources": [
+        "peanut"
+      ],
+      "owners": [
+        {
+          "key": "i:peanut",
+          "name": "Peanut",
+          "source": "Peanut",
+          "aliasSources": {
+            "peanut": "Peanut",
+            "peanuts": "peanuts",
+            "groundnut": "groundnut",
+            "peanut butter": "peanut butter"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Walnut",
+      "label": "ଅଖରୋଟ",
+      "existingSources": [
+        "walnut"
+      ],
+      "owners": [
+        {
+          "key": "i:walnut",
+          "name": "Walnut",
+          "source": "Walnut",
+          "aliasSources": {
+            "walnut": "Walnut",
+            "walnuts": "walnuts",
+            "english walnut": "english walnut",
+            "english walnuts": "english walnuts"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Sesame",
+      "label": "ରାଶି",
+      "existingSources": [
+        "sesame"
+      ],
+      "owners": [
+        {
+          "key": "i:sesame",
+          "name": "Sesame",
+          "source": "Sesame",
+          "aliasSources": {
+            "sesame": "Sesame",
+            "tahini": "Tahini",
+            "sesame seeds": "Sesame seeds",
+            "sesame seed": "sesame seed",
+            "tahini paste": "tahini paste",
+            "sesame tahini": "sesame tahini",
+            "sesame butter": "sesame butter",
+            "sesame seed butter": "sesame seed butter"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Onion",
+      "label": "ପିଆଜ",
+      "existingSources": [
+        "onion"
+      ],
+      "owners": [
+        {
+          "key": "i:onion",
+          "name": "Onion",
+          "source": "Onion",
+          "aliasSources": {
+            "onion": "Onion",
+            "onions": "onions",
+            "shallot": "shallot",
+            "shallots": "shallots",
+            "onion powder": "onion powder",
+            "granulated onion": "granulated onion",
+            "dried minced onion": "dried minced onion",
+            "onion powders": "onion powders"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Garlic",
+      "label": "ରସୁଣ",
+      "existingSources": [
+        "garlic"
+      ],
+      "owners": [
+        {
+          "key": "i:garlic",
+          "name": "Garlic",
+          "source": "Garlic",
+          "aliasSources": {
+            "garlic": "Garlic",
+            "garlic powder": "garlic powder",
+            "garlic powders": "garlic powders"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Spinach",
+      "label": "ପାଳଙ୍ଗ",
+      "existingSources": [
+        "spinach"
+      ],
+      "owners": [
+        {
+          "key": "i:spinach",
+          "name": "Spinach",
+          "source": "Spinach",
+          "aliasSources": {
+            "spinach": "Spinach"
+          }
+        },
+        {
+          "key": "m:spinach ns as to form cooked",
+          "name": "spinach ns as to form cooked",
+          "source": "Spinach, NS as to form, cooked",
+          "aliasSources": {
+            "spinach ns as to form cooked": "Spinach, NS as to form, cooked",
+            "spinach": "Spinach"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Bell pepper",
+      "label": "କ୍ୟାପ୍ସିକମ୍",
+      "existingSources": [
+        "bell pepper"
+      ],
+      "owners": [
+        {
+          "key": "i:pepper",
+          "name": "Bell pepper",
+          "source": "Bell pepper",
+          "aliasSources": {
+            "bell pepper": "Bell pepper",
+            "bell peppers": "bell peppers",
+            "capsicum": "capsicum",
+            "sweet pepper": "sweet pepper"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Aubergine",
+      "label": "ବାଇଗଣ",
+      "existingSources": [
+        "aubergine"
+      ],
+      "owners": [
+        {
+          "key": "i:aubergine",
+          "name": "Aubergine",
+          "source": "Aubergine",
+          "aliasSources": {
+            "aubergine": "Aubergine",
+            "eggplant": "eggplant"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Lentils",
+      "label": "ମସୁର",
+      "existingSources": [
+        "lentils"
+      ],
+      "owners": [
+        {
+          "key": "i:lentil",
+          "name": "Lentils",
+          "source": "Lentils",
+          "aliasSources": {
+            "lentils": "Lentils",
+            "lentil": "lentil",
+            "masoor dal": "masoor dal",
+            "masur dal": "masur dal"
+          }
+        },
+        {
+          "key": "m:lentils nfs",
+          "name": "lentils nfs",
+          "source": "Lentils, NFS",
+          "aliasSources": {
+            "lentils nfs": "Lentils, NFS",
+            "lentils": "Lentils"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Pear",
+      "label": "ନାସ୍ପାତି",
+      "existingSources": [
+        "pear"
+      ],
+      "owners": [
+        {
+          "key": "i:pear",
+          "name": "Pear",
+          "source": "Pear",
+          "aliasSources": {
+            "pear": "Pear",
+            "pears": "pears"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Olive oil",
+      "label": "ଅଲିଭ ତେଲ",
+      "existingSources": [
+        "olive oil"
+      ],
+      "owners": [
+        {
+          "key": "i:olive-oil",
+          "name": "Olive oil",
+          "source": "Olive oil",
+          "aliasSources": {
+            "olive oil": "Olive oil",
+            "extra virgin olive oil": "extra virgin olive oil",
+            "olive vegetable oil": "olive vegetable oil"
+          }
+        },
+        {
+          "key": "m:olive oil",
+          "name": "olive oil",
+          "source": "Olive oil",
+          "aliasSources": {
+            "olive oil": "Olive oil"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Cumin",
+      "label": "ଜିରା",
+      "existingSources": [
+        "cumin"
+      ],
+      "owners": [
+        {
+          "key": "i:cumin",
+          "name": "Cumin",
+          "source": "Cumin",
+          "aliasSources": {
+            "cumin": "Cumin"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Coriander",
+      "label": "ଧଣିଆ",
+      "existingSources": [
+        "coriander"
+      ],
+      "owners": [
+        {
+          "key": "i:coriander",
+          "name": "Coriander",
+          "source": "Coriander",
+          "aliasSources": {
+            "coriander": "Coriander",
+            "cilantro": "cilantro",
+            "coriander leaf": "coriander leaf",
+            "coriander leaves": "coriander leaves"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Abalone",
+      "label": "ଆବାଲୋନ୍",
+      "existingSources": [
+        "abalone"
+      ],
+      "owners": [
+        {
+          "key": "i:off-abalone",
+          "name": "abalone",
+          "source": "abalone",
+          "aliasSources": {
+            "abalone": "Abalone"
+          }
+        },
+        {
+          "key": "m:abalone",
+          "name": "abalone",
+          "source": "Abalone",
+          "aliasSources": {
+            "abalone": "Abalone"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Artichoke",
+      "label": "ଆର୍ଟିଚୋକ୍",
+      "existingSources": [
+        "artichoke"
+      ],
+      "owners": [
+        {
+          "key": "i:off-artichoke",
+          "name": "artichoke",
+          "source": "artichoke",
+          "aliasSources": {
+            "artichoke": "Artichoke"
+          }
+        },
+        {
+          "key": "m:artichoke",
+          "name": "artichoke",
+          "source": "Artichoke",
+          "aliasSources": {
+            "artichoke": "Artichoke"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Barbecue sauce",
+      "label": "ବାର୍ବେକ୍ୟୁ ସସ୍",
+      "existingSources": [
+        "barbecue sauce"
+      ],
+      "owners": [
+        {
+          "key": "i:off-barbecue-sauce",
+          "name": "barbecue sauce",
+          "source": "barbecue sauce",
+          "aliasSources": {
+            "barbecue sauce": "Barbecue sauce"
+          }
+        },
+        {
+          "key": "m:barbecue sauce",
+          "name": "barbecue sauce",
+          "source": "Barbecue sauce",
+          "aliasSources": {
+            "barbecue sauce": "Barbecue sauce"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Barley malt flour",
+      "label": "ବାର୍ଲି ମାଲ୍ଟ ଅଟା",
+      "existingSources": [
+        "barley malt flour"
+      ],
+      "owners": [
+        {
+          "key": "i:off-barley-malt-flour",
+          "name": "barley malt flour",
+          "source": "barley malt flour",
+          "aliasSources": {
+            "barley malt flour": "Barley malt flour",
+            "malted barley flour": "malted barley flour"
+          }
+        },
+        {
+          "key": "m:barley malt flour",
+          "name": "barley malt flour",
+          "source": "Barley malt flour",
+          "aliasSources": {
+            "barley malt flour": "Barley malt flour"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Beaver",
+      "label": "ବିଭର",
+      "existingSources": [
+        "beaver"
+      ],
+      "owners": [
+        {
+          "key": "i:off-beaver",
+          "name": "beaver",
+          "source": "beaver",
+          "aliasSources": {
+            "beaver": "Beaver"
+          }
+        },
+        {
+          "key": "m:beaver",
+          "name": "beaver",
+          "source": "Beaver",
+          "aliasSources": {
+            "beaver": "Beaver"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Blueberry juice",
+      "label": "ବ୍ଲୁବେରି ରସ",
+      "existingSources": [
+        "blueberry juice"
+      ],
+      "owners": [
+        {
+          "key": "i:off-blueberry-juice",
+          "name": "blueberry juice",
+          "source": "blueberry juice",
+          "aliasSources": {
+            "blueberry juice": "Blueberry juice"
+          }
+        },
+        {
+          "key": "m:blueberry juice",
+          "name": "blueberry juice",
+          "source": "Blueberry juice",
+          "aliasSources": {
+            "blueberry juice": "Blueberry juice"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Brandy",
+      "label": "ବ୍ରାଣ୍ଡି (ମଦ୍ୟ)",
+      "existingSources": [
+        "brandy"
+      ],
+      "owners": [
+        {
+          "key": "i:off-brandy",
+          "name": "brandy",
+          "source": "brandy",
+          "aliasSources": {
+            "brandy": "Brandy"
+          }
+        },
+        {
+          "key": "m:vodka",
+          "name": "vodka",
+          "source": "vodka",
+          "aliasSources": {
+            "vodka": "vodka",
+            "gin": "Gin",
+            "rum": "Rum",
+            "whisky": "whisky",
+            "whiskey": "Whiskey",
+            "tequila": "Tequila",
+            "brandy": "Brandy"
+          }
+        },
+        {
+          "key": "m:brandy",
+          "name": "brandy",
+          "source": "Brandy",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Caribou",
+      "label": "କାରିବୁ (ରେନଡିଅର୍)",
+      "existingSources": [
+        "caribou"
+      ],
+      "owners": [
+        {
+          "key": "i:off-caribou",
+          "name": "caribou",
+          "source": "caribou",
+          "aliasSources": {
+            "caribou": "Caribou"
+          }
+        },
+        {
+          "key": "m:caribou",
+          "name": "caribou",
+          "source": "Caribou",
+          "aliasSources": {
+            "caribou": "Caribou"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Chicken skin",
+      "label": "କୁକୁଡ଼ା ଚର୍ମ",
+      "existingSources": [
+        "chicken skin"
+      ],
+      "owners": [
+        {
+          "key": "i:off-chicken-skin",
+          "name": "chicken skin",
+          "source": "chicken skin",
+          "aliasSources": {
+            "chicken skin": "Chicken skin"
+          }
+        },
+        {
+          "key": "m:chicken skin",
+          "name": "chicken skin",
+          "source": "Chicken skin",
+          "aliasSources": {
+            "chicken skin": "Chicken skin"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Chorizo",
+      "label": "ଚୋରିଜୋ (ସସେଜ୍)",
+      "existingSources": [
+        "chorizo"
+      ],
+      "owners": [
+        {
+          "key": "i:off-chorizo",
+          "name": "chorizo",
+          "source": "chorizo",
+          "aliasSources": {
+            "chorizo": "Chorizo",
+            "chorizos": "chorizos",
+            "spicy pork sausage with red pepper no precision": "spicy pork sausage with red pepper no precision"
+          }
+        },
+        {
+          "key": "m:chorizo",
+          "name": "chorizo",
+          "source": "Chorizo",
+          "aliasSources": {
+            "chorizo": "Chorizo"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Corn oil",
+      "label": "ମକା ତେଲ",
+      "existingSources": [
+        "corn oil"
+      ],
+      "owners": [
+        {
+          "key": "i:off-corn-oil",
+          "name": "corn oil",
+          "source": "corn oil",
+          "aliasSources": {
+            "corn oil": "Corn oil",
+            "maize oil": "maize oil"
+          }
+        },
+        {
+          "key": "m:corn oil",
+          "name": "corn oil",
+          "source": "Corn oil",
+          "aliasSources": {
+            "corn oil": "Corn oil"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Corn syrup",
+      "label": "କର୍ଣ୍ଣ ସିରପ୍ (ମକା ସିରପ୍)",
+      "existingSources": [
+        "corn syrup"
+      ],
+      "owners": [
+        {
+          "key": "i:off-corn-syrup",
+          "name": "corn syrup",
+          "source": "corn syrup",
+          "aliasSources": {
+            "corn syrup": "Corn syrup"
+          }
+        },
+        {
+          "key": "m:corn syrup",
+          "name": "corn syrup",
+          "source": "Corn syrup",
+          "aliasSources": {
+            "corn syrup": "Corn syrup"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Curry sauce",
+      "label": "କରି ସସ୍",
+      "existingSources": [
+        "curry sauce"
+      ],
+      "owners": [
+        {
+          "key": "i:off-curry-sauce",
+          "name": "curry sauce",
+          "source": "curry sauce",
+          "aliasSources": {
+            "curry sauce": "Curry sauce"
+          }
+        },
+        {
+          "key": "m:curry sauce",
+          "name": "curry sauce",
+          "source": "Curry sauce",
+          "aliasSources": {
+            "curry sauce": "Curry sauce"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Dulce de leche",
+      "label": "ଡୁଲସେ ଡି ଲେଚେ (କାରାମେଲାଇଜଡ୍ କ୍ଷୀର ମିଠା)",
+      "existingSources": [
+        "dulce de leche"
+      ],
+      "owners": [
+        {
+          "key": "i:off-dulce-de-leche",
+          "name": "dulce de leche",
+          "source": "dulce de leche",
+          "aliasSources": {
+            "dulce de leche": "Dulce de leche",
+            "milk jam": "milk jam"
+          }
+        },
+        {
+          "key": "m:dulce de leche",
+          "name": "dulce de leche",
+          "source": "Dulce de leche",
+          "aliasSources": {
+            "dulce de leche": "Dulce de leche"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Fish sauce",
+      "label": "ମାଛ ସସ୍ (ଫିସ୍ ସସ୍)",
+      "existingSources": [
+        "fish sauce"
+      ],
+      "owners": [
+        {
+          "key": "i:off-fish-sauce",
+          "name": "fish sauce",
+          "source": "fish sauce",
+          "aliasSources": {
+            "fish sauce": "Fish sauce"
+          }
+        },
+        {
+          "key": "m:fish sauce",
+          "name": "fish sauce",
+          "source": "Fish sauce",
+          "aliasSources": {
+            "fish sauce": "Fish sauce"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Frog legs",
+      "label": "ବେଙ୍ଗ ଗୋଡ଼",
+      "existingSources": [
+        "frog legs"
+      ],
+      "owners": [
+        {
+          "key": "i:off-frog-legs",
+          "name": "frog legs",
+          "source": "frog legs",
+          "aliasSources": {
+            "frog legs": "Frog legs"
+          }
+        },
+        {
+          "key": "m:frog legs",
+          "name": "frog legs",
+          "source": "Frog legs",
+          "aliasSources": {
+            "frog legs": "Frog legs"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Gin",
+      "label": "ଜିନ୍ (ମଦ୍ୟ)",
+      "existingSources": [
+        "gin"
+      ],
+      "owners": [
+        {
+          "key": "i:off-gin",
+          "name": "gin",
+          "source": "gin",
+          "aliasSources": {
+            "gin": "Gin"
+          }
+        },
+        {
+          "key": "m:vodka",
+          "name": "vodka",
+          "source": "vodka",
+          "aliasSources": {
+            "vodka": "vodka",
+            "gin": "Gin",
+            "rum": "Rum",
+            "whisky": "whisky",
+            "whiskey": "Whiskey",
+            "tequila": "Tequila",
+            "brandy": "Brandy"
+          }
+        },
+        {
+          "key": "m:gin",
+          "name": "gin",
+          "source": "Gin",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Goat milk",
+      "label": "ଛେଳି କ୍ଷୀର",
+      "existingSources": [
+        "goat milk"
+      ],
+      "owners": [
+        {
+          "key": "i:off-goat-milk",
+          "name": "goat milk",
+          "source": "goat milk",
+          "aliasSources": {
+            "goat milk": "Goat milk",
+            "goats milk": "goats milk"
+          }
+        },
+        {
+          "key": "m:goat milk",
+          "name": "goat milk",
+          "source": "Goat milk",
+          "aliasSources": {
+            "goat milk": "Goat milk"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Lactase",
+      "label": "ଲାକ୍ଟେଜ୍",
+      "existingSources": [
+        "lactase"
+      ],
+      "owners": [
+        {
+          "key": "i:off-lactase",
+          "name": "Lactase",
+          "source": "Lactase",
+          "aliasSources": {
+            "lactase": "Lactase",
+            "lactase enzyme": "lactase enzyme"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "Radish",
+      "label": "ମୂଳା",
+      "existingSources": [
+        "radish"
+      ],
+      "owners": [
+        {
+          "key": "i:off-radish",
+          "name": "radish",
+          "source": "radish",
+          "aliasSources": {
+            "radish": "Radish",
+            "radishes": "radishes"
+          }
+        },
+        {
+          "key": "m:radish",
+          "name": "radish",
+          "source": "Radish",
+          "aliasSources": {
+            "radish": "Radish"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "or",
+      "source": "alcohol",
+      "label": "ଆଲକହଲ୍",
+      "existingSources": [
+        "Alcohol"
+      ],
+      "owners": [
+        {
+          "key": "g:alcohol",
+          "name": "alcohol",
+          "source": "alcohol",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "whey",
+      "label": "ହ୍ୱେ (ଛେନା ପାଣି)",
+      "existingSources": [
+        "Whey"
+      ],
+      "owners": [
+        {
+          "key": "g:whey",
+          "name": "whey",
+          "source": "whey",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "vinegar",
+      "label": "ଭିନେଗାର (ସିରକା)",
+      "existingSources": [
+        "Vinegar"
+      ],
+      "owners": [
+        {
+          "key": "g:vinegar",
+          "name": "vinegar",
+          "source": "vinegar",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "asiago",
+      "label": "ଆସିଆଗୋ ଚିଜ୍",
+      "existingSources": [
+        "Asiago"
+      ],
+      "owners": [
+        {
+          "key": "g:asiago",
+          "name": "asiago",
+          "source": "asiago",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "gluten",
+      "label": "ଗ୍ଲୁଟେନ୍",
+      "existingSources": [
+        "Gluten"
+      ],
+      "owners": [
+        {
+          "key": "g:gluten",
+          "name": "gluten",
+          "source": "gluten",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "galangal",
+      "label": "କୁଲିଞ୍ଜନ (ଗାଲାଙ୍ଗାଲ୍)",
+      "existingSources": [
+        "Galangal"
+      ],
+      "owners": [
+        {
+          "key": "g:galangal",
+          "name": "galangal",
+          "source": "galangal",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "buttermilk",
+      "label": "ଘୋଳଦହି",
+      "existingSources": [
+        "Buttermilk"
+      ],
+      "owners": [
+        {
+          "key": "g:buttermilk",
+          "name": "buttermilk",
+          "source": "buttermilk",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "avocado",
+      "label": "ଆଭୋକାଡୋ",
+      "existingSources": [
+        "Avocado"
+      ],
+      "owners": [
+        {
+          "key": "g:avocado",
+          "name": "avocado",
+          "source": "avocado",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "maple syrup",
+      "label": "ମେପଲ୍ ସିରପ୍",
+      "existingSources": [
+        "Maple syrup"
+      ],
+      "owners": [
+        {
+          "key": "g:maple syrup",
+          "name": "maple syrup",
+          "source": "maple syrup",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "leek",
+      "label": "ଲିକ୍",
+      "existingSources": [
+        "Leek"
+      ],
+      "owners": [
+        {
+          "key": "g:leek",
+          "name": "leek",
+          "source": "leek",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "shellfish",
+      "label": "ଶେଲଫିଶ",
+      "existingSources": [
+        "Shellfish"
+      ],
+      "owners": [
+        {
+          "key": "g:shellfish",
+          "name": "shellfish",
+          "source": "shellfish",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "oregano",
+      "label": "ଓରେଗାନୋ",
+      "existingSources": [
+        "Oregano"
+      ],
+      "owners": [
+        {
+          "key": "g:oregano",
+          "name": "oregano",
+          "source": "oregano",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "tapioca",
+      "label": "ଟାପିଓକା",
+      "existingSources": [
+        "Tapioca"
+      ],
+      "owners": [
+        {
+          "key": "g:tapioca",
+          "name": "tapioca",
+          "source": "tapioca",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "Durum wheat flour",
+      "label": "ଡୁରମ୍ ଗହମ ଅଟା",
+      "existingSources": [
+        "durum wheat flour"
+      ],
+      "owners": [
+        {
+          "key": "g:Durum wheat flour",
+          "name": "Durum wheat flour",
+          "source": "Durum wheat flour",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "fleur de sel",
+      "label": "ଫ୍ଲୁର ଡି ସେଲ୍ (Fleur de sel)",
+      "existingSources": [
+        "Fleur de sel"
+      ],
+      "owners": [
+        {
+          "key": "g:fleur de sel",
+          "name": "fleur de sel",
+          "source": "fleur de sel",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "Baker's yeast",
+      "label": "ବେକର୍ସ ଇଷ୍ଟ୍",
+      "existingSources": [
+        "baker's yeast"
+      ],
+      "owners": [
+        {
+          "key": "g:Baker's yeast",
+          "name": "Baker's yeast",
+          "source": "Baker's yeast",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "or",
+      "source": "Filling",
+      "label": "ପୁର (ଫିଲିଂ)",
+      "existingSources": [
+        "filling"
+      ],
+      "owners": [
+        {
+          "key": "g:Filling",
+          "name": "Filling",
+          "source": "Filling",
+          "aliasSources": {}
+        }
+      ],
+      "missingLabel": true
+    },
+    {
+      "language": "sk",
+      "source": "Corn oil",
+      "label": "kukuričný olej",
+      "existingSources": [
+        "corn oil"
+      ],
+      "owners": [
+        {
+          "key": "i:off-corn-oil",
+          "name": "corn oil",
+          "source": "corn oil",
+          "aliasSources": {
+            "corn oil": "Corn oil",
+            "maize oil": "maize oil"
+          }
+        },
+        {
+          "key": "m:corn oil",
+          "name": "corn oil",
+          "source": "Corn oil",
+          "aliasSources": {
+            "corn oil": "Corn oil"
+          }
+        }
+      ],
+      "missingLabel": false
+    },
+    {
+      "language": "sl",
+      "source": "Chicken skin",
+      "label": "piščančje kožice",
+      "existingSources": [
+        "chicken skin"
+      ],
+      "owners": [
+        {
+          "key": "i:off-chicken-skin",
+          "name": "chicken skin",
+          "source": "chicken skin",
+          "aliasSources": {
+            "chicken skin": "Chicken skin"
+          }
+        },
+        {
+          "key": "m:chicken skin",
+          "name": "chicken skin",
+          "source": "Chicken skin",
+          "aliasSources": {
+            "chicken skin": "Chicken skin"
+          }
+        }
+      ],
+      "missingLabel": false
+    }
+  ]
+}

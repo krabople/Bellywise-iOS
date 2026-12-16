@@ -1,0 +1,5908 @@
+{
+  "schema": 1,
+  "sourceSha256": "33c7b73bc11d2533c9c0e0be6484ded76bd9ff29337065f2070b4f1b7d2e4f3c",
+  "candidateSha256": "c099d44af0348a2c4c675580bca62fe57528f1567b4798d41b9488461a81a8fd",
+  "reviewedShortlist": 1216,
+  "method": "Review whole French food senses, then select complete English equivalents from the same translation group. Primary labels require exact canonical English food names; aliases only create queries, not subtype relabelling. Candidate entry indices distinguish homographs with empty headings.",
+  "notes": [
+    "Initial100 food-anchor candidates reviewed (raw groups through306). Food fruit versus colour, edible chestnut versus horse-chestnut, wheat grain versus money, physical tongue/heart versus language/emotion, lamb/mutton meat and dairy butter selected. Salade helmet, lieu place, glue adhesive, generic casing, jus juice/gravy/sap mixture, culinary dough/batter/pastry mixture, egg/ovum biological ambiguity, regional gomme versus generic gum, marigold species, almond multi-sense heading and animal sheep remain held. Quenelle is not promoted to generic dumpling; marron uses chestnut only, never maroon/marron alternate meanings. Generic animal material names retained only for named food-source animals already in catalogue. No source definitions imported.",
+    "Second100 shortlist entries reviewed (raw groups307..503). Dairy cream not custard/cosmetics, milk not human-only milk, fruit plum not prune brandy, lime citrus, ordinary mustard plant/seed source not prepared condiment, cocoa powder, food berries, tea leaves/drink, salt NaCl and hot pepper fruit selected. English query anchors remain complete exact food names. Field grass/herb, gooseberry/currant mixture, endive species, lavender species, mallow, sage genus, vanilla mixed plant/fruit/extract, amaranth plant-versus-grain, cereal crop/breakfast and levure yeast/baking-powder/animal-fat mixture held. White/red/blue Vaccinium species mixtures and mulberry/boysenberry mix held. Source made no new ingredient or recipe claims.",
+    "Shortlist200..399 reviewed (raw groups504..930). Fruit kiwi not bird; dried prune not plum spirit; edible nutmeg, peanut not Apios, chicken/pork/turkey meat, NaCl, food cookies not HTTP, pepper spice not cryptography, ground grain couscous not full assembled dish, milk chocolate solid not chocolate-milk drink, pancake not UK oat flapjack, ordinary sauce not specifically gravy, brown chocolate cake not brownie spirit, culinary fat and baking powder selected. Chestnut husk, squids writing-case sense, generic casing/filling/shortening actions, grain-pulse plant ambiguity, hemp, bream/flounder species, cosmetic rosewater and wild botanical ambiguity held. Lemongrass source points to Artemisia abrotanum and is rejected; porridge is not vegetable purée; Abondance cattle/whist is not cheese. Wider regional biscuit/ale/lemonade names represent their reviewed English food meaning only; qualified USDA biscuit base remains held separately until its US bread meaning is addressed.",
+    "Shortlist400..649 reviewed (raw groups931..1379). Food toast versus drinking toast, mullet fish versus haircut, culinary kidney versus erroneous liver, hot-pepper powder blend, coriander leaf versus seed, lobster versus langoustine, marshmallow confection versus plant, sorrel versus dock, and grain bread wheat selected by specific meaning. Roe-deer sense is not fish roe; Plantago plantain is not banana; potiron mushroom source is not pumpkin; navet bad-film turkey, religious sheep, dock quay, flavour sensation, dishcloth, raw lard versus rendered lard, mixed cress, levain generic leavening, golden syrup versus molasses, and ambiguous suet/tallow remain held. Primaries require exact canonical English anchors and do not reclassify specific species, products or ingredients.",
+    "Shortlist650..1049 reviewed. Selected food tortilla not omelette, falafel ball not whole sandwich, fruit jackfruit rather than tree-only jaquier, whole grain versus powder, milk variants retaining sugar/fat qualifiers, whey, lactase distinct from lactose, chilli stew distinct from pepper, wax bean distinct from lima butter bean, prickly pear fruit not tuna fish, muesli distinct from granola, sweet potato distinct from yam, and quiche lorraine distinct from generic quiche. Held quark particle, zodiac animals, White Russian emigrant, Sambal language, carissa shrub versus plum, Maizena trademark, mixed coconut/dairy kefir, wine-grape versus wine-only labels, concentrated milk without sugar context, broad sea-trout species mixture, disputed tapioca flour/starch source, laitue-de-mer source taxon mismatch, unspecified curry spice versus dish, American/English muffin ambiguity, freshwater/marine species mixtures and fromage blanc versus cottage cheese. No recipe composition or health claims imported.",
+    "Completed first pass of1216 shortlisted food-English-anchor senses. Last166 distinguish edible bolet jaune slippery Jack mushroom from sticky-bun pastry, Napa cabbage from bok choy, plant marsh mallow from confection, Nigella black cumin from erroneous caraway, French Parmesan resident from cheese, flax plant from linseed, food rice paper from other paper, cocoa mass from alcoholic liquor, and maize flour from cornstarch. Held quoted GLACE cyberpunk software, fruits-and-vegetables shop, generic patty versus beef-only steak hache, zaatar blend versus herb, sweet peas ambiguous snow-pea mapping, sultana grape versus raisin and hot sauce specific French recipe versus broad bottled condiment. Named brands remain source-published. This completes the initial shortlist review, not full translation coverage.",
+    "German export spot-check rejected wrong source synonyms including garlic Lauch (leek), cumin Kuemmel (caraway), chilli Paprika (sweet pepper), sauce Regenguss (rain shower) and Bruehe (broth), champagne region/generic sparkling-wine names, broad-bean generic bean, rabbit hare, lingonberry cranberry, and misspelled wax-gourd/dried-fruit labels. Blocking applies to all primaries and queries from those source senses.",
+    "Chinese Mandarin whole names reviewed across the exported catalogue. Script pairs are accepted only when OpenCC normalisation agrees; no Cantonese, regional-qualified or free-text extraction. Explicitly held different-food matches include aniseed/star anise, coconut water/coconut milk wording, cornstarch/potato starch, kiwi/starfruit, grapefruit/pomelo, lime/bitter orange, moose/Pere David deer, elk/reindeer, rice vermicelli versus Italian wheat pasta, sweetener/saccharin, shea/avocado, puffed rice/popcorn, sourdough starter/yeast, yuzu/pomelo, and generic spaghetti/pasta or seaweed/kelp aliases. Uncertain narrow/specific terms remain untranslated rather than guessed."
+  ],
+  "selections": [
+    {
+      "id": "224130077abc",
+      "anchors": [
+        "fish"
+      ]
+    },
+    {
+      "id": "c4f4b1588f8b",
+      "anchors": [
+        "tongue"
+      ]
+    },
+    {
+      "id": "b00f9993d2a6",
+      "anchors": [
+        "bran"
+      ]
+    },
+    {
+      "id": "495176d72662",
+      "anchors": [
+        "horse"
+      ]
+    },
+    {
+      "id": "57a2f5c4a054",
+      "anchors": [
+        "apple"
+      ]
+    },
+    {
+      "id": "1cccd988d5a6",
+      "anchors": [
+        "potato"
+      ]
+    },
+    {
+      "id": "2377c662bdce",
+      "anchors": [
+        "water"
+      ]
+    },
+    {
+      "id": "0fc9f0d6bfcf",
+      "anchors": [
+        "bone"
+      ]
+    },
+    {
+      "id": "839447f60832",
+      "anchors": [
+        "bone"
+      ]
+    },
+    {
+      "id": "24b8458cb3e7",
+      "anchors": [
+        "salad"
+      ]
+    },
+    {
+      "id": "9e81bf3b215b",
+      "anchors": [
+        "salad"
+      ]
+    },
+    {
+      "id": "896c53869912",
+      "anchors": [
+        "sugar"
+      ]
+    },
+    {
+      "id": "43b97f9c656f",
+      "anchors": [
+        "caramel"
+      ]
+    },
+    {
+      "id": "bf95202eadeb",
+      "anchors": [
+        "orange"
+      ]
+    },
+    {
+      "id": "02d930747c1f",
+      "anchors": [
+        "broth",
+        "bouillon"
+      ]
+    },
+    {
+      "id": "5214efc6e513",
+      "anchors": [
+        "apricot"
+      ]
+    },
+    {
+      "id": "3dc83b560023",
+      "anchors": [
+        "chestnut"
+      ]
+    },
+    {
+      "id": "5bf1f131367c",
+      "anchors": [
+        "grape"
+      ]
+    },
+    {
+      "id": "22684a182b22",
+      "anchors": [
+        "raspberry"
+      ]
+    },
+    {
+      "id": "5fd135499ec8",
+      "anchors": [
+        "beer"
+      ]
+    },
+    {
+      "id": "ebfaa6ed8820",
+      "anchors": [
+        "beer"
+      ]
+    },
+    {
+      "id": "2056b9a34450",
+      "anchors": [
+        "quenelle"
+      ]
+    },
+    {
+      "id": "99ef13bea030",
+      "anchors": [
+        "pollen"
+      ]
+    },
+    {
+      "id": "8d261747059b",
+      "anchors": [
+        "honey"
+      ]
+    },
+    {
+      "id": "460e63f05837",
+      "anchors": [
+        "mutton"
+      ]
+    },
+    {
+      "id": "c4786b4149fd",
+      "anchors": [
+        "beef"
+      ]
+    },
+    {
+      "id": "1f7eba2efb55",
+      "anchors": [
+        "mushroom"
+      ]
+    },
+    {
+      "id": "2cc9166fd80c",
+      "anchors": [
+        "garlic"
+      ]
+    },
+    {
+      "id": "f9b13e52fe48",
+      "anchors": [
+        "sunflower"
+      ]
+    },
+    {
+      "id": "8512f82f17b7",
+      "anchors": [
+        "soy",
+        "soya"
+      ]
+    },
+    {
+      "id": "b16f3c9df88e",
+      "anchors": [
+        "tuna"
+      ]
+    },
+    {
+      "id": "c4374f711678",
+      "anchors": [
+        "protein"
+      ]
+    },
+    {
+      "id": "d84c679cfd06",
+      "anchors": [
+        "heart"
+      ]
+    },
+    {
+      "id": "ad2827e3a55f",
+      "anchors": [
+        "pasta"
+      ]
+    },
+    {
+      "id": "2525e23e9ad7",
+      "anchors": [
+        "ice"
+      ]
+    },
+    {
+      "id": "9910abd4fdd3",
+      "anchors": [
+        "ice cream"
+      ]
+    },
+    {
+      "id": "c775cef9cf47",
+      "anchors": [
+        "lamb"
+      ]
+    },
+    {
+      "id": "660b00aad274",
+      "anchors": [
+        "wine"
+      ]
+    },
+    {
+      "id": "31210fdf1584",
+      "anchors": [
+        "cheese"
+      ]
+    },
+    {
+      "id": "385c7a90ad7d",
+      "anchors": [
+        "tomato"
+      ]
+    },
+    {
+      "id": "b028b534a6e6",
+      "anchors": [
+        "wild boar"
+      ]
+    },
+    {
+      "id": "b84d810bb0fe",
+      "anchors": [
+        "ostrich"
+      ]
+    },
+    {
+      "id": "94a47cf9f76e",
+      "anchors": [
+        "donkey"
+      ]
+    },
+    {
+      "id": "c36dce68489f",
+      "anchors": [
+        "cocoa butter"
+      ]
+    },
+    {
+      "id": "6cac93366052",
+      "anchors": [
+        "butter"
+      ]
+    },
+    {
+      "id": "a67dff54270d",
+      "anchors": [
+        "rosehip"
+      ]
+    },
+    {
+      "id": "65c3807774f1",
+      "anchors": [
+        "mousse"
+      ]
+    },
+    {
+      "id": "4ac703c3c746",
+      "anchors": [
+        "iceberg lettuce"
+      ]
+    },
+    {
+      "id": "a122440f607f",
+      "anchors": [
+        "royal jelly"
+      ]
+    },
+    {
+      "id": "35e74eaa57ee",
+      "anchors": [
+        "banana"
+      ]
+    },
+    {
+      "id": "2c7e4cb974f8",
+      "anchors": [
+        "aubergine",
+        "eggplant"
+      ]
+    },
+    {
+      "id": "9faa9580b6a3",
+      "anchors": [
+        "avocado"
+      ]
+    },
+    {
+      "id": "a4abacd812d2",
+      "anchors": [
+        "wheat"
+      ]
+    },
+    {
+      "id": "2e262de789cf",
+      "anchors": [
+        "duck"
+      ]
+    },
+    {
+      "id": "b040b1b49dea",
+      "anchors": [
+        "carrot"
+      ]
+    },
+    {
+      "id": "f60b3121999b",
+      "anchors": [
+        "blackcurrant",
+        "black currant"
+      ]
+    },
+    {
+      "id": "41360b3b6b8a",
+      "anchors": [
+        "cherry"
+      ]
+    },
+    {
+      "id": "e9d3cd1b9b64",
+      "anchors": [
+        "champagne"
+      ]
+    },
+    {
+      "id": "dd55e9dddd19",
+      "anchors": [
+        "chestnut"
+      ]
+    },
+    {
+      "id": "34b79db98279",
+      "anchors": [
+        "chocolate"
+      ]
+    },
+    {
+      "id": "035ae0c48773",
+      "anchors": [
+        "lemon"
+      ]
+    },
+    {
+      "id": "57252e63aaa9",
+      "anchors": [
+        "cream"
+      ]
+    },
+    {
+      "id": "e005780ca73a",
+      "anchors": [
+        "crayfish"
+      ]
+    },
+    {
+      "id": "5fdb44001188",
+      "anchors": [
+        "strawberry"
+      ]
+    },
+    {
+      "id": "c10a45aab3c3",
+      "anchors": [
+        "bear"
+      ]
+    },
+    {
+      "id": "1ddb79d0cfec",
+      "anchors": [
+        "flour"
+      ]
+    },
+    {
+      "id": "8ad6ba399354",
+      "anchors": [
+        "fruit"
+      ]
+    },
+    {
+      "id": "ba4060b44754",
+      "anchors": [
+        "seed"
+      ]
+    },
+    {
+      "id": "c0b29d08ca44",
+      "anchors": [
+        "pear"
+      ]
+    },
+    {
+      "id": "54efd117d792",
+      "anchors": [
+        "pomelo"
+      ]
+    },
+    {
+      "id": "5422851666ed",
+      "anchors": [
+        "grapefruit"
+      ]
+    },
+    {
+      "id": "21963bc17353",
+      "anchors": [
+        "bread"
+      ]
+    },
+    {
+      "id": "5d7a93f13bb4",
+      "anchors": [
+        "persimmon"
+      ]
+    },
+    {
+      "id": "023462d7ce08",
+      "anchors": [
+        "clementine"
+      ]
+    },
+    {
+      "id": "0edf2425ab01",
+      "anchors": [
+        "peach"
+      ]
+    },
+    {
+      "id": "8cd578a66e95",
+      "anchors": [
+        "lime"
+      ]
+    },
+    {
+      "id": "807ad3d8c1b8",
+      "anchors": [
+        "maize",
+        "corn"
+      ]
+    },
+    {
+      "id": "eeb84c5f7a05",
+      "anchors": [
+        "mandarin"
+      ]
+    },
+    {
+      "id": "04f7609fe785",
+      "anchors": [
+        "ham"
+      ]
+    },
+    {
+      "id": "085b845495ae",
+      "anchors": [
+        "mint"
+      ]
+    },
+    {
+      "id": "edcf4ee75ee4",
+      "anchors": [
+        "nougat"
+      ]
+    },
+    {
+      "id": "16d7d910e471",
+      "anchors": [
+        "mustard"
+      ]
+    },
+    {
+      "id": "772c570882d0",
+      "anchors": [
+        "hazelnut"
+      ]
+    },
+    {
+      "id": "67afe6e30f04",
+      "anchors": [
+        "olive"
+      ]
+    },
+    {
+      "id": "319a598a9726",
+      "anchors": [
+        "milk"
+      ]
+    },
+    {
+      "id": "76c2193ffd14",
+      "anchors": [
+        "pistachio"
+      ]
+    },
+    {
+      "id": "cfc8dce6d10f",
+      "anchors": [
+        "leek"
+      ]
+    },
+    {
+      "id": "9d063db2a04d",
+      "anchors": [
+        "barley"
+      ]
+    },
+    {
+      "id": "585cf27def65",
+      "anchors": [
+        "cauliflower"
+      ]
+    },
+    {
+      "id": "7e744d31aa52",
+      "anchors": [
+        "cocoa"
+      ]
+    },
+    {
+      "id": "88268a416e88",
+      "anchors": [
+        "plum"
+      ]
+    },
+    {
+      "id": "fcfc35d606ab",
+      "anchors": [
+        "liquorice",
+        "licorice"
+      ]
+    },
+    {
+      "id": "e4bf019407fa",
+      "anchors": [
+        "bean"
+      ]
+    },
+    {
+      "id": "f18ffa395ce3",
+      "anchors": [
+        "salmon"
+      ]
+    },
+    {
+      "id": "2668ba3fe889",
+      "anchors": [
+        "tea"
+      ]
+    },
+    {
+      "id": "ee2ab03c051e",
+      "anchors": [
+        "salt"
+      ]
+    },
+    {
+      "id": "eaa4fd684a1f",
+      "anchors": [
+        "enzyme"
+      ]
+    },
+    {
+      "id": "c7e94bcf273a",
+      "anchors": [
+        "berry"
+      ]
+    },
+    {
+      "id": "e3ae3bc06046",
+      "anchors": [
+        "cake"
+      ]
+    },
+    {
+      "id": "77f777235036",
+      "anchors": [
+        "vegetable"
+      ]
+    },
+    {
+      "id": "f1dc120c69f2",
+      "anchors": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "43f7a5853c35",
+      "anchors": [
+        "tiramisu"
+      ]
+    },
+    {
+      "id": "8f2bf5767958",
+      "anchors": [
+        "romaine lettuce"
+      ]
+    },
+    {
+      "id": "a1e5f9fe9035",
+      "anchors": [
+        "hot pepper",
+        "chili pepper",
+        "chilli pepper",
+        "chile pepper",
+        "chili",
+        "chilli"
+      ]
+    },
+    {
+      "id": "cb8c1c2a8f19",
+      "anchors": [
+        "coffee"
+      ]
+    },
+    {
+      "id": "e23319d83982",
+      "anchors": [
+        "coffee"
+      ]
+    },
+    {
+      "id": "5df5e5a6983f",
+      "anchors": [
+        "mascarpone"
+      ]
+    },
+    {
+      "id": "6166c356edb5",
+      "anchors": [
+        "blackberry"
+      ]
+    },
+    {
+      "id": "86a8312d2cea",
+      "anchors": [
+        "quince"
+      ]
+    },
+    {
+      "id": "71accbc7b207",
+      "anchors": [
+        "date"
+      ]
+    },
+    {
+      "id": "9e5ea890f846",
+      "anchors": [
+        "fig"
+      ]
+    },
+    {
+      "id": "303ad5ce8759",
+      "anchors": [
+        "pomegranate"
+      ]
+    },
+    {
+      "id": "49530472f2cb",
+      "anchors": [
+        "jujube"
+      ]
+    },
+    {
+      "id": "021a23e04ebe",
+      "anchors": [
+        "kiwifruit"
+      ]
+    },
+    {
+      "id": "9533e9cd6551",
+      "anchors": [
+        "walnut"
+      ]
+    },
+    {
+      "id": "605d5c52be67",
+      "anchors": [
+        "nut"
+      ]
+    },
+    {
+      "id": "6e197d6324a8",
+      "anchors": [
+        "prune"
+      ]
+    },
+    {
+      "id": "71765bbf50d7",
+      "anchors": [
+        "basil"
+      ]
+    },
+    {
+      "id": "1cc908a3c276",
+      "anchors": [
+        "pineapple"
+      ]
+    },
+    {
+      "id": "9f280174e7a2",
+      "anchors": [
+        "rice"
+      ]
+    },
+    {
+      "id": "716e2029b8de",
+      "anchors": [
+        "ale"
+      ]
+    },
+    {
+      "id": "2d2f649c2d66",
+      "anchors": [
+        "carambola",
+        "star fruit"
+      ]
+    },
+    {
+      "id": "abc2f123db89",
+      "anchors": [
+        "guava"
+      ]
+    },
+    {
+      "id": "ae087f40d6db",
+      "anchors": [
+        "lychee",
+        "litchi"
+      ]
+    },
+    {
+      "id": "449fb7cdb83b",
+      "anchors": [
+        "mango"
+      ]
+    },
+    {
+      "id": "eb76dc1e0f7d",
+      "anchors": [
+        "mirabelle plum"
+      ]
+    },
+    {
+      "id": "7ef7afc73152",
+      "anchors": [
+        "medlar"
+      ]
+    },
+    {
+      "id": "6ab2d91c120d",
+      "anchors": [
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "4c431fe2e7ba",
+      "anchors": [
+        "papaya"
+      ]
+    },
+    {
+      "id": "29bca711b6f5",
+      "anchors": [
+        "watermelon"
+      ]
+    },
+    {
+      "id": "8d2f50f55824",
+      "anchors": [
+        "bogue"
+      ]
+    },
+    {
+      "id": "b9de6a19b8eb",
+      "anchors": [
+        "cookie"
+      ]
+    },
+    {
+      "id": "c12b6e5c19d6",
+      "anchors": [
+        "carp"
+      ]
+    },
+    {
+      "id": "7f6c8fb1f393",
+      "anchors": [
+        "sapodilla"
+      ]
+    },
+    {
+      "id": "93bc47a2ad69",
+      "anchors": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "a5e749c0ea0c",
+      "anchors": [
+        "oil"
+      ]
+    },
+    {
+      "id": "176e0422e59e",
+      "anchors": [
+        "cardamom"
+      ]
+    },
+    {
+      "id": "95ffddde7847",
+      "anchors": [
+        "shea"
+      ]
+    },
+    {
+      "id": "b199fdc86d8c",
+      "anchors": [
+        "candy"
+      ]
+    },
+    {
+      "id": "f761f3a5bd8c",
+      "anchors": [
+        "liver"
+      ]
+    },
+    {
+      "id": "acd01c8b3c33",
+      "anchors": [
+        "madeira"
+      ]
+    },
+    {
+      "id": "be5447fbaaec",
+      "anchors": [
+        "lemonade"
+      ]
+    },
+    {
+      "id": "36d9e1bf9360",
+      "anchors": [
+        "pork"
+      ]
+    },
+    {
+      "id": "d007d6e827c9",
+      "anchors": [
+        "jam"
+      ]
+    },
+    {
+      "id": "399f17c17e9d",
+      "anchors": [
+        "mussel"
+      ]
+    },
+    {
+      "id": "cdc1316630c0",
+      "anchors": [
+        "calcium"
+      ]
+    },
+    {
+      "id": "d517152e6abc",
+      "anchors": [
+        "onion"
+      ]
+    },
+    {
+      "id": "e8125004b9d6",
+      "anchors": [
+        "celery"
+      ]
+    },
+    {
+      "id": "fb93015ecea1",
+      "anchors": [
+        "sorghum"
+      ]
+    },
+    {
+      "id": "ca8756eeb9f9",
+      "anchors": [
+        "sorghum"
+      ]
+    },
+    {
+      "id": "43cdaad0ff50",
+      "anchors": [
+        "golden chanterelle"
+      ]
+    },
+    {
+      "id": "2dd6786bd2b9",
+      "anchors": [
+        "oat"
+      ]
+    },
+    {
+      "id": "44ef20b8dfdb",
+      "anchors": [
+        "oyster"
+      ]
+    },
+    {
+      "id": "50cb5b84f6a8",
+      "anchors": [
+        "dill"
+      ]
+    },
+    {
+      "id": "37b67726c274",
+      "anchors": [
+        "chard",
+        "Swiss chard"
+      ]
+    },
+    {
+      "id": "c56aea15eb9e",
+      "anchors": [
+        "cider"
+      ]
+    },
+    {
+      "id": "b479a47c515d",
+      "anchors": [
+        "crêpe"
+      ]
+    },
+    {
+      "id": "6bd9a014659e",
+      "anchors": [
+        "cumin"
+      ]
+    },
+    {
+      "id": "f8f7a53427aa",
+      "anchors": [
+        "turkey"
+      ]
+    },
+    {
+      "id": "420feea47e8b",
+      "anchors": [
+        "spice"
+      ]
+    },
+    {
+      "id": "fc9fc3c9bc0b",
+      "anchors": [
+        "beechnut"
+      ]
+    },
+    {
+      "id": "04970ffbb8f1",
+      "anchors": [
+        "stuffing"
+      ]
+    },
+    {
+      "id": "2de2b37b95ca",
+      "anchors": [
+        "pork"
+      ]
+    },
+    {
+      "id": "425479362b19",
+      "anchors": [
+        "soft-boiled egg"
+      ]
+    },
+    {
+      "id": "42d13989c6ef",
+      "anchors": [
+        "boiled egg"
+      ]
+    },
+    {
+      "id": "b5496716080d",
+      "anchors": [
+        "caraway"
+      ]
+    },
+    {
+      "id": "34fba90537a4",
+      "anchors": [
+        "biscuit",
+        "cookie"
+      ]
+    },
+    {
+      "id": "e3fc75ff7288",
+      "anchors": [
+        "artichoke"
+      ]
+    },
+    {
+      "id": "0f7a44a3b513",
+      "anchors": [
+        "espresso"
+      ]
+    },
+    {
+      "id": "70def165778b",
+      "anchors": [
+        "port wine",
+        "port"
+      ]
+    },
+    {
+      "id": "5fea63b3ba8a",
+      "anchors": [
+        "kangaroo"
+      ]
+    },
+    {
+      "id": "c13f1083a832",
+      "anchors": [
+        "pesto"
+      ]
+    },
+    {
+      "id": "90da5364372e",
+      "anchors": [
+        "lollipop"
+      ]
+    },
+    {
+      "id": "217e8eb1e125",
+      "anchors": [
+        "pepper"
+      ]
+    },
+    {
+      "id": "1980f6ac6d36",
+      "anchors": [
+        "weever"
+      ]
+    },
+    {
+      "id": "1422796b6d0c",
+      "anchors": [
+        "herring"
+      ]
+    },
+    {
+      "id": "74219588d887",
+      "anchors": [
+        "sauerkraut"
+      ]
+    },
+    {
+      "id": "52b63f435554",
+      "anchors": [
+        "sausage"
+      ]
+    },
+    {
+      "id": "32141b961c23",
+      "anchors": [
+        "beaver"
+      ]
+    },
+    {
+      "id": "949c0ff49b52",
+      "anchors": [
+        "brandy"
+      ]
+    },
+    {
+      "id": "a863605a9d85",
+      "anchors": [
+        "ackee"
+      ]
+    },
+    {
+      "id": "ccf54d391100",
+      "anchors": [
+        "sushi"
+      ]
+    },
+    {
+      "id": "cce25d1398c3",
+      "anchors": [
+        "absinthe"
+      ]
+    },
+    {
+      "id": "abe65b0eee2a",
+      "anchors": [
+        "whiskey",
+        "whisky"
+      ]
+    },
+    {
+      "id": "335173ad12c2",
+      "anchors": [
+        "couscous"
+      ]
+    },
+    {
+      "id": "b7ff4f627b51",
+      "anchors": [
+        "grapefruit"
+      ]
+    },
+    {
+      "id": "6f73e5cb1300",
+      "anchors": [
+        "pomelo"
+      ]
+    },
+    {
+      "id": "eb707dbb7f8b",
+      "anchors": [
+        "millet"
+      ]
+    },
+    {
+      "id": "b681b3ed7ac1",
+      "anchors": [
+        "pea"
+      ]
+    },
+    {
+      "id": "ba89808113fc",
+      "anchors": [
+        "vodka"
+      ]
+    },
+    {
+      "id": "1bcfd1e59e67",
+      "anchors": [
+        "americano"
+      ]
+    },
+    {
+      "id": "6cb20590fd6d",
+      "anchors": [
+        "peanut"
+      ]
+    },
+    {
+      "id": "17851405e7cf",
+      "anchors": [
+        "cognac"
+      ]
+    },
+    {
+      "id": "609a9ab825a2",
+      "anchors": [
+        "lupin",
+        "lupine"
+      ]
+    },
+    {
+      "id": "a75f159b24b8",
+      "anchors": [
+        "rabbit"
+      ]
+    },
+    {
+      "id": "7f41ce686794",
+      "anchors": [
+        "milk chocolate"
+      ]
+    },
+    {
+      "id": "ec5f8551c30e",
+      "anchors": [
+        "white chocolate"
+      ]
+    },
+    {
+      "id": "7d8020be1ebc",
+      "anchors": [
+        "dark chocolate",
+        "plain chocolate"
+      ]
+    },
+    {
+      "id": "d2b5558d6441",
+      "anchors": [
+        "bacon"
+      ]
+    },
+    {
+      "id": "eb5565c6f0ca",
+      "anchors": [
+        "marmalade"
+      ]
+    },
+    {
+      "id": "f1ee6379948b",
+      "anchors": [
+        "paprika"
+      ]
+    },
+    {
+      "id": "4091b943ba3a",
+      "anchors": [
+        "sandwich"
+      ]
+    },
+    {
+      "id": "3c05dc4a84b0",
+      "anchors": [
+        "sauce"
+      ]
+    },
+    {
+      "id": "eb5d7e7236c2",
+      "anchors": [
+        "baguette",
+        "French bread"
+      ]
+    },
+    {
+      "id": "d76636ccd296",
+      "anchors": [
+        "pita"
+      ]
+    },
+    {
+      "id": "bb5986c3236f",
+      "anchors": [
+        "tapioca"
+      ]
+    },
+    {
+      "id": "9e28f1b01b6c",
+      "anchors": [
+        "omelette",
+        "omelet"
+      ]
+    },
+    {
+      "id": "fdea96ca50f9",
+      "anchors": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "667a4647500a",
+      "anchors": [
+        "vermouth"
+      ]
+    },
+    {
+      "id": "66ac6b845dca",
+      "anchors": [
+        "mayonnaise"
+      ]
+    },
+    {
+      "id": "d32506c5a3a4",
+      "anchors": [
+        "croissant"
+      ]
+    },
+    {
+      "id": "9b350d7ad616",
+      "anchors": [
+        "hamburger"
+      ]
+    },
+    {
+      "id": "9e7313ae9a0d",
+      "anchors": [
+        "caviar"
+      ]
+    },
+    {
+      "id": "eaa573e84ca3",
+      "anchors": [
+        "zucchini",
+        "courgette"
+      ]
+    },
+    {
+      "id": "5040cbe68e3b",
+      "anchors": [
+        "spaghetti"
+      ]
+    },
+    {
+      "id": "cbb2a8e60f53",
+      "anchors": [
+        "glucose"
+      ]
+    },
+    {
+      "id": "609569c51ee7",
+      "anchors": [
+        "steak"
+      ]
+    },
+    {
+      "id": "fe69618a7334",
+      "anchors": [
+        "pancake"
+      ]
+    },
+    {
+      "id": "922ff2699ce6",
+      "anchors": [
+        "acorn"
+      ]
+    },
+    {
+      "id": "802b8312b7ce",
+      "anchors": [
+        "swede",
+        "rutabaga"
+      ]
+    },
+    {
+      "id": "16a162298c89",
+      "anchors": [
+        "brownie"
+      ]
+    },
+    {
+      "id": "b2d59afe8cfe",
+      "anchors": [
+        "kelp"
+      ]
+    },
+    {
+      "id": "ee78723f0c2d",
+      "anchors": [
+        "brandy"
+      ]
+    },
+    {
+      "id": "50ac8c89eb4f",
+      "anchors": [
+        "sardine"
+      ]
+    },
+    {
+      "id": "864875eb222e",
+      "anchors": [
+        "greengage"
+      ]
+    },
+    {
+      "id": "b318a854db49",
+      "anchors": [
+        "meat"
+      ]
+    },
+    {
+      "id": "76239f890a4d",
+      "anchors": [
+        "chewing gum"
+      ]
+    },
+    {
+      "id": "1a9736c3e454",
+      "anchors": [
+        "fat"
+      ]
+    },
+    {
+      "id": "464b9c22fe1a",
+      "anchors": [
+        "starch"
+      ]
+    },
+    {
+      "id": "006778aecab7",
+      "anchors": [
+        "emmer"
+      ]
+    },
+    {
+      "id": "9c436af65cad",
+      "anchors": [
+        "anchovy"
+      ]
+    },
+    {
+      "id": "3b4e0df71e45",
+      "anchors": [
+        "anise",
+        "aniseed"
+      ]
+    },
+    {
+      "id": "085a4dc741d2",
+      "anchors": [
+        "antelope"
+      ]
+    },
+    {
+      "id": "12cc29842664",
+      "anchors": [
+        "camel"
+      ]
+    },
+    {
+      "id": "fe74f34df61a",
+      "anchors": [
+        "corn dog"
+      ]
+    },
+    {
+      "id": "e88892f74db1",
+      "anchors": [
+        "squirrel"
+      ]
+    },
+    {
+      "id": "ddada86eff97",
+      "anchors": [
+        "broad bean"
+      ]
+    },
+    {
+      "id": "64e58ced3497",
+      "anchors": [
+        "broad bean",
+        "fava bean"
+      ]
+    },
+    {
+      "id": "6f642fd6e05f",
+      "anchors": [
+        "yogurt",
+        "yoghurt",
+        "yoghourt",
+        "yogourt"
+      ]
+    },
+    {
+      "id": "4d73db220869",
+      "anchors": [
+        "cinnamon"
+      ]
+    },
+    {
+      "id": "7a4d1fd040d1",
+      "anchors": [
+        "cinnamon"
+      ]
+    },
+    {
+      "id": "0b950d62018d",
+      "anchors": [
+        "aspic"
+      ]
+    },
+    {
+      "id": "1dc5e062e62c",
+      "anchors": [
+        "dextrose"
+      ]
+    },
+    {
+      "id": "8ae0321c9af5",
+      "anchors": [
+        "brioche"
+      ]
+    },
+    {
+      "id": "f7b0d7439363",
+      "anchors": [
+        "radish"
+      ]
+    },
+    {
+      "id": "0facb4d3e54d",
+      "anchors": [
+        "mashed potatoes"
+      ]
+    },
+    {
+      "id": "cbef5defeebc",
+      "anchors": [
+        "baking powder"
+      ]
+    },
+    {
+      "id": "e63ca700e4c7",
+      "anchors": [
+        "asparagus"
+      ]
+    },
+    {
+      "id": "1110d1771c2e",
+      "anchors": [
+        "buttermilk"
+      ]
+    },
+    {
+      "id": "71d7b18b962b",
+      "anchors": [
+        "star anise"
+      ]
+    },
+    {
+      "id": "32856f7ef0c7",
+      "anchors": [
+        "bamboo"
+      ]
+    },
+    {
+      "id": "75d744e37708",
+      "anchors": [
+        "burdock"
+      ]
+    },
+    {
+      "id": "33befe1d5c01",
+      "anchors": [
+        "bergamot"
+      ]
+    },
+    {
+      "id": "9e9dcab10dca",
+      "anchors": [
+        "beignet"
+      ]
+    },
+    {
+      "id": "6e8589b2536c",
+      "anchors": [
+        "beetroot",
+        "beet"
+      ]
+    },
+    {
+      "id": "75c32d0f5eab",
+      "anchors": [
+        "bitter orange"
+      ]
+    },
+    {
+      "id": "d181d639bd85",
+      "anchors": [
+        "rusk"
+      ]
+    },
+    {
+      "id": "7465519564ed",
+      "anchors": [
+        "chard",
+        "Swiss chard"
+      ]
+    },
+    {
+      "id": "28f3fe541d21",
+      "anchors": [
+        "blueberry"
+      ]
+    },
+    {
+      "id": "d1389a87ba49",
+      "anchors": [
+        "boletus"
+      ]
+    },
+    {
+      "id": "69850418423d",
+      "anchors": [
+        "blood sausage"
+      ]
+    },
+    {
+      "id": "bad88d372fb9",
+      "anchors": [
+        "meatball"
+      ]
+    },
+    {
+      "id": "e6a3bf667276",
+      "anchors": [
+        "porridge"
+      ]
+    },
+    {
+      "id": "0dc53171fe83",
+      "anchors": [
+        "broccoli"
+      ]
+    },
+    {
+      "id": "a46ff9da7bed",
+      "anchors": [
+        "nectarine"
+      ]
+    },
+    {
+      "id": "83da9c6be3d7",
+      "anchors": [
+        "cod"
+      ]
+    },
+    {
+      "id": "88f3b62e3e40",
+      "anchors": [
+        "caffeine"
+      ]
+    },
+    {
+      "id": "ff705227b436",
+      "anchors": [
+        "quail"
+      ]
+    },
+    {
+      "id": "63ec8a06de79",
+      "anchors": [
+        "camomile"
+      ]
+    },
+    {
+      "id": "2528906fbf9d",
+      "anchors": [
+        "cranberry"
+      ]
+    },
+    {
+      "id": "1d2a14e2ac7f",
+      "anchors": [
+        "capelin"
+      ]
+    },
+    {
+      "id": "c73ac447bd80",
+      "anchors": [
+        "cantaloupe"
+      ]
+    },
+    {
+      "id": "e7614a272939",
+      "anchors": [
+        "cardoon"
+      ]
+    },
+    {
+      "id": "db9e8287df77",
+      "anchors": [
+        "carob",
+        "locust bean"
+      ]
+    },
+    {
+      "id": "60a79a499d9b",
+      "anchors": [
+        "caribou"
+      ]
+    },
+    {
+      "id": "c92dbf28db05",
+      "anchors": [
+        "safflower"
+      ]
+    },
+    {
+      "id": "9d246ea52b84",
+      "anchors": [
+        "European plaice"
+      ]
+    },
+    {
+      "id": "7ebe9abeaaf4",
+      "anchors": [
+        "brown sugar"
+      ]
+    },
+    {
+      "id": "ebdbadb560ce",
+      "anchors": [
+        "casein"
+      ]
+    },
+    {
+      "id": "e47160a9ccb9",
+      "anchors": [
+        "citron"
+      ]
+    },
+    {
+      "id": "a8fc62a39eda",
+      "anchors": [
+        "deer"
+      ]
+    },
+    {
+      "id": "5b132608c3bc",
+      "anchors": [
+        "cep"
+      ]
+    },
+    {
+      "id": "664fe35eb85d",
+      "anchors": [
+        "chervil"
+      ]
+    },
+    {
+      "id": "ed1a4c89626c",
+      "anchors": [
+        "goat"
+      ]
+    },
+    {
+      "id": "d13bbf45ca98",
+      "anchors": [
+        "goat cheese"
+      ]
+    },
+    {
+      "id": "e22ccb854df2",
+      "anchors": [
+        "chicory"
+      ]
+    },
+    {
+      "id": "f387a98d1088",
+      "anchors": [
+        "kohlrabi"
+      ]
+    },
+    {
+      "id": "a64622aae3f3",
+      "anchors": [
+        "cabbage"
+      ]
+    },
+    {
+      "id": "e5819e6adc89",
+      "anchors": [
+        "Welsh onion"
+      ]
+    },
+    {
+      "id": "f35517339701",
+      "anchors": [
+        "chive"
+      ]
+    },
+    {
+      "id": "78932a7476d7",
+      "anchors": [
+        "cucumber"
+      ]
+    },
+    {
+      "id": "1e62f9f8fb5e",
+      "anchors": [
+        "condiment"
+      ]
+    },
+    {
+      "id": "914dad816590",
+      "anchors": [
+        "cilantro"
+      ]
+    },
+    {
+      "id": "c2cef78b220f",
+      "anchors": [
+        "coriander seed"
+      ]
+    },
+    {
+      "id": "6b5ea487299c",
+      "anchors": [
+        "gherkin"
+      ]
+    },
+    {
+      "id": "1babf450e958",
+      "anchors": [
+        "crab"
+      ]
+    },
+    {
+      "id": "be6b8da0dd4e",
+      "anchors": [
+        "shrimp",
+        "prawn"
+      ]
+    },
+    {
+      "id": "2862a677fd3f",
+      "anchors": [
+        "crustacean"
+      ]
+    },
+    {
+      "id": "77b6ac4a44c3",
+      "anchors": [
+        "turkey"
+      ]
+    },
+    {
+      "id": "22dd083d3c99",
+      "anchors": [
+        "shallot"
+      ]
+    },
+    {
+      "id": "5e6a4173abc1",
+      "anchors": [
+        "moose"
+      ]
+    },
+    {
+      "id": "985efa16bc00",
+      "anchors": [
+        "spelt"
+      ]
+    },
+    {
+      "id": "8ad9135c6e0b",
+      "anchors": [
+        "spinach"
+      ]
+    },
+    {
+      "id": "30ce68779cf1",
+      "anchors": [
+        "escargot"
+      ]
+    },
+    {
+      "id": "81faf6648892",
+      "anchors": [
+        "swordfish"
+      ]
+    },
+    {
+      "id": "0162f3c095f8",
+      "anchors": [
+        "tarragon"
+      ]
+    },
+    {
+      "id": "a08cb3b5f628",
+      "anchors": [
+        "pheasant"
+      ]
+    },
+    {
+      "id": "05f1b21131da",
+      "anchors": [
+        "starch"
+      ]
+    },
+    {
+      "id": "fcff9e3da808",
+      "anchors": [
+        "fennel"
+      ]
+    },
+    {
+      "id": "a46d1367d451",
+      "anchors": [
+        "fondant"
+      ]
+    },
+    {
+      "id": "031fcadadee4",
+      "anchors": [
+        "bread wheat"
+      ]
+    },
+    {
+      "id": "7d0633946736",
+      "anchors": [
+        "waffle"
+      ]
+    },
+    {
+      "id": "d7e81545a243",
+      "anchors": [
+        "wafer"
+      ]
+    },
+    {
+      "id": "4fa49927c0dd",
+      "anchors": [
+        "gelatine",
+        "gelatin"
+      ]
+    },
+    {
+      "id": "c982e042eca6",
+      "anchors": [
+        "gizzard"
+      ]
+    },
+    {
+      "id": "2608f4a8cbb7",
+      "anchors": [
+        "clove"
+      ]
+    },
+    {
+      "id": "80ccfc7f32a3",
+      "anchors": [
+        "ginger"
+      ]
+    },
+    {
+      "id": "2153d11d2f4d",
+      "anchors": [
+        "egg white"
+      ]
+    },
+    {
+      "id": "9f4f529ab461",
+      "anchors": [
+        "rosehip"
+      ]
+    },
+    {
+      "id": "b11cca91d61e",
+      "anchors": [
+        "sour cherry"
+      ]
+    },
+    {
+      "id": "93e8b581257e",
+      "anchors": [
+        "gruyere"
+      ]
+    },
+    {
+      "id": "a95f119ad7fa",
+      "anchors": [
+        "marshmallow"
+      ]
+    },
+    {
+      "id": "05dcc4497af0",
+      "anchors": [
+        "lobster"
+      ]
+    },
+    {
+      "id": "4bda57b185d1",
+      "anchors": [
+        "hop"
+      ]
+    },
+    {
+      "id": "1ecc57405e09",
+      "anchors": [
+        "yam"
+      ]
+    },
+    {
+      "id": "56f6a415a449",
+      "anchors": [
+        "lettuce"
+      ]
+    },
+    {
+      "id": "ab089bcaf1ff",
+      "anchors": [
+        "lactose"
+      ]
+    },
+    {
+      "id": "a8237a2e80b0",
+      "anchors": [
+        "dairy product"
+      ]
+    },
+    {
+      "id": "821f94c3ec39",
+      "anchors": [
+        "spiny lobster"
+      ]
+    },
+    {
+      "id": "07f0c85486aa",
+      "anchors": [
+        "lardon",
+        "lardoon"
+      ]
+    },
+    {
+      "id": "447294deaeb8",
+      "anchors": [
+        "bay leaf"
+      ]
+    },
+    {
+      "id": "d835fe4a5b31",
+      "anchors": [
+        "lentil"
+      ]
+    },
+    {
+      "id": "cfd13cc0d097",
+      "anchors": [
+        "sourdough starter"
+      ]
+    },
+    {
+      "id": "ca4d12680ffa",
+      "anchors": [
+        "burbot"
+      ]
+    },
+    {
+      "id": "8cc45ec0a400",
+      "anchors": [
+        "monkfish"
+      ]
+    },
+    {
+      "id": "3fade6f1c639",
+      "anchors": [
+        "alfalfa"
+      ]
+    },
+    {
+      "id": "b65499044cd5",
+      "anchors": [
+        "mace"
+      ]
+    },
+    {
+      "id": "40d25f6b3310",
+      "anchors": [
+        "corn salad"
+      ]
+    },
+    {
+      "id": "adbca2ec74c2",
+      "anchors": [
+        "malt"
+      ]
+    },
+    {
+      "id": "c85921d27c79",
+      "anchors": [
+        "cassava",
+        "yuca",
+        "manioc"
+      ]
+    },
+    {
+      "id": "08feeefe60da",
+      "anchors": [
+        "mackerel"
+      ]
+    },
+    {
+      "id": "d917ec505b1f",
+      "anchors": [
+        "marinade"
+      ]
+    },
+    {
+      "id": "926d48da9976",
+      "anchors": [
+        "margarine"
+      ]
+    },
+    {
+      "id": "59eb7298e2a6",
+      "anchors": [
+        "maraschino"
+      ]
+    },
+    {
+      "id": "01d30a8138f5",
+      "anchors": [
+        "marjoram"
+      ]
+    },
+    {
+      "id": "713cba584e58",
+      "anchors": [
+        "marzipan"
+      ]
+    },
+    {
+      "id": "a571d2afe1c4",
+      "anchors": [
+        "jellyfish"
+      ]
+    },
+    {
+      "id": "443771f64536",
+      "anchors": [
+        "molasses"
+      ]
+    },
+    {
+      "id": "eabe68e35fba",
+      "anchors": [
+        "lemon balm"
+      ]
+    },
+    {
+      "id": "00052ab0c53d",
+      "anchors": [
+        "menthol"
+      ]
+    },
+    {
+      "id": "ac05753266e0",
+      "anchors": [
+        "whiting"
+      ]
+    },
+    {
+      "id": "cc50fd1ce80d",
+      "anchors": [
+        "meringue"
+      ]
+    },
+    {
+      "id": "41ba2197d63b",
+      "anchors": [
+        "wild cherry"
+      ]
+    },
+    {
+      "id": "43b1aa91957b",
+      "anchors": [
+        "mollusc"
+      ]
+    },
+    {
+      "id": "48970f524727",
+      "anchors": [
+        "mortadella"
+      ]
+    },
+    {
+      "id": "7037040ce58e",
+      "anchors": [
+        "morel"
+      ]
+    },
+    {
+      "id": "b94ee6e9a39d",
+      "anchors": [
+        "cod",
+        "codfish"
+      ]
+    },
+    {
+      "id": "10a30fd025e1",
+      "anchors": [
+        "must"
+      ]
+    },
+    {
+      "id": "2956ac4fc3cf",
+      "anchors": [
+        "wort"
+      ]
+    },
+    {
+      "id": "35e93bc264f8",
+      "anchors": [
+        "mullet"
+      ]
+    },
+    {
+      "id": "f25c6ab75230",
+      "anchors": [
+        "turnip"
+      ]
+    },
+    {
+      "id": "3767c02a0ecb",
+      "anchors": [
+        "noodles"
+      ]
+    },
+    {
+      "id": "1df66bb8f42d",
+      "anchors": [
+        "goose"
+      ]
+    },
+    {
+      "id": "38a6a19071fb",
+      "anchors": [
+        "abalone"
+      ]
+    },
+    {
+      "id": "ac7b9d078634",
+      "anchors": [
+        "oregano"
+      ]
+    },
+    {
+      "id": "7c3d0e4360e4",
+      "anchors": [
+        "nettle"
+      ]
+    },
+    {
+      "id": "353e1cf6222e",
+      "anchors": [
+        "sorrel"
+      ]
+    },
+    {
+      "id": "6300450e1a91",
+      "anchors": [
+        "heart of palm",
+        "palm heart"
+      ]
+    },
+    {
+      "id": "e7a53b43877f",
+      "anchors": [
+        "clam"
+      ]
+    },
+    {
+      "id": "5add025179ed",
+      "anchors": [
+        "parsnip"
+      ]
+    },
+    {
+      "id": "f48c0edc12b4",
+      "anchors": [
+        "breading"
+      ]
+    },
+    {
+      "id": "54fac253d32a",
+      "anchors": [
+        "parmesan"
+      ]
+    },
+    {
+      "id": "a5fed8d3c4d0",
+      "anchors": [
+        "penne"
+      ]
+    },
+    {
+      "id": "8a152893af14",
+      "anchors": [
+        "partridge"
+      ]
+    },
+    {
+      "id": "ad2b804e4bb5",
+      "anchors": [
+        "perch"
+      ]
+    },
+    {
+      "id": "0776dde9efc2",
+      "anchors": [
+        "parsley"
+      ]
+    },
+    {
+      "id": "4dda9008d6cc",
+      "anchors": [
+        "scallop"
+      ]
+    },
+    {
+      "id": "2bc3356f89bf",
+      "anchors": [
+        "octopus"
+      ]
+    },
+    {
+      "id": "e7def93a4d93",
+      "anchors": [
+        "burnet"
+      ]
+    },
+    {
+      "id": "4765e9735f36",
+      "anchors": [
+        "dandelion"
+      ]
+    },
+    {
+      "id": "119f87c99e4b",
+      "anchors": [
+        "plaice"
+      ]
+    },
+    {
+      "id": "8d35942f26c5",
+      "anchors": [
+        "chard",
+        "Swiss chard"
+      ]
+    },
+    {
+      "id": "6a72d9f1c1a6",
+      "anchors": [
+        "octopus"
+      ]
+    },
+    {
+      "id": "ae7525e69130",
+      "anchors": [
+        "praline"
+      ]
+    },
+    {
+      "id": "f5baa76f02bd",
+      "anchors": [
+        "rennet"
+      ]
+    },
+    {
+      "id": "670c985505d8",
+      "anchors": [
+        "propolis"
+      ]
+    },
+    {
+      "id": "9caebad2d36e",
+      "anchors": [
+        "sloe"
+      ]
+    },
+    {
+      "id": "0c0db9314f7c",
+      "anchors": [
+        "pulp"
+      ]
+    },
+    {
+      "id": "1034771bf510",
+      "anchors": [
+        "quinine"
+      ]
+    },
+    {
+      "id": "8cb878bc997f",
+      "anchors": [
+        "quiche"
+      ]
+    },
+    {
+      "id": "488b6183531e",
+      "anchors": [
+        "raclette"
+      ]
+    },
+    {
+      "id": "b66ad0fa6ec5",
+      "anchors": [
+        "horseradish"
+      ]
+    },
+    {
+      "id": "31e00cbc86d4",
+      "anchors": [
+        "ratatouille"
+      ]
+    },
+    {
+      "id": "3d95afeae53f",
+      "anchors": [
+        "remoulade"
+      ]
+    },
+    {
+      "id": "74788d272842",
+      "anchors": [
+        "reindeer"
+      ]
+    },
+    {
+      "id": "87234c517ac3",
+      "anchors": [
+        "caribou"
+      ]
+    },
+    {
+      "id": "e12e6fb9f646",
+      "anchors": [
+        "rhubarb"
+      ]
+    },
+    {
+      "id": "bae618f0a6ae",
+      "anchors": [
+        "rum"
+      ]
+    },
+    {
+      "id": "2dc136f7eec6",
+      "anchors": [
+        "kidney"
+      ]
+    },
+    {
+      "id": "b128b5ae8357",
+      "anchors": [
+        "rosemary"
+      ]
+    },
+    {
+      "id": "919a3a928e70",
+      "anchors": [
+        "Roquefort"
+      ]
+    },
+    {
+      "id": "15ab60dc97ba",
+      "anchors": [
+        "arugula",
+        "roquette",
+        "rocket"
+      ]
+    },
+    {
+      "id": "66641c2bf2f4",
+      "anchors": [
+        "sago"
+      ]
+    },
+    {
+      "id": "6f7b6357054b",
+      "anchors": [
+        "sucrose"
+      ]
+    },
+    {
+      "id": "27005ed2c73d",
+      "anchors": [
+        "lard"
+      ]
+    },
+    {
+      "id": "c042209006f9",
+      "anchors": [
+        "glasswort"
+      ]
+    },
+    {
+      "id": "a1a68ceb80a5",
+      "anchors": [
+        "salsify"
+      ]
+    },
+    {
+      "id": "3efcfb66fed3",
+      "anchors": [
+        "buckwheat"
+      ]
+    },
+    {
+      "id": "b92c209d0574",
+      "anchors": [
+        "savory"
+      ]
+    },
+    {
+      "id": "f91164cec17a",
+      "anchors": [
+        "brine"
+      ]
+    },
+    {
+      "id": "1d14c93942b7",
+      "anchors": [
+        "escarole"
+      ]
+    },
+    {
+      "id": "da55ba9586cb",
+      "anchors": [
+        "cuttlefish"
+      ]
+    },
+    {
+      "id": "b28451230d2e",
+      "anchors": [
+        "rye"
+      ]
+    },
+    {
+      "id": "5daeaf53c591",
+      "anchors": [
+        "semolina"
+      ]
+    },
+    {
+      "id": "d5befe7bfd4d",
+      "anchors": [
+        "sesame"
+      ]
+    },
+    {
+      "id": "f469403ccc84",
+      "anchors": [
+        "syrup"
+      ]
+    },
+    {
+      "id": "a8ebb8b45424",
+      "anchors": [
+        "rowanberry"
+      ]
+    },
+    {
+      "id": "7648489c0baa",
+      "anchors": [
+        "sorbet"
+      ]
+    },
+    {
+      "id": "90e01ee51203",
+      "anchors": [
+        "sulphite"
+      ]
+    },
+    {
+      "id": "cadb6086762f",
+      "anchors": [
+        "tamarind"
+      ]
+    },
+    {
+      "id": "1e98bad64894",
+      "anchors": [
+        "thyme"
+      ]
+    },
+    {
+      "id": "2d66cc428754",
+      "anchors": [
+        "herbal tea"
+      ]
+    },
+    {
+      "id": "7291d7d20b69",
+      "anchors": [
+        "toast"
+      ]
+    },
+    {
+      "id": "60d58a47b1db",
+      "anchors": [
+        "Jerusalem artichoke"
+      ]
+    },
+    {
+      "id": "5c860fa76565",
+      "anchors": [
+        "edible crab",
+        "brown crab"
+      ]
+    },
+    {
+      "id": "2c28f9a3062f",
+      "anchors": [
+        "truffle"
+      ]
+    },
+    {
+      "id": "c3e22a1baadd",
+      "anchors": [
+        "trout"
+      ]
+    },
+    {
+      "id": "d746dc18ae23",
+      "anchors": [
+        "turbot"
+      ]
+    },
+    {
+      "id": "d76217b2fd67",
+      "anchors": [
+        "veal"
+      ]
+    },
+    {
+      "id": "fac629b2f2a8",
+      "anchors": [
+        "kelp"
+      ]
+    },
+    {
+      "id": "6969ee261b12",
+      "anchors": [
+        "venison"
+      ]
+    },
+    {
+      "id": "6eb1cee73dea",
+      "anchors": [
+        "vermicelli"
+      ]
+    },
+    {
+      "id": "baff0174d9bc",
+      "anchors": [
+        "sugarcane juice",
+        "cane juice"
+      ]
+    },
+    {
+      "id": "b92bbf938393",
+      "anchors": [
+        "vinegar"
+      ]
+    },
+    {
+      "id": "3bf5bf1a0eb2",
+      "anchors": [
+        "vinaigrette"
+      ]
+    },
+    {
+      "id": "7e405c8c73a0",
+      "anchors": [
+        "poultry"
+      ]
+    },
+    {
+      "id": "2a09401f4672",
+      "anchors": [
+        "chili powder"
+      ]
+    },
+    {
+      "id": "640f0e70f532",
+      "anchors": [
+        "soba"
+      ]
+    },
+    {
+      "id": "15220d826d9a",
+      "anchors": [
+        "French toast"
+      ]
+    },
+    {
+      "id": "06dba343a233",
+      "anchors": [
+        "porridge"
+      ]
+    },
+    {
+      "id": "4772c3450f71",
+      "anchors": [
+        "tortilla"
+      ]
+    },
+    {
+      "id": "831ef46ae84d",
+      "anchors": [
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "6f27875ace25",
+      "anchors": [
+        "green pea"
+      ]
+    },
+    {
+      "id": "308092da19c4",
+      "anchors": [
+        "coconut milk"
+      ]
+    },
+    {
+      "id": "0879d66a8372",
+      "anchors": [
+        "eggnog"
+      ]
+    },
+    {
+      "id": "4689e3a64197",
+      "anchors": [
+        "garfish"
+      ]
+    },
+    {
+      "id": "003d09a98030",
+      "anchors": [
+        "falafel"
+      ]
+    },
+    {
+      "id": "1bdcd5f06806",
+      "anchors": [
+        "sweetener"
+      ]
+    },
+    {
+      "id": "1508cb8f2759",
+      "anchors": [
+        "taro"
+      ]
+    },
+    {
+      "id": "ecf99a11256f",
+      "anchors": [
+        "naan"
+      ]
+    },
+    {
+      "id": "7a973209aac7",
+      "anchors": [
+        "blue cheese"
+      ]
+    },
+    {
+      "id": "32c9335be286",
+      "anchors": [
+        "gin"
+      ]
+    },
+    {
+      "id": "89d1f00c28db",
+      "anchors": [
+        "peanut"
+      ]
+    },
+    {
+      "id": "f5109a893381",
+      "anchors": [
+        "yacón",
+        "yacon"
+      ]
+    },
+    {
+      "id": "8acf48067e45",
+      "anchors": [
+        "harissa"
+      ]
+    },
+    {
+      "id": "6e612e858af5",
+      "anchors": [
+        "monkfish"
+      ]
+    },
+    {
+      "id": "d13715435729",
+      "anchors": [
+        "speculoos"
+      ]
+    },
+    {
+      "id": "28685bc60259",
+      "anchors": [
+        "melon"
+      ]
+    },
+    {
+      "id": "929c9a6e738a",
+      "anchors": [
+        "citrus fruit"
+      ]
+    },
+    {
+      "id": "124ee61e0340",
+      "anchors": [
+        "oyster"
+      ]
+    },
+    {
+      "id": "3722c6d929cf",
+      "anchors": [
+        "elk"
+      ]
+    },
+    {
+      "id": "8ec7411305a7",
+      "anchors": [
+        "kumquat"
+      ]
+    },
+    {
+      "id": "d88011a8a095",
+      "anchors": [
+        "surimi"
+      ]
+    },
+    {
+      "id": "f26b4fc6c9ea",
+      "anchors": [
+        "still water"
+      ]
+    },
+    {
+      "id": "c50d7400d563",
+      "anchors": [
+        "whey"
+      ]
+    },
+    {
+      "id": "87960fc29d98",
+      "anchors": [
+        "scotch"
+      ]
+    },
+    {
+      "id": "2f5960abd93c",
+      "anchors": [
+        "quinoa"
+      ]
+    },
+    {
+      "id": "941558a5802c",
+      "anchors": [
+        "tequila"
+      ]
+    },
+    {
+      "id": "ed8f1c177275",
+      "anchors": [
+        "ethanol"
+      ]
+    },
+    {
+      "id": "cb3bed39cf0c",
+      "anchors": [
+        "smoothie"
+      ]
+    },
+    {
+      "id": "61aea35f10fe",
+      "anchors": [
+        "gooseberry"
+      ]
+    },
+    {
+      "id": "2cfdc85061f3",
+      "anchors": [
+        "vanillin"
+      ]
+    },
+    {
+      "id": "6b2dc7f14582",
+      "anchors": [
+        "squid"
+      ]
+    },
+    {
+      "id": "5a184fdcd19a",
+      "anchors": [
+        "rice pudding"
+      ]
+    },
+    {
+      "id": "b27931da12bb",
+      "anchors": [
+        "maple syrup"
+      ]
+    },
+    {
+      "id": "21d8b45a2863",
+      "anchors": [
+        "kaffir lime"
+      ]
+    },
+    {
+      "id": "c06604345d70",
+      "anchors": [
+        "tahini"
+      ]
+    },
+    {
+      "id": "85918b4cc0a5",
+      "anchors": [
+        "lasagna"
+      ]
+    },
+    {
+      "id": "c0c11fc860e4",
+      "anchors": [
+        "saithe"
+      ]
+    },
+    {
+      "id": "73eef8197d66",
+      "anchors": [
+        "pollack"
+      ]
+    },
+    {
+      "id": "01edb3069a7a",
+      "anchors": [
+        "matcha"
+      ]
+    },
+    {
+      "id": "0dd2be1d4665",
+      "anchors": [
+        "chia"
+      ]
+    },
+    {
+      "id": "f168794a0460",
+      "anchors": [
+        "sponge cake"
+      ]
+    },
+    {
+      "id": "0d1a73c9c866",
+      "anchors": [
+        "mashed potatoes"
+      ]
+    },
+    {
+      "id": "a4a57d446f77",
+      "anchors": [
+        "ketchup",
+        "catsup"
+      ]
+    },
+    {
+      "id": "9f75d6652794",
+      "anchors": [
+        "zwieback"
+      ]
+    },
+    {
+      "id": "45512177e0c1",
+      "anchors": [
+        "chayote"
+      ]
+    },
+    {
+      "id": "c35b46dcff69",
+      "anchors": [
+        "turmeric"
+      ]
+    },
+    {
+      "id": "98f29eca4a64",
+      "anchors": [
+        "fenugreek"
+      ]
+    },
+    {
+      "id": "5e60a425a69b",
+      "anchors": [
+        "glutinous rice"
+      ]
+    },
+    {
+      "id": "4a8aa9f1880f",
+      "anchors": [
+        "brown rice"
+      ]
+    },
+    {
+      "id": "ae0115d8fc91",
+      "anchors": [
+        "jackfruit"
+      ]
+    },
+    {
+      "id": "bb1be4c4e71c",
+      "anchors": [
+        "sugar cane",
+        "sugarcane"
+      ]
+    },
+    {
+      "id": "661044afbf5a",
+      "anchors": [
+        "pain au chocolat"
+      ]
+    },
+    {
+      "id": "16e838577eb0",
+      "anchors": [
+        "hummus"
+      ]
+    },
+    {
+      "id": "974b1802becb",
+      "anchors": [
+        "fructose"
+      ]
+    },
+    {
+      "id": "d96b769d3401",
+      "anchors": [
+        "cappuccino"
+      ]
+    },
+    {
+      "id": "d402a093b712",
+      "anchors": [
+        "tagliatelle"
+      ]
+    },
+    {
+      "id": "f9d2fa9c6dbd",
+      "anchors": [
+        "nectarine"
+      ]
+    },
+    {
+      "id": "f88c5ca88fb5",
+      "anchors": [
+        "coconut"
+      ]
+    },
+    {
+      "id": "3f35a223e5a3",
+      "anchors": [
+        "grouper"
+      ]
+    },
+    {
+      "id": "2d25790d0e52",
+      "anchors": [
+        "guarana"
+      ]
+    },
+    {
+      "id": "d110426e14e3",
+      "anchors": [
+        "egg white"
+      ]
+    },
+    {
+      "id": "5769263b9753",
+      "anchors": [
+        "picodon"
+      ]
+    },
+    {
+      "id": "a740e86e244a",
+      "anchors": [
+        "blue whiting"
+      ]
+    },
+    {
+      "id": "52c60e0c88b4",
+      "anchors": [
+        "sherry"
+      ]
+    },
+    {
+      "id": "6a3be467f01e",
+      "anchors": [
+        "sea buckthorn"
+      ]
+    },
+    {
+      "id": "a0fb773731f2",
+      "anchors": [
+        "soy sauce",
+        "soya sauce"
+      ]
+    },
+    {
+      "id": "a9f2ddd42ae9",
+      "anchors": [
+        "soursop"
+      ]
+    },
+    {
+      "id": "d049c77d2a06",
+      "anchors": [
+        "baklava"
+      ]
+    },
+    {
+      "id": "3c4208ef66c2",
+      "anchors": [
+        "bell pepper",
+        "capsicum"
+      ]
+    },
+    {
+      "id": "ff124361ea46",
+      "anchors": [
+        "pouting"
+      ]
+    },
+    {
+      "id": "95bbe6e3e9b0",
+      "anchors": [
+        "sake"
+      ]
+    },
+    {
+      "id": "d1ccaa67b3b3",
+      "anchors": [
+        "herbes de Provence"
+      ]
+    },
+    {
+      "id": "f5ece9b30248",
+      "anchors": [
+        "espresso"
+      ]
+    },
+    {
+      "id": "e15f604420b0",
+      "anchors": [
+        "cashew nut"
+      ]
+    },
+    {
+      "id": "d4eb54abaa65",
+      "anchors": [
+        "Turkish delight"
+      ]
+    },
+    {
+      "id": "f8af82d14734",
+      "anchors": [
+        "noodle"
+      ]
+    },
+    {
+      "id": "8e5fb2f0d0d4",
+      "anchors": [
+        "bulgur"
+      ]
+    },
+    {
+      "id": "5deda6bb2f9a",
+      "anchors": [
+        "halibut"
+      ]
+    },
+    {
+      "id": "0f52100eea10",
+      "anchors": [
+        "mineral water"
+      ]
+    },
+    {
+      "id": "6314564abe24",
+      "anchors": [
+        "carotene",
+        "carotin"
+      ]
+    },
+    {
+      "id": "304bb1a712cf",
+      "anchors": [
+        "gouda"
+      ]
+    },
+    {
+      "id": "65c5591c2e4e",
+      "anchors": [
+        "gorgonzola"
+      ]
+    },
+    {
+      "id": "cec9cc99e6dc",
+      "anchors": [
+        "pecan"
+      ]
+    },
+    {
+      "id": "347546b957ea",
+      "anchors": [
+        "copra"
+      ]
+    },
+    {
+      "id": "71a604dc7ed0",
+      "anchors": [
+        "sweet potato"
+      ]
+    },
+    {
+      "id": "896e688c4ad5",
+      "anchors": [
+        "carbon dioxide"
+      ]
+    },
+    {
+      "id": "57d205a119ef",
+      "anchors": [
+        "smoked salmon"
+      ]
+    },
+    {
+      "id": "9a68a92c1b2a",
+      "anchors": [
+        "crème fraîche",
+        "creme fraiche"
+      ]
+    },
+    {
+      "id": "f48de013ebd1",
+      "anchors": [
+        "black bean"
+      ]
+    },
+    {
+      "id": "c2d8bb71d9c1",
+      "anchors": [
+        "bay bolete"
+      ]
+    },
+    {
+      "id": "99e0ba074eca",
+      "anchors": [
+        "rambutan"
+      ]
+    },
+    {
+      "id": "1c443251d5d9",
+      "anchors": [
+        "emu"
+      ]
+    },
+    {
+      "id": "6ef57b710cf4",
+      "anchors": [
+        "linseed"
+      ]
+    },
+    {
+      "id": "eecef604b924",
+      "anchors": [
+        "rainbow trout"
+      ]
+    },
+    {
+      "id": "41e2e630d8eb",
+      "anchors": [
+        "chutney"
+      ]
+    },
+    {
+      "id": "681b685d8005",
+      "anchors": [
+        "risotto"
+      ]
+    },
+    {
+      "id": "a3538d5c997d",
+      "anchors": [
+        "bluefish"
+      ]
+    },
+    {
+      "id": "ae2a23650ca6",
+      "anchors": [
+        "miso"
+      ]
+    },
+    {
+      "id": "e3e7a7543f05",
+      "anchors": [
+        "sherry"
+      ]
+    },
+    {
+      "id": "33dd5ddb6fbb",
+      "anchors": [
+        "white wine"
+      ]
+    },
+    {
+      "id": "af66509ff4b4",
+      "anchors": [
+        "red wine"
+      ]
+    },
+    {
+      "id": "41cfae4784d2",
+      "anchors": [
+        "ice cream"
+      ]
+    },
+    {
+      "id": "12e7ab403e91",
+      "anchors": [
+        "penicillium"
+      ]
+    },
+    {
+      "id": "fefcbd30fd45",
+      "anchors": [
+        "powdered milk",
+        "milk powder",
+        "dry milk"
+      ]
+    },
+    {
+      "id": "d3e3526b3696",
+      "anchors": [
+        "monosaccharide"
+      ]
+    },
+    {
+      "id": "b7c4253305c9",
+      "anchors": [
+        "cayenne"
+      ]
+    },
+    {
+      "id": "82e86b3bb5ae",
+      "anchors": [
+        "buckwheat"
+      ]
+    },
+    {
+      "id": "f8b8800fce13",
+      "anchors": [
+        "black pudding"
+      ]
+    },
+    {
+      "id": "33b4830ee12b",
+      "anchors": [
+        "cherimoya"
+      ]
+    },
+    {
+      "id": "56f802744667",
+      "anchors": [
+        "collagen"
+      ]
+    },
+    {
+      "id": "12f96b2e8860",
+      "anchors": [
+        "ceviche"
+      ]
+    },
+    {
+      "id": "bda6a793ad58",
+      "anchors": [
+        "arabica"
+      ]
+    },
+    {
+      "id": "4405eb820d03",
+      "anchors": [
+        "arrowroot"
+      ]
+    },
+    {
+      "id": "51331fc8d7a5",
+      "anchors": [
+        "thiamin"
+      ]
+    },
+    {
+      "id": "b139282d0985",
+      "anchors": [
+        "Sauternes"
+      ]
+    },
+    {
+      "id": "142374bd28bd",
+      "anchors": [
+        "chickpea"
+      ]
+    },
+    {
+      "id": "32042986e36e",
+      "anchors": [
+        "muesli"
+      ]
+    },
+    {
+      "id": "0bffa5aac922",
+      "anchors": [
+        "hot chocolate"
+      ]
+    },
+    {
+      "id": "20af97eb4f60",
+      "anchors": [
+        "Armagnac"
+      ]
+    },
+    {
+      "id": "5dda81f84227",
+      "anchors": [
+        "calvados"
+      ]
+    },
+    {
+      "id": "f71300d1d1a2",
+      "anchors": [
+        "bloody mary",
+        "bloody Mary"
+      ]
+    },
+    {
+      "id": "bd63a9398f57",
+      "anchors": [
+        "great scallop"
+      ]
+    },
+    {
+      "id": "a9065947dbb6",
+      "anchors": [
+        "sprat"
+      ]
+    },
+    {
+      "id": "00a20b76afb7",
+      "anchors": [
+        "ling"
+      ]
+    },
+    {
+      "id": "c1438dab16cd",
+      "anchors": [
+        "celeriac"
+      ]
+    },
+    {
+      "id": "92c4b1c3eb8e",
+      "anchors": [
+        "table salt",
+        "common salt"
+      ]
+    },
+    {
+      "id": "e870bb89a30d",
+      "anchors": [
+        "hake"
+      ]
+    },
+    {
+      "id": "5b52cdee8482",
+      "anchors": [
+        "feijoa"
+      ]
+    },
+    {
+      "id": "571e782df93b",
+      "anchors": [
+        "pain au chocolat"
+      ]
+    },
+    {
+      "id": "eb4f86ad466f",
+      "anchors": [
+        "aioli"
+      ]
+    },
+    {
+      "id": "43509b7afc23",
+      "anchors": [
+        "gurnard"
+      ]
+    },
+    {
+      "id": "77c61f425826",
+      "anchors": [
+        "shea butter"
+      ]
+    },
+    {
+      "id": "189c3c30f66b",
+      "anchors": [
+        "mojito"
+      ]
+    },
+    {
+      "id": "a2198c068e8e",
+      "anchors": [
+        "Brazil nut"
+      ]
+    },
+    {
+      "id": "4060b99976d3",
+      "anchors": [
+        "green tea"
+      ]
+    },
+    {
+      "id": "73a44ade629a",
+      "anchors": [
+        "spring water"
+      ]
+    },
+    {
+      "id": "ae0319725ff9",
+      "anchors": [
+        "tap water"
+      ]
+    },
+    {
+      "id": "5e8d23199498",
+      "anchors": [
+        "fruit juice"
+      ]
+    },
+    {
+      "id": "fc6236a718fe",
+      "anchors": [
+        "rosé wine"
+      ]
+    },
+    {
+      "id": "2743d4e8c41f",
+      "anchors": [
+        "acai",
+        "acai berry"
+      ]
+    },
+    {
+      "id": "3e95da88cde7",
+      "anchors": [
+        "snapper"
+      ]
+    },
+    {
+      "id": "447f680a101b",
+      "anchors": [
+        "guacamole"
+      ]
+    },
+    {
+      "id": "c0b1055118cb",
+      "anchors": [
+        "triticale"
+      ]
+    },
+    {
+      "id": "624c4ec949d7",
+      "anchors": [
+        "cane sugar"
+      ]
+    },
+    {
+      "id": "6153a7703c8f",
+      "anchors": [
+        "minestrone"
+      ]
+    },
+    {
+      "id": "7f2b9b19dec1",
+      "anchors": [
+        "meadowsweet"
+      ]
+    },
+    {
+      "id": "fd620e6cc302",
+      "anchors": [
+        "raisin"
+      ]
+    },
+    {
+      "id": "19c16f27b23c",
+      "anchors": [
+        "carbonara"
+      ]
+    },
+    {
+      "id": "136707b4e745",
+      "anchors": [
+        "ramsons",
+        "buckrams",
+        "wild garlic"
+      ]
+    },
+    {
+      "id": "f0379da7d5d4",
+      "anchors": [
+        "pecan",
+        "pecan nut"
+      ]
+    },
+    {
+      "id": "d09b0760d26f",
+      "anchors": [
+        "merguez"
+      ]
+    },
+    {
+      "id": "bc806546add7",
+      "anchors": [
+        "tabbouleh"
+      ]
+    },
+    {
+      "id": "ce3218b97bf4",
+      "anchors": [
+        "sparkling water",
+        "fizzy water"
+      ]
+    },
+    {
+      "id": "93078050b7c0",
+      "anchors": [
+        "dulce de leche"
+      ]
+    },
+    {
+      "id": "dcd6ca35db77",
+      "anchors": [
+        "allspice"
+      ]
+    },
+    {
+      "id": "7101b970d307",
+      "anchors": [
+        "tofu"
+      ]
+    },
+    {
+      "id": "59184e24145a",
+      "anchors": [
+        "nachos"
+      ]
+    },
+    {
+      "id": "e410c7651a4d",
+      "anchors": [
+        "black coffee"
+      ]
+    },
+    {
+      "id": "61b33f40f886",
+      "anchors": [
+        "bok choy"
+      ]
+    },
+    {
+      "id": "dfd5ae680e61",
+      "anchors": [
+        "whipped cream"
+      ]
+    },
+    {
+      "id": "1e953e8b6f75",
+      "anchors": [
+        "Atlantic salmon"
+      ]
+    },
+    {
+      "id": "3f554c6ff5aa",
+      "anchors": [
+        "dandelion"
+      ]
+    },
+    {
+      "id": "6636772d2768",
+      "anchors": [
+        "apple juice"
+      ]
+    },
+    {
+      "id": "5e8e00fa28b8",
+      "anchors": [
+        "soy milk"
+      ]
+    },
+    {
+      "id": "777f438fb475",
+      "anchors": [
+        "kiwano"
+      ]
+    },
+    {
+      "id": "d53813179bb6",
+      "anchors": [
+        "prickly pear"
+      ]
+    },
+    {
+      "id": "657bd297a7fa",
+      "anchors": [
+        "passion fruit"
+      ]
+    },
+    {
+      "id": "26e5df5cef52",
+      "anchors": [
+        "passion fruit"
+      ]
+    },
+    {
+      "id": "efa9f8e6737f",
+      "anchors": [
+        "sugar apple"
+      ]
+    },
+    {
+      "id": "203d954c7a14",
+      "anchors": [
+        "acerola",
+        "Barbados cherry"
+      ]
+    },
+    {
+      "id": "9d9e8964a87f",
+      "anchors": [
+        "dragon fruit"
+      ]
+    },
+    {
+      "id": "3601e06bdb82",
+      "anchors": [
+        "longan"
+      ]
+    },
+    {
+      "id": "235a492a076d",
+      "anchors": [
+        "lovage"
+      ]
+    },
+    {
+      "id": "9db4a7884aae",
+      "anchors": [
+        "black tea"
+      ]
+    },
+    {
+      "id": "49d9283ca26d",
+      "anchors": [
+        "einkorn wheat",
+        "einkorn"
+      ]
+    },
+    {
+      "id": "c447967a021e",
+      "anchors": [
+        "goat cheese"
+      ]
+    },
+    {
+      "id": "7acc9ad516f6",
+      "anchors": [
+        "cheddar",
+        "Cheddar cheese",
+        "Cheddar"
+      ]
+    },
+    {
+      "id": "2f5a19601740",
+      "anchors": [
+        "wild strawberry"
+      ]
+    },
+    {
+      "id": "48687de64ca8",
+      "anchors": [
+        "hard-boiled egg"
+      ]
+    },
+    {
+      "id": "c0c433ae3bdc",
+      "anchors": [
+        "lactase"
+      ]
+    },
+    {
+      "id": "9a69951a1729",
+      "anchors": [
+        "pyridoxine"
+      ]
+    },
+    {
+      "id": "a83c55453158",
+      "anchors": [
+        "galangal"
+      ]
+    },
+    {
+      "id": "0352d675386a",
+      "anchors": [
+        "fat"
+      ]
+    },
+    {
+      "id": "2d4e4173b162",
+      "anchors": [
+        "creatine"
+      ]
+    },
+    {
+      "id": "b416cedabfba",
+      "anchors": [
+        "milkcap"
+      ]
+    },
+    {
+      "id": "9e41d6b2720b",
+      "anchors": [
+        "kombu"
+      ]
+    },
+    {
+      "id": "46e657ef73d2",
+      "anchors": [
+        "tomato sauce"
+      ]
+    },
+    {
+      "id": "39bfdf01eff9",
+      "anchors": [
+        "sea lettuce"
+      ]
+    },
+    {
+      "id": "21cc785021f7",
+      "anchors": [
+        "sugar beet"
+      ]
+    },
+    {
+      "id": "7f05986e6529",
+      "anchors": [
+        "dried fruit"
+      ]
+    },
+    {
+      "id": "6ec24e99347e",
+      "anchors": [
+        "tilapia"
+      ]
+    },
+    {
+      "id": "5059060dd5c3",
+      "anchors": [
+        "durian"
+      ]
+    },
+    {
+      "id": "20ada4d20c82",
+      "anchors": [
+        "beef tongue"
+      ]
+    },
+    {
+      "id": "ccd37121a491",
+      "anchors": [
+        "peanut"
+      ]
+    },
+    {
+      "id": "90ef701f457e",
+      "anchors": [
+        "garden cress"
+      ]
+    },
+    {
+      "id": "08911dc71770",
+      "anchors": [
+        "watercress"
+      ]
+    },
+    {
+      "id": "78dc98ac2e99",
+      "anchors": [
+        "celtuce"
+      ]
+    },
+    {
+      "id": "ec14ada99cbf",
+      "anchors": [
+        "seasoning"
+      ]
+    },
+    {
+      "id": "239464e9f8ac",
+      "anchors": [
+        "popcorn"
+      ]
+    },
+    {
+      "id": "50db52774794",
+      "anchors": [
+        "anthocyanin"
+      ]
+    },
+    {
+      "id": "8ff10f7a5e85",
+      "anchors": [
+        "quiche lorraine"
+      ]
+    },
+    {
+      "id": "cdd90b00b51b",
+      "anchors": [
+        "banana split"
+      ]
+    },
+    {
+      "id": "e2d4286438b8",
+      "anchors": [
+        "red kuri squash"
+      ]
+    },
+    {
+      "id": "7e837edb1331",
+      "anchors": [
+        "fusilli"
+      ]
+    },
+    {
+      "id": "efb7b5b9f745",
+      "anchors": [
+        "iron"
+      ]
+    },
+    {
+      "id": "417fb8180f01",
+      "anchors": [
+        "rooibos"
+      ]
+    },
+    {
+      "id": "566ee53e2db0",
+      "anchors": [
+        "bagel"
+      ]
+    },
+    {
+      "id": "c72d5133dcaf",
+      "anchors": [
+        "jack mackerel"
+      ]
+    },
+    {
+      "id": "9474ce32003d",
+      "anchors": [
+        "coleslaw"
+      ]
+    },
+    {
+      "id": "ebc4dab846d6",
+      "anchors": [
+        "wasabi"
+      ]
+    },
+    {
+      "id": "09f9cce4a980",
+      "anchors": [
+        "Worcestershire sauce",
+        "Worcester sauce"
+      ]
+    },
+    {
+      "id": "33314b7278c5",
+      "anchors": [
+        "carbonic acid"
+      ]
+    },
+    {
+      "id": "d3846ef4d282",
+      "anchors": [
+        "stuffed tomatoes"
+      ]
+    },
+    {
+      "id": "b11c8d19bc86",
+      "anchors": [
+        "pepperoni"
+      ]
+    },
+    {
+      "id": "adc3258068a4",
+      "anchors": [
+        "peanut butter"
+      ]
+    },
+    {
+      "id": "2ae300994e6e",
+      "anchors": [
+        "mirin"
+      ]
+    },
+    {
+      "id": "c923b33f740a",
+      "anchors": [
+        "kasha"
+      ]
+    },
+    {
+      "id": "7c6235ab2937",
+      "anchors": [
+        "linseed oil",
+        "flaxseed oil"
+      ]
+    },
+    {
+      "id": "abf80045e410",
+      "anchors": [
+        "feta"
+      ]
+    },
+    {
+      "id": "3b9e5ab87e1b",
+      "anchors": [
+        "skipjack tuna"
+      ]
+    },
+    {
+      "id": "64440c029263",
+      "anchors": [
+        "mozzarella"
+      ]
+    },
+    {
+      "id": "dba036124b16",
+      "anchors": [
+        "yuzu"
+      ]
+    },
+    {
+      "id": "7733ab9db2d3",
+      "anchors": [
+        "ramen"
+      ]
+    },
+    {
+      "id": "cb181e9b4276",
+      "anchors": [
+        "breadfruit"
+      ]
+    },
+    {
+      "id": "c5596754365c",
+      "anchors": [
+        "evaporated milk"
+      ]
+    },
+    {
+      "id": "4a1fe6740786",
+      "anchors": [
+        "sweetened condensed milk"
+      ]
+    },
+    {
+      "id": "9dde3a590ee2",
+      "anchors": [
+        "evaporated milk"
+      ]
+    },
+    {
+      "id": "0a5311928d9b",
+      "anchors": [
+        "fermented milk"
+      ]
+    },
+    {
+      "id": "9e7b07665414",
+      "anchors": [
+        "juniper berry"
+      ]
+    },
+    {
+      "id": "e7907bb0bce3",
+      "anchors": [
+        "cloudberry",
+        "bakeapple"
+      ]
+    },
+    {
+      "id": "e48b5790adb9",
+      "anchors": [
+        "ghee"
+      ]
+    },
+    {
+      "id": "066954609c39",
+      "anchors": [
+        "plantain"
+      ]
+    },
+    {
+      "id": "cc57f075fa39",
+      "anchors": [
+        "oyster mushroom"
+      ]
+    },
+    {
+      "id": "091ecc093595",
+      "anchors": [
+        "chapati"
+      ]
+    },
+    {
+      "id": "6df4c3694afa",
+      "anchors": [
+        "dulse"
+      ]
+    },
+    {
+      "id": "95bafba57bbe",
+      "anchors": [
+        "daiquiri"
+      ]
+    },
+    {
+      "id": "5024dd68ffdb",
+      "anchors": [
+        "loquat"
+      ]
+    },
+    {
+      "id": "7800c91d62cc",
+      "anchors": [
+        "cyclamate"
+      ]
+    },
+    {
+      "id": "7b02ac82af10",
+      "anchors": [
+        "bitter orange"
+      ]
+    },
+    {
+      "id": "e44f8f14bb6f",
+      "anchors": [
+        "vitamin C"
+      ]
+    },
+    {
+      "id": "ed009a2f9597",
+      "anchors": [
+        "ascorbic acid"
+      ]
+    },
+    {
+      "id": "0c7b6071ac25",
+      "anchors": [
+        "nori"
+      ]
+    },
+    {
+      "id": "6fc081f5a3f3",
+      "anchors": [
+        "spirulina"
+      ]
+    },
+    {
+      "id": "e05128637dd7",
+      "anchors": [
+        "vitamin D"
+      ]
+    },
+    {
+      "id": "e0ac348e2bb1",
+      "anchors": [
+        "skim milk",
+        "skimmed milk"
+      ]
+    },
+    {
+      "id": "4683c5e82d81",
+      "anchors": [
+        "semi-skimmed milk"
+      ]
+    },
+    {
+      "id": "7c1e12c1324b",
+      "anchors": [
+        "whole milk"
+      ]
+    },
+    {
+      "id": "6a5f693f8acd",
+      "anchors": [
+        "komatsuna"
+      ]
+    },
+    {
+      "id": "4b342291f550",
+      "anchors": [
+        "red cabbage"
+      ]
+    },
+    {
+      "id": "2254c6919660",
+      "anchors": [
+        "riboflavin"
+      ]
+    },
+    {
+      "id": "e7ecfcf2a814",
+      "anchors": [
+        "burrito"
+      ]
+    },
+    {
+      "id": "1977b5836172",
+      "anchors": [
+        "silver carp"
+      ]
+    },
+    {
+      "id": "1db989d72b4b",
+      "anchors": [
+        "grass carp"
+      ]
+    },
+    {
+      "id": "3e5276e5f2a1",
+      "anchors": [
+        "bread wheat"
+      ]
+    },
+    {
+      "id": "e92bee03912d",
+      "anchors": [
+        "perilla"
+      ]
+    },
+    {
+      "id": "649544e86e04",
+      "anchors": [
+        "sweet woodruff"
+      ]
+    },
+    {
+      "id": "8c9aa547efd2",
+      "anchors": [
+        "pearl millet"
+      ]
+    },
+    {
+      "id": "ca72ae30b69a",
+      "anchors": [
+        "black-eyed pea"
+      ]
+    },
+    {
+      "id": "761a202ebdfd",
+      "anchors": [
+        "lima bean",
+        "butter bean"
+      ]
+    },
+    {
+      "id": "e0a1ca87dfdb",
+      "anchors": [
+        "safflower"
+      ]
+    },
+    {
+      "id": "a34f58218bb2",
+      "anchors": [
+        "palm oil"
+      ]
+    },
+    {
+      "id": "59bf78a9681a",
+      "anchors": [
+        "palm kernel oil"
+      ]
+    },
+    {
+      "id": "355c35e97180",
+      "anchors": [
+        "king crab"
+      ]
+    },
+    {
+      "id": "c72047026dd7",
+      "anchors": [
+        "wax bean"
+      ]
+    },
+    {
+      "id": "237d4e50320c",
+      "anchors": [
+        "sunflower oil"
+      ]
+    },
+    {
+      "id": "1c2e6bdd686b",
+      "anchors": [
+        "wholemeal bread"
+      ]
+    },
+    {
+      "id": "37ac7f055c8a",
+      "anchors": [
+        "cloudberry",
+        "bakeapple"
+      ]
+    },
+    {
+      "id": "a34fc6971f99",
+      "anchors": [
+        "lemon sole"
+      ]
+    },
+    {
+      "id": "cb6384ee84ea",
+      "anchors": [
+        "cherry tomato"
+      ]
+    },
+    {
+      "id": "156abdc5c0e9",
+      "anchors": [
+        "chokeberry"
+      ]
+    },
+    {
+      "id": "83d3f2d78ccf",
+      "anchors": [
+        "okra"
+      ]
+    },
+    {
+      "id": "569d89941623",
+      "anchors": [
+        "cheesecake"
+      ]
+    },
+    {
+      "id": "c21e4d6f7e0b",
+      "anchors": [
+        "cheesecake"
+      ]
+    },
+    {
+      "id": "b4b2d8a204a9",
+      "anchors": [
+        "drinking water"
+      ]
+    },
+    {
+      "id": "70530dce8107",
+      "anchors": [
+        "hollandaise sauce"
+      ]
+    },
+    {
+      "id": "91ae10abc3ef",
+      "anchors": [
+        "bruschetta"
+      ]
+    },
+    {
+      "id": "370b64548256",
+      "anchors": [
+        "martini"
+      ]
+    },
+    {
+      "id": "603580f7500f",
+      "anchors": [
+        "xylitol"
+      ]
+    },
+    {
+      "id": "86d400d99875",
+      "anchors": [
+        "white mulberry"
+      ]
+    },
+    {
+      "id": "8f5f2b5ead9e",
+      "anchors": [
+        "cheeseburger"
+      ]
+    },
+    {
+      "id": "81517f597e70",
+      "anchors": [
+        "butternut squash"
+      ]
+    },
+    {
+      "id": "ec746cb8ceb9",
+      "anchors": [
+        "powdered sugar",
+        "icing sugar"
+      ]
+    },
+    {
+      "id": "2f0361f38a39",
+      "anchors": [
+        "kombucha"
+      ]
+    },
+    {
+      "id": "4fc4aa90cc79",
+      "anchors": [
+        "clove"
+      ]
+    },
+    {
+      "id": "3c1436ea9456",
+      "anchors": [
+        "pink salmon"
+      ]
+    },
+    {
+      "id": "a014621eea57",
+      "anchors": [
+        "rice wine"
+      ]
+    },
+    {
+      "id": "f3ea0c0f04d4",
+      "anchors": [
+        "black walnut"
+      ]
+    },
+    {
+      "id": "31341564f19d",
+      "anchors": [
+        "gin and tonic"
+      ]
+    },
+    {
+      "id": "723a43c84c88",
+      "anchors": [
+        "seitan"
+      ]
+    },
+    {
+      "id": "27f3a902351a",
+      "anchors": [
+        "jute mallow"
+      ]
+    },
+    {
+      "id": "f65d095ac38c",
+      "anchors": [
+        "kidney bean"
+      ]
+    },
+    {
+      "id": "f9de971b0627",
+      "anchors": [
+        "samosa"
+      ]
+    },
+    {
+      "id": "6c3f32c4db54",
+      "anchors": [
+        "aloe vera"
+      ]
+    },
+    {
+      "id": "aee6a608f85b",
+      "anchors": [
+        "Edam cheese"
+      ]
+    },
+    {
+      "id": "fadcef10050a",
+      "anchors": [
+        "chili con carne",
+        "chilli con carne"
+      ]
+    },
+    {
+      "id": "8341c9318564",
+      "anchors": [
+        "ricotta"
+      ]
+    },
+    {
+      "id": "c2b25c7e9320",
+      "anchors": [
+        "panna cotta"
+      ]
+    },
+    {
+      "id": "bb073aa57c39",
+      "anchors": [
+        "guar gum"
+      ]
+    },
+    {
+      "id": "9c1db7cb1b94",
+      "anchors": [
+        "red curry"
+      ]
+    },
+    {
+      "id": "190e355f0bec",
+      "anchors": [
+        "European anchovy"
+      ]
+    },
+    {
+      "id": "68f17afae251",
+      "anchors": [
+        "Arctic char"
+      ]
+    },
+    {
+      "id": "14c03d07db45",
+      "anchors": [
+        "greater argentine"
+      ]
+    },
+    {
+      "id": "e6b100d7feda",
+      "anchors": [
+        "European hake"
+      ]
+    },
+    {
+      "id": "5fdfc101aea7",
+      "anchors": [
+        "cusk"
+      ]
+    },
+    {
+      "id": "4c17354f5bb4",
+      "anchors": [
+        "pouting"
+      ]
+    },
+    {
+      "id": "157518dfec68",
+      "anchors": [
+        "blue ling"
+      ]
+    },
+    {
+      "id": "eff8d09f8fef",
+      "anchors": [
+        "champignon"
+      ]
+    },
+    {
+      "id": "ea16918eb03d",
+      "anchors": [
+        "walnut oil"
+      ]
+    },
+    {
+      "id": "0dc63119b815",
+      "anchors": [
+        "pink grapefruit juice"
+      ]
+    },
+    {
+      "id": "853a601b866b",
+      "anchors": [
+        "surmullet"
+      ]
+    },
+    {
+      "id": "2d21f5bedf48",
+      "anchors": [
+        "common dentex"
+      ]
+    },
+    {
+      "id": "48cf00788087",
+      "anchors": [
+        "black seabream"
+      ]
+    },
+    {
+      "id": "e8cce4e0ffd0",
+      "anchors": [
+        "albacore"
+      ]
+    },
+    {
+      "id": "8cbb8a16a563",
+      "anchors": [
+        "chub mackerel"
+      ]
+    },
+    {
+      "id": "91a1708fc2b1",
+      "anchors": [
+        "chicken breast"
+      ]
+    },
+    {
+      "id": "818fdfbe6f3b",
+      "anchors": [
+        "european plaice"
+      ]
+    },
+    {
+      "id": "6422c6f072bf",
+      "anchors": [
+        "common sole"
+      ]
+    },
+    {
+      "id": "35b9c6135541",
+      "anchors": [
+        "common bream",
+        "freshwater bream"
+      ]
+    },
+    {
+      "id": "eb82cada6d2e",
+      "anchors": [
+        "European perch"
+      ]
+    },
+    {
+      "id": "324348890692",
+      "anchors": [
+        "Nile perch"
+      ]
+    },
+    {
+      "id": "5db5a13a98ea",
+      "anchors": [
+        "chocolate bar"
+      ]
+    },
+    {
+      "id": "c1b5c15547db",
+      "anchors": [
+        "kimchi"
+      ]
+    },
+    {
+      "id": "57a51b5d2178",
+      "anchors": [
+        "balsamic vinegar"
+      ]
+    },
+    {
+      "id": "1f4731f27cf6",
+      "anchors": [
+        "Asian pear",
+        "apple pear"
+      ]
+    },
+    {
+      "id": "0e21bda61568",
+      "anchors": [
+        "heart of palm",
+        "palm heart"
+      ]
+    },
+    {
+      "id": "f1e570243022",
+      "anchors": [
+        "chipotle"
+      ]
+    },
+    {
+      "id": "cb92fafb20d2",
+      "anchors": [
+        "udon"
+      ]
+    },
+    {
+      "id": "4846ad6de494",
+      "anchors": [
+        "lemon juice"
+      ]
+    },
+    {
+      "id": "420ca3a1cab2",
+      "anchors": [
+        "head cheese"
+      ]
+    },
+    {
+      "id": "ca4146d732e3",
+      "anchors": [
+        "granola"
+      ]
+    },
+    {
+      "id": "6f6a4f336c4e",
+      "anchors": [
+        "cowberry",
+        "lingonberry"
+      ]
+    },
+    {
+      "id": "e04860495310",
+      "anchors": [
+        "elderberry"
+      ]
+    },
+    {
+      "id": "60121ca430fd",
+      "anchors": [
+        "coho salmon"
+      ]
+    },
+    {
+      "id": "2a8c66c63a6b",
+      "anchors": [
+        "asafoetida"
+      ]
+    },
+    {
+      "id": "cb5a65f00f1c",
+      "anchors": [
+        "fairy ring mushroom"
+      ]
+    },
+    {
+      "id": "b529ce21ed2e",
+      "anchors": [
+        "saffron milk cap",
+        "red pine mushroom"
+      ]
+    },
+    {
+      "id": "3d4da5676659",
+      "anchors": [
+        "sheathed woodtuft"
+      ]
+    },
+    {
+      "id": "43a02010fbff",
+      "anchors": [
+        "cep"
+      ]
+    },
+    {
+      "id": "fb36f86f8583",
+      "anchors": [
+        "slippery Jack"
+      ]
+    },
+    {
+      "id": "4c840d020d86",
+      "anchors": [
+        "birch bolete"
+      ]
+    },
+    {
+      "id": "bcaf59140d14",
+      "anchors": [
+        "common morel"
+      ]
+    },
+    {
+      "id": "72f7ff511b25",
+      "anchors": [
+        "shiitake"
+      ]
+    },
+    {
+      "id": "c137ccc90a5f",
+      "anchors": [
+        "daikon",
+        "white radish"
+      ]
+    },
+    {
+      "id": "f2cd74a0834c",
+      "anchors": [
+        "Romanesco broccoli",
+        "Romanesco"
+      ]
+    },
+    {
+      "id": "fd38abd566fc",
+      "anchors": [
+        "napa cabbage"
+      ]
+    },
+    {
+      "id": "a704f1669c1f",
+      "anchors": [
+        "tamarillo"
+      ]
+    },
+    {
+      "id": "abc85fdf33b9",
+      "anchors": [
+        "black truffle"
+      ]
+    },
+    {
+      "id": "0b88190adfb2",
+      "anchors": [
+        "summer truffle"
+      ]
+    },
+    {
+      "id": "6e1f1943fc09",
+      "anchors": [
+        "black pepper"
+      ]
+    },
+    {
+      "id": "b33351dcfc48",
+      "anchors": [
+        "pantothenic acid"
+      ]
+    },
+    {
+      "id": "fbf6af1a6aaa",
+      "anchors": [
+        "cream cheese"
+      ]
+    },
+    {
+      "id": "cda422ad5bd2",
+      "anchors": [
+        "blue lupin"
+      ]
+    },
+    {
+      "id": "2ad01562856b",
+      "anchors": [
+        "mantis shrimp"
+      ]
+    },
+    {
+      "id": "8c6dece1af58",
+      "anchors": [
+        "flax"
+      ]
+    },
+    {
+      "id": "81c90d371f66",
+      "anchors": [
+        "marsh mallow"
+      ]
+    },
+    {
+      "id": "57c97d6cb1e7",
+      "anchors": [
+        "cupcake"
+      ]
+    },
+    {
+      "id": "44387cbdd1e3",
+      "anchors": [
+        "coconut water",
+        "coconut juice"
+      ]
+    },
+    {
+      "id": "f6df7f071c38",
+      "anchors": [
+        "green onion"
+      ]
+    },
+    {
+      "id": "086395fbe401",
+      "anchors": [
+        "boysenberry"
+      ]
+    },
+    {
+      "id": "fe92a0cdf5af",
+      "anchors": [
+        "kale"
+      ]
+    },
+    {
+      "id": "6cd9ca175994",
+      "anchors": [
+        "northern prawn"
+      ]
+    },
+    {
+      "id": "299286fa4d9a",
+      "anchors": [
+        "scallop"
+      ]
+    },
+    {
+      "id": "a75c9dca6300",
+      "anchors": [
+        "gimlet"
+      ]
+    },
+    {
+      "id": "98a2926d558a",
+      "anchors": [
+        "leaf vegetable"
+      ]
+    },
+    {
+      "id": "56eb249e6f78",
+      "anchors": [
+        "root vegetable"
+      ]
+    },
+    {
+      "id": "2723ad5792b6",
+      "anchors": [
+        "sorbitol"
+      ]
+    },
+    {
+      "id": "e429cae1fc26",
+      "anchors": [
+        "unsalted butter"
+      ]
+    },
+    {
+      "id": "1af41bde886a",
+      "anchors": [
+        "stilton"
+      ]
+    },
+    {
+      "id": "da2bb257fdd2",
+      "anchors": [
+        "white stilton"
+      ]
+    },
+    {
+      "id": "1edf65d7b6c4",
+      "anchors": [
+        "toast"
+      ]
+    },
+    {
+      "id": "c5b0238273a5",
+      "anchors": [
+        "Sichuan pepper"
+      ]
+    },
+    {
+      "id": "fbdaec1a4ab7",
+      "anchors": [
+        "nut"
+      ]
+    },
+    {
+      "id": "b7a63268bd2b",
+      "anchors": [
+        "Romanesco broccoli",
+        "Romanesco"
+      ]
+    },
+    {
+      "id": "8cf3b82b9a5f",
+      "anchors": [
+        "mixed nuts"
+      ]
+    },
+    {
+      "id": "9642e1ef6962",
+      "anchors": [
+        "peanut oil"
+      ]
+    },
+    {
+      "id": "8a0f6fb08a93",
+      "anchors": [
+        "coconut oil"
+      ]
+    },
+    {
+      "id": "bca837238420",
+      "anchors": [
+        "wild rice"
+      ]
+    },
+    {
+      "id": "a1c70b6f426d",
+      "anchors": [
+        "liquid smoke"
+      ]
+    },
+    {
+      "id": "ac8dd561107e",
+      "anchors": [
+        "macadamia nut"
+      ]
+    },
+    {
+      "id": "9a14d68c96be",
+      "anchors": [
+        "split peas"
+      ]
+    },
+    {
+      "id": "dab12c103f7e",
+      "anchors": [
+        "pad thai"
+      ]
+    },
+    {
+      "id": "31f9f2ba1862",
+      "anchors": [
+        "snow pea"
+      ]
+    },
+    {
+      "id": "ce63658c6737",
+      "anchors": [
+        "snow pea"
+      ]
+    },
+    {
+      "id": "557c58b3ad8b",
+      "anchors": [
+        "spearmint"
+      ]
+    },
+    {
+      "id": "ec291ba6a056",
+      "anchors": [
+        "ranch dressing"
+      ]
+    },
+    {
+      "id": "179224c902e3",
+      "anchors": [
+        "ghee"
+      ]
+    },
+    {
+      "id": "29becce8e8fd",
+      "anchors": [
+        "sour cream"
+      ]
+    },
+    {
+      "id": "592fffcefc01",
+      "anchors": [
+        "salted butter"
+      ]
+    },
+    {
+      "id": "688dc86e9c65",
+      "anchors": [
+        "maltodextrin"
+      ]
+    },
+    {
+      "id": "5b98f86a0342",
+      "anchors": [
+        "tzatziki"
+      ]
+    },
+    {
+      "id": "539ec6a945fc",
+      "anchors": [
+        "sesame oil",
+        "sesame seed oil"
+      ]
+    },
+    {
+      "id": "570a07ab8547",
+      "anchors": [
+        "asiago"
+      ]
+    },
+    {
+      "id": "af8bfa913a9f",
+      "anchors": [
+        "chinese cinnamon"
+      ]
+    },
+    {
+      "id": "6cf708be50ab",
+      "anchors": [
+        "sea salt"
+      ]
+    },
+    {
+      "id": "94ddb9f508cc",
+      "anchors": [
+        "poached egg"
+      ]
+    },
+    {
+      "id": "db123b9fe17a",
+      "anchors": [
+        "heart of palm"
+      ]
+    },
+    {
+      "id": "59d511a8a0b3",
+      "anchors": [
+        "wax gourd",
+        "winter melon"
+      ]
+    },
+    {
+      "id": "0b6f20a67b00",
+      "anchors": [
+        "blood orange"
+      ]
+    },
+    {
+      "id": "2768e7480e5c",
+      "anchors": [
+        "caster sugar"
+      ]
+    },
+    {
+      "id": "e728ff53d641",
+      "anchors": [
+        "potassium chloride"
+      ]
+    },
+    {
+      "id": "98a9ad1a3cd9",
+      "anchors": [
+        "roselle"
+      ]
+    },
+    {
+      "id": "f7761ac6b983",
+      "anchors": [
+        "cisco"
+      ]
+    },
+    {
+      "id": "5c033870dcd3",
+      "anchors": [
+        "instant coffee"
+      ]
+    },
+    {
+      "id": "96a5dd94bb8f",
+      "anchors": [
+        "instant coffee"
+      ]
+    },
+    {
+      "id": "8c75a719a4a7",
+      "anchors": [
+        "ground coffee"
+      ]
+    },
+    {
+      "id": "77bd76a99fd7",
+      "anchors": [
+        "arabica coffee"
+      ]
+    },
+    {
+      "id": "7d7f2a6aa29c",
+      "anchors": [
+        "decaffeinated coffee"
+      ]
+    },
+    {
+      "id": "bdb3d7f2b96b",
+      "anchors": [
+        "iced coffee"
+      ]
+    },
+    {
+      "id": "24b668298148",
+      "anchors": [
+        "roasted coffee"
+      ]
+    },
+    {
+      "id": "ec71b0567fca",
+      "anchors": [
+        "sweet almond"
+      ]
+    },
+    {
+      "id": "5c46a615f8b4",
+      "anchors": [
+        "chicken tikka masala"
+      ]
+    },
+    {
+      "id": "59a2b07095a1",
+      "anchors": [
+        "winged bean"
+      ]
+    },
+    {
+      "id": "495bb80147d5",
+      "anchors": [
+        "cream cheese"
+      ]
+    },
+    {
+      "id": "2d01ccaebc48",
+      "anchors": [
+        "epazote"
+      ]
+    },
+    {
+      "id": "4e71c3c67717",
+      "anchors": [
+        "coarse salt"
+      ]
+    },
+    {
+      "id": "b93596510c32",
+      "anchors": [
+        "Savoy cabbage"
+      ]
+    },
+    {
+      "id": "f34fe4b492b9",
+      "anchors": [
+        "brown sugar"
+      ]
+    },
+    {
+      "id": "e2821b99ecbd",
+      "anchors": [
+        "ajvar"
+      ]
+    },
+    {
+      "id": "3ca28f6d9b18",
+      "anchors": [
+        "pink peppercorn"
+      ]
+    },
+    {
+      "id": "4a03c46258dc",
+      "anchors": [
+        "common octopus"
+      ]
+    },
+    {
+      "id": "da930925aa4a",
+      "anchors": [
+        "musky octopus"
+      ]
+    },
+    {
+      "id": "9ffece04c6cc",
+      "anchors": [
+        "Caesar salad"
+      ]
+    },
+    {
+      "id": "4a839d3a79a1",
+      "anchors": [
+        "rice paper"
+      ]
+    },
+    {
+      "id": "024db0d1345c",
+      "anchors": [
+        "chocolate liquor",
+        "cocoa mass"
+      ]
+    },
+    {
+      "id": "376384ea7e5b",
+      "anchors": [
+        "peppermint"
+      ]
+    },
+    {
+      "id": "d60616175232",
+      "anchors": [
+        "rice flour"
+      ]
+    },
+    {
+      "id": "36e3fe2c9384",
+      "anchors": [
+        "corn flour"
+      ]
+    },
+    {
+      "id": "836c732bf03d",
+      "anchors": [
+        "wheat flour"
+      ]
+    },
+    {
+      "id": "f5587c40a4d4",
+      "anchors": [
+        "white cabbage"
+      ]
+    },
+    {
+      "id": "aab8495aabda",
+      "anchors": [
+        "bay leaf"
+      ]
+    },
+    {
+      "id": "461ce5f2e183",
+      "anchors": [
+        "collard greens"
+      ]
+    },
+    {
+      "id": "1d531e7b65bd",
+      "anchors": [
+        "pointed cabbage"
+      ]
+    },
+    {
+      "id": "e5f9877745a1",
+      "anchors": [
+        "Dijon mustard"
+      ]
+    },
+    {
+      "id": "1b905febfb2f",
+      "anchors": [
+        "Romaine lettuce"
+      ]
+    },
+    {
+      "id": "ce0bc5088ae0",
+      "anchors": [
+        "muscovado"
+      ]
+    },
+    {
+      "id": "e307f67e6c53",
+      "anchors": [
+        "red onion"
+      ]
+    },
+    {
+      "id": "54992761d6bb",
+      "anchors": [
+        "lingcod"
+      ]
+    },
+    {
+      "id": "c4b67505dc16",
+      "anchors": [
+        "edamame"
+      ]
+    },
+    {
+      "id": "50c2133a65d5",
+      "anchors": [
+        "Bolognese sauce"
+      ]
+    },
+    {
+      "id": "5f47b8ad1cff",
+      "anchors": [
+        "common cuttlefish"
+      ]
+    },
+    {
+      "id": "baadbc8b92d7",
+      "anchors": [
+        "pharaoh cuttlefish"
+      ]
+    },
+    {
+      "id": "a662286f0fe0",
+      "anchors": [
+        "eggs Benedict"
+      ]
+    },
+    {
+      "id": "da435fa8d5ed",
+      "anchors": [
+        "nutmeg"
+      ]
+    },
+    {
+      "id": "a7527b9507a7",
+      "anchors": [
+        "katsuobushi"
+      ]
+    },
+    {
+      "id": "2631414aa081",
+      "anchors": [
+        "sriracha"
+      ]
+    },
+    {
+      "id": "9a80f52897d1",
+      "anchors": [
+        "sriracha"
+      ]
+    },
+    {
+      "id": "0d3ba20b35fc",
+      "anchors": [
+        "white rice"
+      ]
+    },
+    {
+      "id": "0f14137f0991",
+      "anchors": [
+        "milkfish"
+      ]
+    },
+    {
+      "id": "453331a4270f",
+      "anchors": [
+        "grape sugar"
+      ]
+    },
+    {
+      "id": "f7726f904685",
+      "anchors": [
+        "invert sugar"
+      ]
+    },
+    {
+      "id": "b18269164a12",
+      "anchors": [
+        "tonka bean"
+      ]
+    },
+    {
+      "id": "bc8c7aff449a",
+      "anchors": [
+        "puffed rice"
+      ]
+    },
+    {
+      "id": "864a948b12e9",
+      "anchors": [
+        "popcorn"
+      ]
+    },
+    {
+      "id": "c1a08210bd0e",
+      "anchors": [
+        "legume"
+      ]
+    },
+    {
+      "id": "15128db36242",
+      "anchors": [
+        "espagnole sauce"
+      ]
+    },
+    {
+      "id": "57befe9be922",
+      "anchors": [
+        "barbecue sauce"
+      ]
+    },
+    {
+      "id": "293ab67c9b85",
+      "anchors": [
+        "béarnaise sauce"
+      ]
+    },
+    {
+      "id": "f9c6b95265e4",
+      "anchors": [
+        "black salt"
+      ]
+    },
+    {
+      "id": "c1d221ecd69c",
+      "anchors": [
+        "sea salt"
+      ]
+    },
+    {
+      "id": "eb5293331120",
+      "anchors": [
+        "black garlic"
+      ]
+    },
+    {
+      "id": "df89223e7cff",
+      "anchors": [
+        "black rice"
+      ]
+    },
+    {
+      "id": "2d3055c53423",
+      "anchors": [
+        "red yeast rice"
+      ]
+    },
+    {
+      "id": "d61e5ad435f6",
+      "anchors": [
+        "sugar cube"
+      ]
+    },
+    {
+      "id": "001547851806",
+      "anchors": [
+        "tomato paste"
+      ]
+    },
+    {
+      "id": "6c438e676831",
+      "anchors": [
+        "black gram",
+        "urd bean"
+      ]
+    },
+    {
+      "id": "64c13fe815ab",
+      "anchors": [
+        "roundnose grenadier"
+      ]
+    },
+    {
+      "id": "abf411383178",
+      "anchors": [
+        "cow milk"
+      ]
+    },
+    {
+      "id": "0326bfca69fc",
+      "anchors": [
+        "sweet and sour sauce"
+      ]
+    },
+    {
+      "id": "ad1cb4fad52c",
+      "anchors": [
+        "white tea"
+      ]
+    },
+    {
+      "id": "3ae6b55a0b1f",
+      "anchors": [
+        "cold brew coffee",
+        "cold brew"
+      ]
+    },
+    {
+      "id": "855f74a6e8a6",
+      "anchors": [
+        "Greek salad"
+      ]
+    },
+    {
+      "id": "220e7114c666",
+      "anchors": [
+        "Pacific oyster"
+      ]
+    },
+    {
+      "id": "f93a3008b417",
+      "anchors": [
+        "white asparagus"
+      ]
+    },
+    {
+      "id": "db8b9a84329f",
+      "anchors": [
+        "queen scallop"
+      ]
+    },
+    {
+      "id": "bb2845486188",
+      "anchors": [
+        "energy drink"
+      ]
+    },
+    {
+      "id": "6a6feaee5be6",
+      "anchors": [
+        "sweet corn"
+      ]
+    },
+    {
+      "id": "9b006d16d598",
+      "anchors": [
+        "cornstarch"
+      ]
+    },
+    {
+      "id": "329fe68c3408",
+      "anchors": [
+        "pink salt"
+      ]
+    },
+    {
+      "id": "1526783597c9",
+      "anchors": [
+        "pink grapefruit"
+      ]
+    },
+    {
+      "id": "fa2032d74c8f",
+      "anchors": [
+        "dietary fibre",
+        "dietary fiber"
+      ]
+    },
+    {
+      "id": "5c53f5b49dbe",
+      "anchors": [
+        "pearl barley"
+      ]
+    }
+  ],
+  "rejectedSenseReasons": {
+    "a616927cb6a8": "Unqualified glue is adhesive, not a verified food ingredient.",
+    "2e8f7e33330f": "Hashish must not match a food hash.",
+    "cbcff7354ab5": "Plante de pied is sole of the foot, not a fish.",
+    "4c98152fff3d": "Linguistic tongue is language, not a food organ.",
+    "7415fd628520": "Pasture grass is not the culinary herb ingredient.",
+    "b1c09d9c4950": "Fish here is a card game, not edible fish.",
+    "ad8ba3405c4c": "This is plum brandy, not a dried prune.",
+    "afaa9c0f7d74": "A legume pod is not the dry edible pulse seed.",
+    "e28ca74139c5": "A vanilla pod is not a legume bean.",
+    "b50fa7bd6504": "A garlic clove is not the Syzygium aromaticum clove spice.",
+    "0132e35394ad": "This French amaretto is an almond biscuit, not the liqueur.",
+    "365a47d465e8": "Kiwi bird is not kiwifruit.",
+    "48d6a5d8ec71": "Spiny chestnut husk is not the edible nut.",
+    "592a747a4942": "HTTP cookies are not food.",
+    "62360cc67d98": "A writing tablet is not Scottish tablet confection.",
+    "eae49618ddb7": "A tablet computer is not food.",
+    "90dca3bbc9cd": "The action of filling is not an edible filling.",
+    "a10f702262b7": "Shortening in length is not shortening fat.",
+    "19cf31d76538": "Biscuit porcelain is not a food biscuit.",
+    "be5d9adc86f4": "A writing-quill case is not edible squid.",
+    "861b2b578a7c": "Cryptographic pepper is not the spice.",
+    "5c804deb4dbd": "Fine powder alcohol sense is not beverage ethanol.",
+    "e4c9afadfd4e": "Salsa music is not sauce.",
+    "1e37aa37c226": "Chocolate milk drink cannot rename milk chocolate confection.",
+    "10a623437692": "Brownie folklore creature is not cake.",
+    "6de03c569165": "Artemisia abrotanum is not food lemongrass Cymbopogon.",
+    "96d78fad5005": "Abondance card-game contract is not cheese.",
+    "769b514f438e": "Abondance cattle breed is not the cheese.",
+    "a5ad63a583e3": "Vegetable puree must not rename cereal porridge."
+  },
+  "blockedTranslations": [
+    {
+      "senseId": "2cc9166fd80c",
+      "lang": "de",
+      "word": "Lauch",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "6bd9a014659e",
+      "lang": "de",
+      "word": "Kümmel",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "a1e5f9fe9035",
+      "lang": "de",
+      "word": "Paprika",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "3c05dc4a84b0",
+      "lang": "de",
+      "word": "Brühe",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "3c05dc4a84b0",
+      "lang": "de",
+      "word": "Regenguss",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "e9d3cd1b9b64",
+      "lang": "de",
+      "word": "Champagne",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "e9d3cd1b9b64",
+      "lang": "de",
+      "word": "Sekt",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "ddada86eff97",
+      "lang": "de",
+      "word": "Bohne",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "64e58ced3497",
+      "lang": "de",
+      "word": "Bohne",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "a75f159b24b8",
+      "lang": "de",
+      "word": "Hase",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "6f6a4f336c4e",
+      "lang": "de",
+      "word": "Moosbeere",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "59d511a8a0b3",
+      "lang": "de",
+      "word": "Wachsürbis",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "7f05986e6529",
+      "lang": "de",
+      "word": "Dörrosbst",
+      "reason": "Reviewed German meaning or spelling does not identify this food precisely."
+    },
+    {
+      "senseId": "ad2827e3a55f",
+      "lang": "zh-CN",
+      "word": "面食",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "ad2827e3a55f",
+      "lang": "zh-TW",
+      "word": "麵食",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3b4e0df71e45",
+      "lang": "zh-CN",
+      "word": "八角",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3b4e0df71e45",
+      "lang": "zh-TW",
+      "word": "八角",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "e88892f74db1",
+      "lang": "zh-CN",
+      "word": "栗鼠",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "e88892f74db1",
+      "lang": "zh-TW",
+      "word": "栗鼠",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "cfd13cc0d097",
+      "lang": "zh-CN",
+      "word": "酵母",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "cfd13cc0d097",
+      "lang": "zh-TW",
+      "word": "酵母",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3722c6d929cf",
+      "lang": "zh-CN",
+      "word": "驯鹿",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3722c6d929cf",
+      "lang": "zh-CN",
+      "word": "麋鹿",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3722c6d929cf",
+      "lang": "zh-TW",
+      "word": "馴鹿",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "3722c6d929cf",
+      "lang": "zh-TW",
+      "word": "麋鹿",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "136707b4e745",
+      "lang": "zh-CN",
+      "word": "野韭菜",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "136707b4e745",
+      "lang": "zh-TW",
+      "word": "野韭菜",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "f0379da7d5d4",
+      "lang": "zh-CN",
+      "word": "山核桃",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "f0379da7d5d4",
+      "lang": "zh-TW",
+      "word": "山核桃",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "46e657ef73d2",
+      "lang": "zh-CN",
+      "word": "番茄糊",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "46e657ef73d2",
+      "lang": "zh-TW",
+      "word": "番茄糊",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "dba036124b16",
+      "lang": "zh-CN",
+      "word": "柚子",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "dba036124b16",
+      "lang": "zh-TW",
+      "word": "柚子",
+      "reason": "Reviewed Chinese term denotes a different food, broader food/substance, or an unreliable identity/spelling for this exact English food."
+    },
+    {
+      "senseId": "566ee53e2db0",
+      "lang": "el",
+      "word": "κουλούρι",
+      "reason": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread."
+    },
+    {
+      "senseId": "566ee53e2db0",
+      "lang": "pl",
+      "word": "obwarzanek",
+      "reason": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread."
+    },
+    {
+      "senseId": "566ee53e2db0",
+      "lang": "pl",
+      "word": "obarzanek",
+      "reason": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread."
+    },
+    {
+      "senseId": "566ee53e2db0",
+      "lang": "ru",
+      "word": "баранка",
+      "reason": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread."
+    },
+    {
+      "senseId": "566ee53e2db0",
+      "lang": "ru",
+      "word": "бублик",
+      "reason": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread."
+    }
+  ],
+  "forbiddenGenericNames": [
+    "Nescafé",
+    "Nescafe"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "originalSha256": "c9ae50fbdabd946955274b4a0e15d22f03e0aa385f21bacf93066b152d8fa3b9",
+  "method": "Correct only proven cross-substance legacy aliases. English ingredient IDs and saved diaries are unchanged; keep legitimate colour/form variants.",
+  "changes": [
+    {
+      "id": "off-pepper",
+      "language": "it",
+      "removed": "Peperone verde",
+      "reason": "This names a Capsicum vegetable, not Piper pepper spice."
+    },
+    {
+      "id": "pepper",
+      "language": "ml",
+      "removed": "കുരുമുളക്",
+      "replacement": [
+        "കാപ്സിക്കം",
+        "കുടമുളക്"
+      ],
+      "reason": "Use the previously reviewed Capsicum name, not Piper spice or a leaf."
+    },
+    {
+      "id": "pepper",
+      "language": "or",
+      "removed": "ବେଲପତ୍ର |",
+      "replacement": [
+        "କ୍ୟାପ୍ସିକମ୍",
+        "ମିଠା ଲଙ୍କା"
+      ],
+      "reason": "Use the previously reviewed Capsicum name, not Piper spice or a leaf."
+    }
+  ]
+}

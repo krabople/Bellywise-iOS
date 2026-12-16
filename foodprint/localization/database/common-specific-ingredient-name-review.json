@@ -1,0 +1,2071 @@
+{
+  "schema": 1,
+  "wholeNativeNames": 172,
+  "method": "Complete specific ingredient names anchored to unchanged English source and key. Soy protein isolate is not concentrate, flour or the whole bean. Wheat germ is the embryonic part of a grain, not a sprouted shoot, bran or a microbe. Cornmeal preserves ground dried maize and its type identifier without asserting one granulation, starch, wholegrain or degerming status. Capers remain flower buds, not caperberries or the whole bush; no pickling method or species inferred. No branded products, recipes or exposure graph changes.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "بروتين الصويا المعزول"
+    },
+    {
+      "lang": "ar",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "بروتين الصويا المعزول"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "جنين حبة القمح"
+    },
+    {
+      "lang": "ar",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "جنين حبة القمح"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ذرة جافة مطحونة (cornmeal)"
+    },
+    {
+      "lang": "ar",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ذرة جافة مطحونة (cornmeal)"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "براعم أزهار الكبّار"
+    },
+    {
+      "lang": "ar",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "براعم أزهار الكبّار"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "সয়া প্রোটিন আইসোলেট"
+    },
+    {
+      "lang": "bn",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "সয়া প্রোটিন আইসোলেট"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "গমের দানার ভ্রূণাংশ"
+    },
+    {
+      "lang": "bn",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "গমের দানার ভ্রূণাংশ"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "শুকনো ভুট্টা গুঁড়ো (কর্নমিল)"
+    },
+    {
+      "lang": "bn",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "শুকনো ভুট্টা গুঁড়ো (কর্নমিল)"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ক্যাপার গাছের ফুলের কুঁড়ি"
+    },
+    {
+      "lang": "bn",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ক্যাপার গাছের ফুলের কুঁড়ি"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "aïllat de proteïna de soja"
+    },
+    {
+      "lang": "ca",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "aïllat de proteïna de soja"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germen de blat"
+    },
+    {
+      "lang": "ca",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germen de blat"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "farina de blat de moro de tipus cornmeal"
+    },
+    {
+      "lang": "ca",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "farina de blat de moro de tipus cornmeal"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "tàperes"
+    },
+    {
+      "lang": "ca",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "tàperes"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "大豆分离蛋白"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "大豆分离蛋白"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "小麦胚芽"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "小麦胚芽"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "干玉米粉（cornmeal）"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "干玉米粉（cornmeal）"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "刺山柑花蕾"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "刺山柑花蕾"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "大豆分離蛋白"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "大豆分離蛋白"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "小麥胚芽"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "小麥胚芽"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "乾玉米粉（cornmeal）"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "乾玉米粉（cornmeal）"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "刺山柑花蕾（酸豆）"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "刺山柑花蕾（酸豆）"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolat proteina soje"
+    },
+    {
+      "lang": "hr",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolat proteina soje"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "pšenične klice, zametak zrna"
+    },
+    {
+      "lang": "hr",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "pšenične klice, zametak zrna"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mljeveni suhi kukuruz (cornmeal)"
+    },
+    {
+      "lang": "hr",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mljeveni suhi kukuruz (cornmeal)"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapari"
+    },
+    {
+      "lang": "hr",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapari"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolát sójové bílkoviny"
+    },
+    {
+      "lang": "cs",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolát sójové bílkoviny"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "pšeničné klíčky, zárodek zrna"
+    },
+    {
+      "lang": "cs",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "pšeničné klíčky, zárodek zrna"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mletá sušená kukuřice (cornmeal)"
+    },
+    {
+      "lang": "cs",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mletá sušená kukuřice (cornmeal)"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "cs",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "sojaproteinisolat"
+    },
+    {
+      "lang": "da",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "sojaproteinisolat"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "hvedekim"
+    },
+    {
+      "lang": "da",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "hvedekim"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "majsmel (cornmeal)"
+    },
+    {
+      "lang": "da",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "majsmel (cornmeal)"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapers"
+    },
+    {
+      "lang": "da",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapers"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "soja-eiwitisolaat"
+    },
+    {
+      "lang": "nl",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "soja-eiwitisolaat"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "tarwekiemen"
+    },
+    {
+      "lang": "nl",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "tarwekiemen"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "gemalen gedroogde maïs (cornmeal)"
+    },
+    {
+      "lang": "nl",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "gemalen gedroogde maïs (cornmeal)"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kappertjes"
+    },
+    {
+      "lang": "nl",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kappertjes"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "soijaproteiini-isolaatti"
+    },
+    {
+      "lang": "fi",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "soijaproteiini-isolaatti"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "vehnänalkio"
+    },
+    {
+      "lang": "fi",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "vehnänalkio"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "jauhettu kuivattu maissi (cornmeal)"
+    },
+    {
+      "lang": "fi",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "jauhettu kuivattu maissi (cornmeal)"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kaprikset"
+    },
+    {
+      "lang": "fi",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kaprikset"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "isolat de protéines de soja"
+    },
+    {
+      "lang": "fr",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "isolat de protéines de soja"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germe de blé"
+    },
+    {
+      "lang": "fr",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germe de blé"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "maïs sec moulu de type cornmeal"
+    },
+    {
+      "lang": "fr",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "maïs sec moulu de type cornmeal"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "câpres"
+    },
+    {
+      "lang": "fr",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "câpres"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "Sojaproteinisolat"
+    },
+    {
+      "lang": "de",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "Sojaproteinisolat"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "Weizenkeime"
+    },
+    {
+      "lang": "de",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "Weizenkeime"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "gemahlener getrockneter Mais (Cornmeal)"
+    },
+    {
+      "lang": "de",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "gemahlener getrockneter Mais (Cornmeal)"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "Kapern"
+    },
+    {
+      "lang": "de",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "Kapern"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "απομονωμένη πρωτεΐνη σόγιας"
+    },
+    {
+      "lang": "el",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "απομονωμένη πρωτεΐνη σόγιας"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "φύτρο του κόκκου του σιταριού"
+    },
+    {
+      "lang": "el",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "φύτρο του κόκκου του σιταριού"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "αλεσμένο ξηρό καλαμπόκι (cornmeal)"
+    },
+    {
+      "lang": "el",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "αλεσμένο ξηρό καλαμπόκι (cornmeal)"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "κάπαρη, ανθοφόροι οφθαλμοί"
+    },
+    {
+      "lang": "el",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "κάπαρη, ανθοφόροι οφθαλμοί"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "સોયા પ્રોટીન આઇસોલેટ"
+    },
+    {
+      "lang": "gu",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "સોયા પ્રોટીન આઇસોલેટ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "ઘઉંના દાણાનો ભ્રૂણભાગ"
+    },
+    {
+      "lang": "gu",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "ઘઉંના દાણાનો ભ્રૂણભાગ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "સૂકી મકાઈનો પીસેલો લોટ (કોર્નમીલ)"
+    },
+    {
+      "lang": "gu",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "સૂકી મકાઈનો પીસેલો લોટ (કોર્નમીલ)"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "કેપરના ફૂલની કળીઓ"
+    },
+    {
+      "lang": "gu",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "કેપરના ફૂલની કળીઓ"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "חלבון סויה מבודד"
+    },
+    {
+      "lang": "he",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "חלבון סויה מבודד"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "נבט חיטה, העובר שבגרגר"
+    },
+    {
+      "lang": "he",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "נבט חיטה, העובר שבגרגר"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "תירס יבש טחון (cornmeal)"
+    },
+    {
+      "lang": "he",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "תירס יבש טחון (cornmeal)"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ניצני פרחי צלף"
+    },
+    {
+      "lang": "he",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ניצני פרחי צלף"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "सोया प्रोटीन आइसोलेट"
+    },
+    {
+      "lang": "hi",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "सोया प्रोटीन आइसोलेट"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "गेहूँ के दाने का भ्रूण भाग"
+    },
+    {
+      "lang": "hi",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "गेहूँ के दाने का भ्रूण भाग"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "पिसा हुआ सूखा मक्का (कॉर्नमील)"
+    },
+    {
+      "lang": "hi",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "पिसा हुआ सूखा मक्का (कॉर्नमील)"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "केपर के फूलों की कलियाँ"
+    },
+    {
+      "lang": "hi",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "केपर के फूलों की कलियाँ"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "szójafehérje-izolátum"
+    },
+    {
+      "lang": "hu",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "szójafehérje-izolátum"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "búzacsíra, a mag csírarésze"
+    },
+    {
+      "lang": "hu",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "búzacsíra, a mag csírarésze"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "őrölt szárított kukorica (cornmeal)"
+    },
+    {
+      "lang": "hu",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "őrölt szárított kukorica (cornmeal)"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapribogyó, virágbimbó"
+    },
+    {
+      "lang": "hu",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapribogyó, virágbimbó"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "isolat protein kedelai"
+    },
+    {
+      "lang": "id",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "isolat protein kedelai"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "lembaga biji gandum"
+    },
+    {
+      "lang": "id",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "lembaga biji gandum"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "jagung kering giling (cornmeal)"
+    },
+    {
+      "lang": "id",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "jagung kering giling (cornmeal)"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kuncup bunga kaper"
+    },
+    {
+      "lang": "id",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kuncup bunga kaper"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "isolato di proteine di soia"
+    },
+    {
+      "lang": "it",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "isolato di proteine di soia"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germe di grano"
+    },
+    {
+      "lang": "it",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germe di grano"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mais secco macinato di tipo cornmeal"
+    },
+    {
+      "lang": "it",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mais secco macinato di tipo cornmeal"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "capperi"
+    },
+    {
+      "lang": "it",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "capperi"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "大豆分離たんぱく質"
+    },
+    {
+      "lang": "ja",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "大豆分離たんぱく質"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "小麦胚芽"
+    },
+    {
+      "lang": "ja",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "小麦胚芽"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "乾燥トウモロコシの粉（コーンミール）"
+    },
+    {
+      "lang": "ja",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "乾燥トウモロコシの粉（コーンミール）"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ケッパーのつぼみ"
+    },
+    {
+      "lang": "ja",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ケッパーのつぼみ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "ಸೋಯಾ ಪ್ರೋಟೀನ್ ಐಸೊಲೇಟ್"
+    },
+    {
+      "lang": "kn",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "ಸೋಯಾ ಪ್ರೋಟೀನ್ ಐಸೊಲೇಟ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "ಗೋಧಿ ಕಾಳಿನ ಭ್ರೂಣಭಾಗ"
+    },
+    {
+      "lang": "kn",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "ಗೋಧಿ ಕಾಳಿನ ಭ್ರೂಣಭಾಗ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ಒಣ ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು (ಕಾರ್ನ್‌ಮೀಲ್)"
+    },
+    {
+      "lang": "kn",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ಒಣ ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು (ಕಾರ್ನ್‌ಮೀಲ್)"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ಕೇಪರ್ ಹೂವಿನ ಮೊಗ್ಗುಗಳು"
+    },
+    {
+      "lang": "kn",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ಕೇಪರ್ ಹೂವಿನ ಮೊಗ್ಗುಗಳು"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "분리대두단백"
+    },
+    {
+      "lang": "ko",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "분리대두단백"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "밀 배아"
+    },
+    {
+      "lang": "ko",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "밀 배아"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "말린 옥수수를 간 가루(콘밀)"
+    },
+    {
+      "lang": "ko",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "말린 옥수수를 간 가루(콘밀)"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "케이퍼 꽃봉오리"
+    },
+    {
+      "lang": "ko",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "케이퍼 꽃봉오리"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "isolat protein soya"
+    },
+    {
+      "lang": "ms",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "isolat protein soya"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germa biji gandum"
+    },
+    {
+      "lang": "ms",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germa biji gandum"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "jagung kering yang dikisar (cornmeal)"
+    },
+    {
+      "lang": "ms",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "jagung kering yang dikisar (cornmeal)"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "putik bunga kaper"
+    },
+    {
+      "lang": "ms",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "putik bunga kaper"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "सोया प्रोटीन आयसोलेट"
+    },
+    {
+      "lang": "mr",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "सोया प्रोटीन आयसोलेट"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "गव्हाच्या दाण्यातील भ्रूणभाग"
+    },
+    {
+      "lang": "mr",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "गव्हाच्या दाण्यातील भ्रूणभाग"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "वाळलेल्या मक्याचे पीठ (कॉर्नमील)"
+    },
+    {
+      "lang": "mr",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "वाळलेल्या मक्याचे पीठ (कॉर्नमील)"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "केपरच्या फुलांच्या कळ्या"
+    },
+    {
+      "lang": "mr",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "केपरच्या फुलांच्या कळ्या"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "soyaproteinisolat"
+    },
+    {
+      "lang": "no",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "soyaproteinisolat"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "hvetekim"
+    },
+    {
+      "lang": "no",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "hvetekim"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "malt tørket mais (cornmeal)"
+    },
+    {
+      "lang": "no",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "malt tørket mais (cornmeal)"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapers"
+    },
+    {
+      "lang": "no",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapers"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "ସୋୟା ପ୍ରୋଟିନ୍ ଆଇସୋଲେଟ୍"
+    },
+    {
+      "lang": "or",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "ସୋୟା ପ୍ରୋଟିନ୍ ଆଇସୋଲେଟ୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "ଗହମ ଦାନାର ଭ୍ରୂଣ ଅଂଶ"
+    },
+    {
+      "lang": "or",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "ଗହମ ଦାନାର ଭ୍ରୂଣ ଅଂଶ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ଶୁଖିଲା ମକା ଗୁଣ୍ଡ (କର୍ଣ୍ଣମିଲ୍)"
+    },
+    {
+      "lang": "or",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ଶୁଖିଲା ମକା ଗୁଣ୍ଡ (କର୍ଣ୍ଣମିଲ୍)"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "କେପର୍ ଗଛର ଫୁଲ କଢ଼ି"
+    },
+    {
+      "lang": "or",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "କେପର୍ ଗଛର ଫୁଲ କଢ଼ି"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolat białka sojowego"
+    },
+    {
+      "lang": "pl",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolat białka sojowego"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "zarodki pszenne"
+    },
+    {
+      "lang": "pl",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "zarodki pszenne"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "zmielona suszona kukurydza (cornmeal)"
+    },
+    {
+      "lang": "pl",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "zmielona suszona kukurydza (cornmeal)"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "pl",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "isolado de proteína de soja"
+    },
+    {
+      "lang": "pt",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "isolado de proteína de soja"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "gérmen de trigo"
+    },
+    {
+      "lang": "pt",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "gérmen de trigo"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "milho seco moído de tipo cornmeal"
+    },
+    {
+      "lang": "pt",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "milho seco moído de tipo cornmeal"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "alcaparras"
+    },
+    {
+      "lang": "pt",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "alcaparras"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolat proteic din soia"
+    },
+    {
+      "lang": "ro",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolat proteic din soia"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germeni de grâu, embrionul bobului"
+    },
+    {
+      "lang": "ro",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germeni de grâu, embrionul bobului"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "porumb uscat măcinat de tip cornmeal"
+    },
+    {
+      "lang": "ro",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "porumb uscat măcinat de tip cornmeal"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "capere"
+    },
+    {
+      "lang": "ro",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "capere"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "изолят соевого белка"
+    },
+    {
+      "lang": "ru",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "изолят соевого белка"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "зародыш пшеничного зерна"
+    },
+    {
+      "lang": "ru",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "зародыш пшеничного зерна"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "сухая молотая кукуруза (cornmeal)"
+    },
+    {
+      "lang": "ru",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "сухая молотая кукуруза (cornmeal)"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "каперсы, цветочные бутоны"
+    },
+    {
+      "lang": "ru",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "каперсы, цветочные бутоны"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolát sójovej bielkoviny"
+    },
+    {
+      "lang": "sk",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolát sójovej bielkoviny"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "pšeničné klíčky, zárodok zrna"
+    },
+    {
+      "lang": "sk",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "pšeničné klíčky, zárodok zrna"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mletá sušená kukurica (cornmeal)"
+    },
+    {
+      "lang": "sk",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mletá sušená kukurica (cornmeal)"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "sk",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapary"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "izolat sojinih beljakovin"
+    },
+    {
+      "lang": "sl",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "izolat sojinih beljakovin"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "pšenični kalčki, kalček v zrnu"
+    },
+    {
+      "lang": "sl",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "pšenični kalčki, kalček v zrnu"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mleta posušena koruza (cornmeal)"
+    },
+    {
+      "lang": "sl",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mleta posušena koruza (cornmeal)"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapre"
+    },
+    {
+      "lang": "sl",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapre"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "aislado de proteína de soja"
+    },
+    {
+      "lang": "es",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "aislado de proteína de soja"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "germen de trigo"
+    },
+    {
+      "lang": "es",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "germen de trigo"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "maíz seco molido de tipo cornmeal"
+    },
+    {
+      "lang": "es",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "maíz seco molido de tipo cornmeal"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "alcaparras"
+    },
+    {
+      "lang": "es",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "alcaparras"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "sojaproteinisolat"
+    },
+    {
+      "lang": "sv",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "sojaproteinisolat"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "vetegroddar, kornets groddel"
+    },
+    {
+      "lang": "sv",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "vetegroddar, kornets groddel"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "mald torkad majs (cornmeal)"
+    },
+    {
+      "lang": "sv",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "mald torkad majs (cornmeal)"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapris"
+    },
+    {
+      "lang": "sv",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapris"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "സോയ പ്രോട്ടീൻ ഐസൊലേറ്റ്"
+    },
+    {
+      "lang": "ml",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "സോയ പ്രോട്ടീൻ ഐസൊലേറ്റ്"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "ഗോതമ്പുമണിയുടെ ഭ്രൂണഭാഗം"
+    },
+    {
+      "lang": "ml",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "ഗോതമ്പുമണിയുടെ ഭ്രൂണഭാഗം"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ഉണങ്ങിയ ചോളം പൊടിച്ചത് (കോൺമീൽ)"
+    },
+    {
+      "lang": "ml",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ഉണങ്ങിയ ചോളം പൊടിച്ചത് (കോൺമീൽ)"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "കേപ്പർ ചെടിയുടെ പൂമൊട്ടുകൾ"
+    },
+    {
+      "lang": "ml",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "കേപ്പർ ചെടിയുടെ പൂമൊട്ടുകൾ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "ਸੋਇਆ ਪ੍ਰੋਟੀਨ ਆਇਸੋਲੇਟ"
+    },
+    {
+      "lang": "pa",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "ਸੋਇਆ ਪ੍ਰੋਟੀਨ ਆਇਸੋਲੇਟ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "ਕਣਕ ਦੇ ਦਾਣੇ ਦਾ ਭਰੂਣ ਭਾਗ"
+    },
+    {
+      "lang": "pa",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "ਕਣਕ ਦੇ ਦਾਣੇ ਦਾ ਭਰੂਣ ਭਾਗ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ਸੁੱਕੀ ਮੱਕੀ ਦਾ ਪੀਸਿਆ ਆਟਾ (ਕੌਰਨਮੀਲ)"
+    },
+    {
+      "lang": "pa",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ਸੁੱਕੀ ਮੱਕੀ ਦਾ ਪੀਸਿਆ ਆਟਾ (ਕੌਰਨਮੀਲ)"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ਕੇਪਰ ਦੇ ਫੁੱਲਾਂ ਦੀਆਂ ਕਲੀਆਂ"
+    },
+    {
+      "lang": "pa",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ਕੇਪਰ ਦੇ ਫੁੱਲਾਂ ਦੀਆਂ ਕਲੀਆਂ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "சோயா புரதத் தனிமம்"
+    },
+    {
+      "lang": "ta",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "சோயா புரதத் தனிமம்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "கோதுமை மணியின் கருப்பகுதி"
+    },
+    {
+      "lang": "ta",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "கோதுமை மணியின் கருப்பகுதி"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "உலர்ந்த மக்காச்சோள மாவு (கார்ன்மீல்)"
+    },
+    {
+      "lang": "ta",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "உலர்ந்த மக்காச்சோள மாவு (கார்ன்மீல்)"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "கேப்பர் பூ மொட்டுகள்"
+    },
+    {
+      "lang": "ta",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "கேப்பர் பூ மொட்டுகள்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "సోయా ప్రోటీన్ ఐసోలేట్"
+    },
+    {
+      "lang": "te",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "సోయా ప్రోటీన్ ఐసోలేట్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "గోధుమ గింజలోని భ్రూణ భాగం"
+    },
+    {
+      "lang": "te",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "గోధుమ గింజలోని భ్రూణ భాగం"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ఎండిన మొక్కజొన్న పొడి (కార్న్‌మీల్)"
+    },
+    {
+      "lang": "te",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ఎండిన మొక్కజొన్న పొడి (కార్న్‌మీల్)"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "కేపర్ పూల మొగ్గలు"
+    },
+    {
+      "lang": "te",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "కేపర్ పూల మొగ్గలు"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "โปรตีนถั่วเหลืองไอโซเลต"
+    },
+    {
+      "lang": "th",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "โปรตีนถั่วเหลืองไอโซเลต"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "จมูกข้าวสาลี"
+    },
+    {
+      "lang": "th",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "จมูกข้าวสาลี"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ข้าวโพดแห้งบด (คอร์นมีล)"
+    },
+    {
+      "lang": "th",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ข้าวโพดแห้งบด (คอร์นมีล)"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "ดอกตูมเคเปอร์"
+    },
+    {
+      "lang": "th",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "ดอกตูมเคเปอร์"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "soya proteini izolatı"
+    },
+    {
+      "lang": "tr",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "soya proteini izolatı"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "buğday ruşeymi"
+    },
+    {
+      "lang": "tr",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "buğday ruşeymi"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "öğütülmüş kuru mısır (cornmeal)"
+    },
+    {
+      "lang": "tr",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "öğütülmüş kuru mısır (cornmeal)"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "kapari çiçek tomurcukları"
+    },
+    {
+      "lang": "tr",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "kapari çiçek tomurcukları"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "ізолят соєвого білка"
+    },
+    {
+      "lang": "uk",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "ізолят соєвого білка"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "зародок пшеничної зернівки"
+    },
+    {
+      "lang": "uk",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "зародок пшеничної зернівки"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "суха мелена кукурудза (cornmeal)"
+    },
+    {
+      "lang": "uk",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "суха мелена кукурудза (cornmeal)"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "каперси, квіткові бутони"
+    },
+    {
+      "lang": "uk",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "каперси, квіткові бутони"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "سویا پروٹین آئسولیٹ"
+    },
+    {
+      "lang": "ur",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "سویا پروٹین آئسولیٹ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "گندم کے دانے کا جنینی حصہ"
+    },
+    {
+      "lang": "ur",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "گندم کے دانے کا جنینی حصہ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "خشک مکئی کا پسا ہوا آٹا (کارن میل)"
+    },
+    {
+      "lang": "ur",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "خشک مکئی کا پسا ہوا آٹا (کارن میل)"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "کیپر کے پھولوں کی کلیاں"
+    },
+    {
+      "lang": "ur",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "کیپر کے پھولوں کی کلیاں"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-soy-protein-isolate",
+      "source": "soy protein isolate",
+      "label": "protein đậu nành phân lập"
+    },
+    {
+      "lang": "vi",
+      "key": "m:soy protein isolate",
+      "source": "Soy protein isolate",
+      "label": "protein đậu nành phân lập"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-wheat-germ",
+      "source": "wheat germ",
+      "label": "mầm phôi trong hạt lúa mì"
+    },
+    {
+      "lang": "vi",
+      "key": "m:wheat germ",
+      "source": "Wheat germ",
+      "label": "mầm phôi trong hạt lúa mì"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-cornmeal",
+      "source": "cornmeal",
+      "label": "ngô khô xay (cornmeal)"
+    },
+    {
+      "lang": "vi",
+      "key": "g:cornmeal",
+      "source": "cornmeal",
+      "label": "ngô khô xay (cornmeal)"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-capers",
+      "source": "capers",
+      "label": "nụ hoa bạch hoa"
+    },
+    {
+      "lang": "vi",
+      "key": "g:capers",
+      "source": "capers",
+      "label": "nụ hoa bạch hoa"
+    }
+  ]
+}

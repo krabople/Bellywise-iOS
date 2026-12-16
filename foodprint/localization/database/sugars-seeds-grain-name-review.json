@@ -1,0 +1,3878 @@
+{
+  "schema": 1,
+  "authoredNames": 430,
+  "addedExactSourceKeys": 390,
+  "method": "Complete frozen ingredient roots. Sugar beet is not sweet potato or generic red beet; teff remains the named grain. Oligofructose, maltose, invert sugar and glucose-fructose remain distinct without a syrup type, botanical origin, sugar ratio or symptom claim. Cottonseed not oil, orange blossom not fruit/flavouring/oil, red grape not wine, soft wheat not young wheat or flour. Preserves existing reviewed direct values, source IDs, recipes and exposures.",
+  "rows": [
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "بنجر السكر",
+      "appliedLabel": "بنجر السكر"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "تيف",
+      "appliedLabel": "تيف"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "أوليغوفركتوز",
+      "appliedLabel": "أوليغوفركتوز"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "مالتوز",
+      "appliedLabel": "مالتوز"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "سكر مقلوب",
+      "appliedLabel": "سكر مقلوب"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "غلوكوز-فركتوز",
+      "appliedLabel": "غلوكوز-فركتوز"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "بذور القطن",
+      "appliedLabel": "بذور القطن"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "زهرة البرتقال",
+      "appliedLabel": "زهرة البرتقال"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "عنب أحمر",
+      "appliedLabel": "عنب أحمر"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "قمح طري",
+      "appliedLabel": "قمح طري"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "সুগার বিট",
+      "appliedLabel": "সুগার বিট"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "টেফ",
+      "appliedLabel": "টেফ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "অলিগোফ্রুক্টোজ",
+      "appliedLabel": "অলিগোফ্রুক্টোজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "মল্টোজ",
+      "appliedLabel": "মল্টোজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ইনভার্ট চিনি",
+      "appliedLabel": "ইনভার্ট চিনি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "গ্লুকোজ-ফ্রুক্টোজ",
+      "appliedLabel": "গ্লুকোজ-ফ্রুক্টোজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "তুলাবীজ",
+      "appliedLabel": "তুলাবীজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "কমলার ফুল",
+      "appliedLabel": "কমলার ফুল"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "লাল আঙুর",
+      "appliedLabel": "লাল আঙুর"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "নরম গম",
+      "appliedLabel": "নরম গম"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "remolatxa sucrera",
+      "appliedLabel": "remolatxa sucrera"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "tef",
+      "appliedLabel": "tef"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructosa",
+      "appliedLabel": "oligofructosa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltosa",
+      "appliedLabel": "maltosa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "sucre invertit",
+      "appliedLabel": "sucre invertit"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucosa-fructosa",
+      "appliedLabel": "glucosa-fructosa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "llavor de cotó",
+      "appliedLabel": "llavor de cotó"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "flor de taronger",
+      "appliedLabel": "flor de taronger"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "raïm vermell",
+      "appliedLabel": "raïm vermell"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "blat tou",
+      "appliedLabel": "blat tou"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "糖用甜菜",
+      "appliedLabel": "糖用甜菜"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "苔麸",
+      "appliedLabel": "苔麸"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "低聚果糖",
+      "appliedLabel": "低聚果糖"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "麦芽糖",
+      "appliedLabel": "麦芽糖"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "转化糖",
+      "appliedLabel": "转化糖"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "葡萄糖-果糖",
+      "appliedLabel": "葡萄糖-果糖"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "棉籽",
+      "appliedLabel": "棉籽"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "橙花",
+      "appliedLabel": "橙花"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "红葡萄",
+      "appliedLabel": "红葡萄"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "软质小麦",
+      "appliedLabel": "软质小麦"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "糖用甜菜",
+      "appliedLabel": "糖用甜菜"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "苔麩",
+      "appliedLabel": "苔麩"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "寡果糖",
+      "appliedLabel": "寡果糖"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "麥芽糖",
+      "appliedLabel": "麥芽糖"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "轉化糖",
+      "appliedLabel": "轉化糖"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "葡萄糖-果糖",
+      "appliedLabel": "葡萄糖-果糖"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "棉籽",
+      "appliedLabel": "棉籽"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "橙花",
+      "appliedLabel": "橙花"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "紅葡萄",
+      "appliedLabel": "紅葡萄"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "軟質小麥",
+      "appliedLabel": "軟質小麥"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "šećerna repa",
+      "appliedLabel": "šećerna repa"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "tef",
+      "appliedLabel": "tef"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktoza",
+      "appliedLabel": "oligofruktoza"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoza",
+      "appliedLabel": "maltoza"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertni šećer",
+      "appliedLabel": "invertni šećer"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukoza-fruktoza",
+      "appliedLabel": "glukoza-fruktoza"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "sjeme pamuka",
+      "appliedLabel": "sjeme pamuka"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "cvijet naranče",
+      "appliedLabel": "cvijet naranče"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "crveno grožđe",
+      "appliedLabel": "crveno grožđe"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "meka pšenica",
+      "appliedLabel": "meka pšenica"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "cukrová řepa",
+      "appliedLabel": "cukrová řepa"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktóza",
+      "appliedLabel": "oligofruktóza"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltóza",
+      "appliedLabel": "maltóza"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertní cukr",
+      "appliedLabel": "invertní cukr"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukóza-fruktóza",
+      "appliedLabel": "glukóza-fruktóza"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bavlníkové semeno",
+      "appliedLabel": "bavlníkové semeno"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "pomerančový květ",
+      "appliedLabel": "pomerančový květ"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "červené hrozny",
+      "appliedLabel": "červené hrozny"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "měkká pšenice",
+      "appliedLabel": "měkká pšenice"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sukkerroe",
+      "appliedLabel": "sukkerroe"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktose",
+      "appliedLabel": "oligofruktose"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertsukker",
+      "appliedLabel": "invertsukker"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukose-fruktose",
+      "appliedLabel": "glukose-fruktose"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bomuldsfrø",
+      "appliedLabel": "bomuldsfrø"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "appelsinblomst",
+      "appliedLabel": "appelsinblomst"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "røde druer",
+      "appliedLabel": "røde druer"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "blød hvede",
+      "appliedLabel": "blød hvede"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "suikerbiet",
+      "appliedLabel": "suikerbiet"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructose",
+      "appliedLabel": "oligofructose"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertsuiker",
+      "appliedLabel": "invertsuiker"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucose-fructose",
+      "appliedLabel": "glucose-fructose"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "katoenzaad",
+      "appliedLabel": "katoenzaad"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "oranjebloesem",
+      "appliedLabel": "oranjebloesem"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "rode druif",
+      "appliedLabel": "rode druif"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "zachte tarwe",
+      "appliedLabel": "zachte tarwe"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sokerijuurikas",
+      "appliedLabel": "sokerijuurikas"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktoosi",
+      "appliedLabel": "oligofruktoosi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoosi",
+      "appliedLabel": "maltoosi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "inverttisokeri",
+      "appliedLabel": "inverttisokeri"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukoosi-fruktoosi",
+      "appliedLabel": "glukoosi-fruktoosi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "puuvillansiemen",
+      "appliedLabel": "puuvillansiemen"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "appelsiininkukka",
+      "appliedLabel": "appelsiininkukka"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "punainen viinirypäle",
+      "appliedLabel": "punainen viinirypäle"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "pehmeä vehnä",
+      "appliedLabel": "pehmeä vehnä"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "betterave sucrière",
+      "appliedLabel": "betterave sucrière"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructose",
+      "appliedLabel": "oligofructose"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "sucre inverti",
+      "appliedLabel": "sucre inverti"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucose-fructose",
+      "appliedLabel": "glucose-fructose"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "graine de coton",
+      "appliedLabel": "graine de coton"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "fleur d’oranger",
+      "appliedLabel": "fleur d’oranger"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "raisin rouge",
+      "appliedLabel": "raisin rouge"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "blé tendre",
+      "appliedLabel": "blé tendre"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "Zuckerrübe",
+      "appliedLabel": "Zuckerrübe"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "Teff",
+      "appliedLabel": "Teff"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "Oligofruktose",
+      "appliedLabel": "Oligofruktose"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "Maltose",
+      "appliedLabel": "Maltose"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "Invertzucker",
+      "appliedLabel": "Invertzucker"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "Glukose-Fruktose",
+      "appliedLabel": "Glukose-Fruktose"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "Baumwollsaat",
+      "appliedLabel": "Baumwollsaat"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "Orangenblüte",
+      "appliedLabel": "Orangenblüte"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "rote Traube",
+      "appliedLabel": "rote Traube"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "Weichweizen",
+      "appliedLabel": "Weichweizen"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ζαχαρότευτλο",
+      "appliedLabel": "ζαχαρότευτλο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "τεφ",
+      "appliedLabel": "τεφ"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ολιγοφρουκτόζη",
+      "appliedLabel": "ολιγοφρουκτόζη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "μαλτόζη",
+      "appliedLabel": "μαλτόζη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ιμβερτοσάκχαρο",
+      "appliedLabel": "ιμβερτοσάκχαρο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "γλυκόζη-φρουκτόζη",
+      "appliedLabel": "γλυκόζη-φρουκτόζη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "βαμβακόσπορος",
+      "appliedLabel": "βαμβακόσπορος"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "άνθος πορτοκαλιάς",
+      "appliedLabel": "άνθος πορτοκαλιάς"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "κόκκινο σταφύλι",
+      "appliedLabel": "κόκκινο σταφύλι"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "μαλακό σιτάρι",
+      "appliedLabel": "μαλακό σιτάρι"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "સુગર બીટ",
+      "appliedLabel": "સુગર બીટ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ટેફ",
+      "appliedLabel": "ટેફ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ઓલિગોફ્રુક્ટોઝ",
+      "appliedLabel": "ઓલિગોફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "માલ્ટોઝ",
+      "appliedLabel": "માલ્ટોઝ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ઇન્વર્ટ સુગર",
+      "appliedLabel": "ઇન્વર્ટ સુગર"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ગ્લુકોઝ-ફ્રુક્ટોઝ",
+      "appliedLabel": "ગ્લુકોઝ-ફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "કપાસિયાં",
+      "appliedLabel": "કપાસિયાં"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "નારંગીનું ફૂલ",
+      "appliedLabel": "નારંગીનું ફૂલ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "લાલ દ્રાક્ષ",
+      "appliedLabel": "લાલ દ્રાક્ષ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "નરમ ઘઉં",
+      "appliedLabel": "નરમ ઘઉં"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "סלק סוכר",
+      "appliedLabel": "סלק סוכר"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "טף",
+      "appliedLabel": "טף"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "אוליגופרוקטוז",
+      "appliedLabel": "אוליגופרוקטוז"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "מלטוז",
+      "appliedLabel": "מלטוז"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "סוכר אינוורטי",
+      "appliedLabel": "סוכר אינוורטי"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "גלוקוז-פרוקטוז",
+      "appliedLabel": "גלוקוז-פרוקטוז"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "זרעי כותנה",
+      "appliedLabel": "זרעי כותנה"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "פריחת תפוז",
+      "appliedLabel": "פריחת תפוז"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ענב אדום",
+      "appliedLabel": "ענב אדום"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "חיטה רכה",
+      "appliedLabel": "חיטה רכה"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "चीनी चुकंदर",
+      "appliedLabel": "चीनी चुकंदर"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "टेफ़",
+      "appliedLabel": "टेफ़"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ओलिगोफ्रुक्टोज़",
+      "appliedLabel": "ओलिगोफ्रुक्टोज़"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "माल्टोज़",
+      "appliedLabel": "माल्टोज़"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "इनवर्ट शुगर",
+      "appliedLabel": "इनवर्ट शुगर"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ग्लूकोज़-फ्रुक्टोज़",
+      "appliedLabel": "ग्लूकोज़-फ्रुक्टोज़"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "कपास के बीज",
+      "appliedLabel": "कपास के बीज"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "संतरे का फूल",
+      "appliedLabel": "संतरे का फूल"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "लाल अंगूर",
+      "appliedLabel": "लाल अंगूर"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "नरम गेहूँ",
+      "appliedLabel": "नरम गेहूँ"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "cukorrépa",
+      "appliedLabel": "cukorrépa"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktóz",
+      "appliedLabel": "oligofruktóz"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltóz",
+      "appliedLabel": "maltóz"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertcukor",
+      "appliedLabel": "invertcukor"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glükóz-fruktóz",
+      "appliedLabel": "glükóz-fruktóz"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "gyapotmag",
+      "appliedLabel": "gyapotmag"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "narancsvirág",
+      "appliedLabel": "narancsvirág"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "piros szőlő",
+      "appliedLabel": "piros szőlő"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "puha búza",
+      "appliedLabel": "puha búza"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "bit gula",
+      "appliedLabel": "bit gula"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktosa",
+      "appliedLabel": "oligofruktosa"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltosa",
+      "appliedLabel": "maltosa"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "gula invert",
+      "appliedLabel": "gula invert"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukosa-fruktosa",
+      "appliedLabel": "glukosa-fruktosa"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "biji kapas",
+      "appliedLabel": "biji kapas"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "bunga jeruk",
+      "appliedLabel": "bunga jeruk"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "anggur merah",
+      "appliedLabel": "anggur merah"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "gandum lunak",
+      "appliedLabel": "gandum lunak"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "barbabietola da zucchero",
+      "appliedLabel": "barbabietola da zucchero"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruttosio",
+      "appliedLabel": "oligofruttosio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltosio",
+      "appliedLabel": "maltosio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "zucchero invertito",
+      "appliedLabel": "zucchero invertito"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucosio-fruttosio",
+      "appliedLabel": "glucosio-fruttosio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "semi di cotone",
+      "appliedLabel": "semi di cotone"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "fiore d’arancio",
+      "appliedLabel": "fiore d’arancio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "uva rossa",
+      "appliedLabel": "uva rossa"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "grano tenero",
+      "appliedLabel": "grano tenero"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "テンサイ",
+      "appliedLabel": "テンサイ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "テフ",
+      "appliedLabel": "テフ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "オリゴフルクトース",
+      "appliedLabel": "オリゴフルクトース"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "麦芽糖",
+      "appliedLabel": "麦芽糖"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "転化糖",
+      "appliedLabel": "転化糖"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ブドウ糖-果糖",
+      "appliedLabel": "ブドウ糖-果糖"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "綿実",
+      "appliedLabel": "綿実"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "オレンジの花",
+      "appliedLabel": "オレンジの花"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "赤ブドウ",
+      "appliedLabel": "赤ブドウ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "軟質小麦",
+      "appliedLabel": "軟質小麦"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ಸಕ್ಕರೆ ಬೀಟ್",
+      "appliedLabel": "ಸಕ್ಕರೆ ಬೀಟ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ಟೆಫ್",
+      "appliedLabel": "ಟೆಫ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ಒಲಿಗೋಫ್ರಕ್ಟೋಸ್",
+      "appliedLabel": "ಒಲಿಗೋಫ್ರಕ್ಟೋಸ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "ಮಾಲ್ಟೋಸ್",
+      "appliedLabel": "ಮಾಲ್ಟೋಸ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ಇನ್ವರ್ಟ್ ಸಕ್ಕರೆ",
+      "appliedLabel": "ಇನ್ವರ್ಟ್ ಸಕ್ಕರೆ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ಗ್ಲೂಕೋಸ್-ಫ್ರಕ್ಟೋಸ್",
+      "appliedLabel": "ಗ್ಲೂಕೋಸ್-ಫ್ರಕ್ಟೋಸ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "ಹತ್ತಿ ಬೀಜ",
+      "appliedLabel": "ಹತ್ತಿ ಬೀಜ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ಕಿತ್ತಳೆ ಹೂವು",
+      "appliedLabel": "ಕಿತ್ತಳೆ ಹೂವು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ಕೆಂಪು ದ್ರಾಕ್ಷಿ",
+      "appliedLabel": "ಕೆಂಪು ದ್ರಾಕ್ಷಿ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "ಮೃದು ಗೋಧಿ",
+      "appliedLabel": "ಮೃದು ಗೋಧಿ"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "사탕무",
+      "appliedLabel": "사탕무"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "테프",
+      "appliedLabel": "테프"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "올리고프럭토스",
+      "appliedLabel": "올리고프럭토스"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "맥아당",
+      "appliedLabel": "맥아당"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "전화당",
+      "appliedLabel": "전화당"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "포도당-과당",
+      "appliedLabel": "포도당-과당"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "목화씨",
+      "appliedLabel": "목화씨"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "오렌지꽃",
+      "appliedLabel": "오렌지꽃"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "적포도",
+      "appliedLabel": "적포도"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "연질밀",
+      "appliedLabel": "연질밀"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "bit gula",
+      "appliedLabel": "bit gula"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktosa",
+      "appliedLabel": "oligofruktosa"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltosa",
+      "appliedLabel": "maltosa"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "gula songsang",
+      "appliedLabel": "gula songsang"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukosa-fruktosa",
+      "appliedLabel": "glukosa-fruktosa"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "biji kapas",
+      "appliedLabel": "biji kapas"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "bunga oren",
+      "appliedLabel": "bunga oren"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "anggur merah",
+      "appliedLabel": "anggur merah"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "gandum lembut",
+      "appliedLabel": "gandum lembut"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "साखर बीट",
+      "appliedLabel": "साखर बीट"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "टेफ",
+      "appliedLabel": "टेफ"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ओलिगोफ्रुक्टोज",
+      "appliedLabel": "ओलिगोफ्रुक्टोज"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "माल्टोज",
+      "appliedLabel": "माल्टोज"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "इन्व्हर्ट साखर",
+      "appliedLabel": "इन्व्हर्ट साखर"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ग्लुकोज-फ्रुक्टोज",
+      "appliedLabel": "ग्लुकोज-फ्रुक्टोज"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "कापसाच्या बिया",
+      "appliedLabel": "कापसाच्या बिया"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "संत्र्याचे फूल",
+      "appliedLabel": "संत्र्याचे फूल"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "लाल द्राक्ष",
+      "appliedLabel": "लाल द्राक्ष"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "मऊ गहू",
+      "appliedLabel": "मऊ गहू"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sukkerbete",
+      "appliedLabel": "sukkerbete"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktose",
+      "appliedLabel": "oligofruktose"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertsukker",
+      "appliedLabel": "invertsukker"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukose-fruktose",
+      "appliedLabel": "glukose-fruktose"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bomullsfrø",
+      "appliedLabel": "bomullsfrø"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "appelsinblomst",
+      "appliedLabel": "appelsinblomst"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "rød drue",
+      "appliedLabel": "rød drue"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "myk hvete",
+      "appliedLabel": "myk hvete"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ଚିନି ବିଟ୍",
+      "appliedLabel": "ଚିନି ବିଟ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ଟେଫ୍",
+      "appliedLabel": "ଟେଫ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ଓଲିଗୋଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଓଲିଗୋଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "ମାଲ୍ଟୋଜ୍",
+      "appliedLabel": "ମାଲ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ଇନଭର୍ଟ ଚିନି",
+      "appliedLabel": "ଇନଭର୍ଟ ଚିନି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ଗ୍ଲୁକୋଜ୍-ଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଗ୍ଲୁକୋଜ୍-ଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "କପା ମଞ୍ଜି",
+      "appliedLabel": "କପା ମଞ୍ଜି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "କମଳା ଫୁଲ",
+      "appliedLabel": "କମଳା ଫୁଲ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ଲାଲ ଅଙ୍ଗୁର",
+      "appliedLabel": "ଲାଲ ଅଙ୍ଗୁର"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "ନରମ ଗହମ",
+      "appliedLabel": "ନରମ ଗହମ"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "burak cukrowy",
+      "appliedLabel": "burak cukrowy"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktoza",
+      "appliedLabel": "oligofruktoza"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoza",
+      "appliedLabel": "maltoza"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "cukier inwertowany",
+      "appliedLabel": "cukier inwertowany"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukoza-fruktoza",
+      "appliedLabel": "glukoza-fruktoza"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "nasiona bawełny",
+      "appliedLabel": "nasiona bawełny"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "kwiat pomarańczy",
+      "appliedLabel": "kwiat pomarańczy"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "czerwone winogrono",
+      "appliedLabel": "czerwone winogrono"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "pszenica miękka",
+      "appliedLabel": "pszenica miękka"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "beterraba-sacarina",
+      "appliedLabel": "beterraba-sacarina"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofrutose",
+      "appliedLabel": "oligofrutose"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "açúcar invertido",
+      "appliedLabel": "açúcar invertido"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glicose-frutose",
+      "appliedLabel": "glicose-frutose"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "sementes de algodão",
+      "appliedLabel": "sementes de algodão"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "flor de laranjeira",
+      "appliedLabel": "flor de laranjeira"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "uva vermelha",
+      "appliedLabel": "uva vermelha"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "trigo mole",
+      "appliedLabel": "trigo mole"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sfeclă de zahăr",
+      "appliedLabel": "sfeclă de zahăr"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructoză",
+      "appliedLabel": "oligofructoză"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoză",
+      "appliedLabel": "maltoză"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "zahăr invertit",
+      "appliedLabel": "zahăr invertit"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucoză-fructoză",
+      "appliedLabel": "glucoză-fructoză"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "semințe de bumbac",
+      "appliedLabel": "semințe de bumbac"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "floare de portocal",
+      "appliedLabel": "floare de portocal"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "strugure roșu",
+      "appliedLabel": "strugure roșu"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "grâu moale",
+      "appliedLabel": "grâu moale"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "сахарная свёкла",
+      "appliedLabel": "сахарная свёкла"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "теф",
+      "appliedLabel": "теф"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "олигофруктоза",
+      "appliedLabel": "олигофруктоза"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "мальтоза",
+      "appliedLabel": "мальтоза"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "инвертный сахар",
+      "appliedLabel": "инвертный сахар"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "глюкоза-фруктоза",
+      "appliedLabel": "глюкоза-фруктоза"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "семена хлопчатника",
+      "appliedLabel": "семена хлопчатника"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "цветок апельсина",
+      "appliedLabel": "цветок апельсина"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "красный виноград",
+      "appliedLabel": "красный виноград"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "мягкая пшеница",
+      "appliedLabel": "мягкая пшеница"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "cukrová repa",
+      "appliedLabel": "cukrová repa"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktóza",
+      "appliedLabel": "oligofruktóza"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltóza",
+      "appliedLabel": "maltóza"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertný cukor",
+      "appliedLabel": "invertný cukor"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukóza-fruktóza",
+      "appliedLabel": "glukóza-fruktóza"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bavlníkové semeno",
+      "appliedLabel": "bavlníkové semeno"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "pomarančový kvet",
+      "appliedLabel": "pomarančový kvet"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "červené hrozno",
+      "appliedLabel": "červené hrozno"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "mäkká pšenica",
+      "appliedLabel": "mäkká pšenica"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sladkorna pesa",
+      "appliedLabel": "sladkorna pesa"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "tef",
+      "appliedLabel": "tef"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktoza",
+      "appliedLabel": "oligofruktoza"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoza",
+      "appliedLabel": "maltoza"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertni sladkor",
+      "appliedLabel": "invertni sladkor"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukoza-fruktoza",
+      "appliedLabel": "glukoza-fruktoza"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bombažno seme",
+      "appliedLabel": "bombažno seme"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "pomarančni cvet",
+      "appliedLabel": "pomarančni cvet"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "rdeče grozdje",
+      "appliedLabel": "rdeče grozdje"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "mehka pšenica",
+      "appliedLabel": "mehka pšenica"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "remolacha azucarera",
+      "appliedLabel": "remolacha azucarera"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructosa",
+      "appliedLabel": "oligofructosa"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltosa",
+      "appliedLabel": "maltosa"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "azúcar invertido",
+      "appliedLabel": "azúcar invertido"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucosa-fructosa",
+      "appliedLabel": "glucosa-fructosa"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "semillas de algodón",
+      "appliedLabel": "semillas de algodón"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "flor de naranjo",
+      "appliedLabel": "flor de naranjo"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "uva roja",
+      "appliedLabel": "uva roja"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "trigo blando",
+      "appliedLabel": "trigo blando"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "sockerbeta",
+      "appliedLabel": "sockerbeta"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktos",
+      "appliedLabel": "oligofruktos"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltos",
+      "appliedLabel": "maltos"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invertsocker",
+      "appliedLabel": "invertsocker"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukos-fruktos",
+      "appliedLabel": "glukos-fruktos"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "bomullsfrö",
+      "appliedLabel": "bomullsfrö"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "apelsinblomma",
+      "appliedLabel": "apelsinblomma"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "röd druva",
+      "appliedLabel": "röd druva"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "mjukt vete",
+      "appliedLabel": "mjukt vete"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "പഞ്ചസാര ബീറ്റ്",
+      "appliedLabel": "പഞ്ചസാര ബീറ്റ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ടെഫ്",
+      "appliedLabel": "ടെഫ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ഒലിഗോഫ്രക്ടോസ്",
+      "appliedLabel": "ഒലിഗോഫ്രക്ടോസ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "മാൾട്ടോസ്",
+      "appliedLabel": "മാൾട്ടോസ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ഇൻവെർട്ട് പഞ്ചസാര",
+      "appliedLabel": "ഇൻവെർട്ട് പഞ്ചസാര"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ഗ്ലൂക്കോസ്-ഫ്രക്ടോസ്",
+      "appliedLabel": "ഗ്ലൂക്കോസ്-ഫ്രക്ടോസ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "പരുത്തിവിത്ത്",
+      "appliedLabel": "പരുത്തിവിത്ത്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ഓറഞ്ചുപൂവ്",
+      "appliedLabel": "ഓറഞ്ചുപൂവ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ചുവന്ന മുന്തിരി",
+      "appliedLabel": "ചുവന്ന മുന്തിരി"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "മൃദുവായ ഗോതമ്പ്",
+      "appliedLabel": "മൃദുവായ ഗോതമ്പ്"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ਖੰਡ ਚੁਕੰਦਰ",
+      "appliedLabel": "ਖੰਡ ਚੁਕੰਦਰ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ਟੈਫ",
+      "appliedLabel": "ਟੈਫ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ਓਲਿਗੋਫਰਕਟੋਜ਼",
+      "appliedLabel": "ਓਲਿਗੋਫਰਕਟੋਜ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "ਮਾਲਟੋਜ਼",
+      "appliedLabel": "ਮਾਲਟੋਜ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ਇਨਵਰਟ ਸ਼ੂਗਰ",
+      "appliedLabel": "ਇਨਵਰਟ ਸ਼ੂਗਰ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ਗਲੂਕੋਜ਼-ਫਰਕਟੋਜ਼",
+      "appliedLabel": "ਗਲੂਕੋਜ਼-ਫਰਕਟੋਜ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "ਕਪਾਹ ਦੇ ਬੀਜ",
+      "appliedLabel": "ਕਪਾਹ ਦੇ ਬੀਜ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ਸੰਤਰੇ ਦਾ ਫੁੱਲ",
+      "appliedLabel": "ਸੰਤਰੇ ਦਾ ਫੁੱਲ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ਲਾਲ ਅੰਗੂਰ",
+      "appliedLabel": "ਲਾਲ ਅੰਗੂਰ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "ਨਰਮ ਕਣਕ",
+      "appliedLabel": "ਨਰਮ ਕਣਕ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "சர்க்கரை பீட்",
+      "appliedLabel": "சர்க்கரை பீட்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "டெஃப்",
+      "appliedLabel": "டெஃப்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ஒலிகோஃப்ரக்டோஸ்",
+      "appliedLabel": "ஒலிகோஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "மால்டோஸ்",
+      "appliedLabel": "மால்டோஸ்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "இன்வெர்ட் சர்க்கரை",
+      "appliedLabel": "இன்வெர்ட் சர்க்கரை"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "குளுக்கோஸ்-ஃப்ரக்டோஸ்",
+      "appliedLabel": "குளுக்கோஸ்-ஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "பருத்தி விதை",
+      "appliedLabel": "பருத்தி விதை"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ஆரஞ்சுப் பூ",
+      "appliedLabel": "ஆரஞ்சுப் பூ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "சிவப்புத் திராட்சை",
+      "appliedLabel": "சிவப்புத் திராட்சை"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "மென் கோதுமை",
+      "appliedLabel": "மென் கோதுமை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "షుగర్ బీట్",
+      "appliedLabel": "షుగర్ బీట్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "టెఫ్",
+      "appliedLabel": "టెఫ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ఒలిగోఫ్రక్టోజ్",
+      "appliedLabel": "ఒలిగోఫ్రక్టోజ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "మాల్టోజ్",
+      "appliedLabel": "మాల్టోజ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ఇన్వర్ట్ చక్కెర",
+      "appliedLabel": "ఇన్వర్ట్ చక్కెర"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "గ్లూకోజ్-ఫ్రక్టోజ్",
+      "appliedLabel": "గ్లూకోజ్-ఫ్రక్టోజ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "పత్తి గింజ",
+      "appliedLabel": "పత్తి గింజ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "నారింజ పువ్వు",
+      "appliedLabel": "నారింజ పువ్వు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ఎర్ర ద్రాక్ష",
+      "appliedLabel": "ఎర్ర ద్రాక్ష"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "మెత్తని గోధుమ",
+      "appliedLabel": "మెత్తని గోధుమ"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ชูการ์บีต",
+      "appliedLabel": "ชูการ์บีต"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "เทฟฟ์",
+      "appliedLabel": "เทฟฟ์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "โอลิโกฟรุกโตส",
+      "appliedLabel": "โอลิโกฟรุกโตส"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "มอลโทส",
+      "appliedLabel": "มอลโทส"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "น้ำตาลอินเวิร์ต",
+      "appliedLabel": "น้ำตาลอินเวิร์ต"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "กลูโคส-ฟรุกโตส",
+      "appliedLabel": "กลูโคส-ฟรุกโตส"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "เมล็ดฝ้าย",
+      "appliedLabel": "เมล็ดฝ้าย"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ดอกส้ม",
+      "appliedLabel": "ดอกส้ม"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "องุ่นแดง",
+      "appliedLabel": "องุ่นแดง"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "ข้าวสาลีชนิดอ่อน",
+      "appliedLabel": "ข้าวสาลีชนิดอ่อน"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "şeker pancarı",
+      "appliedLabel": "şeker pancarı"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofruktoz",
+      "appliedLabel": "oligofruktoz"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltoz",
+      "appliedLabel": "maltoz"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "invert şeker",
+      "appliedLabel": "invert şeker"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glukoz-fruktoz",
+      "appliedLabel": "glukoz-fruktoz"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "pamuk tohumu",
+      "appliedLabel": "pamuk tohumu"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "portakal çiçeği",
+      "appliedLabel": "portakal çiçeği"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "kırmızı üzüm",
+      "appliedLabel": "kırmızı üzüm"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "yumuşak buğday",
+      "appliedLabel": "yumuşak buğday"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "цукровий буряк",
+      "appliedLabel": "цукровий буряк"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "теф",
+      "appliedLabel": "теф"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "олігофруктоза",
+      "appliedLabel": "олігофруктоза"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "мальтоза",
+      "appliedLabel": "мальтоза"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "інвертний цукор",
+      "appliedLabel": "інвертний цукор"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "глюкоза-фруктоза",
+      "appliedLabel": "глюкоза-фруктоза"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "насіння бавовнику",
+      "appliedLabel": "насіння бавовнику"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "квітка апельсина",
+      "appliedLabel": "квітка апельсина"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "червоний виноград",
+      "appliedLabel": "червоний виноград"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "м’яка пшениця",
+      "appliedLabel": "м’яка пшениця"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "شکر چقندر",
+      "appliedLabel": "شکر چقندر"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ٹیف",
+      "appliedLabel": "ٹیف"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "اولیگو فرکٹوز",
+      "appliedLabel": "اولیگو فرکٹوز"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "مالٹوز",
+      "appliedLabel": "مالٹوز"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "انورٹ شکر",
+      "appliedLabel": "انورٹ شکر"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "گلوکوز-فرکٹوز",
+      "appliedLabel": "گلوکوز-فرکٹوز"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "کپاس کے بیج",
+      "appliedLabel": "کپاس کے بیج"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "سنگترے کا پھول",
+      "appliedLabel": "سنگترے کا پھول"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "سرخ انگور",
+      "appliedLabel": "سرخ انگور"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "نرم گندم",
+      "appliedLabel": "نرم گندم"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "củ cải đường",
+      "appliedLabel": "củ cải đường"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "teff",
+      "appliedLabel": "teff"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "oligofructose",
+      "appliedLabel": "oligofructose"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "maltose",
+      "appliedLabel": "maltose"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "đường nghịch đảo",
+      "appliedLabel": "đường nghịch đảo"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "glucose-fructose",
+      "appliedLabel": "glucose-fructose"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "hạt bông",
+      "appliedLabel": "hạt bông"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "hoa cam",
+      "appliedLabel": "hoa cam"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "nho đỏ",
+      "appliedLabel": "nho đỏ"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "lúa mì mềm",
+      "appliedLabel": "lúa mì mềm"
+    }
+  ]
+}

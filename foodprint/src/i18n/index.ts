@@ -20,13 +20,17 @@ export function configureLocale(preferences: Partial<LocalePreferences> = {}, de
   listeners.forEach(listener => listener());
 }
 /** Static, bundled messages only. Never sends diary text to a translation service. */
-export function t(source: string, values: readonly (string | number | undefined)[] = []): string {
+export interface LiteralTranslationValue { readonly literal: string }
+/** Already translated names and user text must not become English message keys. */
+export const literal = (text: string): LiteralTranslationValue => ({literal:text});
+export function t(source: string, values: readonly (string | number | undefined | LiteralTranslationValue)[] = []): string {
   let translated = (overrides as Record<string, Record<string, string>>)[locale]?.[source] ?? (catalogs as Record<string, Record<string, string>>)[locale]?.[source] ?? source;
   translated = normalizeTranslation(locale, source, translated);
   if (translated !== source) translated = (source.match(/^\s*/)?.[0] ?? '') + translated.trim() + (source.match(/\s*$/)?.[0] ?? '');
   return translated.replace(/\{(\d+)\}/g, (token, index) => {
     if (Number(index) >= values.length) return token;
     const value = values[Number(index)];
+    if (typeof value === 'object' && value !== null) return value.literal;
     return typeof value === 'number' ? formatNumber(value) : ((catalogs as Record<string, Record<string, string>>)[locale]?.[String(value ?? '')] ?? String(value ?? ''));
   });
 }

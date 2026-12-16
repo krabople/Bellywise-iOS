@@ -1,0 +1,1021 @@
+{
+  "schema": 1,
+  "method": "Complete reviewed single-food USDA names identify their named material, plus salt only when explicitly declared. Generic class IDs and guessed cooking additions are not ingredients. Unknown whole fields, recipes, coatings and beverages are held. Saved diary entries are not changed.",
+  "records": {
+    "fish carp": {
+      "source": "Fish, carp",
+      "ingredientIds": [
+        "off-carp"
+      ],
+      "ingredientName": "carp"
+    },
+    "fish flounder baked or broiled": {
+      "source": "Fish, flounder, baked or broiled",
+      "ingredientIds": [
+        "off-flounder"
+      ],
+      "ingredientName": "flounder"
+    },
+    "fish flounder grilled": {
+      "source": "Fish, flounder, grilled",
+      "ingredientIds": [
+        "off-flounder"
+      ],
+      "ingredientName": "flounder"
+    },
+    "fish flounder steamed": {
+      "source": "Fish, flounder, steamed",
+      "ingredientIds": [
+        "off-flounder"
+      ],
+      "ingredientName": "flounder"
+    },
+    "fish halibut": {
+      "source": "Fish, halibut",
+      "ingredientIds": [
+        "off-halibut"
+      ],
+      "ingredientName": "halibut"
+    },
+    "fish herring": {
+      "source": "Fish, herring",
+      "ingredientIds": [
+        "off-herring"
+      ],
+      "ingredientName": "herring"
+    },
+    "fish mackerel baked or broiled": {
+      "source": "Fish, mackerel, baked or broiled",
+      "ingredientIds": [
+        "off-mackerel"
+      ],
+      "ingredientName": "mackerel"
+    },
+    "fish mackerel grilled": {
+      "source": "Fish, mackerel, grilled",
+      "ingredientIds": [
+        "off-mackerel"
+      ],
+      "ingredientName": "mackerel"
+    },
+    "fish mackerel canned": {
+      "source": "Fish, mackerel, canned",
+      "ingredientIds": [
+        "off-mackerel"
+      ],
+      "ingredientName": "mackerel"
+    },
+    "fish mullet": {
+      "source": "Fish, mullet",
+      "ingredientIds": [
+        "off-mullet"
+      ],
+      "ingredientName": "mullet"
+    },
+    "fish perch baked or broiled": {
+      "source": "Fish, perch, baked or broiled",
+      "ingredientIds": [
+        "off-perch"
+      ],
+      "ingredientName": "perch"
+    },
+    "fish perch grilled": {
+      "source": "Fish, perch, grilled",
+      "ingredientIds": [
+        "off-perch"
+      ],
+      "ingredientName": "perch"
+    },
+    "fish perch steamed": {
+      "source": "Fish, perch, steamed",
+      "ingredientIds": [
+        "off-perch"
+      ],
+      "ingredientName": "perch"
+    },
+    "fish snapper": {
+      "source": "Fish, snapper",
+      "ingredientIds": [
+        "off-snapper"
+      ],
+      "ingredientName": "snapper"
+    },
+    "fish swordfish": {
+      "source": "Fish, swordfish",
+      "ingredientIds": [
+        "off-swordfish"
+      ],
+      "ingredientName": "swordfish"
+    },
+    "fish trout baked or broiled": {
+      "source": "Fish, trout, baked or broiled",
+      "ingredientIds": [
+        "off-trout"
+      ],
+      "ingredientName": "trout"
+    },
+    "fish trout grilled": {
+      "source": "Fish, trout, grilled",
+      "ingredientIds": [
+        "off-trout"
+      ],
+      "ingredientName": "trout"
+    },
+    "fish trout steamed": {
+      "source": "Fish, trout, steamed",
+      "ingredientIds": [
+        "off-trout"
+      ],
+      "ingredientName": "trout"
+    },
+    "fish whiting baked or broiled": {
+      "source": "Fish, whiting, baked or broiled",
+      "ingredientIds": [
+        "off-whiting"
+      ],
+      "ingredientName": "whiting"
+    },
+    "fish whiting grilled": {
+      "source": "Fish, whiting, grilled",
+      "ingredientIds": [
+        "off-whiting"
+      ],
+      "ingredientName": "whiting"
+    },
+    "fish whiting steamed": {
+      "source": "Fish, whiting, steamed",
+      "ingredientIds": [
+        "off-whiting"
+      ],
+      "ingredientName": "whiting"
+    },
+    "fish tilapia baked or broiled": {
+      "source": "Fish, tilapia, baked or broiled",
+      "ingredientIds": [
+        "off-tilapia"
+      ],
+      "ingredientName": "tilapia"
+    },
+    "fish tilapia grilled": {
+      "source": "Fish, tilapia, grilled",
+      "ingredientIds": [
+        "off-tilapia"
+      ],
+      "ingredientName": "tilapia"
+    },
+    "fish tilapia steamed": {
+      "source": "Fish, tilapia, steamed",
+      "ingredientIds": [
+        "off-tilapia"
+      ],
+      "ingredientName": "tilapia"
+    },
+    "mollusks snail raw": {
+      "source": "Mollusks, snail, raw",
+      "ingredientIds": [
+        "off-snail"
+      ],
+      "ingredientName": "snail"
+    },
+    "seeds lotus seeds raw": {
+      "source": "Seeds, lotus seeds, raw",
+      "ingredientIds": [
+        "off-lotus-seed"
+      ],
+      "ingredientName": "lotus seed"
+    },
+    "seeds watermelon seed kernels dried": {
+      "source": "Seeds, watermelon seed kernels, dried",
+      "ingredientIds": [
+        "off-watermelon-seed-kernels"
+      ],
+      "ingredientName": "watermelon seed kernels"
+    },
+    "seeds flaxseed": {
+      "source": "Seeds, flaxseed",
+      "ingredientIds": [
+        "off-flax-seed"
+      ],
+      "ingredientName": "flax seed"
+    },
+    "seeds breadfruit seeds raw": {
+      "source": "Seeds, breadfruit seeds, raw",
+      "ingredientIds": [
+        "off-breadfruit-seeds"
+      ],
+      "ingredientName": "breadfruit seeds"
+    },
+    "seeds breadfruit seeds boiled": {
+      "source": "Seeds, breadfruit seeds, boiled",
+      "ingredientIds": [
+        "off-breadfruit-seeds"
+      ],
+      "ingredientName": "breadfruit seeds"
+    },
+    "seeds lotus seeds dried": {
+      "source": "Seeds, lotus seeds, dried",
+      "ingredientIds": [
+        "off-lotus-seed"
+      ],
+      "ingredientName": "lotus seed"
+    },
+    "nuts acorns raw": {
+      "source": "Nuts, acorns, raw",
+      "ingredientIds": [
+        "off-acorn"
+      ],
+      "ingredientName": "acorn"
+    },
+    "nuts almond paste": {
+      "source": "Nuts, almond paste",
+      "ingredientIds": [
+        "off-almond-paste"
+      ],
+      "ingredientName": "almond paste"
+    },
+    "nuts cashew nuts raw": {
+      "source": "Nuts, cashew nuts, raw",
+      "ingredientIds": [
+        "cashew"
+      ],
+      "ingredientName": "Cashew"
+    },
+    "nuts coconut water liquid from coconuts": {
+      "source": "Nuts, coconut water (liquid from coconuts)",
+      "ingredientIds": [
+        "off-coconut-water"
+      ],
+      "ingredientName": "coconut water"
+    },
+    "nuts ginkgo nuts dried": {
+      "source": "Nuts, ginkgo nuts, dried",
+      "ingredientIds": [
+        "off-ginkgo-nuts"
+      ],
+      "ingredientName": "ginkgo nuts"
+    },
+    "nuts ginkgo nuts canned": {
+      "source": "Nuts, ginkgo nuts, canned",
+      "ingredientIds": [
+        "off-ginkgo-nuts"
+      ],
+      "ingredientName": "ginkgo nuts"
+    },
+    "nuts macadamia nuts raw": {
+      "source": "Nuts, macadamia nuts, raw",
+      "ingredientIds": [
+        "off-macadamia-nut"
+      ],
+      "ingredientName": "macadamia nut"
+    },
+    "nuts pecans": {
+      "source": "Nuts, pecans",
+      "ingredientIds": [
+        "off-pecan-nut"
+      ],
+      "ingredientName": "pecan nut"
+    },
+    "nuts pistachio nuts raw": {
+      "source": "Nuts, pistachio nuts, raw",
+      "ingredientIds": [
+        "off-pistachio-nuts"
+      ],
+      "ingredientName": "pistachio nuts"
+    },
+    "seeds breadnut tree seeds raw": {
+      "source": "Seeds, breadnut tree seeds, raw",
+      "ingredientIds": [
+        "off-breadnut-tree-seeds"
+      ],
+      "ingredientName": "breadnut tree seeds"
+    },
+    "seeds breadnut tree seeds dried": {
+      "source": "Seeds, breadnut tree seeds, dried",
+      "ingredientIds": [
+        "off-breadnut-tree-seeds"
+      ],
+      "ingredientName": "breadnut tree seeds"
+    },
+    "seeds chia seeds dried": {
+      "source": "Seeds, chia seeds, dried",
+      "ingredientIds": [
+        "off-chia-seed"
+      ],
+      "ingredientName": "chia seed"
+    },
+    "seeds safflower seed kernels dried": {
+      "source": "Seeds, safflower seed kernels, dried",
+      "ingredientIds": [
+        "off-safflower-seed-kernels"
+      ],
+      "ingredientName": "safflower seed kernels"
+    },
+    "nuts acorns dried": {
+      "source": "Nuts, acorns, dried",
+      "ingredientIds": [
+        "off-acorn"
+      ],
+      "ingredientName": "acorn"
+    },
+    "nuts almonds": {
+      "source": "Nuts, almonds",
+      "ingredientIds": [
+        "almond"
+      ],
+      "ingredientName": "Almond"
+    },
+    "nuts hazelnuts or filberts": {
+      "source": "Nuts, hazelnuts or filberts",
+      "ingredientIds": [
+        "hazelnut"
+      ],
+      "ingredientName": "Hazelnut"
+    },
+    "nuts ginkgo nuts raw": {
+      "source": "Nuts, ginkgo nuts, raw",
+      "ingredientIds": [
+        "off-ginkgo-nuts"
+      ],
+      "ingredientName": "ginkgo nuts"
+    },
+    "nuts pine nuts dried": {
+      "source": "Nuts, pine nuts, dried",
+      "ingredientIds": [
+        "off-pine-nuts"
+      ],
+      "ingredientName": "pine nuts"
+    },
+    "seeds breadfruit seeds roasted": {
+      "source": "Seeds, breadfruit seeds, roasted",
+      "ingredientIds": [
+        "off-breadfruit-seeds"
+      ],
+      "ingredientName": "breadfruit seeds"
+    },
+    "spices bay leaf": {
+      "source": "Spices, bay leaf",
+      "ingredientIds": [
+        "off-bay-leaf"
+      ],
+      "ingredientName": "bay leaf"
+    },
+    "spices caraway seed": {
+      "source": "Spices, caraway seed",
+      "ingredientIds": [
+        "off-caraway-seed"
+      ],
+      "ingredientName": "caraway seed"
+    },
+    "spices cardamom": {
+      "source": "Spices, cardamom",
+      "ingredientIds": [
+        "off-cardamom"
+      ],
+      "ingredientName": "cardamom"
+    },
+    "spices celery seed": {
+      "source": "Spices, celery seed",
+      "ingredientIds": [
+        "off-celery-seed"
+      ],
+      "ingredientName": "celery seed"
+    },
+    "spices coriander seed": {
+      "source": "Spices, coriander seed",
+      "ingredientIds": [
+        "off-coriander-seed"
+      ],
+      "ingredientName": "coriander seed"
+    },
+    "spices cumin seed": {
+      "source": "Spices, cumin seed",
+      "ingredientIds": [
+        "off-cumin-seeds"
+      ],
+      "ingredientName": "cumin seeds"
+    },
+    "spices curry powder": {
+      "source": "Spices, curry powder",
+      "ingredientIds": [
+        "off-curry-powder"
+      ],
+      "ingredientName": "curry powder"
+    },
+    "spices dill seed": {
+      "source": "Spices, dill seed",
+      "ingredientIds": [
+        "off-dill-seed"
+      ],
+      "ingredientName": "dill seed"
+    },
+    "spices ginger ground": {
+      "source": "Spices, ginger, ground",
+      "ingredientIds": [
+        "ginger"
+      ],
+      "ingredientName": "Ginger"
+    },
+    "spices mace ground": {
+      "source": "Spices, mace, ground",
+      "ingredientIds": [
+        "off-mace"
+      ],
+      "ingredientName": "mace"
+    },
+    "spices marjoram dried": {
+      "source": "Spices, marjoram, dried",
+      "ingredientIds": [
+        "off-marjoram"
+      ],
+      "ingredientName": "marjoram"
+    },
+    "spices mustard seed ground": {
+      "source": "Spices, mustard seed, ground",
+      "ingredientIds": [
+        "off-mustard-seed"
+      ],
+      "ingredientName": "mustard seed"
+    },
+    "spices parsley dried": {
+      "source": "Spices, parsley, dried",
+      "ingredientIds": [
+        "off-parsley"
+      ],
+      "ingredientName": "parsley"
+    },
+    "spices sage ground": {
+      "source": "Spices, sage, ground",
+      "ingredientIds": [
+        "off-sage"
+      ],
+      "ingredientName": "sage"
+    },
+    "spices tarragon dried": {
+      "source": "Spices, tarragon, dried",
+      "ingredientIds": [
+        "off-tarragon"
+      ],
+      "ingredientName": "tarragon"
+    },
+    "spices thyme dried": {
+      "source": "Spices, thyme, dried",
+      "ingredientIds": [
+        "off-thyme"
+      ],
+      "ingredientName": "thyme"
+    },
+    "spices allspice ground": {
+      "source": "Spices, allspice, ground",
+      "ingredientIds": [
+        "off-allspice"
+      ],
+      "ingredientName": "allspice"
+    },
+    "spices anise seed": {
+      "source": "Spices, anise seed",
+      "ingredientIds": [
+        "off-aniseed"
+      ],
+      "ingredientName": "aniseed"
+    },
+    "spices basil dried": {
+      "source": "Spices, basil, dried",
+      "ingredientIds": [
+        "basil"
+      ],
+      "ingredientName": "Basil"
+    },
+    "spices chervil dried": {
+      "source": "Spices, chervil, dried",
+      "ingredientIds": [
+        "off-chervil"
+      ],
+      "ingredientName": "chervil"
+    },
+    "spices chili powder": {
+      "source": "Spices, chili powder",
+      "ingredientIds": [
+        "off-chili-powder"
+      ],
+      "ingredientName": "chili powder"
+    },
+    "spices cinnamon ground": {
+      "source": "Spices, cinnamon, ground",
+      "ingredientIds": [
+        "off-cinnamon"
+      ],
+      "ingredientName": "cinnamon"
+    },
+    "spices cloves ground": {
+      "source": "Spices, cloves, ground",
+      "ingredientIds": [
+        "off-clove"
+      ],
+      "ingredientName": "clove"
+    },
+    "spices dill weed dried": {
+      "source": "Spices, dill weed, dried",
+      "ingredientIds": [
+        "off-dill"
+      ],
+      "ingredientName": "dill"
+    },
+    "spices fennel seed": {
+      "source": "Spices, fennel seed",
+      "ingredientIds": [
+        "off-fennel-seed"
+      ],
+      "ingredientName": "fennel seed"
+    },
+    "spices fenugreek seed": {
+      "source": "Spices, fenugreek seed",
+      "ingredientIds": [
+        "off-fenugreek-seed"
+      ],
+      "ingredientName": "fenugreek seed"
+    },
+    "spices nutmeg ground": {
+      "source": "Spices, nutmeg, ground",
+      "ingredientIds": [
+        "off-nutmeg"
+      ],
+      "ingredientName": "nutmeg"
+    },
+    "spices oregano dried": {
+      "source": "Spices, oregano, dried",
+      "ingredientIds": [
+        "oregano"
+      ],
+      "ingredientName": "Oregano"
+    },
+    "spices paprika": {
+      "source": "Spices, paprika",
+      "ingredientIds": [
+        "off-paprika"
+      ],
+      "ingredientName": "paprika"
+    },
+    "spices poppy seed": {
+      "source": "Spices, poppy seed",
+      "ingredientIds": [
+        "off-poppyseed"
+      ],
+      "ingredientName": "poppyseed"
+    },
+    "spices rosemary dried": {
+      "source": "Spices, rosemary, dried",
+      "ingredientIds": [
+        "off-rosemary"
+      ],
+      "ingredientName": "rosemary"
+    },
+    "fish bluefish raw": {
+      "source": "Fish, bluefish, raw",
+      "ingredientIds": [
+        "off-bluefish"
+      ],
+      "ingredientName": "bluefish"
+    },
+    "fish burbot raw": {
+      "source": "Fish, burbot, raw",
+      "ingredientIds": [
+        "off-burbot"
+      ],
+      "ingredientName": "burbot"
+    },
+    "fish butterfish raw": {
+      "source": "Fish, butterfish, raw",
+      "ingredientIds": [
+        "off-butterfish"
+      ],
+      "ingredientName": "butterfish"
+    },
+    "fish carp raw": {
+      "source": "Fish, carp, raw",
+      "ingredientIds": [
+        "off-carp"
+      ],
+      "ingredientName": "carp"
+    },
+    "fish cisco raw": {
+      "source": "Fish, cisco, raw",
+      "ingredientIds": [
+        "off-cisco"
+      ],
+      "ingredientName": "cisco"
+    },
+    "fish cisco smoked": {
+      "source": "Fish, cisco, smoked",
+      "ingredientIds": [
+        "off-cisco"
+      ],
+      "ingredientName": "cisco"
+    },
+    "fish cusk raw": {
+      "source": "Fish, cusk, raw",
+      "ingredientIds": [
+        "off-cusk"
+      ],
+      "ingredientName": "cusk"
+    },
+    "fish grouper mixed species raw": {
+      "source": "Fish, grouper, mixed species, raw",
+      "ingredientIds": [
+        "off-grouper"
+      ],
+      "ingredientName": "grouper"
+    },
+    "fish grouper mixed species cooked dry heat": {
+      "source": "Fish, grouper, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-grouper"
+      ],
+      "ingredientName": "grouper"
+    },
+    "mollusks clam mixed species canned drained solids": {
+      "source": "Mollusks, clam, mixed species, canned, drained solids",
+      "ingredientIds": [
+        "off-clam"
+      ],
+      "ingredientName": "clam"
+    },
+    "fish cusk cooked dry heat": {
+      "source": "Fish, cusk, cooked, dry heat",
+      "ingredientIds": [
+        "off-cusk"
+      ],
+      "ingredientName": "cusk"
+    },
+    "fish milkfish cooked dry heat": {
+      "source": "Fish, milkfish, cooked, dry heat",
+      "ingredientIds": [
+        "off-milkfish"
+      ],
+      "ingredientName": "milkfish"
+    },
+    "fish monkfish cooked dry heat": {
+      "source": "Fish, monkfish, cooked, dry heat",
+      "ingredientIds": [
+        "off-monkfish"
+      ],
+      "ingredientName": "monkfish"
+    },
+    "fish trout mixed species cooked dry heat": {
+      "source": "Fish, trout, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-trout"
+      ],
+      "ingredientName": "trout"
+    },
+    "spices turmeric ground": {
+      "source": "Spices, turmeric, ground",
+      "ingredientIds": [
+        "off-turmeric"
+      ],
+      "ingredientName": "turmeric"
+    },
+    "fish herring pacific raw": {
+      "source": "Fish, herring, Pacific, raw",
+      "ingredientIds": [
+        "off-herring"
+      ],
+      "ingredientName": "herring"
+    },
+    "fish ling raw": {
+      "source": "Fish, ling, raw",
+      "ingredientIds": [
+        "off-ling"
+      ],
+      "ingredientName": "ling"
+    },
+    "fish lingcod raw": {
+      "source": "Fish, lingcod, raw",
+      "ingredientIds": [
+        "off-lingcod"
+      ],
+      "ingredientName": "lingcod"
+    },
+    "fish milkfish raw": {
+      "source": "Fish, milkfish, raw",
+      "ingredientIds": [
+        "off-milkfish"
+      ],
+      "ingredientName": "milkfish"
+    },
+    "fish monkfish raw": {
+      "source": "Fish, monkfish, raw",
+      "ingredientIds": [
+        "off-monkfish"
+      ],
+      "ingredientName": "monkfish"
+    },
+    "fish perch mixed species raw": {
+      "source": "Fish, perch, mixed species, raw",
+      "ingredientIds": [
+        "off-perch"
+      ],
+      "ingredientName": "perch"
+    },
+    "fish perch mixed species cooked dry heat": {
+      "source": "Fish, perch, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-perch"
+      ],
+      "ingredientName": "perch"
+    },
+    "fish rockfish pacific mixed species raw": {
+      "source": "Fish, rockfish, Pacific, mixed species, raw",
+      "ingredientIds": [
+        "off-rockfish"
+      ],
+      "ingredientName": "rockfish"
+    },
+    "fish sablefish smoked": {
+      "source": "Fish, sablefish, smoked",
+      "ingredientIds": [
+        "off-sablefish"
+      ],
+      "ingredientName": "sablefish"
+    },
+    "fish snapper mixed species raw": {
+      "source": "Fish, snapper, mixed species, raw",
+      "ingredientIds": [
+        "off-snapper"
+      ],
+      "ingredientName": "snapper"
+    },
+    "fish snapper mixed species cooked dry heat": {
+      "source": "Fish, snapper, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-snapper"
+      ],
+      "ingredientName": "snapper"
+    },
+    "fish swordfish raw": {
+      "source": "Fish, swordfish, raw",
+      "ingredientIds": [
+        "off-swordfish"
+      ],
+      "ingredientName": "swordfish"
+    },
+    "fish swordfish cooked dry heat": {
+      "source": "Fish, swordfish, cooked, dry heat",
+      "ingredientIds": [
+        "off-swordfish"
+      ],
+      "ingredientName": "swordfish"
+    },
+    "fish tilefish raw": {
+      "source": "Fish, tilefish, raw",
+      "ingredientIds": [
+        "off-tilefish"
+      ],
+      "ingredientName": "tilefish"
+    },
+    "fish whiting mixed species raw": {
+      "source": "Fish, whiting, mixed species, raw",
+      "ingredientIds": [
+        "off-whiting"
+      ],
+      "ingredientName": "whiting"
+    },
+    "fish carp cooked dry heat": {
+      "source": "Fish, carp, cooked, dry heat",
+      "ingredientIds": [
+        "off-carp"
+      ],
+      "ingredientName": "carp"
+    },
+    "crustaceans crayfish mixed species wild raw": {
+      "source": "Crustaceans, crayfish, mixed species, wild, raw",
+      "ingredientIds": [
+        "off-crayfish"
+      ],
+      "ingredientName": "crayfish"
+    },
+    "crustaceans spiny lobster mixed species raw": {
+      "source": "Crustaceans, spiny lobster, mixed species, raw",
+      "ingredientIds": [
+        "off-spiny-lobster"
+      ],
+      "ingredientName": "spiny lobster"
+    },
+    "mollusks abalone mixed species raw": {
+      "source": "Mollusks, abalone, mixed species, raw",
+      "ingredientIds": [
+        "off-abalone"
+      ],
+      "ingredientName": "abalone"
+    },
+    "mollusks clam mixed species raw": {
+      "source": "Mollusks, clam, mixed species, raw",
+      "ingredientIds": [
+        "off-clam"
+      ],
+      "ingredientName": "clam"
+    },
+    "mollusks cuttlefish mixed species raw": {
+      "source": "Mollusks, cuttlefish, mixed species, raw",
+      "ingredientIds": [
+        "off-cuttlefish"
+      ],
+      "ingredientName": "cuttlefish"
+    },
+    "mollusks oyster pacific raw": {
+      "source": "Mollusks, oyster, Pacific, raw",
+      "ingredientIds": [
+        "off-oyster"
+      ],
+      "ingredientName": "oyster"
+    },
+    "mollusks scallop mixed species raw": {
+      "source": "Mollusks, scallop, mixed species, raw",
+      "ingredientIds": [
+        "off-scallop"
+      ],
+      "ingredientName": "scallop"
+    },
+    "mollusks squid mixed species raw": {
+      "source": "Mollusks, squid, mixed species, raw",
+      "ingredientIds": [
+        "off-squid"
+      ],
+      "ingredientName": "squid"
+    },
+    "fish bluefish cooked dry heat": {
+      "source": "Fish, bluefish, cooked, dry heat",
+      "ingredientIds": [
+        "off-bluefish"
+      ],
+      "ingredientName": "bluefish"
+    },
+    "fish burbot cooked dry heat": {
+      "source": "Fish, burbot, cooked, dry heat",
+      "ingredientIds": [
+        "off-burbot"
+      ],
+      "ingredientName": "burbot"
+    },
+    "fish butterfish cooked dry heat": {
+      "source": "Fish, butterfish, cooked, dry heat",
+      "ingredientIds": [
+        "off-butterfish"
+      ],
+      "ingredientName": "butterfish"
+    },
+    "fish herring pacific cooked dry heat": {
+      "source": "Fish, herring, Pacific, cooked, dry heat",
+      "ingredientIds": [
+        "off-herring"
+      ],
+      "ingredientName": "herring"
+    },
+    "fish ling cooked dry heat": {
+      "source": "Fish, ling, cooked, dry heat",
+      "ingredientIds": [
+        "off-ling"
+      ],
+      "ingredientName": "ling"
+    },
+    "fish lingcod cooked dry heat": {
+      "source": "Fish, lingcod, cooked, dry heat",
+      "ingredientIds": [
+        "off-lingcod"
+      ],
+      "ingredientName": "lingcod"
+    },
+    "fish roe mixed species cooked dry heat": {
+      "source": "Fish, roe, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-roe"
+      ],
+      "ingredientName": "roe"
+    },
+    "fish sablefish cooked dry heat": {
+      "source": "Fish, sablefish, cooked, dry heat",
+      "ingredientIds": [
+        "off-sablefish"
+      ],
+      "ingredientName": "sablefish"
+    },
+    "fish scup cooked dry heat": {
+      "source": "Fish, scup, cooked, dry heat",
+      "ingredientIds": [
+        "off-scup"
+      ],
+      "ingredientName": "scup"
+    },
+    "fish herring atlantic raw": {
+      "source": "Fish, herring, Atlantic, raw",
+      "ingredientIds": [
+        "off-herring"
+      ],
+      "ingredientName": "herring"
+    },
+    "fish herring atlantic cooked dry heat": {
+      "source": "Fish, herring, Atlantic, cooked, dry heat",
+      "ingredientIds": [
+        "off-herring"
+      ],
+      "ingredientName": "herring"
+    },
+    "fish mackerel atlantic raw": {
+      "source": "Fish, mackerel, Atlantic, raw",
+      "ingredientIds": [
+        "off-mackerel"
+      ],
+      "ingredientName": "mackerel"
+    },
+    "fish mackerel atlantic cooked dry heat": {
+      "source": "Fish, mackerel, Atlantic, cooked, dry heat",
+      "ingredientIds": [
+        "off-mackerel"
+      ],
+      "ingredientName": "mackerel"
+    },
+    "fish rockfish pacific mixed species cooked dry heat": {
+      "source": "Fish, rockfish, Pacific, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-rockfish"
+      ],
+      "ingredientName": "rockfish"
+    },
+    "fish roe mixed species raw": {
+      "source": "Fish, roe, mixed species, raw",
+      "ingredientIds": [
+        "off-roe"
+      ],
+      "ingredientName": "roe"
+    },
+    "fish sablefish raw": {
+      "source": "Fish, sablefish, raw",
+      "ingredientIds": [
+        "off-sablefish"
+      ],
+      "ingredientName": "sablefish"
+    },
+    "fish scup raw": {
+      "source": "Fish, scup, raw",
+      "ingredientIds": [
+        "off-scup"
+      ],
+      "ingredientName": "scup"
+    },
+    "fish sheepshead raw": {
+      "source": "Fish, sheepshead, raw",
+      "ingredientIds": [
+        "off-sheepshead"
+      ],
+      "ingredientName": "sheepshead"
+    },
+    "fish sheepshead cooked dry heat": {
+      "source": "Fish, sheepshead, cooked, dry heat",
+      "ingredientIds": [
+        "off-sheepshead"
+      ],
+      "ingredientName": "sheepshead"
+    },
+    "fish tilefish cooked dry heat": {
+      "source": "Fish, tilefish, cooked, dry heat",
+      "ingredientIds": [
+        "off-tilefish"
+      ],
+      "ingredientName": "tilefish"
+    },
+    "fish trout mixed species raw": {
+      "source": "Fish, trout, mixed species, raw",
+      "ingredientIds": [
+        "off-trout"
+      ],
+      "ingredientName": "trout"
+    },
+    "fish whiting mixed species cooked dry heat": {
+      "source": "Fish, whiting, mixed species, cooked, dry heat",
+      "ingredientIds": [
+        "off-whiting"
+      ],
+      "ingredientName": "whiting"
+    },
+    "crustaceans crayfish mixed species farmed raw": {
+      "source": "Crustaceans, crayfish, mixed species, farmed, raw",
+      "ingredientIds": [
+        "off-crayfish"
+      ],
+      "ingredientName": "crayfish"
+    },
+    "fish tilapia raw": {
+      "source": "Fish, tilapia, raw",
+      "ingredientIds": [
+        "off-tilapia"
+      ],
+      "ingredientName": "tilapia"
+    },
+    "fish tilapia cooked dry heat": {
+      "source": "Fish, tilapia, cooked, dry heat",
+      "ingredientIds": [
+        "off-tilapia"
+      ],
+      "ingredientName": "tilapia"
+    }
+  }
+}

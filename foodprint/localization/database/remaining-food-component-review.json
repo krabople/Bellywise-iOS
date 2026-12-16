@@ -1,0 +1,989 @@
+{
+  "schema": 1,
+  "candidateSha256": "7e3b55e02189207c2646c2ab19bc61ddd3ce1cde7dbc68eb964b506671eff6d6",
+  "method": "Explicitly reviewed whole catalogue fields and food families only. Native food-name display captions, without guessed ingredient/recipe/exposure changes. Unknown remaining qualifiers reject whole rows. Ambiguous anatomical, shape, oil/source and species contexts held.",
+  "mappings": [
+    {
+      "family": "roll",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "tortilla",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "muffin",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "pancakes",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "tortillas",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "waffles",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "rolls",
+      "field": "whole wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-whole-wheat",
+        "recordName": "whole wheat"
+      }
+    },
+    {
+      "family": "croissant",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "cheesecake",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "doughnut",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "syrups",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "beverages, almond milk",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "doughnuts",
+      "field": "chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-chocolate",
+        "recordName": "chocolate"
+      }
+    },
+    {
+      "family": "taco",
+      "field": "corn tortilla",
+      "descriptor": {
+        "ingredientRecord": "i:off-corn-tortilla",
+        "recordName": "corn tortilla"
+      }
+    },
+    {
+      "family": "roll",
+      "field": "rye",
+      "descriptor": {
+        "ingredientRecord": "i:rye",
+        "recordName": "Rye"
+      }
+    },
+    {
+      "family": "crackers",
+      "field": "rye",
+      "descriptor": {
+        "ingredientRecord": "i:rye",
+        "recordName": "Rye"
+      }
+    },
+    {
+      "family": "rolls",
+      "field": "rye",
+      "descriptor": {
+        "ingredientRecord": "i:rye",
+        "recordName": "Rye"
+      }
+    },
+    {
+      "family": "cookie",
+      "field": "marshmallow",
+      "descriptor": {
+        "ingredientRecord": "i:off-marshmallow",
+        "recordName": "marshmallow"
+      }
+    },
+    {
+      "family": "candy",
+      "field": "marshmallow",
+      "descriptor": {
+        "ingredientRecord": "i:off-marshmallow",
+        "recordName": "marshmallow"
+      }
+    },
+    {
+      "family": "cookies",
+      "field": "marshmallow",
+      "descriptor": {
+        "ingredientRecord": "i:off-marshmallow",
+        "recordName": "marshmallow"
+      }
+    },
+    {
+      "family": "cookie",
+      "field": "shortbread",
+      "descriptor": {
+        "ingredientRecord": "i:off-shortbread",
+        "recordName": "shortbread"
+      }
+    },
+    {
+      "family": "cookies",
+      "field": "shortbread",
+      "descriptor": {
+        "ingredientRecord": "i:off-shortbread",
+        "recordName": "shortbread"
+      }
+    },
+    {
+      "family": "nachos",
+      "field": "chicken",
+      "descriptor": {
+        "ingredientRecord": "i:chicken",
+        "recordName": "Chicken"
+      }
+    },
+    {
+      "family": "quesadilla",
+      "field": "chicken",
+      "descriptor": {
+        "ingredientRecord": "i:chicken",
+        "recordName": "Chicken"
+      }
+    },
+    {
+      "family": "sausage",
+      "field": "chicken",
+      "descriptor": {
+        "ingredientRecord": "i:chicken",
+        "recordName": "Chicken"
+      }
+    },
+    {
+      "family": "gravy",
+      "field": "pork",
+      "descriptor": {
+        "ingredientRecord": "i:pork",
+        "recordName": "Pork"
+      }
+    },
+    {
+      "family": "salami",
+      "field": "pork",
+      "descriptor": {
+        "ingredientRecord": "i:pork",
+        "recordName": "Pork"
+      }
+    },
+    {
+      "family": "mortadella",
+      "field": "pork",
+      "descriptor": {
+        "ingredientRecord": "i:pork",
+        "recordName": "Pork"
+      }
+    },
+    {
+      "family": "muffin",
+      "field": "pumpkin",
+      "descriptor": {
+        "ingredientRecord": "i:off-pumpkin",
+        "recordName": "pumpkin"
+      }
+    },
+    {
+      "family": "cookie",
+      "field": "pumpkin",
+      "descriptor": {
+        "ingredientRecord": "i:off-pumpkin",
+        "recordName": "pumpkin"
+      }
+    },
+    {
+      "family": "pancakes",
+      "field": "pumpkin",
+      "descriptor": {
+        "ingredientRecord": "i:off-pumpkin",
+        "recordName": "pumpkin"
+      }
+    },
+    {
+      "family": "soup",
+      "field": "pumpkin",
+      "descriptor": {
+        "ingredientRecord": "i:off-pumpkin",
+        "recordName": "pumpkin"
+      }
+    },
+    {
+      "family": "cookie",
+      "field": "coconut",
+      "descriptor": {
+        "ingredientRecord": "i:coconut",
+        "recordName": "Coconut"
+      }
+    },
+    {
+      "family": "gravy",
+      "field": "poultry",
+      "descriptor": {
+        "ingredientRecord": "i:off-poultry",
+        "recordName": "poultry"
+      }
+    },
+    {
+      "family": "bread",
+      "field": "cinnamon",
+      "descriptor": {
+        "ingredientRecord": "i:off-cinnamon",
+        "recordName": "cinnamon"
+      }
+    },
+    {
+      "family": "waffle",
+      "field": "cinnamon",
+      "descriptor": {
+        "ingredientRecord": "i:off-cinnamon",
+        "recordName": "cinnamon"
+      }
+    },
+    {
+      "family": "sugar",
+      "field": "cinnamon",
+      "descriptor": {
+        "ingredientRecord": "i:off-cinnamon",
+        "recordName": "cinnamon"
+      }
+    },
+    {
+      "family": "muffin",
+      "field": "oat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran",
+        "recordName": "oat bran"
+      }
+    },
+    {
+      "family": "cereal",
+      "field": "oat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran",
+        "recordName": "oat bran"
+      }
+    },
+    {
+      "family": "muffins",
+      "field": "oat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran",
+        "recordName": "oat bran"
+      }
+    },
+    {
+      "family": "rolls",
+      "field": "oat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran",
+        "recordName": "oat bran"
+      }
+    },
+    {
+      "family": "cake",
+      "field": "cream",
+      "descriptor": {
+        "ingredientRecord": "i:cream",
+        "recordName": "Cream"
+      }
+    },
+    {
+      "family": "crackers",
+      "field": "cream",
+      "descriptor": {
+        "ingredientRecord": "i:cream",
+        "recordName": "Cream"
+      }
+    },
+    {
+      "family": "spaghetti",
+      "field": "spinach",
+      "descriptor": {
+        "ingredientRecord": "i:spinach",
+        "recordName": "Spinach"
+      }
+    },
+    {
+      "family": "noodles",
+      "field": "spinach",
+      "descriptor": {
+        "ingredientRecord": "i:spinach",
+        "recordName": "Spinach"
+      }
+    },
+    {
+      "family": "bread",
+      "field": "sweet potato",
+      "descriptor": {
+        "ingredientRecord": "i:off-sweet-potato",
+        "recordName": "sweet potato"
+      }
+    },
+    {
+      "family": "pie",
+      "field": "sweet potato",
+      "descriptor": {
+        "ingredientRecord": "i:off-sweet-potato",
+        "recordName": "sweet potato"
+      }
+    },
+    {
+      "family": "croissant",
+      "field": "fruit",
+      "descriptor": {
+        "ingredientRecord": "i:off-fruit",
+        "recordName": "fruit"
+      }
+    },
+    {
+      "family": "cheesecake",
+      "field": "fruit",
+      "descriptor": {
+        "ingredientRecord": "i:off-fruit",
+        "recordName": "fruit"
+      }
+    },
+    {
+      "family": "soup",
+      "field": "fruit",
+      "descriptor": {
+        "ingredientRecord": "i:off-fruit",
+        "recordName": "fruit"
+      }
+    },
+    {
+      "family": "muffin",
+      "field": "wheat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-wheat-bran",
+        "recordName": "wheat bran"
+      }
+    },
+    {
+      "family": "muffins",
+      "field": "wheat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-wheat-bran",
+        "recordName": "wheat bran"
+      }
+    },
+    {
+      "family": "candies",
+      "field": "vanilla",
+      "descriptor": {
+        "ingredientRecord": "i:off-vanilla",
+        "recordName": "vanilla"
+      }
+    },
+    {
+      "family": "beverages, coffee",
+      "field": "vanilla",
+      "descriptor": {
+        "ingredientRecord": "i:off-vanilla",
+        "recordName": "vanilla"
+      }
+    },
+    {
+      "family": "candies",
+      "field": "milk chocolate",
+      "descriptor": {
+        "ingredientRecord": "i:off-milk-chocolate",
+        "recordName": "milk chocolate"
+      }
+    },
+    {
+      "family": "cookies",
+      "field": "sugar",
+      "descriptor": {
+        "ingredientRecord": "i:sugar",
+        "recordName": "Sugar"
+      }
+    },
+    {
+      "family": "cheese sandwich",
+      "field": "american cheese",
+      "descriptor": {
+        "ingredientRecord": "i:off-american-cheese",
+        "recordName": "american cheese"
+      }
+    },
+    {
+      "family": "soup",
+      "field": "split pea",
+      "descriptor": {
+        "ingredientRecord": "i:off-split-pea",
+        "recordName": "split pea"
+      }
+    },
+    {
+      "family": "bread",
+      "field": "lard",
+      "descriptor": {
+        "ingredientRecord": "i:off-lard",
+        "recordName": "lard"
+      }
+    },
+    {
+      "family": "bread",
+      "field": "sprouted wheat",
+      "descriptor": {
+        "ingredientRecord": "i:off-sprouted-wheat",
+        "recordName": "sprouted wheat"
+      }
+    },
+    {
+      "family": "muffin",
+      "field": "carrot",
+      "descriptor": {
+        "ingredientRecord": "i:carrot",
+        "recordName": "Carrot"
+      }
+    },
+    {
+      "family": "cake",
+      "field": "carrot",
+      "descriptor": {
+        "ingredientRecord": "i:carrot",
+        "recordName": "Carrot"
+      }
+    },
+    {
+      "family": "cookie",
+      "field": "molasses",
+      "descriptor": {
+        "ingredientRecord": "i:off-molasses",
+        "recordName": "molasses"
+      }
+    },
+    {
+      "family": "cookies",
+      "field": "molasses",
+      "descriptor": {
+        "ingredientRecord": "i:off-molasses",
+        "recordName": "molasses"
+      }
+    },
+    {
+      "family": "crackers",
+      "field": "crispbread",
+      "descriptor": {
+        "ingredientRecord": "i:off-crispbread",
+        "recordName": "crispbread"
+      }
+    },
+    {
+      "family": "crackers",
+      "field": "rice",
+      "descriptor": {
+        "ingredientRecord": "i:rice",
+        "recordName": "Rice"
+      }
+    },
+    {
+      "family": "cereals ready-to-eat",
+      "field": "rice",
+      "descriptor": {
+        "ingredientRecord": "i:rice",
+        "recordName": "Rice"
+      }
+    },
+    {
+      "family": "cereal",
+      "field": "corn flakes",
+      "descriptor": {
+        "ingredientRecord": "i:off-corn-flakes",
+        "recordName": "corn flakes"
+      }
+    },
+    {
+      "family": "quesadilla",
+      "field": "egg",
+      "descriptor": {
+        "ingredientRecord": "i:egg",
+        "recordName": "Egg"
+      }
+    },
+    {
+      "family": "tea",
+      "field": "chamomile",
+      "descriptor": {
+        "ingredientRecord": "i:chamomile",
+        "recordName": "Chamomile"
+      }
+    },
+    {
+      "family": "beverages, tea",
+      "field": "chamomile",
+      "descriptor": {
+        "ingredientRecord": "i:chamomile",
+        "recordName": "Chamomile"
+      }
+    },
+    {
+      "family": "cake",
+      "field": "gingerbread",
+      "descriptor": {
+        "ingredientRecord": "i:off-gingerbread",
+        "recordName": "gingerbread"
+      }
+    },
+    {
+      "family": "cookies",
+      "field": "butter",
+      "descriptor": {
+        "ingredientRecord": "i:butter",
+        "recordName": "Butter"
+      }
+    }
+  ],
+  "held": [
+    {
+      "family": "chicken or turkey",
+      "field": "cheese"
+    },
+    {
+      "family": "lettuce",
+      "field": "cheese"
+    },
+    {
+      "family": "soup",
+      "field": "cheese"
+    },
+    {
+      "family": "cake",
+      "field": "cheese"
+    },
+    {
+      "family": "veal",
+      "field": "breast"
+    },
+    {
+      "family": "lamb",
+      "field": "breast"
+    },
+    {
+      "family": "sweet potato",
+      "field": "pumpkin"
+    },
+    {
+      "family": "oil",
+      "field": "coconut"
+    },
+    {
+      "family": "milk",
+      "field": "buttermilk"
+    },
+    {
+      "family": "salad dressing",
+      "field": "buttermilk"
+    },
+    {
+      "family": "mushrooms",
+      "field": "shiitake"
+    },
+    {
+      "family": "salad dressing",
+      "field": "mayonnaise"
+    },
+    {
+      "family": "oil",
+      "field": "sunflower"
+    },
+    {
+      "family": "congee",
+      "field": "poultry"
+    },
+    {
+      "family": "bread",
+      "field": "pita"
+    },
+    {
+      "family": "liqueur",
+      "field": "cream"
+    },
+    {
+      "family": "bread",
+      "field": "water"
+    },
+    {
+      "family": "crackers",
+      "field": "water"
+    },
+    {
+      "family": "cookie",
+      "field": "animal"
+    },
+    {
+      "family": "cookies",
+      "field": "animal"
+    },
+    {
+      "family": "lettuce",
+      "field": "tomato"
+    },
+    {
+      "family": "crab",
+      "field": "cake"
+    },
+    {
+      "family": "wheat flour",
+      "field": "cake"
+    },
+    {
+      "family": "ham",
+      "field": "broccoli"
+    },
+    {
+      "family": "cereal",
+      "field": "honey"
+    },
+    {
+      "family": "ham",
+      "field": "honey"
+    },
+    {
+      "family": "bitter melon",
+      "field": "horseradish"
+    },
+    {
+      "family": "sauce",
+      "field": "horseradish"
+    },
+    {
+      "family": "moose",
+      "field": "liver"
+    },
+    {
+      "family": "caribou",
+      "field": "liver"
+    },
+    {
+      "family": "tortilla",
+      "field": "blue corn"
+    },
+    {
+      "family": "bread",
+      "field": "blue corn"
+    },
+    {
+      "family": "sauce",
+      "field": "pasta"
+    },
+    {
+      "family": "salad dressing",
+      "field": "cottonseed"
+    },
+    {
+      "family": "margarine",
+      "field": "cottonseed"
+    },
+    {
+      "family": "rolls",
+      "field": "rice starch"
+    },
+    {
+      "family": "bread",
+      "field": "rice starch"
+    },
+    {
+      "family": "beverages, tea",
+      "field": "herb"
+    },
+    {
+      "family": "fish",
+      "field": "orange"
+    },
+    {
+      "family": "cheese",
+      "field": "paneer"
+    },
+    {
+      "family": "chicken or turkey",
+      "field": "lettuce"
+    },
+    {
+      "family": "soup",
+      "field": "meatball"
+    },
+    {
+      "family": "soup",
+      "field": "peanut"
+    },
+    {
+      "family": "roll",
+      "field": "bran"
+    },
+    {
+      "family": "bread",
+      "field": "dough"
+    },
+    {
+      "family": "roll",
+      "field": "garlic"
+    },
+    {
+      "family": "bread",
+      "field": "nut"
+    },
+    {
+      "family": "cake",
+      "field": "pineapple"
+    },
+    {
+      "family": "cookie",
+      "field": "almond"
+    },
+    {
+      "family": "cookie",
+      "field": "meringue"
+    },
+    {
+      "family": "cookie",
+      "field": "tea"
+    },
+    {
+      "family": "pie",
+      "field": "chocolate cream"
+    },
+    {
+      "family": "crackers",
+      "field": "flatbread"
+    },
+    {
+      "family": "crackers",
+      "field": "milk"
+    },
+    {
+      "family": "crackers",
+      "field": "oyster"
+    },
+    {
+      "family": "cereal",
+      "field": "wheat flakes"
+    },
+    {
+      "family": "taco",
+      "field": "fish"
+    },
+    {
+      "family": "soup",
+      "field": "tortilla"
+    },
+    {
+      "family": "cherries",
+      "field": "maraschino"
+    },
+    {
+      "family": "carrots",
+      "field": "salad"
+    },
+    {
+      "family": "soup",
+      "field": "seaweed"
+    },
+    {
+      "family": "candy",
+      "field": "mint"
+    },
+    {
+      "family": "tea",
+      "field": "ginger"
+    },
+    {
+      "family": "tea",
+      "field": "kombucha"
+    },
+    {
+      "family": "candies",
+      "field": "white chocolate"
+    },
+    {
+      "family": "nance",
+      "field": "syrup"
+    },
+    {
+      "family": "apple juice",
+      "field": "calcium"
+    },
+    {
+      "family": "candies",
+      "field": "fondant"
+    },
+    {
+      "family": "stew",
+      "field": "mutton"
+    },
+    {
+      "family": "ham",
+      "field": "turkey"
+    },
+    {
+      "family": "mushrooms",
+      "field": "morel"
+    },
+    {
+      "family": "seaweed",
+      "field": "kelp"
+    },
+    {
+      "family": "seaweed",
+      "field": "laver"
+    },
+    {
+      "family": "wheat flour",
+      "field": "soft wheat"
+    },
+    {
+      "family": "melons",
+      "field": "cantaloupe"
+    },
+    {
+      "family": "melons",
+      "field": "casaba"
+    },
+    {
+      "family": "syrups",
+      "field": "malt"
+    },
+    {
+      "family": "syrups",
+      "field": "sorghum"
+    },
+    {
+      "family": "fish, lingcod",
+      "field": "meat"
+    },
+    {
+      "family": "candies",
+      "field": "tamarind"
+    },
+    {
+      "family": "cheese",
+      "field": "tilsit"
+    },
+    {
+      "family": "milk",
+      "field": "sheep"
+    },
+    {
+      "family": "salad dressing",
+      "field": "poppyseed"
+    },
+    {
+      "family": "gravy",
+      "field": "mushroom"
+    },
+    {
+      "family": "gravy",
+      "field": "onion"
+    },
+    {
+      "family": "milk",
+      "field": "goat"
+    },
+    {
+      "family": "salad dressing",
+      "field": "oil"
+    },
+    {
+      "family": "oil",
+      "field": "cocoa butter"
+    },
+    {
+      "family": "soup",
+      "field": "vegetable broth"
+    },
+    {
+      "family": "fish",
+      "field": "pumpkin seed"
+    },
+    {
+      "family": "vanilla extract",
+      "field": "alcohol"
+    },
+    {
+      "family": "pancakes",
+      "field": "buckwheat"
+    },
+    {
+      "family": "egg",
+      "field": "sugared"
+    },
+    {
+      "family": "sausage",
+      "field": "chorizo"
+    },
+    {
+      "family": "cereals ready-to-eat",
+      "field": "wheat germ"
+    },
+    {
+      "family": "beverages, coffee",
+      "field": "chicory"
+    },
+    {
+      "family": "fish",
+      "field": "spot"
+    },
+    {
+      "family": "sauce",
+      "field": "pepper"
+    },
+    {
+      "family": "beverages, tea",
+      "field": "peach"
+    }
+  ]
+}

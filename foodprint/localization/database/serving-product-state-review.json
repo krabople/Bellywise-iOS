@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "nativeTerms": 215,
+  "method": "Finite whole source qualifiers, scoped by actual food family. All-types is a broad category, not a mixture of every type. As-purchased does not imply raw, cooked or unprepared. Oven-heated does not replace baked or fried. Ready-to-drink is a serving state, not a dilution quantity. Imitation is not a claim of vegan, dairy-free, synthetic, low-allergen or counterfeit branded content. Extra unknown source qualifiers still hold the entire name. No actual ingredient/exposure graph changes.",
+  "mappings": [
+    {
+      "prefix": "sour cream",
+      "field": "imitation"
+    },
+    {
+      "prefix": "milk",
+      "field": "imitation"
+    },
+    {
+      "prefix": "potatoes, french fried",
+      "field": "all types"
+    },
+    {
+      "prefix": "potatoes, french fried",
+      "field": "as purchased"
+    },
+    {
+      "prefix": "potatoes, french fried",
+      "field": "oven-heated"
+    },
+    {
+      "prefix": "beverages, almond milk",
+      "field": "ready-to-drink"
+    },
+    {
+      "prefix": "potatoes, french fried",
+      "field": "oven heated"
+    },
+    {
+      "prefix": "cheese",
+      "field": "imitation"
+    },
+    {
+      "prefix": "salad dressing",
+      "field": "imitation"
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "ready to drink"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "ready to drink"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "ready-to-drink"
+    },
+    {
+      "prefix": "vanilla extract",
+      "field": "imitation"
+    },
+    {
+      "prefix": "mollusks, scallop",
+      "field": "imitation"
+    },
+    {
+      "prefix": "beverages, coconut water",
+      "field": "ready-to-drink"
+    }
+  ]
+}

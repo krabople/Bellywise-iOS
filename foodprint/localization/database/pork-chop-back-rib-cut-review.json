@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "nativeTerms": 215,
+  "primarySources": [
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf",
+    "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/meat-cuts/pork"
+  ],
+  "method": "Whole source cut descriptors with native anatomical descriptions and original trade-cut identifiers where systems differ. Pork top-loin is NOT substituted by the existing beef contre-filet/topLoin term or generic sirloin. Center loin vs center rib stay distinct. Back ribs not baby back/side/spare ribs; no animal age, bone status, portion dimensions or muscle list assumed. Chop noun is not chopped/minced meat. Source bone/lean/fat/cooking qualifiers still mandatory; no recipe/ingredient/exposure changes.",
+  "mappings": [
+    {
+      "prefix": "pork",
+      "field": "chop",
+      "value": "porkChopCut"
+    },
+    {
+      "prefix": "pork",
+      "field": "center loin (chops)",
+      "value": "porkCenterLoinChops"
+    },
+    {
+      "prefix": "pork",
+      "field": "center rib (chops)",
+      "value": "porkCenterRibChops"
+    },
+    {
+      "prefix": "pork",
+      "field": "top loin (chops)",
+      "value": "porkTopLoinChops"
+    },
+    {
+      "prefix": "pork loin",
+      "field": "backribs",
+      "value": "backRibsCut"
+    },
+    {
+      "prefix": "pork loin",
+      "field": "lean only",
+      "value": "leanOnly"
+    },
+    {
+      "prefix": "pork loin",
+      "field": "cooked-roasted",
+      "value": [
+        "cooked",
+        "roasted"
+      ]
+    },
+    {
+      "prefix": "beef",
+      "field": "back ribs",
+      "value": "backRibsCut"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { literal } from '../i18n';
 import { t, getLocale } from '../i18n';
 import { Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
@@ -79,7 +80,7 @@ export function reconcileDayReviewReminders(checkIns: DayCheckIn[], preferences:
 export async function notifyNewPatterns(patterns: { id?: string; ingredientName: string; symptomName: string }[]): Promise<void> {
   if (Platform.OS === 'web' || patterns.length === 0) return;
   const body = patterns.length === 1
-    ? t("{0} and {1} are now worth a closer look in your diary.", [patterns[0].ingredientName, patterns[0].symptomName.toLowerCase()])
+    ? t("{0} and {1} are now worth a closer look in your diary.", [literal(patterns[0].ingredientName), patterns[0].symptomName.toLowerCase()])
     : t("{0} diary comparisons are now worth a closer look.", [patterns.length]);
   await Notifications.scheduleNotificationAsync({
     content: { title: t("Bellywise noticed a new pattern"), body, sound: 'default', data: { kind: 'new-pattern', patternId: patterns.length === 1 ? patterns[0].id : undefined } },

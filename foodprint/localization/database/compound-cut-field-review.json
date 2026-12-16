@@ -1,0 +1,306 @@
+{
+  "schema": 1,
+  "method": "Complete compound catalogue cut fields assembled from reviewed region and cut-type captions. Roast is a cut designation, not a cooked state. Pot roast retains intended braising, top round retains the inner hind-leg region. No substitution of top loin filet with tenderloin or chuck eye with ribeye; unreviewed cuts remain held.",
+  "references": [
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf",
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf",
+    "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/wholesale-meat/veal"
+  ],
+  "mappings": [
+    {
+      "family": "beef",
+      "field": "blade roast",
+      "terms": [
+        "bladeRegion",
+        "roastCut"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat choice cooked braised",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat choice cooked braised",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, braised"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat select raw",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat select raw",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, select, raw"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat select cooked braised",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat select cooked braised",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, select, cooked, braised"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat all grades raw",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat all grades raw",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, all grades, raw"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat all grades cooked braised",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat all grades cooked braised",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, braised"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 1 8 fat choice raw",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 1 8 fat choice raw",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, choice, raw"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean only trimmed to 0 fat all grades cooked braised",
+          "name": "beef chuck blade roast separable lean only trimmed to 0 fat all grades cooked braised",
+          "source": "Beef, chuck, blade roast, separable lean only, trimmed to 0\" fat, all grades, cooked, braised"
+        },
+        {
+          "key": "m:beef chuck blade roast separable lean and fat trimmed to 0 fat all grades cooked braised",
+          "name": "beef chuck blade roast separable lean and fat trimmed to 0 fat all grades cooked braised",
+          "source": "Beef, chuck, blade roast, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised"
+        }
+      ]
+    },
+    {
+      "family": "beef",
+      "field": "clod roast",
+      "terms": [
+        "shoulderClodCut",
+        "roastCut"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:beef chuck clod roast separable lean only trimmed to 0 fat select cooked roasted",
+          "name": "beef chuck clod roast separable lean only trimmed to 0 fat select cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean only, trimmed to 0\" fat, select, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean only trimmed to 0 fat choice cooked roasted",
+          "name": "beef chuck clod roast separable lean only trimmed to 0 fat choice cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean only, trimmed to 0\" fat, choice, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean only trimmed to 1 4 fat all grades cooked roasted",
+          "name": "beef chuck clod roast separable lean only trimmed to 1 4 fat all grades cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean only, trimmed to 1/4\" fat, all grades, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean and fat trimmed to 0 fat select cooked roasted",
+          "name": "beef chuck clod roast separable lean and fat trimmed to 0 fat select cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean and fat, trimmed to 0\" fat, select, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean only trimmed to 1 4 fat all grades raw",
+          "name": "beef chuck clod roast separable lean only trimmed to 1 4 fat all grades raw",
+          "source": "Beef, chuck, clod roast, separable lean only, trimmed to 1/4\" fat, all grades, raw"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean only trimmed to 0 fat all grades cooked roasted",
+          "name": "beef chuck clod roast separable lean only trimmed to 0 fat all grades cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean only, trimmed to 0\" fat, all grades, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean and fat trimmed to 0 fat choice cooked roasted",
+          "name": "beef chuck clod roast separable lean and fat trimmed to 0 fat choice cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean and fat, trimmed to 0\" fat, choice, cooked, roasted"
+        },
+        {
+          "key": "m:beef chuck clod roast separable lean and fat trimmed to 0 fat all grades cooked roasted",
+          "name": "beef chuck clod roast separable lean and fat trimmed to 0 fat all grades cooked roasted",
+          "source": "Beef, chuck, clod roast, separable lean and fat, trimmed to 0\" fat, all grades, cooked, roasted"
+        }
+      ]
+    },
+    {
+      "family": "beef",
+      "field": "shoulder pot roast",
+      "terms": [
+        "shoulder",
+        "braisingCut"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean only trimmed to 0 fat choice cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean only trimmed to 0 fat choice cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean only, trimmed to 0\" fat, choice, cooked, braised"
+        },
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean only trimmed to 0 fat select cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean only trimmed to 0 fat select cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean only, trimmed to 0\" fat, select, cooked, braised"
+        },
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean only trimmed to 0 fat all grades cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean only trimmed to 0 fat all grades cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised"
+        },
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat all grades cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat all grades cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised"
+        },
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat choice cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat choice cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean and fat, trimmed to 0\" fat, choice, cooked, braised"
+        },
+        {
+          "key": "m:beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat select cooked braised",
+          "name": "beef shoulder pot roast boneless separable lean and fat trimmed to 0 fat select cooked braised",
+          "source": "Beef, shoulder pot roast, boneless, separable lean and fat, trimmed to 0\" fat, select, cooked, braised"
+        }
+      ]
+    },
+    {
+      "family": "pork",
+      "field": "sirloin (chops)",
+      "terms": [
+        "sirloin",
+        "porkChopCut"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:pork fresh loin sirloin chops bone in separable lean and fat cooked braised",
+          "name": "pork fresh loin sirloin chops bone in separable lean and fat cooked braised",
+          "source": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean and fat, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops bone in separable lean and fat cooked broiled",
+          "name": "pork fresh loin sirloin chops bone in separable lean and fat cooked broiled",
+          "source": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean and fat, cooked, broiled"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops bone in separable lean only cooked braised",
+          "name": "pork fresh loin sirloin chops bone in separable lean only cooked braised",
+          "source": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean only, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops boneless separable lean and fat cooked braised",
+          "name": "pork fresh loin sirloin chops boneless separable lean and fat cooked braised",
+          "source": "Pork, fresh, loin, sirloin (chops), boneless, separable lean and fat, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops boneless separable lean and fat cooked broiled",
+          "name": "pork fresh loin sirloin chops boneless separable lean and fat cooked broiled",
+          "source": "Pork, fresh, loin, sirloin (chops), boneless, separable lean and fat, cooked, broiled"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops bone in separable lean only cooked broiled",
+          "name": "pork fresh loin sirloin chops bone in separable lean only cooked broiled",
+          "source": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean only, cooked, broiled"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops boneless separable lean only cooked braised",
+          "name": "pork fresh loin sirloin chops boneless separable lean only cooked braised",
+          "source": "Pork, fresh, loin, sirloin (chops), boneless, separable lean only, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin sirloin chops boneless separable lean only cooked broiled",
+          "name": "pork fresh loin sirloin chops boneless separable lean only cooked broiled",
+          "source": "Pork, fresh, loin, sirloin (chops), boneless, separable lean only, cooked, broiled"
+        }
+      ]
+    },
+    {
+      "family": "pork",
+      "field": "blade (chops)",
+      "terms": [
+        "bladeRegion",
+        "porkChopCut"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean and fat cooked braised",
+          "name": "pork fresh loin blade chops bone in separable lean and fat cooked braised",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean and fat cooked broiled",
+          "name": "pork fresh loin blade chops bone in separable lean and fat cooked broiled",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, broiled"
+        },
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean only cooked pan fried",
+          "name": "pork fresh loin blade chops bone in separable lean only cooked pan fried",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, pan-fried"
+        },
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean and fat cooked pan fried",
+          "name": "pork fresh loin blade chops bone in separable lean and fat cooked pan fried",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, pan-fried"
+        },
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean only cooked braised",
+          "name": "pork fresh loin blade chops bone in separable lean only cooked braised",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, braised"
+        },
+        {
+          "key": "m:pork fresh loin blade chops bone in separable lean only cooked broiled",
+          "name": "pork fresh loin blade chops bone in separable lean only cooked broiled",
+          "source": "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, broiled"
+        },
+        {
+          "key": "m:pork fresh loin blade chops boneless separable lean only boneless cooked broiled",
+          "name": "pork fresh loin blade chops boneless separable lean only boneless cooked broiled",
+          "source": "Pork, fresh, loin, blade (chops), boneless, separable lean only, boneless, cooked, broiled"
+        }
+      ]
+    },
+    {
+      "family": "veal",
+      "field": "leg (top round)",
+      "terms": [
+        "leg",
+        "topRound"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:veal leg top round separable lean and fat cooked braised",
+          "name": "veal leg top round separable lean and fat cooked braised",
+          "source": "Veal, leg (top round), separable lean and fat, cooked, braised"
+        },
+        {
+          "key": "m:veal leg top round separable lean and fat cooked pan fried breaded",
+          "name": "veal leg top round separable lean and fat cooked pan fried breaded",
+          "source": "Veal, leg (top round), separable lean and fat, cooked, pan-fried, breaded"
+        },
+        {
+          "key": "m:veal leg top round separable lean and fat cooked pan fried not breaded",
+          "name": "veal leg top round separable lean and fat cooked pan fried not breaded",
+          "source": "Veal, leg (top round), separable lean and fat, cooked, pan-fried, not breaded"
+        },
+        {
+          "key": "m:veal leg top round separable lean and fat cooked roasted",
+          "name": "veal leg top round separable lean and fat cooked roasted",
+          "source": "Veal, leg (top round), separable lean and fat, cooked, roasted"
+        },
+        {
+          "key": "m:veal leg top round separable lean only cooked roasted",
+          "name": "veal leg top round separable lean only cooked roasted",
+          "source": "Veal, leg (top round), separable lean only, cooked, roasted"
+        },
+        {
+          "key": "m:veal leg top round separable lean and fat raw",
+          "name": "veal leg top round separable lean and fat raw",
+          "source": "Veal, leg (top round), separable lean and fat, raw"
+        },
+        {
+          "key": "m:veal leg top round separable lean only raw",
+          "name": "veal leg top round separable lean only raw",
+          "source": "Veal, leg (top round), separable lean only, raw"
+        },
+        {
+          "key": "m:veal leg top round separable lean only cooked braised",
+          "name": "veal leg top round separable lean only cooked braised",
+          "source": "Veal, leg (top round), separable lean only, cooked, braised"
+        },
+        {
+          "key": "m:veal leg top round separable lean only cooked pan fried breaded",
+          "name": "veal leg top round separable lean only cooked pan fried breaded",
+          "source": "Veal, leg (top round), separable lean only, cooked, pan-fried, breaded"
+        },
+        {
+          "key": "m:veal leg top round separable lean only cooked pan fried not breaded",
+          "name": "veal leg top round separable lean only cooked pan fried not breaded",
+          "source": "Veal, leg (top round), separable lean only, cooked, pan-fried, not breaded"
+        }
+      ]
+    }
+  ]
+}

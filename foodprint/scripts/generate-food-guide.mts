@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import { findIngredientRecord, normalizeIngredientText } from '../src/domain/ingredients';
 import { curatedRecipeIngredients } from '../src/domain/foods';
+import plantainReview from '../localization/database/plantain-banana-review.json';
+import { ukFoodGuideName } from './database-alias-equivalence.mjs';
 
 const source = JSON.parse(fs.readFileSync('src/data/usdaFoodDescriptions.json', 'utf8'));
 const seen = new Set<string>();
@@ -10,8 +12,7 @@ const records = source.records.flatMap((food: { name: string; fdcId: number; com
   seen.add(key);
   const aliases = new Set([key, key.replace(/\b(?:nfs|ns as to [a-z ]+)\b/g, '').replace(/\s+/g, ' ').trim()]);
   for (const alias of [...aliases]) {
-    const uk = alias.replace(/\bchili\b/g, 'chilli').replace(/\byogurt\b/g, 'yoghurt').replace(/\bcookie(s?)\b/g, 'biscuit$1').replace(/\bcandy\b/g, 'sweets').replace(/\bzucchini\b/g, 'courgette').replace(/\beggplant\b/g, 'aubergine').replace(/\bcilantro\b/g, 'coriander');
-    aliases.add(uk);
+    aliases.add(ukFoodGuideName(alias));
   }
   const ingredients = new Set<string>();
   let unmapped = 0;
@@ -29,6 +30,13 @@ const records = source.records.flatMap((food: { name: string; fdcId: number; com
   if (/\blactose free\b/.test(key)) exclude.push('lactose');
   if (/\b(?:vegan|vegetarian|meatless)\b/.test(key)) exclude.push('beef', 'pork', 'chicken', 'lamb', 'turkey', 'fish', 'shellfish');
   exclude.forEach(id => ingredients.delete(id));
+  const reviewedPlantainSource=(plantainReview.sources as Record<string,string>)[`usda-${food.fdcId}`];
+  if(reviewedPlantainSource){
+    if(food.name!==reviewedPlantainSource)throw Error(`Reviewed cooking-banana source changed: ${food.fdcId}`);
+    if(!ingredients.has('off-plantain')&&!ingredients.has('off-plantain-banana'))throw Error(`Cooking-banana ingredient needs review: ${food.fdcId}`);
+    ingredients.delete('off-plantain');
+    ingredients.add('off-plantain-banana');
+  }
   return [{ id: `usda-${food.fdcId}`, name: food.name, names: [...aliases].filter(Boolean), ingredients: [...ingredients], sourceUrl: `https://fdc.nal.usda.gov/food-details/${food.fdcId}/nutrients`, incomplete: unmapped > 0 || !ingredients.size, sourceType: food.sourceType }];
 });
 fs.writeFileSync('src/data/extendedFoodGuide.json', JSON.stringify({ source: source.source, sourceLicense: source.license,

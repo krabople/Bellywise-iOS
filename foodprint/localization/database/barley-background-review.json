@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "method": "Complete frozen ingredient background in all database languages. The species, grass family, cereal status, temperate climate and worldwide cultivation are retained. No additional nutrient, symptom or treatment claims.",
+  "added": 43,
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "الشعير (Hordeum vulgare) نبات من الفصيلة النجيلية، وهو من الحبوب الرئيسية التي تُزرع في المناطق ذات المناخ المعتدل حول العالم."
+    },
+    {
+      "lang": "bn",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "যব (Hordeum vulgare) ঘাস পরিবারের একটি উদ্ভিদ এবং বিশ্বজুড়ে নাতিশীতোষ্ণ জলবায়ুতে চাষ করা প্রধান শস্যগুলোর একটি।"
+    },
+    {
+      "lang": "ca",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "L’ordi (Hordeum vulgare), de la família de les gramínies, és un dels principals cereals cultivats en climes temperats arreu del món."
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "大麦（Hordeum vulgare）属于禾本科，是世界各地温带气候地区种植的一种主要谷物。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "大麥（Hordeum vulgare）屬於禾本科，是世界各地溫帶氣候地區種植的一種主要穀物。"
+    },
+    {
+      "lang": "hr",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ječam (Hordeum vulgare) pripada porodici trava i jedna je od glavnih žitarica koje se uzgajaju u umjerenim klimatskim područjima diljem svijeta."
+    },
+    {
+      "lang": "cs",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ječmen (Hordeum vulgare) patří do čeledi lipnicovitých a je významnou obilninou pěstovanou v mírném podnebí po celém světě."
+    },
+    {
+      "lang": "da",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Byg (Hordeum vulgare) tilhører græsfamilien og er en vigtig kornart, der dyrkes i tempererede klimaer verden over."
+    },
+    {
+      "lang": "nl",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Gerst (Hordeum vulgare) behoort tot de grassenfamilie en is een belangrijk graan dat wereldwijd in gematigde klimaten wordt verbouwd."
+    },
+    {
+      "lang": "fi",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ohra (Hordeum vulgare) kuuluu heinäkasvien heimoon ja on tärkeä viljalaji, jota viljellään lauhkeassa ilmastossa eri puolilla maailmaa."
+    },
+    {
+      "lang": "fr",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "L’orge (Hordeum vulgare), de la famille des graminées, est une céréale majeure cultivée dans les régions au climat tempéré du monde entier."
+    },
+    {
+      "lang": "de",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Gerste (Hordeum vulgare) gehört zur Familie der Süßgräser und ist eine wichtige Getreideart, die weltweit in gemäßigten Klimazonen angebaut wird."
+    },
+    {
+      "lang": "el",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Το κριθάρι (Hordeum vulgare) ανήκει στην οικογένεια των αγρωστωδών και είναι ένα από τα κύρια δημητριακά που καλλιεργούνται σε εύκρατα κλίματα σε όλο τον κόσμο."
+    },
+    {
+      "lang": "gu",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "જવ (Hordeum vulgare) ઘાસ કુળનો છોડ છે અને વિશ્વભરના સમશીતોષ્ણ પ્રદેશોમાં ઉગાડવામાં આવતાં મુખ્ય અનાજોમાંનું એક છે."
+    },
+    {
+      "lang": "he",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "שעורה (Hordeum vulgare) שייכת למשפחת הדגניים והיא אחד מגידולי הדגן העיקריים הגדלים באזורים בעלי אקלים ממוזג ברחבי העולם."
+    },
+    {
+      "lang": "hi",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "जौ (Hordeum vulgare) घास कुल का पौधा है और दुनिया भर के समशीतोष्ण क्षेत्रों में उगाए जाने वाले प्रमुख अनाजों में से एक है।"
+    },
+    {
+      "lang": "hu",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Az árpa (Hordeum vulgare) a pázsitfűfélék családjába tartozik, és világszerte a mérsékelt éghajlaton termesztett fő gabonafélék egyike."
+    },
+    {
+      "lang": "id",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Jelai (Hordeum vulgare) termasuk keluarga rumput-rumputan dan merupakan salah satu serealia utama yang ditanam di wilayah beriklim sedang di seluruh dunia."
+    },
+    {
+      "lang": "it",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "L’orzo (Hordeum vulgare) appartiene alla famiglia delle graminacee ed è uno dei principali cereali coltivati nei climi temperati di tutto il mondo."
+    },
+    {
+      "lang": "ja",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "大麦（Hordeum vulgare）はイネ科の植物で、世界各地の温帯気候の地域で栽培される主要な穀物の一つです。"
+    },
+    {
+      "lang": "kn",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "ಬಾರ್ಲಿ (Hordeum vulgare) ಹುಲ್ಲಿನ ಕುಟುಂಬಕ್ಕೆ ಸೇರಿದ ಸಸ್ಯವಾಗಿದ್ದು, ಪ್ರಪಂಚದಾದ್ಯಂತ ಸಮಶೀತೋಷ್ಣ ಹವಾಮಾನದಲ್ಲಿ ಬೆಳೆಯುವ ಪ್ರಮುಖ ಧಾನ್ಯಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ."
+    },
+    {
+      "lang": "ko",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "보리(Hordeum vulgare)는 벼과 식물로, 전 세계 온대 기후 지역에서 재배하는 주요 곡물 중 하나입니다."
+    },
+    {
+      "lang": "ms",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Barli (Hordeum vulgare) tergolong dalam keluarga rumput dan merupakan antara bijirin utama yang ditanam di kawasan beriklim sederhana di seluruh dunia."
+    },
+    {
+      "lang": "ml",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "ബാർലി (Hordeum vulgare) പുല്ലുവർഗത്തിലെ ഒരു സസ്യമാണ്. ലോകമെമ്പാടും മിതശീതോഷ്ണ കാലാവസ്ഥയിൽ കൃഷിചെയ്യുന്ന പ്രധാന ധാന്യങ്ങളിൽ ഒന്നാണിത്."
+    },
+    {
+      "lang": "mr",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "जव (Hordeum vulgare) ही गवत कुलातील वनस्पती असून जगभरातील समशीतोष्ण प्रदेशांत पिकवल्या जाणाऱ्या प्रमुख धान्यांपैकी एक आहे."
+    },
+    {
+      "lang": "no",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Bygg (Hordeum vulgare) tilhører grasfamilien og er en viktig kornart som dyrkes i tempererte klimaer over hele verden."
+    },
+    {
+      "lang": "or",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "ଯବ (Hordeum vulgare) ଘାସ ପରିବାରର ଏକ ଉଦ୍ଭିଦ ଏବଂ ସମଗ୍ର ବିଶ୍ୱର ସମଶୀତୋଷ୍ଣ ଜଳବାୟୁ ଅଞ୍ଚଳରେ ଚାଷ କରାଯାଉଥିବା ପ୍ରମୁଖ ଶସ୍ୟମାନଙ୍କ ମଧ୍ୟରୁ ଗୋଟିଏ।"
+    },
+    {
+      "lang": "pl",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Jęczmień (Hordeum vulgare) należy do rodziny traw i jest jednym z głównych zbóż uprawianych w klimacie umiarkowanym na całym świecie."
+    },
+    {
+      "lang": "pt",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "A cevada (Hordeum vulgare) pertence à família das gramíneas e é um dos principais cereais cultivados em climas temperados em todo o mundo."
+    },
+    {
+      "lang": "pa",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "ਜੌਂ (Hordeum vulgare) ਘਾਹ ਕੁਲ ਦਾ ਪੌਦਾ ਹੈ ਅਤੇ ਦੁਨੀਆ ਭਰ ਦੇ ਸਮਸ਼ੀਤੋਸ਼ਣ ਇਲਾਕਿਆਂ ਵਿੱਚ ਉਗਾਏ ਜਾਣ ਵਾਲੇ ਮੁੱਖ ਅਨਾਜਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    },
+    {
+      "lang": "ro",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Orzul (Hordeum vulgare) aparține familiei gramineelor și este una dintre principalele cereale cultivate în climatele temperate din întreaga lume."
+    },
+    {
+      "lang": "ru",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ячмень (Hordeum vulgare) относится к семейству злаковых и является одной из основных зерновых культур, выращиваемых в умеренном климате по всему миру."
+    },
+    {
+      "lang": "sk",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Jačmeň (Hordeum vulgare) patrí do čeľade lipnicovitých a je významnou obilninou pestovanou v miernom podnebí na celom svete."
+    },
+    {
+      "lang": "sl",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ječmen (Hordeum vulgare) spada v družino trav in je eno glavnih žit, ki jih po vsem svetu gojijo v zmernem podnebju."
+    },
+    {
+      "lang": "es",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "La cebada (Hordeum vulgare), de la familia de las gramíneas, es uno de los principales cereales cultivados en climas templados de todo el mundo."
+    },
+    {
+      "lang": "sv",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Korn (Hordeum vulgare) tillhör gräsfamiljen och är ett av de viktigaste sädesslagen som odlas i tempererade klimat världen över."
+    },
+    {
+      "lang": "ta",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "பார்லி (Hordeum vulgare) புல் குடும்பத்தைச் சேர்ந்த தாவரம்; உலகம் முழுவதும் மிதவெப்பக் காலநிலைப் பகுதிகளில் பயிரிடப்படும் முக்கிய தானியங்களில் ஒன்று."
+    },
+    {
+      "lang": "te",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "బార్లీ (Hordeum vulgare) గడ్డి కుటుంబానికి చెందిన మొక్క. ప్రపంచవ్యాప్తంగా సమశీతోష్ణ వాతావరణ ప్రాంతాల్లో పండించే ప్రధాన ధాన్యాల్లో ఇది ఒకటి."
+    },
+    {
+      "lang": "th",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "ข้าวบาร์เลย์ (Hordeum vulgare) เป็นพืชในวงศ์หญ้า และเป็นธัญพืชหลักชนิดหนึ่งที่ปลูกในเขตภูมิอากาศอบอุ่นทั่วโลก"
+    },
+    {
+      "lang": "tr",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Arpa (Hordeum vulgare), buğdaygiller familyasına ait olup dünyanın ılıman iklim bölgelerinde yetiştirilen başlıca tahıllardan biridir."
+    },
+    {
+      "lang": "uk",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Ячмінь (Hordeum vulgare) належить до родини злакових і є однією з основних зернових культур, які вирощують у помірному кліматі по всьому світу."
+    },
+    {
+      "lang": "ur",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "جَو (Hordeum vulgare) گھاس کے خاندان کا پودا ہے اور دنیا بھر کے معتدل آب و ہوا والے علاقوں میں اگائی جانے والی اہم غذائی اجناس میں سے ایک ہے۔"
+    },
+    {
+      "lang": "vi",
+      "key": "d:barley",
+      "source": "barley (hordeum vulgare), a member of the grass family, is a major cereal grain grown in temperate climates globally",
+      "label": "Đại mạch (Hordeum vulgare) thuộc họ Hòa thảo và là một trong những loại ngũ cốc chính được trồng ở vùng khí hậu ôn đới trên khắp thế giới."
+    }
+  ]
+}

@@ -1,0 +1,3345 @@
+{
+  "schema": 1,
+  "method": "Reviewed whole food names in all43 database languages. Duck eggs distinct from chicken eggs; oat/rice bran distinct from husks and whole grain. Existing authored labels retained. Frozen whole-source aliases only; no ingredient graph or recipe edits.",
+  "added": [
+    {
+      "language": "fr",
+      "source": "duck egg",
+      "label": "œuf de cane",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "source": "oat bran",
+      "label": "son d’avoine",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "source": "oatbran",
+      "label": "son d’avoine",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "source": "rice bran",
+      "label": "son de riz",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "source": "duck egg",
+      "label": "huevo de pato",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "source": "oat bran",
+      "label": "salvado de avena",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "source": "oatbran",
+      "label": "salvado de avena",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "source": "rice bran",
+      "label": "salvado de arroz",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "source": "duck egg",
+      "label": "ovo de pata",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "source": "oat bran",
+      "label": "farelo de aveia",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "source": "oatbran",
+      "label": "farelo de aveia",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "source": "rice bran",
+      "label": "farelo de arroz",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "source": "duck egg",
+      "label": "uovo d’anatra",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "source": "oat bran",
+      "label": "crusca d’avena",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "source": "oatbran",
+      "label": "crusca d’avena",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "source": "rice bran",
+      "label": "crusca di riso",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "source": "duck egg",
+      "label": "Entenei",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "source": "oat bran",
+      "label": "Haferkleie",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "source": "oatbran",
+      "label": "Haferkleie",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "source": "rice bran",
+      "label": "Reiskleie",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "source": "duck egg",
+      "label": "eendenei",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "source": "oat bran",
+      "label": "haverzemelen",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "source": "oatbran",
+      "label": "haverzemelen",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "source": "rice bran",
+      "label": "rijstzemelen",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "da",
+      "source": "duck egg",
+      "label": "andeæg",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "da",
+      "source": "oat bran",
+      "label": "havreklid",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "da",
+      "source": "oatbran",
+      "label": "havreklid",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "da",
+      "source": "rice bran",
+      "label": "risklid",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "source": "duck egg",
+      "label": "andeegg",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "source": "oat bran",
+      "label": "havrekli",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "source": "oatbran",
+      "label": "havrekli",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "source": "rice bran",
+      "label": "riskli",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "source": "duck egg",
+      "label": "ankägg",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "source": "oat bran",
+      "label": "havrekli",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "source": "oatbran",
+      "label": "havrekli",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "source": "rice bran",
+      "label": "riskli",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "fi",
+      "source": "duck egg",
+      "label": "ankanmuna",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "fi",
+      "source": "oat bran",
+      "label": "kauralese",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "fi",
+      "source": "oatbran",
+      "label": "kauralese",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "fi",
+      "source": "rice bran",
+      "label": "riisilese",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ca",
+      "source": "duck egg",
+      "label": "ou d’ànec",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ca",
+      "source": "oat bran",
+      "label": "segó de civada",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ca",
+      "source": "oatbran",
+      "label": "segó de civada",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ca",
+      "source": "rice bran",
+      "label": "segó d’arròs",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "source": "duck egg",
+      "label": "jajko kacze",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "source": "oat bran",
+      "label": "otręby owsiane",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "source": "oatbran",
+      "label": "otręby owsiane",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "source": "rice bran",
+      "label": "otręby ryżowe",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "cs",
+      "source": "duck egg",
+      "label": "kachní vejce",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "cs",
+      "source": "oat bran",
+      "label": "ovesné otruby",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "cs",
+      "source": "oatbran",
+      "label": "ovesné otruby",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "cs",
+      "source": "rice bran",
+      "label": "rýžové otruby",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "source": "duck egg",
+      "label": "kačacie vajce",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "source": "oat bran",
+      "label": "ovsené otruby",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "source": "oatbran",
+      "label": "ovsené otruby",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "source": "rice bran",
+      "label": "ryžové otruby",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "source": "duck egg",
+      "label": "račje jajce",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "source": "oat bran",
+      "label": "ovseni otrobi",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "source": "oatbran",
+      "label": "ovseni otrobi",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "source": "rice bran",
+      "label": "riževi otrobi",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hr",
+      "source": "duck egg",
+      "label": "pačje jaje",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hr",
+      "source": "oat bran",
+      "label": "zobene mekinje",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hr",
+      "source": "oatbran",
+      "label": "zobene mekinje",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hr",
+      "source": "rice bran",
+      "label": "rižine mekinje",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "source": "duck egg",
+      "label": "kacsatojás",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "source": "oat bran",
+      "label": "zabkorpa",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "source": "oatbran",
+      "label": "zabkorpa",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "source": "rice bran",
+      "label": "rizskorpa",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "source": "duck egg",
+      "label": "ou de rață",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "source": "oat bran",
+      "label": "tărâțe de ovăz",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "source": "oatbran",
+      "label": "tărâțe de ovăz",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "source": "rice bran",
+      "label": "tărâțe de orez",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "source": "duck egg",
+      "label": "ördek yumurtası",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "source": "oat bran",
+      "label": "yulaf kepeği",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "source": "oatbran",
+      "label": "yulaf kepeği",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "source": "rice bran",
+      "label": "pirinç kepeği",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "source": "duck egg",
+      "label": "αυγό πάπιας",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "source": "oat bran",
+      "label": "πίτουρο βρώμης",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "source": "oatbran",
+      "label": "πίτουρο βρώμης",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "source": "rice bran",
+      "label": "πίτουρο ρυζιού",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "source": "duck egg",
+      "label": "утиное яйцо",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "source": "oat bran",
+      "label": "овсяные отруби",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "source": "oatbran",
+      "label": "овсяные отруби",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "source": "rice bran",
+      "label": "рисовые отруби",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "source": "duck egg",
+      "label": "качине яйце",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "source": "oat bran",
+      "label": "вівсяні висівки",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "source": "oatbran",
+      "label": "вівсяні висівки",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "source": "rice bran",
+      "label": "рисові висівки",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ar",
+      "source": "duck egg",
+      "label": "بيض البط",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ar",
+      "source": "oat bran",
+      "label": "نخالة الشوفان",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ar",
+      "source": "oatbran",
+      "label": "نخالة الشوفان",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ar",
+      "source": "rice bran",
+      "label": "نخالة الأرز",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "source": "duck egg",
+      "label": "ביצת ברווז",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "source": "oat bran",
+      "label": "סובין שיבולת שועל",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "source": "oatbran",
+      "label": "סובין שיבולת שועל",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "source": "rice bran",
+      "label": "סובין אורז",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zh-CN",
+      "source": "duck egg",
+      "label": "鸭蛋",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "zh-CN",
+      "source": "oat bran",
+      "label": "燕麦麸",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "zh-CN",
+      "source": "oatbran",
+      "label": "燕麦麸",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zh-CN",
+      "source": "rice bran",
+      "label": "米糠",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zh-TW",
+      "source": "duck egg",
+      "label": "鴨蛋",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "zh-TW",
+      "source": "oat bran",
+      "label": "燕麥麩",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "zh-TW",
+      "source": "oatbran",
+      "label": "燕麥麩",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zh-TW",
+      "source": "rice bran",
+      "label": "米糠",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "source": "duck egg",
+      "label": "アヒルの卵",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "source": "oat bran",
+      "label": "オートブラン",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "source": "oatbran",
+      "label": "オートブラン",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "source": "rice bran",
+      "label": "米ぬか",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "source": "duck egg",
+      "label": "오리알",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "source": "oat bran",
+      "label": "귀리겨",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "source": "oatbran",
+      "label": "귀리겨",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "source": "rice bran",
+      "label": "쌀겨",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "source": "duck egg",
+      "label": "telur bebek",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "source": "oat bran",
+      "label": "dedak oat",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "source": "oatbran",
+      "label": "dedak oat",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "source": "rice bran",
+      "label": "dedak beras",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "source": "duck egg",
+      "label": "telur itik",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "source": "oat bran",
+      "label": "dedak oat",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "source": "oatbran",
+      "label": "dedak oat",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "source": "rice bran",
+      "label": "dedak beras",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "source": "duck egg",
+      "label": "ไข่เป็ด",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "source": "oat bran",
+      "label": "รำข้าวโอ๊ต",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "source": "oatbran",
+      "label": "รำข้าวโอ๊ต",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "source": "rice bran",
+      "label": "รำข้าว",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "source": "duck egg",
+      "label": "trứng vịt",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "source": "oat bran",
+      "label": "cám yến mạch",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "source": "oatbran",
+      "label": "cám yến mạch",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "source": "rice bran",
+      "label": "cám gạo",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "source": "duck egg",
+      "label": "बत्तख का अंडा",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "source": "oat bran",
+      "label": "जई का चोकर",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "source": "oatbran",
+      "label": "जई का चोकर",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "source": "rice bran",
+      "label": "चावल का चोकर",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "bn",
+      "source": "duck egg",
+      "label": "হাঁসের ডিম",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "bn",
+      "source": "oat bran",
+      "label": "ওটের ভুসি",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "bn",
+      "source": "oatbran",
+      "label": "ওটের ভুসি",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "bn",
+      "source": "rice bran",
+      "label": "চালের কুঁড়া",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "source": "duck egg",
+      "label": "બતકનું ઈંડું",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "source": "oat bran",
+      "label": "ઓટ્સનું થૂલું",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "source": "oatbran",
+      "label": "ઓટ્સનું થૂલું",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "source": "rice bran",
+      "label": "ચોખાનું થૂલું",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "source": "duck egg",
+      "label": "ಬಾತುಕೋಳಿಯ ಮೊಟ್ಟೆ",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "source": "oat bran",
+      "label": "ಓಟ್ಸ್ ಹೊಟ್ಟು",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "source": "oatbran",
+      "label": "ಓಟ್ಸ್ ಹೊಟ್ಟು",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "source": "rice bran",
+      "label": "ಅಕ್ಕಿಯ ತವುಡು",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "source": "duck egg",
+      "label": "താറാവിന്റെ മുട്ട",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "source": "oat bran",
+      "label": "ഓട്സ് തവിട്",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "source": "oatbran",
+      "label": "ഓട്സ് തവിട്",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "source": "rice bran",
+      "label": "അരിത്തവിട്",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "source": "duck egg",
+      "label": "बदकाचे अंडे",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "source": "oat bran",
+      "label": "ओट्सचा कोंडा",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "source": "oatbran",
+      "label": "ओट्सचा कोंडा",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "source": "rice bran",
+      "label": "तांदळाचा कोंडा",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "source": "oat bran",
+      "label": "ଓଟ୍ସ ଚୋକଡ଼",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "source": "oatbran",
+      "label": "ଓଟ୍ସ ଚୋକଡ଼",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "source": "rice bran",
+      "label": "ଚାଉଳ କୁଣ୍ଡା",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "source": "duck egg",
+      "label": "ਬੱਤਖ ਦਾ ਅੰਡਾ",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "source": "oat bran",
+      "label": "ਓਟਸ ਦਾ ਚੋਕਰ",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "source": "oatbran",
+      "label": "ਓਟਸ ਦਾ ਚੋਕਰ",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "source": "rice bran",
+      "label": "ਚੌਲਾਂ ਦਾ ਚੋਕਰ",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "source": "duck egg",
+      "label": "வாத்து முட்டை",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "source": "oat bran",
+      "label": "ஓட்ஸ் தவிடு",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "source": "oatbran",
+      "label": "ஓட்ஸ் தவிடு",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "source": "rice bran",
+      "label": "அரிசித் தவிடு",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "source": "duck egg",
+      "label": "బాతు గుడ్డు",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "source": "oat bran",
+      "label": "ఓట్స్ తవుడు",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "source": "oatbran",
+      "label": "ఓట్స్ తవుడు",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "source": "rice bran",
+      "label": "బియ్యం తవుడు",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "source": "duck egg",
+      "label": "بطخ کا انڈا",
+      "baseKey": "i:off-duck-egg",
+      "owners": [
+        {
+          "key": "i:off-duck-egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {
+            "duck egg": "duck egg"
+          }
+        },
+        {
+          "key": "g:duck egg",
+          "name": "duck egg",
+          "source": "duck egg",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "source": "oat bran",
+      "label": "جئی کا چوکر",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        },
+        {
+          "key": "g:oat bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {}
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "source": "oatbran",
+      "label": "جئی کا چوکر",
+      "baseKey": "i:off-oat-bran",
+      "owners": [
+        {
+          "key": "i:off-oat-bran",
+          "name": "oat bran",
+          "source": "oat bran",
+          "aliasSources": {
+            "oat bran": "oat bran",
+            "oatbran": "oatbran"
+          }
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "source": "rice bran",
+      "label": "چاول کا چوکر",
+      "baseKey": "i:off-rice-bran",
+      "owners": [
+        {
+          "key": "i:off-rice-bran",
+          "name": "rice bran",
+          "source": "rice bran",
+          "aliasSources": {
+            "rice bran": "rice bran"
+          }
+        }
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "language": "or",
+      "source": "duck egg",
+      "label": "ବତକ ଅଣ୍ଡା"
+    }
+  ]
+}

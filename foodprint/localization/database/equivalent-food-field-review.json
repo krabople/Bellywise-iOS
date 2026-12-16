@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "method": "Five explicitly reviewed complete-field reuses of already authored 43-language descriptors. Oil-roasted peanuts retain added-oil roasting, winged beans retain mature-seed status, uncooked rhubarb retains raw state, waffles retain whole-grain or fast-food/restaurant status. No source word removal, new term inference, product names, IDs or ingredients changed. Remaining unknown qualifiers hold the full row.",
+  "mappings": [
+    {
+      "prefix": "peanuts",
+      "field": "oil-roasted",
+      "term": "oilRoasted",
+      "sourceExamples": [
+        "Peanuts, spanish, oil-roasted, with salt",
+        "Peanuts, valencia, oil-roasted, with salt",
+        "Peanuts, spanish, oil-roasted, without salt",
+        "Peanuts, valencia, oil-roasted, without salt",
+        "Peanuts, virginia, oil-roasted, without salt",
+        "Peanuts, all types, oil-roasted, with salt",
+        "Peanuts, virginia, oil-roasted, with salt",
+        "Peanuts, all types, oil-roasted, without salt"
+      ]
+    },
+    {
+      "prefix": "winged beans",
+      "field": "mature seeds",
+      "term": "matureSeeds",
+      "sourceExamples": [
+        "Winged beans, mature seeds, cooked, boiled, without salt",
+        "Winged beans, mature seeds, cooked, boiled, with salt",
+        "Winged beans, mature seeds, raw"
+      ]
+    },
+    {
+      "prefix": "rhubarb",
+      "field": "uncooked",
+      "term": "raw",
+      "sourceExamples": [
+        "Rhubarb, frozen, uncooked"
+      ]
+    },
+    {
+      "prefix": "waffle",
+      "field": "whole grain",
+      "term": "wholeGrain",
+      "sourceExamples": [
+        "Waffle, whole grain, frozen",
+        "Waffle, whole grain, reduced fat",
+        "Waffle, whole grain, fruit, frozen",
+        "Waffle, whole grain, fast food / restaurant",
+        "Waffle, whole grain"
+      ]
+    },
+    {
+      "prefix": "waffle",
+      "field": "fast food / restaurant",
+      "term": "fromFastFoodRestaurant",
+      "sourceExamples": [
+        "Waffle, plain, fast food / restaurant",
+        "Waffle, chocolate, fast food / restaurant",
+        "Waffle, fruit, fast food / restaurant",
+        "Waffle, whole grain, fast food / restaurant"
+      ]
+    }
+  ]
+}

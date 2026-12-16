@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "authoredWholeHashBrownNames": 43,
+  "authoredFrenchFriesNames": 7,
+  "sourceSense": "6baebff8bd07",
+  "method": "Exact whole dish names; hash browns stay distinct from French fries and generic potato. Incorrect generic slice/crisps dictionary terms excluded from both labels and queries. Existing canonical source IDs unchanged; no diary or manufacturer ingredients added.",
+  "mappings": [
+    "potato, french fries",
+    "potato, french fried",
+    "potato, hash brown",
+    "potatoes, french fries",
+    "potatoes, french fried",
+    "potatoes, hash brown"
+  ]
+}

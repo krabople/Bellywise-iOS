@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "holdUnreviewedLanguages": ["or", "gu"],
+  "reasons": {
+    "or": "A reviewed public-food sample and the existing cache both changed peanut butter into banana paste and chickpea flour into curd flour; the sample also changed unsweetened yoghurt into sweet yoghurt. Unreviewed cached machine translations must be held, not cosmetically repaired by stripping punctuation. Reviewed direct terms, row overrides and licensed native source records remain eligible.",
+    "gu": "The small vocabulary sample passed, but a larger food-description sample confused whey with buttermilk and light cream with illumination. The existing cache also uses the same word for whey and buttermilk. Hold unreviewed cache fallbacks while retaining separately reviewed direct terms, row overrides and native sources."
+  }
+}

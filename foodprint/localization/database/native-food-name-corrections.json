@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "revision": "b0c557fe6b54edf1b2e1ff4d1298ead345bd508a",
+  "candidateSha256": "4b2b277d2086a617a1d5d200e70d331ffb97b5e350d9410a43385a4daab76d68",
+  "candidates": [
+    {
+      "key": "i:off-horseradish",
+      "lang": "bn",
+      "name": "horseradish",
+      "source": "horseradish",
+      "originalLabels": [
+        "সজিনা"
+      ],
+      "labels": [
+        "হর্সর‍্যাডিশ"
+      ]
+    }
+  ],
+  "method": "Actual native search audit found Bengali horseradish assigned the name of moringa/horseradish tree. The edible horseradish root/plant and Moringa are different foods. Reject the wrong Bengali name only for this frozen horseradish source; preserve any use owned by another English food. New direct whole-name aliases cover five observed missing native searches without removing other valid published synonyms.",
+  "sources": [
+    "https://teachers.gov.bd/index.php/content/details/1728641",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A278747-1/general-information"
+  ],
+  "records": {
+    "i:off-horseradish": {
+      "name": "horseradish",
+      "source": "horseradish",
+      "labels": {
+        "bn": [
+          "হর্সর‍্যাডিশ"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "bn": [
+          "সজিনা"
+        ]
+      }
+    }
+  },
+  "decisions": [
+    {
+      "key": "i:off-horseradish",
+      "lang": "bn",
+      "name": "horseradish",
+      "source": "horseradish",
+      "originalLabels": [
+        "সজিনা"
+      ],
+      "labels": [
+        "হর্সর‍্যাডিশ"
+      ],
+      "decision": "corrected"
+    }
+  ]
+}

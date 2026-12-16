@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "sources": [
+    "https://doi.org/10.22175/mmb.20205",
+    "https://meatscience.org/docs/default-source/publications-resources/research-guide/amsa-research-guidelines-for-cookery-and-evaluation-1-01.pdf"
+  ],
+  "method": "Finite beef/pork/turkey guide fields. The AMSA research method defines pan-broiling as direct contact heat without added fat or water, distinct from overhead broiling, pan-frying and generic pan-browning. This is a preparation descriptor, not a fat-free/zero-fat claim, cookery instruction or symptom exposure inference. Pan-browned retains browning without inventing a fat-addition state. Patty/crumbles retain form without adding bread, binding ingredients, dimensions or a burger bun. No durations, temperatures, species or recipe quantities inferred. All extra source qualifiers still required.",
+  "mappings": [
+    {
+      "prefix": "beef",
+      "field": "patty"
+    },
+    {
+      "prefix": "pork",
+      "field": "pan-broiled"
+    },
+    {
+      "prefix": "pork",
+      "field": "pan-broil"
+    },
+    {
+      "prefix": "beef",
+      "field": "patty cooked"
+    },
+    {
+      "prefix": "beef",
+      "field": "pan-broiled"
+    },
+    {
+      "prefix": "pork",
+      "field": "crumbles"
+    },
+    {
+      "prefix": "beef",
+      "field": "crumbles"
+    },
+    {
+      "prefix": "beef",
+      "field": "pan-browned"
+    },
+    {
+      "prefix": "turkey",
+      "field": "pan-broiled crumbles"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "method": "Exact catalogue type fields backed by frozen ingredient identities. Bran is distinct from grain; butter and buttermilk remain distinct from milk. Display labels only; no inferred product ingredients or recipe changes.",
+  "mappings": [
+    {
+      "family": "bagel",
+      "field": "wheat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-wheat-bran",
+        "recordName": "wheat bran"
+      },
+      "sourceRows": [
+        {
+          "key": "m:bagel wheat bran",
+          "name": "bagel wheat bran",
+          "source": "Bagel, wheat bran"
+        }
+      ]
+    },
+    {
+      "family": "muffin, english",
+      "field": "wheat bran",
+      "descriptor": {
+        "ingredientRecord": "i:off-wheat-bran",
+        "recordName": "wheat bran"
+      },
+      "sourceRows": [
+        {
+          "key": "m:muffin english wheat bran",
+          "name": "muffin english wheat bran",
+          "source": "Muffin, English, wheat bran"
+        },
+        {
+          "key": "m:muffin english wheat bran with raisins",
+          "name": "muffin english wheat bran with raisins",
+          "source": "Muffin, English, wheat bran, with raisins"
+        }
+      ]
+    },
+    {
+      "family": "waffle",
+      "field": "buttermilk",
+      "descriptor": {
+        "ingredientRecord": "i:buttermilk",
+        "recordName": "Buttermilk"
+      },
+      "sourceRows": [
+        {
+          "key": "m:waffle buttermilk frozen ready to heat toasted",
+          "name": "waffle buttermilk frozen ready to heat toasted",
+          "source": "Waffle, buttermilk, frozen, ready-to-heat, toasted"
+        },
+        {
+          "key": "m:waffle buttermilk frozen ready to heat microwaved",
+          "name": "waffle buttermilk frozen ready to heat microwaved",
+          "source": "Waffle, buttermilk, frozen, ready-to-heat, microwaved"
+        }
+      ]
+    },
+    {
+      "family": "waffles",
+      "field": "buttermilk",
+      "descriptor": {
+        "ingredientRecord": "i:buttermilk",
+        "recordName": "Buttermilk"
+      },
+      "sourceRows": [
+        {
+          "key": "m:waffles buttermilk frozen ready to heat",
+          "name": "waffles buttermilk frozen ready to heat",
+          "source": "Waffles, buttermilk, frozen, ready-to-heat"
+        }
+      ]
+    },
+    {
+      "family": "pancakes",
+      "field": "buttermilk",
+      "descriptor": {
+        "ingredientRecord": "i:buttermilk",
+        "recordName": "Buttermilk"
+      },
+      "sourceRows": [
+        {
+          "key": "m:pancakes buttermilk prepared from recipe",
+          "name": "pancakes buttermilk prepared from recipe",
+          "source": "Pancakes, buttermilk, prepared from recipe"
+        }
+      ]
+    },
+    {
+      "family": "crackers",
+      "field": "butter",
+      "descriptor": {
+        "ingredientRecord": "i:butter",
+        "recordName": "Butter"
+      },
+      "sourceRows": [
+        {
+          "key": "m:crackers butter reduced sodium",
+          "name": "crackers butter reduced sodium",
+          "source": "Crackers, butter, reduced sodium"
+        },
+        {
+          "key": "m:crackers butter plain",
+          "name": "crackers butter plain",
+          "source": "Crackers, butter, plain"
+        },
+        {
+          "key": "m:crackers butter flavored",
+          "name": "crackers butter flavored",
+          "source": "Crackers, butter, flavored"
+        },
+        {
+          "key": "m:crackers butter reduced fat",
+          "name": "crackers butter reduced fat",
+          "source": "Crackers, butter, reduced fat"
+        }
+      ]
+    },
+    {
+      "family": "croissant",
+      "field": "cheese",
+      "descriptor": {
+        "ingredientRecord": "i:cheese",
+        "recordName": "Cheese"
+      },
+      "sourceRows": [
+        {
+          "key": "m:croissant cheese",
+          "name": "croissant cheese",
+          "source": "Croissant, cheese"
+        }
+      ]
+    },
+    {
+      "family": "sauce",
+      "field": "cheese",
+      "descriptor": {
+        "ingredientRecord": "i:cheese",
+        "recordName": "Cheese"
+      },
+      "sourceRows": [
+        {
+          "key": "m:sauce cheese ready to serve",
+          "name": "sauce cheese ready to serve",
+          "source": "Sauce, cheese, ready-to-serve"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Complete closed catalogue source/style captions only. Fast-food outlet source remains distinct from generic restaurant. School lunch source and school-version classification are distinct, with no nutritional suitability, school policy or regional-menu claim. BBQ remains barbecue style, without asserting actual charcoal cooking or barbecue sauce/ingredients; explicit rotisserie and other preparation qualifiers retained. Finite source-verified families; unknown fields hold. No packaged brands, diary parser, ingredient identities or exposure calculation changes.",
+  "mappings": [
+    {
+      "prefix": "chicken thigh",
+      "field": "from fast food",
+      "term": "fromFastFood"
+    },
+    {
+      "prefix": "chicken wing",
+      "field": "from fast food",
+      "term": "fromFastFood"
+    },
+    {
+      "prefix": "pretzels",
+      "field": "from school lunch",
+      "term": "fromSchoolLunch"
+    },
+    {
+      "prefix": "pancakes",
+      "field": "school",
+      "term": "schoolVariant"
+    },
+    {
+      "prefix": "waffle",
+      "field": "school",
+      "term": "schoolVariant"
+    },
+    {
+      "prefix": "french toast",
+      "field": "school",
+      "term": "schoolVariant"
+    },
+    {
+      "prefix": "pizza",
+      "field": "from school lunch",
+      "term": "fromSchoolLunch"
+    },
+    {
+      "prefix": "potato, french fries",
+      "field": "school",
+      "term": "schoolVariant"
+    },
+    {
+      "prefix": "potato, hash brown",
+      "field": "from fast food",
+      "term": "fromFastFood"
+    },
+    {
+      "prefix": "potato, hash brown",
+      "field": "from school lunch",
+      "term": "fromSchoolLunch"
+    },
+    {
+      "prefix": "potato",
+      "field": "from fast food",
+      "term": "fromFastFood"
+    },
+    {
+      "prefix": "potato",
+      "field": "from school lunch",
+      "term": "fromSchoolLunch"
+    },
+    {
+      "prefix": "chicken",
+      "field": "bbq",
+      "term": "bbqStyle"
+    }
+  ]
+}

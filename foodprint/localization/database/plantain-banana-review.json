@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "sources": {
+    "usda-2709558": "Plantain, cooked, no added fat",
+    "usda-2709559": "Plantain, cooked with oil",
+    "usda-2709560": "Plantain, raw",
+    "usda-2709561": "Plantain, cooked, fat added, NS as to fat type",
+    "usda-2709562": "Plantain, cooked with butter or margarine",
+    "usda-168199": "Plantains, green, fried",
+    "usda-168200": "Plantains, yellow, fried, Latino restaurant",
+    "usda-168215": "Plantains, green, raw",
+    "usda-168216": "Plantains, green, boiled",
+    "usda-169130": "Plantains, yellow, raw",
+    "usda-169131": "Plantains, yellow, baked"
+  },
+  "ingredientId": "off-plantain-banana",
+  "evidence": "Pinned ingredients taxonomy: plantain banana / Musa paradisiaca, USDA FDC 168215. Generic plantain explicitly ambiguous with the plant used for fibre.",
+  "method": "Correct only the named material of these source recipes. Preserve other existing recipe estimates and all saved diary entries. Do not merge the ambiguous generic plantain ingredient or ribwort plantain."
+}

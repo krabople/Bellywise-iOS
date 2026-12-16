@@ -1,0 +1,609 @@
+{
+  "schema": 1,
+  "wholeBackgrounds": 86,
+  "method": "Complete frozen background sentences. Aloe remains a succulent species of genus Aloe, with the scientific genus retained. Argan oil comes from the argan tree. No plant part, extraction method, geographical origin, nutrient or medical claim added. Existing authored translations preserved.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "الألوفيرا نوع من النباتات العصارية من جنس الألوة (Aloe).",
+      "appliedLabel": "الألوفيرا نوع من النباتات العصارية من جنس الألوة (Aloe)."
+    },
+    {
+      "lang": "ar",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "يأتي زيت الأركان من شجرة الأركان.",
+      "appliedLabel": "يأتي زيت الأركان من شجرة الأركان."
+    },
+    {
+      "lang": "bn",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "অ্যালোভেরা Aloe গণের একটি রসাল উদ্ভিদ প্রজাতি।",
+      "appliedLabel": "অ্যালোভেরা Aloe গণের একটি রসাল উদ্ভিদ প্রজাতি।"
+    },
+    {
+      "lang": "bn",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "আরগান তেল আরগান গাছ থেকে পাওয়া যায়।",
+      "appliedLabel": "আরগান তেল আরগান গাছ থেকে পাওয়া যায়।"
+    },
+    {
+      "lang": "ca",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "L’àloe vera és una espècie de planta suculenta del gènere Aloe.",
+      "appliedLabel": "L’àloe vera és una espècie de planta suculenta del gènere Aloe."
+    },
+    {
+      "lang": "ca",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "L’oli d’argània prové de l’arbre d’argània.",
+      "appliedLabel": "L’oli d’argània prové de l’arbre d’argània."
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "库拉索芦荟是芦荟属（Aloe）的一种多肉植物。",
+      "appliedLabel": "库拉索芦荟是芦荟属（Aloe）的一种多肉植物。"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "摩洛哥坚果油来自摩洛哥坚果树（argan）。",
+      "appliedLabel": "摩洛哥坚果油来自摩洛哥坚果树（argan）。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "蘆薈是蘆薈屬（Aloe）的一種多肉植物。",
+      "appliedLabel": "蘆薈是蘆薈屬（Aloe）的一種多肉植物。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "阿甘油來自阿甘樹。",
+      "appliedLabel": "阿甘油來自阿甘樹。"
+    },
+    {
+      "lang": "hr",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera je vrsta sukulentne biljke iz roda Aloe.",
+      "appliedLabel": "Aloe vera je vrsta sukulentne biljke iz roda Aloe."
+    },
+    {
+      "lang": "hr",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganovo ulje dobiva se iz stabla argana.",
+      "appliedLabel": "Arganovo ulje dobiva se iz stabla argana."
+    },
+    {
+      "lang": "cs",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera je druh sukulentní rostliny z rodu Aloe.",
+      "appliedLabel": "Aloe vera je druh sukulentní rostliny z rodu Aloe."
+    },
+    {
+      "lang": "cs",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganový olej pochází z arganového stromu.",
+      "appliedLabel": "Arganový olej pochází z arganového stromu."
+    },
+    {
+      "lang": "da",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera er en sukkulent planteart i slægten Aloe.",
+      "appliedLabel": "Aloe vera er en sukkulent planteart i slægten Aloe."
+    },
+    {
+      "lang": "da",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganolie stammer fra argantræet.",
+      "appliedLabel": "Arganolie stammer fra argantræet."
+    },
+    {
+      "lang": "nl",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloë vera is een succulente plantensoort uit het geslacht Aloe.",
+      "appliedLabel": "Aloë vera is een succulente plantensoort uit het geslacht Aloe."
+    },
+    {
+      "lang": "nl",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganolie is afkomstig van de arganboom.",
+      "appliedLabel": "Arganolie is afkomstig van de arganboom."
+    },
+    {
+      "lang": "fi",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera on Aloe-sukuun kuuluva mehikasvilaji.",
+      "appliedLabel": "Aloe vera on Aloe-sukuun kuuluva mehikasvilaji."
+    },
+    {
+      "lang": "fi",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganöljy saadaan arganpuusta.",
+      "appliedLabel": "Arganöljy saadaan arganpuusta."
+    },
+    {
+      "lang": "fr",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "L’aloe vera est une espèce de plante succulente du genre Aloe.",
+      "appliedLabel": "L’aloe vera est une espèce de plante succulente du genre Aloe."
+    },
+    {
+      "lang": "fr",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "L’huile d’argan provient de l’arganier.",
+      "appliedLabel": "L’huile d’argan provient de l’arganier."
+    },
+    {
+      "lang": "de",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera ist eine sukkulente Pflanzenart aus der Gattung Aloe.",
+      "appliedLabel": "Aloe vera ist eine sukkulente Pflanzenart aus der Gattung Aloe."
+    },
+    {
+      "lang": "de",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganöl stammt vom Arganbaum.",
+      "appliedLabel": "Arganöl stammt vom Arganbaum."
+    },
+    {
+      "lang": "el",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Η αλόη βέρα είναι είδος παχύφυτου του γένους Aloe.",
+      "appliedLabel": "Η αλόη βέρα είναι είδος παχύφυτου του γένους Aloe."
+    },
+    {
+      "lang": "el",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Το αργανέλαιο προέρχεται από το δέντρο αργκάν.",
+      "appliedLabel": "Το αργανέλαιο προέρχεται από το δέντρο αργκάν."
+    },
+    {
+      "lang": "gu",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "એલોવેરા એ Aloe વંશની એક રસદાર વનસ્પતિ પ્રજાતિ છે.",
+      "appliedLabel": "એલોવેરા એ Aloe વંશની એક રસદાર વનસ્પતિ પ્રજાતિ છે."
+    },
+    {
+      "lang": "gu",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "આર્ગન તેલ આર્ગનના વૃક્ષમાંથી મળે છે.",
+      "appliedLabel": "આર્ગન તેલ આર્ગનના વૃક્ષમાંથી મળે છે."
+    },
+    {
+      "lang": "he",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "אלוורה היא מין של צמח בשרני מהסוג Aloe.",
+      "appliedLabel": "אלוורה היא מין של צמח בשרני מהסוג Aloe."
+    },
+    {
+      "lang": "he",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "שמן ארגן מופק מעץ הארגן.",
+      "appliedLabel": "שמן ארגן מופק מעץ הארגן."
+    },
+    {
+      "lang": "hi",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "एलोवेरा Aloe वंश की एक रसीली पादप प्रजाति है।",
+      "appliedLabel": "एलोवेरा Aloe वंश की एक रसीली पादप प्रजाति है।"
+    },
+    {
+      "lang": "hi",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "आर्गन तेल आर्गन के पेड़ से प्राप्त होता है।",
+      "appliedLabel": "आर्गन तेल आर्गन के पेड़ से प्राप्त होता है।"
+    },
+    {
+      "lang": "hu",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Az aloe vera az Aloe nemzetségbe tartozó pozsgás növényfaj.",
+      "appliedLabel": "Az aloe vera az Aloe nemzetségbe tartozó pozsgás növényfaj."
+    },
+    {
+      "lang": "hu",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Az argánolaj az argánfából származik.",
+      "appliedLabel": "Az argánolaj az argánfából származik."
+    },
+    {
+      "lang": "id",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Lidah buaya adalah spesies tumbuhan sukulen dari genus Aloe.",
+      "appliedLabel": "Lidah buaya adalah spesies tumbuhan sukulen dari genus Aloe."
+    },
+    {
+      "lang": "id",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Minyak argan berasal dari pohon argan.",
+      "appliedLabel": "Minyak argan berasal dari pohon argan."
+    },
+    {
+      "lang": "it",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "L’aloe vera è una specie di pianta succulenta del genere Aloe.",
+      "appliedLabel": "L’aloe vera è una specie di pianta succulenta del genere Aloe."
+    },
+    {
+      "lang": "it",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "L’olio di argan proviene dall’albero di argan.",
+      "appliedLabel": "L’olio di argan proviene dall’albero di argan."
+    },
+    {
+      "lang": "ja",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "アロエベラはアロエ属（Aloe）の多肉植物の一種です。",
+      "appliedLabel": "アロエベラはアロエ属（Aloe）の多肉植物の一種です。"
+    },
+    {
+      "lang": "ja",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "アルガンオイルはアルガンの木から得られます。",
+      "appliedLabel": "アルガンオイルはアルガンの木から得られます。"
+    },
+    {
+      "lang": "kn",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "ಅಲೋವೆರಾ Aloe ಕುಲಕ್ಕೆ ಸೇರಿದ ಒಂದು ರಸಭರಿತ ಸಸ್ಯ ಪ್ರಭೇದವಾಗಿದೆ.",
+      "appliedLabel": "ಅಲೋವೆರಾ Aloe ಕುಲಕ್ಕೆ ಸೇರಿದ ಒಂದು ರಸಭರಿತ ಸಸ್ಯ ಪ್ರಭೇದವಾಗಿದೆ."
+    },
+    {
+      "lang": "kn",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "ಅರ್ಗಾನ್ ಎಣ್ಣೆ ಅರ್ಗಾನ್ ಮರದಿಂದ ದೊರೆಯುತ್ತದೆ.",
+      "appliedLabel": "ಅರ್ಗಾನ್ ಎಣ್ಣೆ ಅರ್ಗಾನ್ ಮರದಿಂದ ದೊರೆಯುತ್ತದೆ."
+    },
+    {
+      "lang": "ko",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "알로에 베라는 알로에속(Aloe)에 속하는 다육식물의 한 종입니다.",
+      "appliedLabel": "알로에 베라는 알로에속(Aloe)에 속하는 다육식물의 한 종입니다."
+    },
+    {
+      "lang": "ko",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "아르간 오일은 아르간나무에서 얻습니다.",
+      "appliedLabel": "아르간 오일은 아르간나무에서 얻습니다."
+    },
+    {
+      "lang": "ms",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Lidah buaya ialah spesies tumbuhan sukulen dalam genus Aloe.",
+      "appliedLabel": "Lidah buaya ialah spesies tumbuhan sukulen dalam genus Aloe."
+    },
+    {
+      "lang": "ms",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Minyak argan berasal daripada pokok argan.",
+      "appliedLabel": "Minyak argan berasal daripada pokok argan."
+    },
+    {
+      "lang": "mr",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "कोरफड ही Aloe प्रजातीसमूहातील एक रसाळ वनस्पतीची जात आहे.",
+      "appliedLabel": "कोरफड ही Aloe प्रजातीसमूहातील एक रसाळ वनस्पतीची जात आहे."
+    },
+    {
+      "lang": "mr",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "आर्गन तेल आर्गनच्या झाडापासून मिळते.",
+      "appliedLabel": "आर्गन तेल आर्गनच्या झाडापासून मिळते."
+    },
+    {
+      "lang": "no",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera er en sukkulent planteart i slekten Aloe.",
+      "appliedLabel": "Aloe vera er en sukkulent planteart i slekten Aloe."
+    },
+    {
+      "lang": "no",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganolje kommer fra argantreet.",
+      "appliedLabel": "Arganolje kommer fra argantreet."
+    },
+    {
+      "lang": "or",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "ଆଲୋଭେରା Aloe ଗଣର ଏକ ରସାଳ ଉଦ୍ଭିଦ ପ୍ରଜାତି।",
+      "appliedLabel": "ଆଲୋଭେରା Aloe ଗଣର ଏକ ରସାଳ ଉଦ୍ଭିଦ ପ୍ରଜାତି।"
+    },
+    {
+      "lang": "or",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "ଆର୍ଗାନ ତେଲ ଆର୍ଗାନ ଗଛରୁ ମିଳେ।",
+      "appliedLabel": "ଆର୍ଗାନ ତେଲ ଆର୍ଗାନ ଗଛରୁ ମିଳେ।"
+    },
+    {
+      "lang": "pl",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloes zwyczajny jest gatunkiem sukulenta z rodzaju Aloe.",
+      "appliedLabel": "Aloes zwyczajny jest gatunkiem sukulenta z rodzaju Aloe."
+    },
+    {
+      "lang": "pl",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Olej arganowy pochodzi z drzewa arganowego.",
+      "appliedLabel": "Olej arganowy pochodzi z drzewa arganowego."
+    },
+    {
+      "lang": "pt",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "A aloé vera é uma espécie de planta suculenta do género Aloe.",
+      "appliedLabel": "A aloé vera é uma espécie de planta suculenta do género Aloe."
+    },
+    {
+      "lang": "pt",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "O óleo de argão provém da árvore de argão.",
+      "appliedLabel": "O óleo de argão provém da árvore de argão."
+    },
+    {
+      "lang": "ro",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera este o specie de plantă suculentă din genul Aloe.",
+      "appliedLabel": "Aloe vera este o specie de plantă suculentă din genul Aloe."
+    },
+    {
+      "lang": "ro",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Uleiul de argan provine din arborele de argan.",
+      "appliedLabel": "Uleiul de argan provine din arborele de argan."
+    },
+    {
+      "lang": "ru",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Алоэ вера — вид суккулентного растения из рода Aloe.",
+      "appliedLabel": "Алоэ вера — вид суккулентного растения из рода Aloe."
+    },
+    {
+      "lang": "ru",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Аргановое масло получают из арганового дерева.",
+      "appliedLabel": "Аргановое масло получают из арганового дерева."
+    },
+    {
+      "lang": "sk",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera je druh sukulentnej rastliny z rodu Aloe.",
+      "appliedLabel": "Aloe vera je druh sukulentnej rastliny z rodu Aloe."
+    },
+    {
+      "lang": "sk",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganový olej pochádza z arganového stromu.",
+      "appliedLabel": "Arganový olej pochádza z arganového stromu."
+    },
+    {
+      "lang": "sl",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera je vrsta sukulentne rastline iz rodu Aloe.",
+      "appliedLabel": "Aloe vera je vrsta sukulentne rastline iz rodu Aloe."
+    },
+    {
+      "lang": "sl",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganovo olje izvira iz arganovega drevesa.",
+      "appliedLabel": "Arganovo olje izvira iz arganovega drevesa."
+    },
+    {
+      "lang": "es",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "El aloe vera es una especie de planta suculenta del género Aloe.",
+      "appliedLabel": "El aloe vera es una especie de planta suculenta del género Aloe."
+    },
+    {
+      "lang": "es",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "El aceite de argán procede del árbol de argán.",
+      "appliedLabel": "El aceite de argán procede del árbol de argán."
+    },
+    {
+      "lang": "sv",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera är en suckulent växtart i släktet Aloe.",
+      "appliedLabel": "Aloe vera är en suckulent växtart i släktet Aloe."
+    },
+    {
+      "lang": "sv",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Arganolja kommer från arganträdet.",
+      "appliedLabel": "Arganolja kommer från arganträdet."
+    },
+    {
+      "lang": "ml",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "കറ്റാർവാഴ Aloe ജനുസ്സിൽപ്പെട്ട ഒരു നീരുള്ള സസ്യയിനമാണ്.",
+      "appliedLabel": "കറ്റാർവാഴ Aloe ജനുസ്സിൽപ്പെട്ട ഒരു നീരുള്ള സസ്യയിനമാണ്."
+    },
+    {
+      "lang": "ml",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "അർഗാൻ എണ്ണ അർഗാൻ മരത്തിൽ നിന്നാണ് ലഭിക്കുന്നത്.",
+      "appliedLabel": "അർഗാൻ എണ്ണ അർഗാൻ മരത്തിൽ നിന്നാണ് ലഭിക്കുന്നത്."
+    },
+    {
+      "lang": "pa",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "ਐਲੋਵੇਰਾ Aloe ਵੰਸ਼ ਦੀ ਇੱਕ ਰਸਦਾਰ ਬਨਸਪਤੀ ਪ੍ਰਜਾਤੀ ਹੈ।",
+      "appliedLabel": "ਐਲੋਵੇਰਾ Aloe ਵੰਸ਼ ਦੀ ਇੱਕ ਰਸਦਾਰ ਬਨਸਪਤੀ ਪ੍ਰਜਾਤੀ ਹੈ।"
+    },
+    {
+      "lang": "pa",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "ਆਰਗਨ ਤੇਲ ਆਰਗਨ ਦੇ ਰੁੱਖ ਤੋਂ ਮਿਲਦਾ ਹੈ।",
+      "appliedLabel": "ਆਰਗਨ ਤੇਲ ਆਰਗਨ ਦੇ ਰੁੱਖ ਤੋਂ ਮਿਲਦਾ ਹੈ।"
+    },
+    {
+      "lang": "ta",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "கற்றாழை, Aloe பேரினத்தைச் சேர்ந்த ஒரு சதைப்பற்றுள்ள தாவர இனம் ஆகும்.",
+      "appliedLabel": "கற்றாழை, Aloe பேரினத்தைச் சேர்ந்த ஒரு சதைப்பற்றுள்ள தாவர இனம் ஆகும்."
+    },
+    {
+      "lang": "ta",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "ஆர்கன் எண்ணெய் ஆர்கன் மரத்திலிருந்து பெறப்படுகிறது.",
+      "appliedLabel": "ஆர்கன் எண்ணெய் ஆர்கன் மரத்திலிருந்து பெறப்படுகிறது."
+    },
+    {
+      "lang": "te",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "కలబంద Aloe ప్రజాతికి చెందిన ఒక రసభరిత మొక్క జాతి.",
+      "appliedLabel": "కలబంద Aloe ప్రజాతికి చెందిన ఒక రసభరిత మొక్క జాతి."
+    },
+    {
+      "lang": "te",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "ఆర్గాన్ నూనె ఆర్గాన్ చెట్టు నుంచి లభిస్తుంది.",
+      "appliedLabel": "ఆర్గాన్ నూనె ఆర్గాన్ చెట్టు నుంచి లభిస్తుంది."
+    },
+    {
+      "lang": "th",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "ว่านหางจระเข้เป็นพืชอวบน้ำชนิดหนึ่งในสกุล Aloe",
+      "appliedLabel": "ว่านหางจระเข้เป็นพืชอวบน้ำชนิดหนึ่งในสกุล Aloe"
+    },
+    {
+      "lang": "th",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "น้ำมันอาร์แกนได้มาจากต้นอาร์แกน",
+      "appliedLabel": "น้ำมันอาร์แกนได้มาจากต้นอาร์แกน"
+    },
+    {
+      "lang": "tr",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Aloe vera, Aloe cinsine ait bir sukulent bitki türüdür.",
+      "appliedLabel": "Aloe vera, Aloe cinsine ait bir sukulent bitki türüdür."
+    },
+    {
+      "lang": "tr",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Argan yağı argan ağacından elde edilir.",
+      "appliedLabel": "Argan yağı argan ağacından elde edilir."
+    },
+    {
+      "lang": "uk",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Алое вера — вид сукулентної рослини з роду Aloe.",
+      "appliedLabel": "Алое вера — вид сукулентної рослини з роду Aloe."
+    },
+    {
+      "lang": "uk",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Арганову олію отримують з арганового дерева.",
+      "appliedLabel": "Арганову олію отримують з арганового дерева."
+    },
+    {
+      "lang": "ur",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "ایلو ویرا Aloe جنس کی ایک گودے دار پودے کی نوع ہے۔",
+      "appliedLabel": "ایلو ویرا Aloe جنس کی ایک گودے دار پودے کی نوع ہے۔"
+    },
+    {
+      "lang": "ur",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "آرگن کا تیل آرگن کے درخت سے حاصل ہوتا ہے۔",
+      "appliedLabel": "آرگن کا تیل آرگن کے درخت سے حاصل ہوتا ہے۔"
+    },
+    {
+      "lang": "vi",
+      "key": "d:off-aloe-vera",
+      "source": "ALOE VERA is a succulent plant species of the genus Aloe.",
+      "authoredLabel": "Nha đam là một loài thực vật mọng nước thuộc chi Aloe.",
+      "appliedLabel": "Nha đam là một loài thực vật mọng nước thuộc chi Aloe."
+    },
+    {
+      "lang": "vi",
+      "key": "d:off-argan-oil",
+      "source": "argan oil is found in argan tree",
+      "authoredLabel": "Dầu argan có nguồn gốc từ cây argan.",
+      "appliedLabel": "Dầu argan có nguồn gốc từ cây argan."
+    }
+  ]
+}

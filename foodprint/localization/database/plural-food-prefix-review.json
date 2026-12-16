@@ -1,0 +1,1251 @@
+{
+  "schema": 1,
+  "method": "Finite reviewed plural headings reuse the existing whole singular food and exactly the same closed source qualifiers. Unknown qualifiers still reject the entire row. Peppers is excluded because generic pepper can mean a different substance. No runtime stemming, ingredient inference, recipes, IDs, brands or exposure changes.",
+  "prefixes": {
+    "apples": "apple",
+    "apricots": "apricot",
+    "pears": "pear",
+    "syrups": "syrup",
+    "ice creams": "ice cream",
+    "plums": "plum",
+    "waffles": "waffle",
+    "figs": "fig",
+    "meatballs": "meatball",
+    "tortillas": "tortilla",
+    "oranges": "orange",
+    "sugars": "sugar",
+    "prunes": "prune",
+    "rutabagas": "rutabaga",
+    "melons": "melon",
+    "persimmons": "persimmon",
+    "avocados": "avocado",
+    "guavas": "guava",
+    "bananas": "banana",
+    "lemons": "lemon",
+    "kumquats": "kumquat",
+    "limes": "lime",
+    "clementines": "clementine",
+    "wheat flours": "wheat flour",
+    "pomegranates": "pomegranate",
+    "mangos": "mango",
+    "nectarines": "nectarine",
+    "papayas": "papaya",
+    "cranberries": "cranberry",
+    "peaches": "peach",
+    "sweet potatoes": "sweet potato"
+  },
+  "sourceRows": [
+    {
+      "key": "m:apples raw fuji with skin includes foods for usdas food distribution program",
+      "name": "apples raw fuji with skin includes foods for usdas food distribution program",
+      "source": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw red delicious with skin includes foods for usdas food distribution program",
+      "name": "apples raw red delicious with skin includes foods for usdas food distribution program",
+      "source": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw golden delicious with skin",
+      "name": "apples raw golden delicious with skin",
+      "source": "Apples, raw, golden delicious, with skin",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw granny smith with skin includes foods for usdas food distribution program",
+      "name": "apples raw granny smith with skin includes foods for usdas food distribution program",
+      "source": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw gala with skin includes foods for usdas food distribution program",
+      "name": "apples raw gala with skin includes foods for usdas food distribution program",
+      "source": "Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw with skin includes foods for usdas food distribution program",
+      "name": "apples raw with skin includes foods for usdas food distribution program",
+      "source": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw without skin",
+      "name": "apples raw without skin",
+      "source": "Apples, raw, without skin",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples dehydrated low moisture sulfured stewed",
+      "name": "apples dehydrated low moisture sulfured stewed",
+      "source": "Apples, dehydrated (low moisture), sulfured, stewed",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples dried sulfured uncooked",
+      "name": "apples dried sulfured uncooked",
+      "source": "Apples, dried, sulfured, uncooked",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples dried sulfured stewed without added sugar",
+      "name": "apples dried sulfured stewed without added sugar",
+      "source": "Apples, dried, sulfured, stewed, without added sugar",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples dried sulfured stewed with added sugar",
+      "name": "apples dried sulfured stewed with added sugar",
+      "source": "Apples, dried, sulfured, stewed, with added sugar",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples frozen unsweetened unheated includes foods for usdas food distribution program",
+      "name": "apples frozen unsweetened unheated includes foods for usdas food distribution program",
+      "source": "Apples, frozen, unsweetened, unheated (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw without skin cooked boiled",
+      "name": "apples raw without skin cooked boiled",
+      "source": "Apples, raw, without skin, cooked, boiled",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples raw without skin cooked microwave",
+      "name": "apples raw without skin cooked microwave",
+      "source": "Apples, raw, without skin, cooked, microwave",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples canned sweetened sliced drained heated",
+      "name": "apples canned sweetened sliced drained heated",
+      "source": "Apples, canned, sweetened, sliced, drained, heated",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples dehydrated low moisture sulfured uncooked",
+      "name": "apples dehydrated low moisture sulfured uncooked",
+      "source": "Apples, dehydrated (low moisture), sulfured, uncooked",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apples frozen unsweetened heated includes foods for usdas food distribution program",
+      "name": "apples frozen unsweetened heated includes foods for usdas food distribution program",
+      "source": "Apples, frozen, unsweetened, heated (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apples",
+      "basePrefix": "apple"
+    },
+    {
+      "key": "m:apricots canned heavy syrup drained",
+      "name": "apricots canned heavy syrup drained",
+      "source": "Apricots, canned, heavy syrup, drained",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots raw",
+      "name": "apricots raw",
+      "source": "Apricots, raw",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned water pack with skin solids and liquids",
+      "name": "apricots canned water pack with skin solids and liquids",
+      "source": "Apricots, canned, water pack, with skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned heavy syrup pack with skin solids and liquids",
+      "name": "apricots canned heavy syrup pack with skin solids and liquids",
+      "source": "Apricots, canned, heavy syrup pack, with skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned heavy syrup pack without skin solids and liquids",
+      "name": "apricots canned heavy syrup pack without skin solids and liquids",
+      "source": "Apricots, canned, heavy syrup pack, without skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned extra heavy syrup pack without skin solids and liquids",
+      "name": "apricots canned extra heavy syrup pack without skin solids and liquids",
+      "source": "Apricots, canned, extra heavy syrup pack, without skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots dehydrated low moisture sulfured uncooked",
+      "name": "apricots dehydrated low moisture sulfured uncooked",
+      "source": "Apricots, dehydrated (low-moisture), sulfured, uncooked",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots frozen sweetened",
+      "name": "apricots frozen sweetened",
+      "source": "Apricots, frozen, sweetened",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned water pack without skin solids and liquids",
+      "name": "apricots canned water pack without skin solids and liquids",
+      "source": "Apricots, canned, water pack, without skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned juice pack with skin solids and liquids",
+      "name": "apricots canned juice pack with skin solids and liquids",
+      "source": "Apricots, canned, juice pack, with skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned extra light syrup pack with skin solids and liquids includes foods for usdas food distribution program",
+      "name": "apricots canned extra light syrup pack with skin solids and liquids includes foods for usdas food distribution program",
+      "source": "Apricots, canned, extra light syrup pack, with skin, solids and liquids (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots canned light syrup pack with skin solids and liquids",
+      "name": "apricots canned light syrup pack with skin solids and liquids",
+      "source": "Apricots, canned, light syrup pack, with skin, solids and liquids",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots dehydrated low moisture sulfured stewed",
+      "name": "apricots dehydrated low moisture sulfured stewed",
+      "source": "Apricots, dehydrated (low-moisture), sulfured, stewed",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots dried sulfured uncooked",
+      "name": "apricots dried sulfured uncooked",
+      "source": "Apricots, dried, sulfured, uncooked",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots dried sulfured stewed without added sugar",
+      "name": "apricots dried sulfured stewed without added sugar",
+      "source": "Apricots, dried, sulfured, stewed, without added sugar",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:apricots dried sulfured stewed with added sugar",
+      "name": "apricots dried sulfured stewed with added sugar",
+      "source": "Apricots, dried, sulfured, stewed, with added sugar",
+      "prefix": "apricots",
+      "basePrefix": "apricot"
+    },
+    {
+      "key": "m:pears raw bartlett includes foods for usdas food distribution program",
+      "name": "pears raw bartlett includes foods for usdas food distribution program",
+      "source": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears raw red anjou",
+      "name": "pears raw red anjou",
+      "source": "Pears, raw, red anjou",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears raw bosc includes foods for usdas food distribution program",
+      "name": "pears raw bosc includes foods for usdas food distribution program",
+      "source": "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears raw green anjou includes foods for usdas food distribution program",
+      "name": "pears raw green anjou includes foods for usdas food distribution program",
+      "source": "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears asian raw",
+      "name": "pears asian raw",
+      "source": "Pears, asian, raw",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned heavy syrup drained",
+      "name": "pears canned heavy syrup drained",
+      "source": "Pears, canned, heavy syrup, drained",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears raw",
+      "name": "pears raw",
+      "source": "Pears, raw",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned water pack solids and liquids",
+      "name": "pears canned water pack solids and liquids",
+      "source": "Pears, canned, water pack, solids and liquids",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned extra heavy syrup pack solids and liquids",
+      "name": "pears canned extra heavy syrup pack solids and liquids",
+      "source": "Pears, canned, extra heavy syrup pack, solids and liquids",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears dried sulfured uncooked",
+      "name": "pears dried sulfured uncooked",
+      "source": "Pears, dried, sulfured, uncooked",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears dried sulfured stewed without added sugar",
+      "name": "pears dried sulfured stewed without added sugar",
+      "source": "Pears, dried, sulfured, stewed, without added sugar",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears dried sulfured stewed with added sugar",
+      "name": "pears dried sulfured stewed with added sugar",
+      "source": "Pears, dried, sulfured, stewed, with added sugar",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned juice pack solids and liquids",
+      "name": "pears canned juice pack solids and liquids",
+      "source": "Pears, canned, juice pack, solids and liquids",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned extra light syrup pack solids and liquids includes foods for usdas food distribution program",
+      "name": "pears canned extra light syrup pack solids and liquids includes foods for usdas food distribution program",
+      "source": "Pears, canned, extra light syrup pack, solids and liquids (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned light syrup pack solids and liquids",
+      "name": "pears canned light syrup pack solids and liquids",
+      "source": "Pears, canned, light syrup pack, solids and liquids",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:pears canned heavy syrup pack solids and liquids",
+      "name": "pears canned heavy syrup pack solids and liquids",
+      "source": "Pears, canned, heavy syrup pack, solids and liquids",
+      "prefix": "pears",
+      "basePrefix": "pear"
+    },
+    {
+      "key": "m:syrups table blends pancake with butter",
+      "name": "syrups table blends pancake with butter",
+      "source": "Syrups, table blends, pancake, with butter",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups grenadine",
+      "name": "syrups grenadine",
+      "source": "Syrups, grenadine",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups chocolate fudge type",
+      "name": "syrups chocolate fudge type",
+      "source": "Syrups, chocolate, fudge-type",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups corn dark",
+      "name": "syrups corn dark",
+      "source": "Syrups, corn, dark",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups corn light",
+      "name": "syrups corn light",
+      "source": "Syrups, corn, light",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups table blends pancake with 2 maple",
+      "name": "syrups table blends pancake with 2 maple",
+      "source": "Syrups, table blends, pancake, with 2% maple",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups table blends corn refiner and sugar",
+      "name": "syrups table blends corn refiner and sugar",
+      "source": "Syrups, table blends, corn, refiner, and sugar",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups table blends pancake reduced calorie",
+      "name": "syrups table blends pancake reduced calorie",
+      "source": "Syrups, table blends, pancake, reduced-calorie",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups table blends pancake",
+      "name": "syrups table blends pancake",
+      "source": "Syrups, table blends, pancake",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups corn high fructose",
+      "name": "syrups corn high fructose",
+      "source": "Syrups, corn, high-fructose",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups malt",
+      "name": "syrups malt",
+      "source": "Syrups, malt",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups maple",
+      "name": "syrups maple",
+      "source": "Syrups, maple",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups sorghum",
+      "name": "syrups sorghum",
+      "source": "Syrups, sorghum",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups sugar free",
+      "name": "syrups sugar free",
+      "source": "Syrups, sugar free",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:syrups table blends pancake with 2 maple with added potassium",
+      "name": "syrups table blends pancake with 2 maple with added potassium",
+      "source": "Syrups, table blends, pancake, with 2% maple, with added potassium",
+      "prefix": "syrups",
+      "basePrefix": "syrup"
+    },
+    {
+      "key": "m:ice creams vanilla light",
+      "name": "ice creams vanilla light",
+      "source": "Ice creams, vanilla, light",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams vanilla rich",
+      "name": "ice creams vanilla rich",
+      "source": "Ice creams, vanilla, rich",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams vanilla",
+      "name": "ice creams vanilla",
+      "source": "Ice creams, vanilla",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams vanilla light soft serve",
+      "name": "ice creams vanilla light soft serve",
+      "source": "Ice creams, vanilla, light, soft-serve",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams chocolate light",
+      "name": "ice creams chocolate light",
+      "source": "Ice creams, chocolate, light",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams french vanilla soft serve",
+      "name": "ice creams french vanilla soft serve",
+      "source": "Ice creams, french vanilla, soft-serve",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams chocolate rich",
+      "name": "ice creams chocolate rich",
+      "source": "Ice creams, chocolate, rich",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams chocolate",
+      "name": "ice creams chocolate",
+      "source": "Ice creams, chocolate",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams strawberry",
+      "name": "ice creams strawberry",
+      "source": "Ice creams, strawberry",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams vanilla light no sugar added",
+      "name": "ice creams vanilla light no sugar added",
+      "source": "Ice creams, vanilla, light, no sugar added",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams chocolate light no sugar added",
+      "name": "ice creams chocolate light no sugar added",
+      "source": "Ice creams, chocolate, light, no sugar added",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams regular low carbohydrate chocolate",
+      "name": "ice creams regular low carbohydrate chocolate",
+      "source": "Ice creams, regular, low carbohydrate, chocolate",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams vanilla fat free",
+      "name": "ice creams vanilla fat free",
+      "source": "Ice creams, vanilla, fat free",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:ice creams regular low carbohydrate vanilla",
+      "name": "ice creams regular low carbohydrate vanilla",
+      "source": "Ice creams, regular, low carbohydrate, vanilla",
+      "prefix": "ice creams",
+      "basePrefix": "ice cream"
+    },
+    {
+      "key": "m:plums dried prunes stewed without added sugar",
+      "name": "plums dried prunes stewed without added sugar",
+      "source": "Plums, dried (prunes), stewed, without added sugar",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums dried prunes stewed with added sugar",
+      "name": "plums dried prunes stewed with added sugar",
+      "source": "Plums, dried (prunes), stewed, with added sugar",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums dried prunes uncooked",
+      "name": "plums dried prunes uncooked",
+      "source": "Plums, dried (prunes), uncooked",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned heavy syrup drained",
+      "name": "plums canned heavy syrup drained",
+      "source": "Plums, canned, heavy syrup, drained",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned purple heavy syrup pack solids and liquids",
+      "name": "plums canned purple heavy syrup pack solids and liquids",
+      "source": "Plums, canned, purple, heavy syrup pack, solids and liquids",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned purple extra heavy syrup pack solids and liquids",
+      "name": "plums canned purple extra heavy syrup pack solids and liquids",
+      "source": "Plums, canned, purple, extra heavy syrup pack, solids and liquids",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums wild northern plains indians",
+      "name": "plums wild northern plains indians",
+      "source": "Plums, wild (Northern Plains Indians)",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums raw",
+      "name": "plums raw",
+      "source": "Plums, raw",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned purple water pack solids and liquids",
+      "name": "plums canned purple water pack solids and liquids",
+      "source": "Plums, canned, purple, water pack, solids and liquids",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned purple juice pack solids and liquids",
+      "name": "plums canned purple juice pack solids and liquids",
+      "source": "Plums, canned, purple, juice pack, solids and liquids",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:plums canned purple light syrup pack solids and liquids",
+      "name": "plums canned purple light syrup pack solids and liquids",
+      "source": "Plums, canned, purple, light syrup pack, solids and liquids",
+      "prefix": "plums",
+      "basePrefix": "plum"
+    },
+    {
+      "key": "m:waffles buttermilk frozen ready to heat",
+      "name": "waffles buttermilk frozen ready to heat",
+      "source": "Waffles, buttermilk, frozen, ready-to-heat",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles chocolate chip frozen ready to heat",
+      "name": "waffles chocolate chip frozen ready to heat",
+      "source": "Waffles, chocolate chip, frozen, ready-to-heat",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles whole wheat lowfat frozen ready to heat",
+      "name": "waffles whole wheat lowfat frozen ready to heat",
+      "source": "Waffles, whole wheat, lowfat, frozen, ready-to-heat",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles gluten free frozen ready to heat",
+      "name": "waffles gluten free frozen ready to heat",
+      "source": "Waffles, gluten-free, frozen, ready-to-heat",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles plain frozen ready to heat",
+      "name": "waffles plain frozen ready to heat",
+      "source": "Waffles, plain, frozen, ready-to-heat",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles plain prepared from recipe",
+      "name": "waffles plain prepared from recipe",
+      "source": "Waffles, plain, prepared from recipe",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:waffles plain frozen ready to heat toasted",
+      "name": "waffles plain frozen ready to heat toasted",
+      "source": "Waffles, plain, frozen, ready -to-heat, toasted",
+      "prefix": "waffles",
+      "basePrefix": "waffle"
+    },
+    {
+      "key": "m:figs raw",
+      "name": "figs raw",
+      "source": "Figs, raw",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs canned water pack solids and liquids",
+      "name": "figs canned water pack solids and liquids",
+      "source": "Figs, canned, water pack, solids and liquids",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs canned light syrup pack solids and liquids",
+      "name": "figs canned light syrup pack solids and liquids",
+      "source": "Figs, canned, light syrup pack, solids and liquids",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs canned heavy syrup pack solids and liquids",
+      "name": "figs canned heavy syrup pack solids and liquids",
+      "source": "Figs, canned, heavy syrup pack, solids and liquids",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs canned extra heavy syrup pack solids and liquids",
+      "name": "figs canned extra heavy syrup pack solids and liquids",
+      "source": "Figs, canned, extra heavy syrup pack, solids and liquids",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs dried uncooked",
+      "name": "figs dried uncooked",
+      "source": "Figs, dried, uncooked",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:figs dried stewed",
+      "name": "figs dried stewed",
+      "source": "Figs, dried, stewed",
+      "prefix": "figs",
+      "basePrefix": "fig"
+    },
+    {
+      "key": "m:meatballs puerto rican style",
+      "name": "meatballs puerto rican style",
+      "source": "Meatballs, Puerto Rican style",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:meatballs ns as to type of meat with sauce",
+      "name": "meatballs ns as to type of meat with sauce",
+      "source": "Meatballs, NS as to type of meat, with sauce",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:meatballs with breading ns as to type of meat with gravy",
+      "name": "meatballs with breading ns as to type of meat with gravy",
+      "source": "Meatballs, with breading, NS as to type of meat, with gravy",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:meatballs swedish in gravy with noodles diet frozen meal",
+      "name": "meatballs swedish in gravy with noodles diet frozen meal",
+      "source": "Meatballs, Swedish, in gravy, with noodles, diet frozen meal",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:meatballs meatless",
+      "name": "meatballs meatless",
+      "source": "Meatballs, meatless",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:meatballs frozen italian style",
+      "name": "meatballs frozen italian style",
+      "source": "Meatballs, frozen, Italian style",
+      "prefix": "meatballs",
+      "basePrefix": "meatball"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry flour shelf stable",
+      "name": "tortillas ready to bake or fry flour shelf stable",
+      "source": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry corn without added salt",
+      "name": "tortillas ready to bake or fry corn without added salt",
+      "source": "Tortillas, ready-to-bake or -fry, corn, without added salt",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry flour without added calcium",
+      "name": "tortillas ready to bake or fry flour without added calcium",
+      "source": "Tortillas, ready-to-bake or -fry, flour, without added calcium",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry whole wheat",
+      "name": "tortillas ready to bake or fry whole wheat",
+      "source": "Tortillas, ready-to-bake or -fry, whole wheat",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry corn",
+      "name": "tortillas ready to bake or fry corn",
+      "source": "Tortillas, ready-to-bake or -fry, corn",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:tortillas ready to bake or fry flour refrigerated",
+      "name": "tortillas ready to bake or fry flour refrigerated",
+      "source": "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+      "prefix": "tortillas",
+      "basePrefix": "tortilla"
+    },
+    {
+      "key": "m:oranges raw all commercial varieties",
+      "name": "oranges raw all commercial varieties",
+      "source": "Oranges, raw, all commercial varieties",
+      "prefix": "oranges",
+      "basePrefix": "orange"
+    },
+    {
+      "key": "m:oranges raw california valencias",
+      "name": "oranges raw california valencias",
+      "source": "Oranges, raw, California, valencias",
+      "prefix": "oranges",
+      "basePrefix": "orange"
+    },
+    {
+      "key": "m:oranges raw navels includes foods for usdas food distribution program",
+      "name": "oranges raw navels includes foods for usdas food distribution program",
+      "source": "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "oranges",
+      "basePrefix": "orange"
+    },
+    {
+      "key": "m:oranges raw florida",
+      "name": "oranges raw florida",
+      "source": "Oranges, raw, Florida",
+      "prefix": "oranges",
+      "basePrefix": "orange"
+    },
+    {
+      "key": "m:oranges raw with peel",
+      "name": "oranges raw with peel",
+      "source": "Oranges, raw, with peel",
+      "prefix": "oranges",
+      "basePrefix": "orange"
+    },
+    {
+      "key": "m:sugars brown",
+      "name": "sugars brown",
+      "source": "Sugars, brown",
+      "prefix": "sugars",
+      "basePrefix": "sugar"
+    },
+    {
+      "key": "m:sugars granulated",
+      "name": "sugars granulated",
+      "source": "Sugars, granulated",
+      "prefix": "sugars",
+      "basePrefix": "sugar"
+    },
+    {
+      "key": "m:sugars powdered",
+      "name": "sugars powdered",
+      "source": "Sugars, powdered",
+      "prefix": "sugars",
+      "basePrefix": "sugar"
+    },
+    {
+      "key": "m:sugars maple",
+      "name": "sugars maple",
+      "source": "Sugars, maple",
+      "prefix": "sugars",
+      "basePrefix": "sugar"
+    },
+    {
+      "key": "m:prunes canned heavy syrup pack solids and liquids",
+      "name": "prunes canned heavy syrup pack solids and liquids",
+      "source": "Prunes, canned, heavy syrup pack, solids and liquids",
+      "prefix": "prunes",
+      "basePrefix": "prune"
+    },
+    {
+      "key": "m:prunes dehydrated low moisture uncooked",
+      "name": "prunes dehydrated low moisture uncooked",
+      "source": "Prunes, dehydrated (low-moisture), uncooked",
+      "prefix": "prunes",
+      "basePrefix": "prune"
+    },
+    {
+      "key": "m:prunes dehydrated low moisture stewed",
+      "name": "prunes dehydrated low moisture stewed",
+      "source": "Prunes, dehydrated (low-moisture), stewed",
+      "prefix": "prunes",
+      "basePrefix": "prune"
+    },
+    {
+      "key": "m:rutabagas raw",
+      "name": "rutabagas raw",
+      "source": "Rutabagas, raw",
+      "prefix": "rutabagas",
+      "basePrefix": "rutabaga"
+    },
+    {
+      "key": "m:rutabagas cooked boiled drained without salt",
+      "name": "rutabagas cooked boiled drained without salt",
+      "source": "Rutabagas, cooked, boiled, drained, without salt",
+      "prefix": "rutabagas",
+      "basePrefix": "rutabaga"
+    },
+    {
+      "key": "m:rutabagas cooked boiled drained with salt",
+      "name": "rutabagas cooked boiled drained with salt",
+      "source": "Rutabagas, cooked, boiled, drained, with salt",
+      "prefix": "rutabagas",
+      "basePrefix": "rutabaga"
+    },
+    {
+      "key": "m:melons cantaloupe raw",
+      "name": "melons cantaloupe raw",
+      "source": "Melons, cantaloupe, raw",
+      "prefix": "melons",
+      "basePrefix": "melon"
+    },
+    {
+      "key": "m:melons casaba raw",
+      "name": "melons casaba raw",
+      "source": "Melons, casaba, raw",
+      "prefix": "melons",
+      "basePrefix": "melon"
+    },
+    {
+      "key": "m:melons honeydew raw",
+      "name": "melons honeydew raw",
+      "source": "Melons, honeydew, raw",
+      "prefix": "melons",
+      "basePrefix": "melon"
+    },
+    {
+      "key": "m:persimmons japanese raw",
+      "name": "persimmons japanese raw",
+      "source": "Persimmons, japanese, raw",
+      "prefix": "persimmons",
+      "basePrefix": "persimmon"
+    },
+    {
+      "key": "m:persimmons japanese dried",
+      "name": "persimmons japanese dried",
+      "source": "Persimmons, japanese, dried",
+      "prefix": "persimmons",
+      "basePrefix": "persimmon"
+    },
+    {
+      "key": "m:persimmons native raw",
+      "name": "persimmons native raw",
+      "source": "Persimmons, native, raw",
+      "prefix": "persimmons",
+      "basePrefix": "persimmon"
+    },
+    {
+      "key": "m:avocados raw all commercial varieties",
+      "name": "avocados raw all commercial varieties",
+      "source": "Avocados, raw, all commercial varieties",
+      "prefix": "avocados",
+      "basePrefix": "avocado"
+    },
+    {
+      "key": "m:avocados raw california",
+      "name": "avocados raw california",
+      "source": "Avocados, raw, California",
+      "prefix": "avocados",
+      "basePrefix": "avocado"
+    },
+    {
+      "key": "m:avocados raw florida",
+      "name": "avocados raw florida",
+      "source": "Avocados, raw, Florida",
+      "prefix": "avocados",
+      "basePrefix": "avocado"
+    },
+    {
+      "key": "m:guavas common raw",
+      "name": "guavas common raw",
+      "source": "Guavas, common, raw",
+      "prefix": "guavas",
+      "basePrefix": "guava"
+    },
+    {
+      "key": "m:guavas strawberry raw",
+      "name": "guavas strawberry raw",
+      "source": "Guavas, strawberry, raw",
+      "prefix": "guavas",
+      "basePrefix": "guava"
+    },
+    {
+      "key": "m:bananas raw",
+      "name": "bananas raw",
+      "source": "Bananas, raw",
+      "prefix": "bananas",
+      "basePrefix": "banana"
+    },
+    {
+      "key": "m:bananas dehydrated or banana powder",
+      "name": "bananas dehydrated or banana powder",
+      "source": "Bananas, dehydrated, or banana powder",
+      "prefix": "bananas",
+      "basePrefix": "banana"
+    },
+    {
+      "key": "m:lemons raw without peel",
+      "name": "lemons raw without peel",
+      "source": "Lemons, raw, without peel",
+      "prefix": "lemons",
+      "basePrefix": "lemon"
+    },
+    {
+      "key": "m:kumquats raw",
+      "name": "kumquats raw",
+      "source": "Kumquats, raw",
+      "prefix": "kumquats",
+      "basePrefix": "kumquat"
+    },
+    {
+      "key": "m:limes raw",
+      "name": "limes raw",
+      "source": "Limes, raw",
+      "prefix": "limes",
+      "basePrefix": "lime"
+    },
+    {
+      "key": "m:clementines raw",
+      "name": "clementines raw",
+      "source": "Clementines, raw",
+      "prefix": "clementines",
+      "basePrefix": "clementine"
+    },
+    {
+      "key": "m:wheat flours bread unenriched",
+      "name": "wheat flours bread unenriched",
+      "source": "Wheat flours, bread, unenriched",
+      "prefix": "wheat flours",
+      "basePrefix": "wheat flour"
+    },
+    {
+      "key": "m:pomegranates raw",
+      "name": "pomegranates raw",
+      "source": "Pomegranates, raw",
+      "prefix": "pomegranates",
+      "basePrefix": "pomegranate"
+    },
+    {
+      "key": "m:mangos raw",
+      "name": "mangos raw",
+      "source": "Mangos, raw",
+      "prefix": "mangos",
+      "basePrefix": "mango"
+    },
+    {
+      "key": "m:nectarines raw",
+      "name": "nectarines raw",
+      "source": "Nectarines, raw",
+      "prefix": "nectarines",
+      "basePrefix": "nectarine"
+    },
+    {
+      "key": "m:papayas raw",
+      "name": "papayas raw",
+      "source": "Papayas, raw",
+      "prefix": "papayas",
+      "basePrefix": "papaya"
+    },
+    {
+      "key": "m:cranberries dried",
+      "name": "cranberries dried",
+      "source": "Cranberries, dried",
+      "prefix": "cranberries",
+      "basePrefix": "cranberry"
+    },
+    {
+      "key": "m:cranberries raw",
+      "name": "cranberries raw",
+      "source": "Cranberries, raw",
+      "prefix": "cranberries",
+      "basePrefix": "cranberry"
+    },
+    {
+      "key": "m:cranberries wild bush raw alaska native",
+      "name": "cranberries wild bush raw alaska native",
+      "source": "Cranberries, wild, bush, raw (Alaska Native)",
+      "prefix": "cranberries",
+      "basePrefix": "cranberry"
+    },
+    {
+      "key": "m:cranberries dried sweetened includes foods for usdas food distribution program",
+      "name": "cranberries dried sweetened includes foods for usdas food distribution program",
+      "source": "Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "cranberries",
+      "basePrefix": "cranberry"
+    },
+    {
+      "key": "m:peaches canned heavy syrup drained",
+      "name": "peaches canned heavy syrup drained",
+      "source": "Peaches, canned, heavy syrup, drained",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned light syrup pack solids and liquids",
+      "name": "peaches canned light syrup pack solids and liquids",
+      "source": "Peaches, canned, light syrup pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned heavy syrup pack solids and liquids",
+      "name": "peaches canned heavy syrup pack solids and liquids",
+      "source": "Peaches, canned, heavy syrup pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned extra heavy syrup pack solids and liquids",
+      "name": "peaches canned extra heavy syrup pack solids and liquids",
+      "source": "Peaches, canned, extra heavy syrup pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches spiced canned heavy syrup pack solids and liquids",
+      "name": "peaches spiced canned heavy syrup pack solids and liquids",
+      "source": "Peaches, spiced, canned, heavy syrup pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches dried sulfured stewed with added sugar",
+      "name": "peaches dried sulfured stewed with added sugar",
+      "source": "Peaches, dried, sulfured, stewed, with added sugar",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches frozen sliced sweetened",
+      "name": "peaches frozen sliced sweetened",
+      "source": "Peaches, frozen, sliced, sweetened",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches yellow raw",
+      "name": "peaches yellow raw",
+      "source": "Peaches, yellow, raw",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned water pack solids and liquids",
+      "name": "peaches canned water pack solids and liquids",
+      "source": "Peaches, canned, water pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned juice pack solids and liquids",
+      "name": "peaches canned juice pack solids and liquids",
+      "source": "Peaches, canned, juice pack, solids and liquids",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches canned extra light syrup solids and liquids includes foods for usdas food distribution program",
+      "name": "peaches canned extra light syrup solids and liquids includes foods for usdas food distribution program",
+      "source": "Peaches, canned, extra light syrup, solids and liquids (Includes foods for USDA's Food Distribution Program)",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches dehydrated low moisture sulfured uncooked",
+      "name": "peaches dehydrated low moisture sulfured uncooked",
+      "source": "Peaches, dehydrated (low-moisture), sulfured, uncooked",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches dehydrated low moisture sulfured stewed",
+      "name": "peaches dehydrated low moisture sulfured stewed",
+      "source": "Peaches, dehydrated (low-moisture), sulfured, stewed",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches dried sulfured uncooked",
+      "name": "peaches dried sulfured uncooked",
+      "source": "Peaches, dried, sulfured, uncooked",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:peaches dried sulfured stewed without added sugar",
+      "name": "peaches dried sulfured stewed without added sugar",
+      "source": "Peaches, dried, sulfured, stewed, without added sugar",
+      "prefix": "peaches",
+      "basePrefix": "peach"
+    },
+    {
+      "key": "m:sweet potatoes french fried frozen as packaged salt added in processing",
+      "name": "sweet potatoes french fried frozen as packaged salt added in processing",
+      "source": "Sweet Potatoes, french fried, frozen as packaged, salt added in processing",
+      "prefix": "sweet potatoes",
+      "basePrefix": "sweet potato"
+    },
+    {
+      "key": "m:sweet potatoes french fried crosscut frozen unprepared",
+      "name": "sweet potatoes french fried crosscut frozen unprepared",
+      "source": "Sweet Potatoes, french fried, crosscut, frozen, unprepared",
+      "prefix": "sweet potatoes",
+      "basePrefix": "sweet potato"
+    }
+  ],
+  "sourceDigest": "e744f94fdcc2be66ccd7af72af3d4cefe84b45a4ef67e2fecb8edf633f89880b"
+}

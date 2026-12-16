@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "nativeTerms": 258,
+  "method": "Exact whole fruit packing fields only. Syrup strength categories stay relative, without invented sugar percentages; juice is not assumed to be the same fruit. Water packing is not raw/cooked preparation. With skin means skin is present, not that it was eaten. Source drained/solids/liquids, added sugar and preparation qualifiers remain separate and mandatory. No actual product ingredients or exposure changes.",
+  "mappings": [
+    {
+      "prefix": "peach",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "pear",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "raspberries",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "apricots",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "cherries, sour",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "cherries",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "prunes",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "strawberries",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "blueberries",
+      "field": "light syrup",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "blueberries",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "peaches",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "pears",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "plums",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "apples",
+      "field": "with skin",
+      "value": "withSkinPresent"
+    },
+    {
+      "prefix": "peaches",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "peaches",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "peaches",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "pears",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "pears",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "plums",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "plums",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "papaya",
+      "field": "heavy syrup",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "peaches",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "peaches",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "peaches",
+      "field": "extra light syrup",
+      "value": "packedInExtraLightSyrup"
+    },
+    {
+      "prefix": "pears",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "pears",
+      "field": "extra light syrup pack",
+      "value": "packedInExtraLightSyrup"
+    },
+    {
+      "prefix": "pears",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "pears",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "plums",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "plums",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "plums",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "apples",
+      "field": "without skin",
+      "value": "withoutSkinPresent"
+    },
+    {
+      "prefix": "apricots",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "apricots",
+      "field": "with skin",
+      "value": "withSkinPresent"
+    },
+    {
+      "prefix": "apricots",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "apricots",
+      "field": "without skin",
+      "value": "withoutSkinPresent"
+    },
+    {
+      "prefix": "apricots",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "cherries, sour",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "cherries, sour",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "cherries",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "figs",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "figs",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "figs",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "figs",
+      "field": "extra heavy syrup pack",
+      "value": "packedInExtraHeavySyrup"
+    },
+    {
+      "prefix": "grapefruit",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "grapefruit",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "grapefruit",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "apricots",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "apricots",
+      "field": "extra light syrup pack",
+      "value": "packedInExtraLightSyrup"
+    },
+    {
+      "prefix": "apricots",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "cherries, sour",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "cherries",
+      "field": "water pack",
+      "value": "packedInWater"
+    },
+    {
+      "prefix": "cherries",
+      "field": "juice pack",
+      "value": "packedInJuice"
+    },
+    {
+      "prefix": "cherries",
+      "field": "light syrup pack",
+      "value": "packedInLightSyrup"
+    },
+    {
+      "prefix": "cherries",
+      "field": "heavy syrup pack",
+      "value": "packedInHeavySyrup"
+    }
+  ]
+}

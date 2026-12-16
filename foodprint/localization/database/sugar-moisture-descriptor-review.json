@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Finite complete source fields. No added sugar is not sugar-free; natural sugars may remain. Low moisture does not specify a water percentage, drying method, fat or sugar content. Source dehydrated state retained separately. No recipe, barcode ingredient inference, exposure or clinical calculation changes.",
+  "mappings": [
+    {
+      "prefix": "plums",
+      "field": "without added sugar",
+      "value": "noSugarAdded"
+    },
+    {
+      "prefix": "plums",
+      "field": "with added sugar",
+      "value": "sugarAdded"
+    },
+    {
+      "prefix": "prunes",
+      "field": "dehydrated (low-moisture)",
+      "value": [
+        "dehydratedForm",
+        "lowMoistureState"
+      ]
+    },
+    {
+      "prefix": "peaches",
+      "field": "with added sugar",
+      "value": "sugarAdded"
+    },
+    {
+      "prefix": "pears",
+      "field": "without added sugar",
+      "value": "noSugarAdded"
+    },
+    {
+      "prefix": "pears",
+      "field": "with added sugar",
+      "value": "sugarAdded"
+    },
+    {
+      "prefix": "peaches",
+      "field": "dehydrated (low-moisture)",
+      "value": [
+        "dehydratedForm",
+        "lowMoistureState"
+      ]
+    },
+    {
+      "prefix": "peaches",
+      "field": "without added sugar",
+      "value": "noSugarAdded"
+    },
+    {
+      "prefix": "apples",
+      "field": "dehydrated (low moisture)",
+      "value": [
+        "dehydratedForm",
+        "lowMoistureState"
+      ]
+    },
+    {
+      "prefix": "apples",
+      "field": "without added sugar",
+      "value": "noSugarAdded"
+    },
+    {
+      "prefix": "apples",
+      "field": "with added sugar",
+      "value": "sugarAdded"
+    },
+    {
+      "prefix": "apricots",
+      "field": "dehydrated (low-moisture)",
+      "value": [
+        "dehydratedForm",
+        "lowMoistureState"
+      ]
+    },
+    {
+      "prefix": "apricots",
+      "field": "without added sugar",
+      "value": "noSugarAdded"
+    },
+    {
+      "prefix": "apricots",
+      "field": "with added sugar",
+      "value": "sugarAdded"
+    }
+  ]
+}

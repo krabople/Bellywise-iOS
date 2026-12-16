@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Whole beverage types, scoped to the frozen Tea and Coffee classes. English black tea is Chinese红茶/紅茶, Japanese紅茶 and Korean홍차, not a literal black-colour adjective or Chinese post-fermented黑茶. Tea type does not imply milk-free, unsweetened, caffeine level or a symptom claim. Coffee latte remains a named coffee drink, not a translation to plain milk. Iced and ordinary latte stay distinct; milk type/fat, sweetener, flavour and serving qualifiers are still mandatory. Multiple conflicting type fields hold the whole name. No ingredient, recipe, manufacturer product or exposure-ID changes.",
+  "mappings": [
+    {
+      "family": "tea",
+      "field": "green",
+      "term": "greenTeaType"
+    },
+    {
+      "family": "tea",
+      "field": "black",
+      "term": "blackTeaType"
+    },
+    {
+      "family": "beverages, tea",
+      "field": "green",
+      "term": "greenTeaType"
+    },
+    {
+      "family": "beverages, tea",
+      "field": "black",
+      "term": "blackTeaType"
+    },
+    {
+      "family": "coffee",
+      "field": "latte",
+      "term": "latteCoffee"
+    },
+    {
+      "family": "coffee",
+      "field": "iced latte",
+      "term": "icedLatteCoffee"
+    }
+  ],
+  "sources": [
+    {
+      "key": "m:coffee latte",
+      "source": "Coffee, Latte"
+    },
+    {
+      "key": "m:coffee latte nonfat",
+      "source": "Coffee, Latte, nonfat"
+    },
+    {
+      "key": "m:coffee latte with non dairy milk",
+      "source": "Coffee, Latte, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee latte flavored",
+      "source": "Coffee, Latte, flavored"
+    },
+    {
+      "key": "m:coffee latte nonfat flavored",
+      "source": "Coffee, Latte, nonfat, flavored"
+    },
+    {
+      "key": "m:coffee latte with non dairy milk flavored",
+      "source": "Coffee, Latte, with non-dairy milk, flavored"
+    },
+    {
+      "key": "m:coffee latte decaffeinated",
+      "source": "Coffee, Latte, decaffeinated"
+    },
+    {
+      "key": "m:coffee latte decaffeinated nonfat",
+      "source": "Coffee, Latte, decaffeinated, nonfat"
+    },
+    {
+      "key": "m:coffee latte decaffeinated with non dairy milk",
+      "source": "Coffee, Latte, decaffeinated, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee latte decaffeinated flavored",
+      "source": "Coffee, Latte, decaffeinated, flavored"
+    },
+    {
+      "key": "m:coffee latte decaffeinated nonfat flavored",
+      "source": "Coffee, Latte, decaffeinated, nonfat, flavored"
+    },
+    {
+      "key": "m:coffee latte decaffeinated with non dairy milk flavored",
+      "source": "Coffee, Latte, decaffeinated, with non-dairy milk, flavored"
+    },
+    {
+      "key": "m:coffee iced latte",
+      "source": "Coffee, Iced Latte"
+    },
+    {
+      "key": "m:coffee iced latte nonfat",
+      "source": "Coffee, Iced Latte, nonfat"
+    },
+    {
+      "key": "m:coffee iced latte with non dairy milk",
+      "source": "Coffee, Iced Latte, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee iced latte flavored",
+      "source": "Coffee, Iced Latte, flavored"
+    },
+    {
+      "key": "m:coffee iced latte nonfat flavored",
+      "source": "Coffee, Iced Latte, nonfat, flavored"
+    },
+    {
+      "key": "m:coffee iced latte with non dairy milk flavored",
+      "source": "Coffee, Iced Latte, with non-dairy milk, flavored"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated",
+      "source": "Coffee, Iced Latte, decaffeinated"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated nonfat",
+      "source": "Coffee, Iced Latte, decaffeinated, nonfat"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated with non dairy milk",
+      "source": "Coffee, Iced Latte, decaffeinated, with non-dairy milk"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated flavored",
+      "source": "Coffee, Iced Latte, decaffeinated, flavored"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated nonfat flavored",
+      "source": "Coffee, Iced Latte, decaffeinated, nonfat, flavored"
+    },
+    {
+      "key": "m:coffee iced latte decaffeinated with non dairy milk flavored",
+      "source": "Coffee, Iced Latte, decaffeinated, with non-dairy milk, flavored"
+    },
+    {
+      "key": "m:tea hot leaf black",
+      "source": "Tea, hot, leaf, black"
+    },
+    {
+      "key": "m:tea hot leaf black decaffeinated",
+      "source": "Tea, hot, leaf, black, decaffeinated"
+    },
+    {
+      "key": "m:tea hot leaf green",
+      "source": "Tea, hot, leaf, green"
+    },
+    {
+      "key": "m:tea hot leaf green decaffeinated",
+      "source": "Tea, hot, leaf, green, decaffeinated"
+    },
+    {
+      "key": "m:tea iced instant black unsweetened",
+      "source": "Tea, iced, instant, black, unsweetened"
+    },
+    {
+      "key": "m:tea iced instant black pre sweetened with sugar",
+      "source": "Tea, iced, instant, black, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced instant black decaffeinated pre sweetened with sugar",
+      "source": "Tea, iced, instant, black, decaffeinated, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced instant black pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, instant, black, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced instant black decaffeinated pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, instant, black, decaffeinated, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced instant black decaffeinated unsweetened",
+      "source": "Tea, iced, instant, black, decaffeinated, unsweetened"
+    },
+    {
+      "key": "m:tea iced instant green unsweetened",
+      "source": "Tea, iced, instant, green, unsweetened"
+    },
+    {
+      "key": "m:tea iced instant green pre sweetened with sugar",
+      "source": "Tea, iced, instant, green, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced instant green pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, instant, green, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced instant black unsweetened dry",
+      "source": "Tea, iced, instant, black, unsweetened, dry"
+    },
+    {
+      "key": "m:tea iced instant black pre sweetened dry",
+      "source": "Tea, iced, instant, black, pre-sweetened, dry"
+    },
+    {
+      "key": "m:tea iced brewed black pre sweetened with sugar",
+      "source": "Tea, iced, brewed, black, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced brewed black pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, brewed, black, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced brewed black unsweetened",
+      "source": "Tea, iced, brewed, black, unsweetened"
+    },
+    {
+      "key": "m:tea iced brewed black decaffeinated pre sweetened with sugar",
+      "source": "Tea, iced, brewed, black, decaffeinated, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced brewed black decaffeinated pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, brewed, black, decaffeinated, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced brewed black decaffeinated unsweetened",
+      "source": "Tea, iced, brewed, black, decaffeinated, unsweetened"
+    },
+    {
+      "key": "m:tea iced brewed green pre sweetened with sugar",
+      "source": "Tea, iced, brewed, green, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced brewed green pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, brewed, green, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced brewed green unsweetened",
+      "source": "Tea, iced, brewed, green, unsweetened"
+    },
+    {
+      "key": "m:tea iced brewed green decaffeinated pre sweetened with sugar",
+      "source": "Tea, iced, brewed, green, decaffeinated, pre-sweetened with sugar"
+    },
+    {
+      "key": "m:tea iced brewed green decaffeinated pre sweetened with low calorie sweetener",
+      "source": "Tea, iced, brewed, green, decaffeinated, pre-sweetened with low calorie sweetener"
+    },
+    {
+      "key": "m:tea iced brewed green decaffeinated unsweetened",
+      "source": "Tea, iced, brewed, green, decaffeinated, unsweetened"
+    },
+    {
+      "key": "m:tea iced bottled black",
+      "source": "Tea, iced, bottled, black"
+    },
+    {
+      "key": "m:tea iced bottled black decaffeinated",
+      "source": "Tea, iced, bottled, black, decaffeinated"
+    },
+    {
+      "key": "m:tea iced bottled black diet",
+      "source": "Tea, iced, bottled, black, diet"
+    },
+    {
+      "key": "m:tea iced bottled black decaffeinated diet",
+      "source": "Tea, iced, bottled, black, decaffeinated, diet"
+    },
+    {
+      "key": "m:tea iced bottled black unsweetened",
+      "source": "Tea, iced, bottled, black, unsweetened"
+    },
+    {
+      "key": "m:tea iced bottled black decaffeinated unsweetened",
+      "source": "Tea, iced, bottled, black, decaffeinated, unsweetened"
+    },
+    {
+      "key": "m:tea iced bottled green",
+      "source": "Tea, iced, bottled, green"
+    },
+    {
+      "key": "m:tea iced bottled green diet",
+      "source": "Tea, iced, bottled, green, diet"
+    },
+    {
+      "key": "m:tea iced bottled green unsweetened",
+      "source": "Tea, iced, bottled, green, unsweetened"
+    },
+    {
+      "key": "m:beverages tea green ready to drink ginseng and honey sweetened",
+      "source": "Beverages, tea, green, ready to drink, ginseng and honey, sweetened"
+    },
+    {
+      "key": "m:beverages tea green ready to drink diet",
+      "source": "Beverages, tea, green, ready-to-drink, diet"
+    },
+    {
+      "key": "m:beverages tea black ready to drink lemon sweetened",
+      "source": "Beverages, tea, black, ready-to-drink, lemon, sweetened"
+    },
+    {
+      "key": "m:beverages tea black ready to drink lemon diet",
+      "source": "Beverages, tea, black, ready-to-drink, lemon, diet"
+    },
+    {
+      "key": "m:beverages tea green brewed decaffeinated",
+      "source": "Beverages, tea, green, brewed, decaffeinated"
+    },
+    {
+      "key": "m:beverages tea green ready to drink unsweetened",
+      "source": "Beverages, tea, green, ready to drink, unsweetened"
+    },
+    {
+      "key": "m:beverages tea green brewed regular",
+      "source": "Beverages, tea, green, brewed, regular"
+    },
+    {
+      "key": "m:beverages tea black ready to drink decaffeinated diet",
+      "source": "Beverages, tea, black, ready to drink, decaffeinated, diet"
+    },
+    {
+      "key": "m:beverages tea black ready to drink decaffeinated",
+      "source": "Beverages, tea, black, ready to drink, decaffeinated"
+    },
+    {
+      "key": "m:beverages tea black brewed prepared with tap water",
+      "source": "Beverages, tea, black, brewed, prepared with tap water"
+    },
+    {
+      "key": "m:beverages tea green ready to drink citrus diet fortified with vitamin c",
+      "source": "Beverages, tea, green, ready-to-drink, citrus, diet, fortified with vitamin C"
+    },
+    {
+      "key": "m:beverages tea green ready to drink sweetened",
+      "source": "Beverages, tea, green, ready-to-drink, sweetened"
+    },
+    {
+      "key": "m:beverages tea green instant decaffeinated lemon unsweetened fortified with vitamin c",
+      "source": "Beverages, tea, green, instant, decaffeinated, lemon, unsweetened, fortified with vitamin C"
+    },
+    {
+      "key": "m:beverages tea black ready to drink",
+      "source": "Beverages, tea, black, ready to drink"
+    },
+    {
+      "key": "m:beverages tea black brewed prepared with distilled water",
+      "source": "Beverages, tea, black, brewed, prepared with distilled water"
+    },
+    {
+      "key": "m:beverages tea black ready to drink peach diet",
+      "source": "Beverages, tea, black, ready-to-drink, peach, diet"
+    },
+    {
+      "key": "m:beverages tea black brewed prepared with tap water decaffeinated",
+      "source": "Beverages, tea, black, brewed, prepared with tap water, decaffeinated"
+    }
+  ]
+}

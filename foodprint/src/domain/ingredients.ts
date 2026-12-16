@@ -1,7 +1,9 @@
-import { t, getLocale, offLanguage } from '../i18n';
+import { t, getLocale, offLanguage, literal } from '../i18n';
 import taxonomy from '../data/openFoodFactsIngredients.json';
+import aliasCorrections from '../data/catalogueAliasCorrections.json';
 import international from '../data/internationalIngredients.json';
 import { canonicalLabelContext } from '../i18n/labelContext';
+import { databaseLabel, databaseExactKeys, databaseSuggestions, databaseMaxWords, isSearchableCatalogueQuery, normalizeCatalogueDigits } from '../i18n/database';
 import { isPackagingText } from './ingredientTextPolicy';
 import type { Confidence, IngredientExposure } from './types';
 
@@ -30,7 +32,7 @@ export interface IngredientInfo {
   sourceUrl?: string;
 }
 
-export const normalizeIngredientText = (text: string) => text.toLowerCase().normalize('NFKD')
+export const normalizeIngredientText = (text: string) => normalizeCatalogueDigits(text.toLowerCase().normalize('NFKD'))
   .replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[-–—]/g, ' ')
   .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').replace(/\s+/g, ' ').trim();
 
@@ -74,7 +76,7 @@ const CORE_ROWS: [string, string, string[]?][] = [
   ['shellfish', 'Shellfish', ['prawn', 'prawns', 'shrimp', 'crab', 'lobster', 'mussel', 'mussels']],
   ['olive-oil', 'Olive oil', ['extra virgin olive oil']], ['vegetable-oil', 'Vegetable oil', ['sunflower oil', 'rapeseed oil', 'canola oil']],
   ['sugar', 'Sugar', ['sucrose', 'cane sugar', 'brown sugar', 'glucose', 'glucose syrup']], ['honey', 'Honey'],
-  ['maple', 'Maple syrup'], ['cocoa', 'Cocoa', ['cacao', 'cacao maigre', 'cocoa powder']], ['coffee', 'Coffee', ['ground coffee', 'roast ground coffee', 'roasted ground coffee', 'instant coffee']], ['tea', 'Tea', ['black tea', 'green tea']],
+  ['maple', 'Maple syrup'], ['cocoa', 'Cocoa', ['cacao', 'cacao maigre', 'cocoa powder', 'fat reduced cocoa']], ['coffee', 'Coffee', ['ground coffee', 'roast ground coffee', 'roasted ground coffee', 'instant coffee']], ['tea', 'Tea', ['black tea', 'green tea']],
   ['caffeine', 'Caffeine'], ['carbonation', 'Carbonation', ['carbon dioxide', 'carbonated water']],
   ['peppermint', 'Peppermint'], ['chamomile', 'Chamomile', ['camomile']],
   ['alcohol', 'Alcohol', ['ethanol']], ['sorbitol', 'Sorbitol', ['e420']], ['mannitol', 'Mannitol', ['e421']],
@@ -96,7 +98,10 @@ const CORE_ROWS: [string, string, string[]?][] = [
   ['sulphites', 'Sulphites', ['sulphites', 'sulfites', 'sulphur dioxide', 'sulfur dioxide', 'e220']],
 ];
 
-const core = CORE_ROWS.map(([id, name, aliases = []]) => ({ id, name, aliases: [...new Set([name, ...aliases].map(normalizeIngredientText))] }));
+const core = CORE_ROWS.map(([id, name, aliases = []]) => {
+  const names = [name, ...aliases].map(normalizeIngredientText);
+  return { id, name, aliases: [...new Set(names.flatMap(alias => [alias, ...inflectionCandidates(alias)]))] };
+});
 const coreAliasOwner = new Map<string, IngredientRecord>();
 for (const record of core) for (const alias of record.aliases) coreAliasOwner.set(alias, record);
 const aliasOwner = new Map<string, IngredientRecord>();
@@ -123,10 +128,16 @@ for (const raw of taxonomy.records as IngredientRecord[]) {
 
 export const ingredientCatalog: IngredientRecord[] = combined;
 const byId = new Map(ingredientCatalog.map(record => [record.id, record]));
+// Reviewed spelling equivalents, not broad plant-family or translated-name
+// matches. Existing diary IDs stay intact; lookup/analysis share the substance.
+const equivalentIngredientIds = new Map([['off-aniseseed', 'off-aniseed']]);
 const legacyIngredientIds = new Map<string, IngredientRecord>();
 for (const raw of taxonomy.records as IngredientRecord[]) {
   const owner = aliasOwner.get(normalizeIngredientText(raw.name));
   if (owner && owner.id !== raw.id) legacyIngredientIds.set(raw.id, owner);
+}
+for (const [id, canonicalId] of equivalentIngredientIds) {
+  const canonical = byId.get(canonicalId); if (canonical) legacyIngredientIds.set(id, canonical);
 }
 const FAMILY_MODIFIERS = new Set([
   'fresh', 'raw', 'dried', 'dry', 'dehydrated', 'freeze', 'frozen', 'freeze-dried',
@@ -154,9 +165,20 @@ for (const row of international.records as { id: string; names: Record<string, s
     if (!existing) aliasOwner.set(alias, owner);
   }
 }
+// Apply corrections after taxonomy folding so existing record IDs stay stable.
+const rejectedIngredientNames = new Set<string>();
+for (const {key, alias} of aliasCorrections) {
+  if (!key.startsWith('i:')) continue;
+  const record = byId.get(key.slice(2));
+  if (record && aliasOwner.get(alias) === record) {
+    aliasOwner.delete(alias);
+    coreAliasOwner.delete(alias);
+    rejectedIngredientNames.add(alias);
+  }
+}
 const searchableAliases = new Map<string, IngredientRecord>();
 for (const record of ingredientCatalog) for (const alias of record.aliases) {
-  if (alias.length >= 2 && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
+  if (alias.length >= 2 && !rejectedIngredientNames.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
 }
 for (const [alias, record] of aliasOwner) if (alias.length >= 2 && !ambiguousAliases.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
 const maxAliasWords = Math.max(...[...searchableAliases.keys()].map(alias => alias.split(' ').length));
@@ -169,6 +191,8 @@ const maxAliasWords = Math.max(...[...searchableAliases.keys()].map(alias => ali
 
 
 function canonicalFamily(record: IngredientRecord): IngredientRecord {
+  const equivalent = byId.get(equivalentIngredientIds.get(record.id) ?? '');
+  if (equivalent) return equivalent;
   const nameWords = normalizeIngredientText(record.name).split(' ').filter(Boolean);
   for (const parent of record.parents ?? []) {
     const parentName = normalizeIngredientText(parent);
@@ -199,14 +223,52 @@ function inflectionCandidates(value: string): string[] {
   return [...stems].filter(Boolean).map(candidate => [...words, candidate].join(' '));
 }
 
+const localizedOwners = new Map<string, IngredientRecord>();
+// The catalogue's white lentil is split black gram. Stripping "white"
+// would route it to the unrelated lentil family.
+const retainExactIngredientOwner = new Set([
+  'off-white-lentil','off-green-bean','off-orange-essential-oil','off-orange-juice',
+  'off-organic-apple-juice','off-organic-yerba-mate-leaves','off-whole-goat-milk',
+  'off-dehydrated-broth','off-dehydrated-pork-broth','off-fortified-wheat-flour',
+  'off-cooked-chickpeas','off-fresh-glasswort','off-roasted-almonds',
+  'off-roasted-lamb-leg','off-roasted-lamb-shoulders','off-whole-dried-peas','off-whole-walnuts',
+]);
+function sameEnglishOwner(record: IngredientRecord): IngredientRecord {
+  if (retainExactIngredientOwner.has(record.id)) return record;
+  const cached = localizedOwners.get(record.id); if (cached) return cached;
+  const englishName = canonicalLabelContext(record.name);
+  const clean = stripQualifiers(englishName.replace(/\b(?:gluten|lactose)\s+free\b/gi, '').replace(/\([^)]*\)/g, '')).replace(/^gluten\s+free\s+/, '');
+  const candidates = [clean, ...inflectionCandidates(clean), normalizeIngredientText(record.name)];
+  const match = candidates.map(candidate => aliasOwner.get(candidate)).find(Boolean) ?? record;
+  const owner = canonicalFamily(match); localizedOwners.set(record.id, owner); return owner;
+}
+function localizedIngredientOwner(value: string): IngredientRecord | undefined {
+  const owners = databaseExactKeys('i', value).map(key => byId.get(key.slice(2))).filter((record): record is IngredientRecord => Boolean(record)).map(sameEnglishOwner);
+  const unique = new Map(owners.map(record => [record.id, record]));
+  return unique.size === 1 ? [...unique.values()][0] : undefined;
+}
+
+/** Resolve a frozen catalogue ID through the existing English spelling/family rules. */
+export function catalogueIngredientRecord(id:string):IngredientRecord|undefined{
+ const record=byId.get(id)??legacyIngredientIds.get(id);
+ return record?canonicalFamily(record):undefined;
+}
+
 export function findIngredientRecord(value: string, custom: IngredientRecord[] = []): IngredientRecord | undefined {
+  const original = value;
   value = canonicalLabelContext(value);
   const normalized = normalizeIngredientText(value);
   if (!normalized || exclusions.test(normalized)) return undefined;
   const clean = stripQualifiers(value.replace(/\b(?:gluten|lactose)\s+free\b/gi, '').replace(/\([^)]*\)/g, '')).replace(/^gluten\s+free\s+/, '');
   const candidates = [clean, ...inflectionCandidates(clean), normalized];
   const customMatch = custom.find(record => [record.name, ...record.aliases].some(alias => candidates.includes(normalizeIngredientText(alias))));
-  const match = customMatch ?? candidates.map(candidate => aliasOwner.get(candidate)).find(Boolean) ?? byId.get(clean) ?? byId.get(normalized.replace(/^en /, ''));
+  const local = localizedIngredientOwner(original) ?? localizedIngredientOwner(value);
+  if (!customMatch && !local && rejectedIngredientNames.has(normalized)) return undefined;
+  if (!customMatch && !local && (databaseExactKeys('i', original).length || databaseExactKeys('i', value).length)) return undefined;
+  const specific = [normalized, ...inflectionCandidates(normalized)]
+    .map(candidate => aliasOwner.get(candidate))
+    .find(record => record && retainExactIngredientOwner.has(record.id));
+  const match = customMatch ?? local ?? specific ?? candidates.map(candidate => localizedIngredientOwner(candidate) ?? aliasOwner.get(candidate)).find(Boolean) ?? byId.get(clean) ?? byId.get(normalized.replace(/^en /, ''));
   const canonical = match && !customMatch ? canonicalFamily(match) : match;
   return canonical && ingredientExclusions(value).includes(canonical.id) ? undefined : canonical;
 }
@@ -216,20 +278,24 @@ export function findIngredientRecord(value: string, custom: IngredientRecord[] =
  * Multi-ingredient OCR runs are accepted only when catalogue phrases cover most words.
  */
 export function matchIngredientPhrases(value: string, custom: IngredientRecord[] = []): IngredientRecord[] {
+  const original = value;
   value = canonicalLabelContext(value);
   const normalized = normalizeIngredientText(value);
   if (!normalized || isPackagingText(value) || exclusions.test(normalized) || /\b(?:may contain|allergy advice|allergen information|free from|does not contain)\b/.test(normalized)) return [];
   const exact = findIngredientRecord(value, custom);
   if (exact) return [exact];
+  // A known whole name can have several meanings in a language. Keep that
+  // choice intact rather than inventing ingredients from its individual words.
+  if (databaseExactKeys('i', original).length || databaseExactKeys('i', value).length) return [];
   const words = stripQualifiers(value).split(' ').filter(Boolean);
   const matches: { record: IngredientRecord; words: number }[] = [];
   let matchedWords = 0;
   for (let index = 0; index < words.length;) {
     let found: IngredientRecord | undefined;
     let used = 0;
-    for (let size = Math.min(maxAliasWords, words.length - index); size > 0; size -= 1) {
+    for (let size = Math.min(Math.max(maxAliasWords, databaseMaxWords('i')), words.length - index); size > 0; size -= 1) {
       const phrase = words.slice(index, index + size).join(' ');
-      found = custom.find(record => [record.name, ...record.aliases].some(alias => normalizeIngredientText(alias) === phrase)) ?? searchableAliases.get(phrase);
+      found = custom.find(record => [record.name, ...record.aliases].some(alias => normalizeIngredientText(alias) === phrase)) ?? localizedIngredientOwner(phrase) ?? searchableAliases.get(phrase);
       if (found) { used = size; break; }
     }
     if (found) { matches.push({ record: canonicalFamily(found), words: used }); matchedWords += used; index += used; }
@@ -254,9 +320,9 @@ function diceSimilarity(a: string, b: string): number {
 
 export function suggestIngredientRecords(value: string, limit = 5, custom: IngredientRecord[] = []): IngredientRecord[] {
   const query = normalizeIngredientText(value);
-  if (query.length < 2) return [];
+  if (!isSearchableCatalogueQuery(value)) return [];
   const ranked = [...custom, ...ingredientCatalog].map(record => {
-    const score = Math.max(...[record.name, ...record.aliases].map(alias => {
+    const score = Math.max(...[record.name, ...record.aliases.filter(alias=>!rejectedIngredientNames.has(alias))].map(alias => {
       const candidate = normalizeIngredientText(alias);
       const containment = candidate.includes(query) || query.includes(candidate) ? Math.min(candidate.length, query.length) / Math.max(candidate.length, query.length) : 0;
       return Math.max(containment, diceSimilarity(query, candidate));
@@ -270,6 +336,9 @@ export function suggestIngredientRecords(value: string, limit = 5, custom: Ingre
     if (distinct.size >= limit) break;
   }
   const local = new Map<string, IngredientRecord>();
+  for (const key of databaseSuggestions('i', value, limit)) {
+    const record = byId.get(key.slice(2)); if (record) { const owner = canonicalFamily(record); local.set(owner.id, owner); }
+  }
   for (const [alias, record] of aliasOwner) if (alias.startsWith(query) && !ambiguousAliases.has(alias)) {
     const canonical = canonicalFamily(record); local.set(canonical.id, canonical);
     if (local.size >= limit) break;
@@ -279,6 +348,11 @@ export function suggestIngredientRecords(value: string, limit = 5, custom: Ingre
 
 export function ingredientDisplayName(id: string, fallback: string): string {
   const record = byId.get(id) ?? legacyIngredientIds.get(id); if (!record) return fallback;
+  const databaseName = databaseLabel('i:' + record.id);
+  if (databaseName) {
+    const owners = databaseExactKeys('i', databaseName).map(key => byId.get(key.slice(2))).filter((item): item is IngredientRecord => Boolean(item)).map(item => sameEnglishOwner(item).id);
+    return new Set(owners).size > 1 ? `${databaseName} (${record.name})` : databaseName;
+  }
   const translated = t(record.name); if (translated !== record.name) return translated;
   const language = offLanguage(getLocale());
   if (language === 'en') return record.name;
@@ -300,8 +374,13 @@ export function ingredientFromText(text: string, confidence: Confidence = 'confi
 export function ingredientExclusions(text: string): string[] {
   const contextual = canonicalLabelContext(text);
   return ['gluten', 'lactose'].filter(id => {
-    const match = new RegExp(`\\b${id}[ -]free\\b`, 'i').exec(contextual);
-    return match !== null && !/\b(?:not|never)\s*$/i.test(contextual.slice(0, match.index));
+    const matches = contextual.matchAll(new RegExp(`\\b${id}[ -]free\\b`, 'gi'));
+    return [...matches].some(match => {
+      const before = contextual.slice(0, match.index);
+      const after = contextual.slice(match.index! + match[0].length);
+      return !/(?:(?<![\p{L}\p{M}])(?:not|never|nicht|non|pas|geen|no es|não é|non è|nie jest|není|nie je|nu este|n'est pas|ist nicht|is niet|er ikke|är inte|ei ole|δεν είναι|не является|не є|ليس|ليست|غير)\s*|不是\s*|并非\s*|並非\s*)$/iu.test(before)
+        && !/^\s*(?:ではない|ではありません|じゃない|નથી|નહિ|नहीं|নয়|ନୁହେଁ|(?:가\s*)?(?:아님|아니다|아닙니다|아닌))/u.test(after);
+    });
   });
 }
 
@@ -331,6 +410,7 @@ export function ingredientsFromNames(names: string[], confidence: Confidence = '
  */
 export function expandIngredientExposuresForAnalysis(ingredients: IngredientExposure[], context = ''): IngredientExposure[] {
   const expanded = new Map<string, IngredientExposure>();
+  const contextExclusions = ingredientExclusions(context);
   const add = (ingredient: IngredientExposure) => {
     const previous = expanded.get(ingredient.id);
     expanded.set(ingredient.id, previous?.confidence === 'confirmed'
@@ -341,9 +421,8 @@ export function expandIngredientExposuresForAnalysis(ingredients: IngredientExpo
     const canonical = legacyIngredientIds.get(original.id);
     const ingredient = canonical ? { ...original, id: canonical.id, name: canonical.name } : original;
     add(ingredient);
-    const excluded = new Set(ingredient.excludedComponents ?? []);
-    if (/\bgluten[ -]free\b/i.test(context)) excluded.add('gluten');
-    if (/\blactose[ -]free\b/i.test(context) || ingredient.id === 'lactose-free-milk') excluded.add('lactose');
+    const excluded = new Set([...(ingredient.excludedComponents ?? []), ...contextExclusions]);
+    if (ingredient.id === 'lactose-free-milk') excluded.add('lactose');
     if (['wheat', 'barley', 'rye'].includes(ingredient.id) && !excluded.has('gluten')) add({ id: 'gluten', name: 'Gluten', confidence: ingredient.confidence, derivedFrom: ingredient.id });
     if (['milk', 'yoghurt', 'cream', 'buttermilk', 'cream-cheese', 'mozzarella', 'whey'].includes(ingredient.id) && !excluded.has('lactose')) add({ id: 'lactose', name: 'Lactose', confidence: 'inferred', derivedFrom: ingredient.id });
     if (['milk', 'butter', 'ghee', 'cheese', 'hard-cheese', 'cream-cheese', 'mozzarella', 'yoghurt', 'cream', 'buttermilk', 'whey', 'casein', 'lactose-free-milk'].includes(ingredient.id)) add({ id: 'milk-protein', name: 'Milk / dairy protein', confidence: 'inferred', derivedFrom: ingredient.id });
@@ -437,7 +516,7 @@ function inferredProfile(id: string, record?: IngredientRecord): IngredientProfi
     symptomContext: 'Check the spelling and exact substance. Bellywise can still compare it with your diary, but it cannot provide a trustworthy general symptom profile for an unrecognised entry.',
   };
   return {
-    triggerLevel: 'not-common', triggerSummary: t("{0} is not widely recognised as a common food-intolerance trigger at normal food amounts.", [record.name]), commonSymptoms: [],
+    triggerLevel: 'not-common', triggerSummary: t("{0} is not widely recognised as a common food-intolerance trigger at normal food amounts.", [literal(ingredientDisplayName(record.id, record.name))]), commonSymptoms: [],
     symptomContext: 'No characteristic intolerance symptom pattern is established for this ingredient itself. If your diary repeatedly links it with symptoms, consider the portion, preparation and other ingredients eaten alongside it.',
   };
 }
@@ -450,8 +529,9 @@ export function getIngredientInfo(id: string, fallbackName?: string): Ingredient
   const name = ingredientDisplayName(id, record?.name ?? fallbackName ?? id);
   return {
     id, name, aliases: record?.aliases ?? [],
-    whatItIs: profile?.whatItIs ?? record?.description ?? t("{0} is a recognised entry in the Open Food Facts ingredient taxonomy.", [name]),
-    whereFound: profile?.whereFound ?? (record?.parents?.length ? t("Related ingredient groups: {0}.", [record.parents.join(', ')]) : 'Where it appears depends on the product and recipe. Check the exact label.'),
+    // Casein has its own catalogue description. Keep the dairy profile for symptom guidance.
+    whatItIs: (id === 'casein' ? databaseLabel('d:casein') : undefined) ?? profile?.whatItIs ?? databaseLabel('d:' + id) ?? record?.description ?? t("{0} is a recognised entry in the Open Food Facts ingredient taxonomy.", [literal(name)]),
+    whereFound: profile?.whereFound ?? (record?.parents?.length ? t("Related ingredient groups: {0}.", [literal(record.parents.map(parent => databaseLabel('g:' + parent) ?? t(parent)).join(', '))]) : 'Where it appears depends on the product and recipe. Check the exact label.'),
     triggerLevel: profile.triggerLevel, triggerSummary: profile.triggerSummary, commonSymptoms: profile.commonSymptoms, symptomContext: profile.symptomContext,
     sourceTitle: profile?.sourceTitle, sourceUrl: profile?.sourceUrl,
   };

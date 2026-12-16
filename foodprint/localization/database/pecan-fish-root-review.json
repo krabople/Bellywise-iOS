@@ -1,0 +1,433 @@
+{
+  "schema": 1,
+  "added": 69,
+  "method": "Whole pecan names and native-script international fish names. A foreign fish name is retained as a loan word where a regional vernacular can identify a different species. No mackerel=rohu, perch=tilapia, whiting=any white fish or pecan=walnut substitutions. Existing reviewed direct labels retained. Fixed source and ingredient identity required.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "جوز البقان"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "পেকান বাদাম"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "nou de pecan"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "碧根果"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "碧根果"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekan orah"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekanový ořech"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekannød"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pecannoot"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekaanipähkinä"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "noix de pécan"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "Pekannuss"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "καρύδι πεκάν"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "પેકાન નટ"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "אגוז פקאן"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "पीकान नट"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekándió"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "kacang pecan"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "noce pecan"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "ペカンナッツ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "ಪೆಕಾನ್ ಬೀಜ"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "피칸"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "kacang pekan"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "പെക്കാൻ പരിപ്പ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "पेकान नट"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekannøtt"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "ପେକାନ୍ ବାଦାମ"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "orzech pekan"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "noz-pecã"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "ਪੇਕਨ ਗਿਰੀ"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "nucă pecan"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "орех пекан"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekanový orech"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "oreh pekan"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "nuez pecana"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekannöt"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "பெக்கான் கொட்டை"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "పెకాన్ గింజ"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "ถั่วพีแคน"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "pekan cevizi"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "горіх пекан"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "پیکان گری"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-pecan-nut",
+      "source": "pecan nut",
+      "label": "hạt hồ đào pecan"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-mackerel",
+      "source": "mackerel",
+      "label": "ਮੈਕਰਲ ਮੱਛੀ"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-mackerel",
+      "source": "mackerel",
+      "label": "మాకరెల్ చేప"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-mackerel",
+      "source": "mackerel",
+      "label": "میکریل مچھلی"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-tilapia",
+      "source": "tilapia",
+      "label": "ତିଲାପିଆ ମାଛ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-perch",
+      "source": "perch",
+      "label": "ਪਰਚ ਮੱਛੀ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-trout",
+      "source": "trout",
+      "label": "ਟਰਾਊਟ ਮੱਛੀ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-whiting",
+      "source": "whiting",
+      "label": "ਵ੍ਹਾਈਟਿੰਗ ਮੱਛੀ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-tilapia",
+      "source": "tilapia",
+      "label": "ਤਿਲਾਪੀਆ ਮੱਛੀ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-perch",
+      "source": "perch",
+      "label": "பெர்ச் மீன்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-trout",
+      "source": "trout",
+      "label": "ட்ரவுட் மீன்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-whiting",
+      "source": "whiting",
+      "label": "வைட்டிங் மீன்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-perch",
+      "source": "perch",
+      "label": "పెర్చ్ చేప"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-trout",
+      "source": "trout",
+      "label": "ట్రౌట్ చేప"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-whiting",
+      "source": "whiting",
+      "label": "వైటింగ్ చేప"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-tilapia",
+      "source": "tilapia",
+      "label": "టిలాపియా చేప"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-perch",
+      "source": "perch",
+      "label": "پرچ مچھلی"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-trout",
+      "source": "trout",
+      "label": "ٹراؤٹ مچھلی"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-whiting",
+      "source": "whiting",
+      "label": "وائٹنگ مچھلی"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-tilapia",
+      "source": "tilapia",
+      "label": "تلاپیا مچھلی"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "हेरिंग मछली"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "હેરિંગ માછલી"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "ಹೆರಿಂಗ್ ಮೀನು"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "ഹെറിങ് മത്സ്യം"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "हेरिंग मासा"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "ହେରିଂ ମାଛ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "ਹੈਰਿੰਗ ਮੱਛੀ"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "హెర్రింగ్ చేప"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-herring",
+      "source": "herring",
+      "label": "ہیرنگ مچھلی"
+    }
+  ]
+}

@@ -1,0 +1,3026 @@
+{
+  "schema": 1,
+  "wholeNativeNames": 172,
+  "method": "Complete canonical generic food names, with source/key identity guards. Cream cheese stays a particular fresh-cheese type, not arbitrary cottage cheese or every fresh cheese. Sour cream is not yogurt or an asserted specific fat percentage; cultured variants remain separately qualified. Ketchup retains the ordinary table-condiment class, not Indonesian kecap/Malay kicap soy sauce. No brand, fermentation method, fat percentage, sugar level or egg/milk-free status is invented. Generic food words/real culinary loanwords are used; manufacturer names, recipes and exposures remain unchanged.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "كريمة حامضة",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "كريمة حامضة",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "جبن كريمي",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "جبن كريمي",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "مايونيز",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "مايونيز",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "مايونيز",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "كاتشب",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "كاتشب",
+      "aliases": []
+    },
+    {
+      "lang": "ar",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "كاتشب",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "সাওয়ার ক্রিম",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "সাওয়ার ক্রিম",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ক্রিম চিজ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ক্রিম চিজ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "মেয়োনিজ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "মেয়োনিজ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "মেয়োনিজ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "কেচাপ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "কেচাপ",
+      "aliases": []
+    },
+    {
+      "lang": "bn",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "কেচাপ",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "nata agra",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "nata agra",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "formatge crema",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "formatge crema",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionesa",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionesa",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionesa",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "quètxup",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "quètxup",
+      "aliases": []
+    },
+    {
+      "lang": "ca",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "quètxup",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "酸奶油",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "酸奶油",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "奶油奶酪",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "奶油奶酪",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "蛋黄酱",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "蛋黄酱",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "蛋黄酱",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "番茄调味酱（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "番茄调味酱（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "番茄调味酱（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "酸奶油",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "酸奶油",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "奶油乳酪",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "奶油乳酪",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "美乃滋",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "美乃滋",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "美乃滋",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "番茄調味醬（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "番茄調味醬（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "番茄調味醬（ketchup）",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "kiselo vrhnje",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "kiselo vrhnje",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "krem sir",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "krem sir",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "hr",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "zakysaná smetana",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "zakysaná smetana",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "smetanový sýr typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "smetanový sýr typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "cs",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "syrnet fløde (sour cream)",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "syrnet fløde (sour cream)",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "flødeost",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "flødeost",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "da",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "zure room",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "zure room",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "roomkaas",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "roomkaas",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonaise",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonaise",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonaise",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "nl",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "hapankerma",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "hapankerma",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "tuorejuusto (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "tuorejuusto (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneesi",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneesi",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneesi",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketsuppi",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketsuppi",
+      "aliases": []
+    },
+    {
+      "lang": "fi",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketsuppi",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "crème aigre",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "crème aigre",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "fromage à la crème (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "fromage à la crème (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "fr",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "saure Sahne",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "saure Sahne",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "Frischkäse vom Typ Cream Cheese",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "Frischkäse vom Typ Cream Cheese",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "Mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "Mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "Mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "Ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "Ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "de",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "Ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ξινή κρέμα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ξινή κρέμα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "τυρί κρέμα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "τυρί κρέμα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "μαγιονέζα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "μαγιονέζα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "μαγιονέζα",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "κέτσαπ",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "κέτσαπ",
+      "aliases": []
+    },
+    {
+      "lang": "el",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "κέτσαπ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ખાટી ક્રીમ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ખાટી ક્રીમ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ક્રીમ ચીઝ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ક્રીમ ચીઝ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "મેયોનેઝ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "મેયોનેઝ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "મેયોનેઝ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "કેચપ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "કેચપ",
+      "aliases": []
+    },
+    {
+      "lang": "gu",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "કેચપ",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "שמנת חמוצה",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "שמנת חמוצה",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "גבינת שמנת",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "גבינת שמנת",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "מיונז",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "מיונז",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "מיונז",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "קטשופ",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "קטשופ",
+      "aliases": []
+    },
+    {
+      "lang": "he",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "קטשופ",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "खट्टी क्रीम",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "खट्टी क्रीम",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "क्रीम चीज़",
+      "aliases": [
+        "क्रीम चीज़",
+        "क्रीम चीज"
+      ]
+    },
+    {
+      "lang": "hi",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "क्रीम चीज़",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनेज़",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनेज़",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनेज़",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "hi",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "tejföl",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "tejföl",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "krémsajt (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "krémsajt (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéz",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéz",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéz",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "hu",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "krim asam",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "krim asam",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "keju krim",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "keju krim",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayones",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayones",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayones",
+      "aliases": []
+    },
+    {
+      "lang": "id",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "saus tomat (ketchup)",
+      "aliases": [
+        "saus tomat"
+      ]
+    },
+    {
+      "lang": "id",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "saus tomat (ketchup)",
+      "aliases": [
+        "saus tomat"
+      ]
+    },
+    {
+      "lang": "id",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "saus tomat (ketchup)",
+      "aliases": [
+        "saus tomat"
+      ]
+    },
+    {
+      "lang": "it",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "panna acida",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "panna acida",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "formaggio cremoso di tipo cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "formaggio cremoso di tipo cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "it",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "サワークリーム",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "サワークリーム",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "クリームチーズ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "クリームチーズ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "マヨネーズ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "マヨネーズ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "マヨネーズ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ケチャップ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ケチャップ",
+      "aliases": []
+    },
+    {
+      "lang": "ja",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ケチャップ",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ಹುಳಿ ಕ್ರೀಮ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ಹುಳಿ ಕ್ರೀಮ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ಕ್ರೀಮ್ ಚೀಸ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ಕ್ರೀಮ್ ಚೀಸ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "ಮಯೋನೀಸ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ಮಯೋನೀಸ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ಮಯೋನೀಸ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ಕೆಚಪ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ಕೆಚಪ್",
+      "aliases": []
+    },
+    {
+      "lang": "kn",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ಕೆಚಪ್",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "사워크림",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "사워크림",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "크림치즈",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "크림치즈",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "마요네즈",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "마요네즈",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "마요네즈",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "케첩",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "케첩",
+      "aliases": []
+    },
+    {
+      "lang": "ko",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "케첩",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "krim masam",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "krim masam",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "keju krim",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "keju krim",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonis",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonis",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonis",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "sos tomato (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "sos tomato (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "ms",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "sos tomato (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "आंबट क्रीम",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "आंबट क्रीम",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "क्रीम चीज",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "क्रीम चीज",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनीज",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनीज",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "मेयोनीज",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "mr",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "केचप",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "rømme",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "rømme",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "kremost",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "kremost",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majones",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majones",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majones",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "no",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ଖଟା କ୍ରିମ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ଖଟା କ୍ରିମ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "କ୍ରିମ୍ ଚିଜ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "କ୍ରିମ୍ ଚିଜ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "ମେୟୋନିଜ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ମେୟୋନିଜ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ମେୟୋନିଜ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "କେଚପ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "କେଚପ୍",
+      "aliases": []
+    },
+    {
+      "lang": "or",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "କେଚପ୍",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "kwaśna śmietana",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "kwaśna śmietana",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "serek śmietankowy typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "serek śmietankowy typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonez",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonez",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonez",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "pl",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "natas ácidas",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "natas ácidas",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "queijo-creme",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "queijo-creme",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maionese",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "pt",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "smântână acră",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "smântână acră",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "cremă de brânză de tip cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "cremă de brânză de tip cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "maioneză",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maioneză",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "maioneză",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ro",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "сметана",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "сметана",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "сливочный сыр (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "сливочный сыр (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "ru",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "kyslá smotana",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "kyslá smotana",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "smotanový syr typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "smotanový syr typu cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonéza",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "sk",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "kečup",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "kisla smetana",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "kisla smetana",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "kremni sir (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "kremni sir (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majoneza",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "sl",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "kečap",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "nata agria",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "nata agria",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "queso crema",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "queso crema",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonesa",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonesa",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonesa",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "kétchup",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "kétchup",
+      "aliases": []
+    },
+    {
+      "lang": "es",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "kétchup",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "gräddfil (sour cream)",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "gräddfil (sour cream)",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "färskost av typen cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "färskost av typen cream cheese",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonnäs",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonnäs",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "majonnäs",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "sv",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketchup",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "സവർ ക്രീം",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "സവർ ക്രീം",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ക്രീം ചീസ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ക്രീം ചീസ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "മയോണൈസ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "മയോണൈസ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "മയോണൈസ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "കെച്ചപ്പ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "കെച്ചപ്പ്",
+      "aliases": []
+    },
+    {
+      "lang": "ml",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "കെച്ചപ്പ്",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ਖੱਟੀ ਕਰੀਮ",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ਖੱਟੀ ਕਰੀਮ",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ਕਰੀਮ ਚੀਜ਼",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ਕਰੀਮ ਚੀਜ਼",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "ਮੈਯੋਨੀਜ਼",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ਮੈਯੋਨੀਜ਼",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "ਮੈਯੋਨੀਜ਼",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ਕੈਚਪ",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ਕੈਚਪ",
+      "aliases": []
+    },
+    {
+      "lang": "pa",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ਕੈਚਪ",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "சவர் கிரீம்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "சவர் கிரீம்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "கிரீம் சீஸ்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "கிரீம் சீஸ்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "மயோனெய்ஸ்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "மயோனெய்ஸ்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "மயோனெய்ஸ்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "கெட்சப்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "கெட்சப்",
+      "aliases": []
+    },
+    {
+      "lang": "ta",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "கெட்சப்",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "సవర్ క్రీమ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "సవర్ క్రీమ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "క్రీమ్ చీజ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "క్రీమ్ చీజ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "మయోనైజ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "మయోనైజ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "మయోనైజ్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "కెచప్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "కెచప్",
+      "aliases": []
+    },
+    {
+      "lang": "te",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "కెచప్",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ซาวร์ครีม",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ซาวร์ครีม",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "ครีมชีส",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "ครีมชีส",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "มายองเนส",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "มายองเนส",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "มายองเนส",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ซอสมะเขือเทศ (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ซอสมะเขือเทศ (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "th",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ซอสมะเขือเทศ (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "ekşi krema",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "ekşi krema",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "krem peynir (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "krem peynir (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonez",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonez",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "mayonez",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "ketçap",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "ketçap",
+      "aliases": []
+    },
+    {
+      "lang": "tr",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "ketçap",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "сметана",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "сметана",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "вершковий сир (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "вершковий сир (cream cheese)",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "майонез",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "uk",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "кетчуп",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "کھٹی کریم",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "کھٹی کریم",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "کریم چیز",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "کریم چیز",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "مایونیز",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "مایونیز",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "مایونیز",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "کیچپ",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "کیچپ",
+      "aliases": []
+    },
+    {
+      "lang": "ur",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "کیچپ",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-sour-cream",
+      "source": "sour cream",
+      "label": "kem chua",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "g:sour cream",
+      "source": "sour cream",
+      "label": "kem chua",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "i:cream-cheese",
+      "source": "Cream cheese",
+      "label": "phô mai kem",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "label": "phô mai kem",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-mayonnaise",
+      "source": "mayonnaise",
+      "label": "xốt mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "m:mayonnaise",
+      "source": "mayonnaise",
+      "label": "xốt mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "g:mayonnaise",
+      "source": "mayonnaise",
+      "label": "xốt mayonnaise",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-ketchup",
+      "source": "ketchup",
+      "label": "xốt cà chua (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "m:ketchup",
+      "source": "Ketchup",
+      "label": "xốt cà chua (ketchup)",
+      "aliases": []
+    },
+    {
+      "lang": "vi",
+      "key": "g:ketchup",
+      "source": "ketchup",
+      "label": "xốt cà chua (ketchup)",
+      "aliases": []
+    }
+  ]
+}

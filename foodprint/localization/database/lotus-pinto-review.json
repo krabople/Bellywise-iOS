@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "columns": [
+    [
+      "i:off-lotus-root",
+      "lotus root"
+    ],
+    [
+      "i:off-pinto-beans",
+      "pinto beans"
+    ]
+  ],
+  "method": "Complete culinary rhizome and specific bean-variety names. Keep seeds, other beans and species separate; no recipe composition inference. Existing direct and published names retain precedence.",
+  "rows": [
+    "ar|جذر اللوتس|فاصوليا بينتو",
+    "bn|পদ্মের কন্দ|পিন্টো বিনস",
+    "ca|arrel de lotus|mongetes pinto",
+    "zh-CN|莲藕|斑豆（平托豆）",
+    "zh-TW|蓮藕|斑豆（平托豆）",
+    "hr|lotosov korijen|pinto grah",
+    "cs|kořen lotosu|fazole pinto",
+    "da|lotusrod|pintobønner",
+    "nl|lotuswortel|pintobonen",
+    "fi|lootuksenjuuri|pintopavut",
+    "fr|racine de lotus|haricots pinto",
+    "de|Lotuswurzel|Pintobohnen",
+    "el|ρίζωμα λωτού|φασόλια πίντο",
+    "gu|કમળકાકડી|પિન્ટો બીન્સ",
+    "he|שורש לוטוס|שעועית פינטו",
+    "hi|कमल ककड़ी|पिंटो बीन्स",
+    "hu|lótuszgyökér|pinto bab",
+    "id|rimpang teratai (lotus)|kacang pinto",
+    "it|radice di loto|fagioli pinto",
+    "ja|れんこん|ピント豆",
+    "kn|ತಾವರೆ ಕಂದ|ಪಿಂಟೊ ಬೀನ್ಸ್",
+    "ko|연근|핀토콩",
+    "ms|akar teratai (lotus)|kacang pinto",
+    "ml|താമരക്കിഴങ്ങ്|പിന്റോ ബീൻസ്",
+    "mr|कमळकंद|पिंटो बीन्स",
+    "no|lotusrot|pintobønner",
+    "or|ପଦ୍ମ କନ୍ଦ|ପିଣ୍ଟୋ ବିନ୍ସ",
+    "pl|korzeń lotosu|fasola pinto",
+    "pt|raiz de lótus|feijão pinto",
+    "pa|ਕਮਲ ਕੱਕੜੀ|ਪਿੰਟੋ ਬੀਨਜ਼",
+    "ro|rădăcină de lotus|fasole pinto",
+    "ru|корень лотоса|фасоль пинто",
+    "sk|koreň lotosu|fazuľa pinto",
+    "sl|korenina lotosa|fižol pinto",
+    "es|raíz de loto|frijoles pintos",
+    "sv|lotusrot|pintobönor",
+    "ta|தாமரைக் கிழங்கு|பின்டோ பீன்ஸ்",
+    "te|తామర దుంప|పింటో బీన్స్",
+    "th|รากบัว|ถั่วพินโต",
+    "tr|lotus kökü|pinto fasulyesi",
+    "uk|корінь лотоса|квасоля пінто",
+    "ur|کمل ککڑی|پنٹو بینز",
+    "vi|củ sen|đậu pinto"
+  ]
+}

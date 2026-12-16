@@ -71,6 +71,8 @@ jobs:
         run: npx tsc --noEmit
       - name: Localisation completeness and interpolation safety
         run: npm run check:localization
+      - name: Full ingredient, meal and packaged-product translations
+        run: npm run check:database
       - name: Domain and parser tests
         run: npx tsx --test tests/*.test.ts
       - name: Capture bridge refuses stale or wrong-language renders

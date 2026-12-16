@@ -1,0 +1,1304 @@
+{
+  "schema": 1,
+  "authoredNames": 144,
+  "addedExactSourceKeys": 0,
+  "method": "Complete frozen generic ingredient names in Gujarati, Odia, Tamil and Telugu. Native names or culinary loanwords preserve distinct species/type and product form; bran is not assumed wheat, buckwheat is not wheat, buffalo mozzarella retains milk source, calcium caseinate remains a named compound, and caramel flavouring is not a claim that actual caramel is present. Proper food-type identifiers retained where helpful. Manufacturer/published names excluded and pre-existing authored translations preserved. No canonical IDs, ingredients, recipes or exposure rules changed.",
+  "rows": [
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "થૂલું",
+      "appliedLabel": "થૂલું"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "ଚୋକଡ଼",
+      "appliedLabel": "ଚୋକଡ଼"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "தவிடு",
+      "appliedLabel": "தவிடு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "తవుడు",
+      "appliedLabel": "తవుడు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bran-flour"
+      ],
+      "source": "bran flour",
+      "authoredLabel": "થૂલાનો લોટ",
+      "appliedLabel": "થૂલાનો લોટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bran-flour"
+      ],
+      "source": "bran flour",
+      "authoredLabel": "ଚୋକଡ଼ ଗୁଣ୍ଡ",
+      "appliedLabel": "ଚୋକଡ଼ ଗୁଣ୍ଡ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bran-flour"
+      ],
+      "source": "bran flour",
+      "authoredLabel": "தவிட்டு மாவு",
+      "appliedLabel": "தவிட்டு மாவு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bran-flour"
+      ],
+      "source": "bran flour",
+      "authoredLabel": "తవుడు పిండి",
+      "appliedLabel": "తవుడు పిండి"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brazil-nut"
+      ],
+      "source": "brazil nut",
+      "authoredLabel": "બ્રાઝિલ નટ",
+      "appliedLabel": "બ્રાઝિલ નટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brazil-nut"
+      ],
+      "source": "brazil nut",
+      "authoredLabel": "ବ୍ରାଜିଲ୍ ନଟ୍",
+      "appliedLabel": "ବ୍ରାଜିଲ୍ ନଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brazil-nut"
+      ],
+      "source": "brazil nut",
+      "authoredLabel": "பிரேசில் பருப்பு",
+      "appliedLabel": "பிரேசில் பருப்பு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brazil-nut"
+      ],
+      "source": "brazil nut",
+      "authoredLabel": "బ్రెజిల్ గింజ",
+      "appliedLabel": "బ్రెజిల్ గింజ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "બ્રેડનો ભૂકો",
+      "appliedLabel": "બ્રેડનો ભૂકો"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ବ୍ରେଡ୍ ଗୁଣ୍ଡ",
+      "appliedLabel": "ବ୍ରେଡ୍ ଗୁଣ୍ଡ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ரொட்டித் துகள்கள்",
+      "appliedLabel": "ரொட்டித் துகள்கள்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "బ్రెడ్ పొడి",
+      "appliedLabel": "బ్రెడ్ పొడి"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "બીયર બનાવવાનું યીસ્ટ",
+      "appliedLabel": "બીયર બનાવવાનું યીસ્ટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ବିୟର ତିଆରି ପାଇଁ ଇଷ୍ଟ",
+      "appliedLabel": "ବିୟର ତିଆରି ପାଇଁ ଇଷ୍ଟ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "பீர் தயாரிப்புக்கான ஈஸ்ட்",
+      "appliedLabel": "பீர் தயாரிப்புக்கான ஈஸ்ட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "బీరు తయారీ ఈస్ట్",
+      "appliedLabel": "బీరు తయారీ ఈస్ట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "મીઠાનું પાણી",
+      "appliedLabel": "મીઠાનું પાણી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ଲୁଣପାଣି",
+      "appliedLabel": "ଲୁଣପାଣି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "உப்புநீர்",
+      "appliedLabel": "உப்புநீர்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ఉప్పునీరు",
+      "appliedLabel": "ఉప్పునీరు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brioche"
+      ],
+      "source": "brioche",
+      "authoredLabel": "બ્રિઓશ",
+      "appliedLabel": "બ્રિઓશ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brioche"
+      ],
+      "source": "brioche",
+      "authoredLabel": "ବ୍ରିଓଶ୍",
+      "appliedLabel": "ବ୍ରିଓଶ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brioche"
+      ],
+      "source": "brioche",
+      "authoredLabel": "பிரியோஷ்",
+      "appliedLabel": "பிரியோஷ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brioche"
+      ],
+      "source": "brioche",
+      "authoredLabel": "బ్రియోష్",
+      "appliedLabel": "బ్రియోష్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "બ્રોથ",
+      "appliedLabel": "બ્રોથ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ବ୍ରଥ୍",
+      "appliedLabel": "ବ୍ରଥ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "பிராத்",
+      "appliedLabel": "பிராத்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "బ్రోత్",
+      "appliedLabel": "బ్రోత్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brown-lentils"
+      ],
+      "source": "brown lentils",
+      "authoredLabel": "ભૂરા મસૂર",
+      "appliedLabel": "ભૂરા મસૂર"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brown-lentils"
+      ],
+      "source": "brown lentils",
+      "authoredLabel": "ବାଦାମୀ ମସୁର",
+      "appliedLabel": "ବାଦାମୀ ମସୁର"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brown-lentils"
+      ],
+      "source": "brown lentils",
+      "authoredLabel": "பழுப்பு நிற மசூர் பருப்பு",
+      "appliedLabel": "பழுப்பு நிற மசூர் பருப்பு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brown-lentils"
+      ],
+      "source": "brown lentils",
+      "authoredLabel": "గోధుమ రంగు మసూర్ పప్పు",
+      "appliedLabel": "గోధుమ రంగు మసూర్ పప్పు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brown-mushroom"
+      ],
+      "source": "brown mushroom",
+      "authoredLabel": "ભૂરું મશરૂમ",
+      "appliedLabel": "ભૂરું મશરૂમ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brown-mushroom"
+      ],
+      "source": "brown mushroom",
+      "authoredLabel": "ବାଦାମୀ ଛତୁ",
+      "appliedLabel": "ବାଦାମୀ ଛତୁ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brown-mushroom"
+      ],
+      "source": "brown mushroom",
+      "authoredLabel": "பழுப்பு நிறக் காளான்",
+      "appliedLabel": "பழுப்பு நிறக் காளான்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brown-mushroom"
+      ],
+      "source": "brown mushroom",
+      "authoredLabel": "గోధుమ రంగు పుట్టగొడుగు",
+      "appliedLabel": "గోధుమ రంగు పుట్టగొడుగు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brown-soybean"
+      ],
+      "source": "brown soybean",
+      "authoredLabel": "ભૂરા સોયાબીન",
+      "appliedLabel": "ભૂરા સોયાબીન"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brown-soybean"
+      ],
+      "source": "brown soybean",
+      "authoredLabel": "ବାଦାମୀ ସୋୟାବିନ୍",
+      "appliedLabel": "ବାଦାମୀ ସୋୟାବିନ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brown-soybean"
+      ],
+      "source": "brown soybean",
+      "authoredLabel": "பழுப்பு நிற சோயாபீன்",
+      "appliedLabel": "பழுப்பு நிற சோயாபீன்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brown-soybean"
+      ],
+      "source": "brown soybean",
+      "authoredLabel": "గోధుమ రంగు సోయాబీన్",
+      "appliedLabel": "గోధుమ రంగు సోయాబీన్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buckwheat-grain"
+      ],
+      "source": "buckwheat grain",
+      "authoredLabel": "બકવીટના દાણા",
+      "appliedLabel": "બકવીટના દાણા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buckwheat-grain"
+      ],
+      "source": "buckwheat grain",
+      "authoredLabel": "ବକ୍‌ହ୍ୱିଟ୍ ଦାନା",
+      "appliedLabel": "ବକ୍‌ହ୍ୱିଟ୍ ଦାନା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buckwheat-grain"
+      ],
+      "source": "buckwheat grain",
+      "authoredLabel": "பக்வீட் தானியம்",
+      "appliedLabel": "பக்வீட் தானியம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buckwheat-grain"
+      ],
+      "source": "buckwheat grain",
+      "authoredLabel": "బక్‌వీట్ గింజలు",
+      "appliedLabel": "బక్‌వీట్ గింజలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buckwheat-husk"
+      ],
+      "source": "buckwheat husk",
+      "authoredLabel": "બકવીટની ફોતરી",
+      "appliedLabel": "બકવીટની ફોતરી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buckwheat-husk"
+      ],
+      "source": "buckwheat husk",
+      "authoredLabel": "ବକ୍‌ହ୍ୱିଟ୍ ଚୋପା",
+      "appliedLabel": "ବକ୍‌ହ୍ୱିଟ୍ ଚୋପା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buckwheat-husk"
+      ],
+      "source": "buckwheat husk",
+      "authoredLabel": "பக்வீட் உமி",
+      "appliedLabel": "பக்வீட் உமி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buckwheat-husk"
+      ],
+      "source": "buckwheat husk",
+      "authoredLabel": "బక్‌వీట్ పొట్టు",
+      "appliedLabel": "బక్‌వీట్ పొట్టు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ભેંસનું દૂધ",
+      "appliedLabel": "ભેંસનું દૂધ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ମଇଁଷି କ୍ଷୀର",
+      "appliedLabel": "ମଇଁଷି କ୍ଷୀର"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "எருமைப் பால்",
+      "appliedLabel": "எருமைப் பால்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "గేదె పాలు",
+      "appliedLabel": "గేదె పాలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buffalo-mozzarella"
+      ],
+      "source": "buffalo mozzarella",
+      "authoredLabel": "ભેંસના દૂધનું મોઝેરેલા",
+      "appliedLabel": "ભેંસના દૂધનું મોઝેરેલા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buffalo-mozzarella"
+      ],
+      "source": "buffalo mozzarella",
+      "authoredLabel": "ମଇଁଷି କ୍ଷୀରର ମୋଜାରେଲା",
+      "appliedLabel": "ମଇଁଷି କ୍ଷୀରର ମୋଜାରେଲା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buffalo-mozzarella"
+      ],
+      "source": "buffalo mozzarella",
+      "authoredLabel": "எருமைப் பால் மொசரெல்லா",
+      "appliedLabel": "எருமைப் பால் மொசரெல்லா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buffalo-mozzarella"
+      ],
+      "source": "buffalo mozzarella",
+      "authoredLabel": "గేదె పాల మోజారెల్లా",
+      "appliedLabel": "గేదె పాల మోజారెల్లా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "બર્ગર સોસ",
+      "appliedLabel": "બર્ગર સોસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ବର୍ଗର ସସ୍",
+      "appliedLabel": "ବର୍ଗର ସସ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "பர்கர் சாஸ்",
+      "appliedLabel": "பர்கர் சாஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "బర్గర్ సాస్",
+      "appliedLabel": "బర్గర్ సాస్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-butter-biscuit"
+      ],
+      "source": "butter biscuit",
+      "authoredLabel": "માખણવાળું બિસ્કિટ",
+      "appliedLabel": "માખણવાળું બિસ્કિટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-butter-biscuit"
+      ],
+      "source": "butter biscuit",
+      "authoredLabel": "ବଟର ବିସ୍କୁଟ୍",
+      "appliedLabel": "ବଟର ବିସ୍କୁଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-butter-biscuit"
+      ],
+      "source": "butter biscuit",
+      "authoredLabel": "வெண்ணெய் பிஸ்கட்",
+      "appliedLabel": "வெண்ணெய் பிஸ்கட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-butter-biscuit"
+      ],
+      "source": "butter biscuit",
+      "authoredLabel": "వెన్న బిస్కెట్",
+      "appliedLabel": "వెన్న బిస్కెట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "દૂધની ચરબી",
+      "appliedLabel": "દૂધની ચરબી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "କ୍ଷୀର ଚର୍ବି",
+      "appliedLabel": "କ୍ଷୀର ଚର୍ବି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "பால் கொழுப்பு",
+      "appliedLabel": "பால் கொழுப்பு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "పాల కొవ్వు",
+      "appliedLabel": "పాల కొవ్వు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "છાશના ઘન પદાર્થો",
+      "appliedLabel": "છાશના ઘન પદાર્થો"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ଛାଛର ଘନ ପଦାର୍ଥ",
+      "appliedLabel": "ଛାଛର ଘନ ପଦାର୍ଥ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "மோரின் திடப்பொருட்கள்",
+      "appliedLabel": "மோரின் திடப்பொருட்கள்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "మజ్జిగ ఘన పదార్థాలు",
+      "appliedLabel": "మజ్జిగ ఘన పదార్థాలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-butternut-squash"
+      ],
+      "source": "butternut squash",
+      "authoredLabel": "બટરનટ સ્ક્વૉશ",
+      "appliedLabel": "બટરનટ સ્ક્વૉશ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-butternut-squash"
+      ],
+      "source": "butternut squash",
+      "authoredLabel": "ବଟରନଟ୍ ସ୍କ୍ୱାସ୍",
+      "appliedLabel": "ବଟରନଟ୍ ସ୍କ୍ୱାସ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-butternut-squash"
+      ],
+      "source": "butternut squash",
+      "authoredLabel": "பட்டர்நட் ஸ்குவாஷ்",
+      "appliedLabel": "பட்டர்நட் ஸ்குவாஷ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-butternut-squash"
+      ],
+      "source": "butternut squash",
+      "authoredLabel": "బటర్‌నట్ స్క్వాష్",
+      "appliedLabel": "బటర్‌నట్ స్క్వాష్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "બટન મશરૂમ",
+      "appliedLabel": "બટન મશરૂમ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ବଟନ୍ ଛତୁ",
+      "appliedLabel": "ବଟନ୍ ଛତୁ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "பட்டன் காளான்",
+      "appliedLabel": "பட்டன் காளான்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "బటన్ పుట్టగొడుగు",
+      "appliedLabel": "బటన్ పుట్టగొడుగు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-calcium-caseinate"
+      ],
+      "source": "calcium caseinate",
+      "authoredLabel": "કૅલ્શિયમ કૅસિનેટ",
+      "appliedLabel": "કૅલ્શિયમ કૅસિનેટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-calcium-caseinate"
+      ],
+      "source": "calcium caseinate",
+      "authoredLabel": "କ୍ୟାଲସିୟମ୍ କେସିନେଟ୍",
+      "appliedLabel": "କ୍ୟାଲସିୟମ୍ କେସିନେଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-calcium-caseinate"
+      ],
+      "source": "calcium caseinate",
+      "authoredLabel": "கால்சியம் கேசினேட்",
+      "appliedLabel": "கால்சியம் கேசினேட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-calcium-caseinate"
+      ],
+      "source": "calcium caseinate",
+      "authoredLabel": "కాల్షియం కేసినేట్",
+      "appliedLabel": "కాల్షియం కేసినేట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-calf-liver"
+      ],
+      "source": "calf liver",
+      "authoredLabel": "વાછરડાનું યકૃત",
+      "appliedLabel": "વાછરડાનું યકૃત"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-calf-liver"
+      ],
+      "source": "calf liver",
+      "authoredLabel": "ବାଛୁରୀର ଯକୃତ",
+      "appliedLabel": "ବାଛୁରୀର ଯକୃତ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-calf-liver"
+      ],
+      "source": "calf liver",
+      "authoredLabel": "கன்றின் ஈரல்",
+      "appliedLabel": "கன்றின் ஈரல்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-calf-liver"
+      ],
+      "source": "calf liver",
+      "authoredLabel": "దూడ కాలేయం",
+      "appliedLabel": "దూడ కాలేయం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-camel-meat"
+      ],
+      "source": "camel meat",
+      "authoredLabel": "ઊંટનું માંસ",
+      "appliedLabel": "ઊંટનું માંસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-camel-meat"
+      ],
+      "source": "camel meat",
+      "authoredLabel": "ଓଟ ମାଂସ",
+      "appliedLabel": "ଓଟ ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-camel-meat"
+      ],
+      "source": "camel meat",
+      "authoredLabel": "ஒட்டக இறைச்சி",
+      "appliedLabel": "ஒட்டக இறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-camel-meat"
+      ],
+      "source": "camel meat",
+      "authoredLabel": "ఒంటె మాంసం",
+      "appliedLabel": "ఒంటె మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-camomile-flower"
+      ],
+      "source": "camomile flower",
+      "authoredLabel": "કૅમોમાઇલનું ફૂલ",
+      "appliedLabel": "કૅમોમાઇલનું ફૂલ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-camomile-flower"
+      ],
+      "source": "camomile flower",
+      "authoredLabel": "କାମୋମାଇଲ୍ ଫୁଲ",
+      "appliedLabel": "କାମୋମାଇଲ୍ ଫୁଲ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-camomile-flower"
+      ],
+      "source": "camomile flower",
+      "authoredLabel": "கெமோமைல் பூ",
+      "appliedLabel": "கெமோமைல் பூ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-camomile-flower"
+      ],
+      "source": "camomile flower",
+      "authoredLabel": "కామొమైల్ పువ్వు",
+      "appliedLabel": "కామొమైల్ పువ్వు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-candied-papaya"
+      ],
+      "source": "candied papaya",
+      "authoredLabel": "ખાંડ ચઢાવેલું પપૈયું",
+      "appliedLabel": "ખાંડ ચઢાવેલું પપૈયું"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-candied-papaya"
+      ],
+      "source": "candied papaya",
+      "authoredLabel": "ଚିନିପାକରେ ପ୍ରସ୍ତୁତ ଅମୃତଭଣ୍ଡା",
+      "appliedLabel": "ଚିନିପାକରେ ପ୍ରସ୍ତୁତ ଅମୃତଭଣ୍ଡା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-candied-papaya"
+      ],
+      "source": "candied papaya",
+      "authoredLabel": "சர்க்கரைப் பாகில் பதப்படுத்திய பப்பாளி",
+      "appliedLabel": "சர்க்கரைப் பாகில் பதப்படுத்திய பப்பாளி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-candied-papaya"
+      ],
+      "source": "candied papaya",
+      "authoredLabel": "చక్కెర పాకంలో తయారు చేసిన బొప్పాయి",
+      "appliedLabel": "చక్కెర పాకంలో తయారు చేసిన బొప్పాయి"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-canned-corn"
+      ],
+      "source": "canned corn",
+      "authoredLabel": "ડબ્બાબંધ મકાઈ",
+      "appliedLabel": "ડબ્બાબંધ મકાઈ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-canned-corn"
+      ],
+      "source": "canned corn",
+      "authoredLabel": "ଡବାବନ୍ଦ ମକା",
+      "appliedLabel": "ଡବାବନ୍ଦ ମକା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-canned-corn"
+      ],
+      "source": "canned corn",
+      "authoredLabel": "பதப்படுத்தப்பட்ட டின் மக்காச்சோளம்",
+      "appliedLabel": "பதப்படுத்தப்பட்ட டின் மக்காச்சோளம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-canned-corn"
+      ],
+      "source": "canned corn",
+      "authoredLabel": "డబ్బాలో నిల్వ చేసిన మొక్కజొన్న",
+      "appliedLabel": "డబ్బాలో నిల్వ చేసిన మొక్కజొన్న"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cannellini-beans"
+      ],
+      "source": "cannellini beans",
+      "authoredLabel": "કૅનેલિની બીન્સ",
+      "appliedLabel": "કૅનેલિની બીન્સ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cannellini-beans"
+      ],
+      "source": "cannellini beans",
+      "authoredLabel": "କାନେଲିନି ବିନ୍ସ",
+      "appliedLabel": "କାନେଲିନି ବିନ୍ସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cannellini-beans"
+      ],
+      "source": "cannellini beans",
+      "authoredLabel": "கன்னெலினி பீன்ஸ்",
+      "appliedLabel": "கன்னெலினி பீன்ஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cannellini-beans"
+      ],
+      "source": "cannellini beans",
+      "authoredLabel": "కానెల్లిని బీన్స్",
+      "appliedLabel": "కానెల్లిని బీన్స్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cantaloupe"
+      ],
+      "source": "cantaloupe",
+      "authoredLabel": "કૅન્ટલૂપ",
+      "appliedLabel": "કૅન્ટલૂપ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cantaloupe"
+      ],
+      "source": "cantaloupe",
+      "authoredLabel": "କାଣ୍ଟାଲୁପ୍",
+      "appliedLabel": "କାଣ୍ଟାଲୁପ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cantaloupe"
+      ],
+      "source": "cantaloupe",
+      "authoredLabel": "கேன்டலூப்",
+      "appliedLabel": "கேன்டலூப்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cantaloupe"
+      ],
+      "source": "cantaloupe",
+      "authoredLabel": "కాంటలూప్",
+      "appliedLabel": "కాంటలూప్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-carambola"
+      ],
+      "source": "carambola",
+      "authoredLabel": "કમરખ",
+      "appliedLabel": "કમરખ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-carambola"
+      ],
+      "source": "carambola",
+      "authoredLabel": "କରମଙ୍ଗା",
+      "appliedLabel": "କରମଙ୍ଗା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-carambola"
+      ],
+      "source": "carambola",
+      "authoredLabel": "விளிம்பி (carambola)",
+      "appliedLabel": "விளிம்பி (carambola)"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-carambola"
+      ],
+      "source": "carambola",
+      "authoredLabel": "కమరఖ్ (carambola)",
+      "appliedLabel": "కమరఖ్ (carambola)"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramel-filling"
+      ],
+      "source": "caramel filling",
+      "authoredLabel": "કૅરમેલનું પૂરણ",
+      "appliedLabel": "કૅરમેલનું પૂરણ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramel-filling"
+      ],
+      "source": "caramel filling",
+      "authoredLabel": "କାରାମେଲ୍ ପୁର",
+      "appliedLabel": "କାରାମେଲ୍ ପୁର"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramel-filling"
+      ],
+      "source": "caramel filling",
+      "authoredLabel": "கேரமல் நிரப்புதல்",
+      "appliedLabel": "கேரமல் நிரப்புதல்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramel-filling"
+      ],
+      "source": "caramel filling",
+      "authoredLabel": "కారమెల్ పూరణ",
+      "appliedLabel": "కారమెల్ పూరణ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramel-flavouring"
+      ],
+      "source": "caramel flavouring",
+      "authoredLabel": "કૅરમેલનો સ્વાદ આપતો પદાર્થ",
+      "appliedLabel": "કૅરમેલનો સ્વાદ આપતો પદાર્થ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramel-flavouring"
+      ],
+      "source": "caramel flavouring",
+      "authoredLabel": "କାରାମେଲ୍ ସ୍ୱାଦକାରକ",
+      "appliedLabel": "କାରାମେଲ୍ ସ୍ୱାଦକାରକ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramel-flavouring"
+      ],
+      "source": "caramel flavouring",
+      "authoredLabel": "கேரமல் சுவையூட்டி",
+      "appliedLabel": "கேரமல் சுவையூட்டி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramel-flavouring"
+      ],
+      "source": "caramel flavouring",
+      "authoredLabel": "కారమెల్ రుచినిచ్చే పదార్థం",
+      "appliedLabel": "కారమెల్ రుచినిచ్చే పదార్థం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramel-sauce"
+      ],
+      "source": "caramel sauce",
+      "authoredLabel": "કૅરમેલ સોસ",
+      "appliedLabel": "કૅરમેલ સોસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramel-sauce"
+      ],
+      "source": "caramel sauce",
+      "authoredLabel": "କାରାମେଲ୍ ସସ୍",
+      "appliedLabel": "କାରାମେଲ୍ ସସ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramel-sauce"
+      ],
+      "source": "caramel sauce",
+      "authoredLabel": "கேரமல் சாஸ்",
+      "appliedLabel": "கேரமல் சாஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramel-sauce"
+      ],
+      "source": "caramel sauce",
+      "authoredLabel": "కారమెల్ సాస్",
+      "appliedLabel": "కారమెల్ సాస్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramel-syrup"
+      ],
+      "source": "caramel syrup",
+      "authoredLabel": "કૅરમેલ સિરપ",
+      "appliedLabel": "કૅરમેલ સિરપ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramel-syrup"
+      ],
+      "source": "caramel syrup",
+      "authoredLabel": "କାରାମେଲ୍ ସିରପ୍",
+      "appliedLabel": "କାରାମେଲ୍ ସିରପ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramel-syrup"
+      ],
+      "source": "caramel syrup",
+      "authoredLabel": "கேரமல் சிரப்",
+      "appliedLabel": "கேரமல் சிரப்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramel-syrup"
+      ],
+      "source": "caramel syrup",
+      "authoredLabel": "కారమెల్ సిరప్",
+      "appliedLabel": "కారమెల్ సిరప్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramelised-peanut"
+      ],
+      "source": "caramelised peanut",
+      "authoredLabel": "કૅરમેલ ચઢાવેલી મગફળી",
+      "appliedLabel": "કૅરમેલ ચઢાવેલી મગફળી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramelised-peanut"
+      ],
+      "source": "caramelised peanut",
+      "authoredLabel": "କାରାମେଲ୍ ଲେପ ଥିବା ଚିନାବାଦାମ",
+      "appliedLabel": "କାରାମେଲ୍ ଲେପ ଥିବା ଚିନାବାଦାମ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramelised-peanut"
+      ],
+      "source": "caramelised peanut",
+      "authoredLabel": "கேரமல் பூசிய நிலக்கடலை",
+      "appliedLabel": "கேரமல் பூசிய நிலக்கடலை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramelised-peanut"
+      ],
+      "source": "caramelised peanut",
+      "authoredLabel": "కారమెల్ పూత ఉన్న వేరుశనగ",
+      "appliedLabel": "కారమెల్ పూత ఉన్న వేరుశనగ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caramelised-sugar"
+      ],
+      "source": "caramelised sugar",
+      "authoredLabel": "કૅરમેલ બનાવેલી ખાંડ",
+      "appliedLabel": "કૅરમેલ બનાવેલી ખાંડ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caramelised-sugar"
+      ],
+      "source": "caramelised sugar",
+      "authoredLabel": "କାରାମେଲ୍ କରାଯାଇଥିବା ଚିନି",
+      "appliedLabel": "କାରାମେଲ୍ କରାଯାଇଥିବା ଚିନି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caramelised-sugar"
+      ],
+      "source": "caramelised sugar",
+      "authoredLabel": "கேரமலாக்கிய சர்க்கரை",
+      "appliedLabel": "கேரமலாக்கிய சர்க்கரை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caramelised-sugar"
+      ],
+      "source": "caramelised sugar",
+      "authoredLabel": "కారమెల్ చేసిన చక్కెర",
+      "appliedLabel": "కారమెల్ చేసిన చక్కెర"
+    }
+  ]
+}

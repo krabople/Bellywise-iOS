@@ -1,7 +1,8 @@
+import { literal } from '../i18n';
 import {t, formatNumber } from '../i18n';
 import { mealExposures, evidenceContext } from './patternEvidence';
 import { addDays, isDateKey, localDateKey } from './dates';
-import { getIngredientInfo, ingredientCatalog } from './ingredients';
+import { getIngredientInfo, ingredientCatalog, ingredientDisplayName } from './ingredients';
 import { benjaminiHochberg, differenceInterval, fisherExact } from './statistics';
 import { BUILT_IN_SYMPTOMS } from './symptoms';
 import { compareSeverity, isSeverityCandidate } from './severity';
@@ -138,7 +139,7 @@ export function analyzePatterns(data: AppData, options: { now?: Date; window?: E
       const either = observations.filter(row => row.exposed || days.get(row.date)?.ingredients.has(otherId));
       const both = observations.filter(row => row.exposed && days.get(row.date)?.ingredients.has(otherId));
       return both.length >= 3 && either.length > 0 && both.length / either.length >= 0.8;
-    }).map(id => names.get(id) ?? id);
+    }).map(id => ingredientDisplayName(id, names.get(id) ?? id));
     let exposureRuns = 0;
     let previousExposed = false;
     for (const row of completeObservations) {
@@ -148,7 +149,7 @@ export function analyzePatterns(data: AppData, options: { now?: Date; window?: E
     const repeated = exposureRuns >= 3;
     const enough = completeObservations.length >= MINIMUM_COMPLETE_DAYS && completeExposed.length >= MINIMUM_COMPARISON_DAYS && completeUnexposed.length >= MINIMUM_COMPARISON_DAYS;
     const symptom = definitions.get(symptomId)!;
-    const ingredientName = names.get(ingredientId) ?? ingredientId;
+    const ingredientName = ingredientDisplayName(ingredientId, names.get(ingredientId) ?? ingredientId);
     const id = `${ingredientId}:${symptomId}:${window}`;
     const cautions = ['An association cannot establish an intolerance or cause. Other foods, timing, illness, medication and menstrual changes can affect symptoms.'];
     const unfinishedRows = observations.filter(row => !row.complete).length;
@@ -174,8 +175,8 @@ export function analyzePatterns(data: AppData, options: { now?: Date; window?: E
       pValue: completeExposed.length && completeUnexposed.length ? fisherExact(completeA, completeExposed.length - completeA, completeC, completeUnexposed.length - completeC) : 1, adjustedPValue: 1,
       status: enough ? 'exploratory' : 'not-enough-data',
       severity,
-      headline: t("{0} & {1}", [ingredientName, symptom.name]),
-      summary: t("{0} was logged on {1} of days with {2} and {3} of days without it{4}.", [symptom.name, pct(exposedRate), t(ingredientName).toLowerCase(), pct(unexposedRate), window === 'next-day' ? ', looking at the following day' : '']),
+      headline: t("{0} & {1}", [literal(ingredientName), symptom.name]),
+      summary: t("{0} was logged on {1} of days with {2} and {3} of days without it{4}.", [symptom.name, pct(exposedRate), literal(ingredientName.toLowerCase()), pct(unexposedRate), window === 'next-day' ? ', looking at the following day' : '']),
       cautions, coOccursWith, inferredFraction: 1 - confirmedExposedDays / exposed.length, confirmedExposedDays, lowStressRiskDifference, restedRiskDifference,
       evidenceContext: symptom.kind === 'positive' ? 'This describes a positive feeling in your diary. It does not establish that a food improves health or is safe for an allergy.' : evidenceContext(ingredientId, ingredientName),
       interpretationConfidence: ingredientId.startsWith('food:') ? 'whole-product' : ['not-common', 'unknown'].includes(getIngredientInfo(ingredientId, ingredientName).triggerLevel) ? 'limited' : 'context-supported',
@@ -203,7 +204,7 @@ export function analyzePatterns(data: AppData, options: { now?: Date; window?: E
     const strength = { 'not-enough-data': 0, exploratory: 1, emerging: 2 };
     if (severityCandidate && (!frequencyCandidate || strength[severity.status] > strength[row.status])) row.status = severity.status;
     if (severityCandidate) {
-      const intensitySummary = t("On days {0} was logged, its strongest daily rating averaged {1}/5 with {2} and {3}/5 without it{4}.", [t(row.symptomName).toLowerCase(), formatNumber(severity.exposedAverage!, { minimumFractionDigits: 1, maximumFractionDigits: 1 }), t(row.ingredientName).toLowerCase(), formatNumber(severity.unexposedAverage!, { minimumFractionDigits: 1, maximumFractionDigits: 1 }), row.window === 'next-day' ? ', using ratings from the following day' : '']);
+      const intensitySummary = t("On days {0} was logged, its strongest daily rating averaged {1}/5 with {2} and {3}/5 without it{4}.", [t(row.symptomName).toLowerCase(), formatNumber(severity.exposedAverage!, { minimumFractionDigits: 1, maximumFractionDigits: 1 }), literal(row.ingredientName.toLowerCase()), formatNumber(severity.unexposedAverage!, { minimumFractionDigits: 1, maximumFractionDigits: 1 }), row.window === 'next-day' ? ', using ratings from the following day' : '']);
       row.summary = row.signal === 'both' ? `${row.summary} ${intensitySummary}` : intensitySummary;
     }
   });

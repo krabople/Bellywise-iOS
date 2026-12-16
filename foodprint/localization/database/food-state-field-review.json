@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "actualFamilyFieldMappings": 58,
+  "method": "Complete fixed food-guide fields scoped by meaning. Hot tea/coffee is temperature; hot sausage/sauce is spicy. Dry physical form is not dry wine. Commercial here is a preparation/source field, never a beef quality grade. Diet does not assign a nutrient level. Home-prepared, recipe origin, non-dairy milk substitute, powder and leaf form are kept explicitly. Canned OR bottled stays a choice. Oatmeal bread/roll names retain oats; lemon pie retains its flavour without claiming a real lemon ingredient; rice pudding retains its rice type. All other fields remain required. No barcode/OCR parsing, source IDs, recipe estimates or exposures changed.",
+  "mappings": [
+    {
+      "prefix": "pudding",
+      "field": "rice",
+      "value": {
+        "ingredientRecord": "i:rice",
+        "recordName": "Rice",
+        "prefixTerm": "includes"
+      }
+    },
+    {
+      "prefix": "roll",
+      "field": "diet",
+      "value": "dietVariant"
+    },
+    {
+      "prefix": "roll",
+      "field": "oatmeal",
+      "value": "withOats"
+    },
+    {
+      "prefix": "muffin",
+      "field": "oatmeal",
+      "value": "withOats"
+    },
+    {
+      "prefix": "pie",
+      "field": "lemon",
+      "value": {
+        "ingredientRecord": "i:lemon",
+        "recordName": "Lemon",
+        "prefixTerm": "flavoured"
+      }
+    },
+    {
+      "prefix": "pasta",
+      "field": "restaurant",
+      "value": "fromRestaurant"
+    },
+    {
+      "prefix": "lime juice",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "potato",
+      "field": "restaurant",
+      "value": "fromRestaurant"
+    },
+    {
+      "prefix": "sugar",
+      "field": "powdered",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "coffee",
+      "field": "with non-dairy milk",
+      "value": "madeNonDairyMilk"
+    },
+    {
+      "prefix": "tea",
+      "field": "hot",
+      "value": "hotTemperature"
+    },
+    {
+      "prefix": "tea",
+      "field": "leaf",
+      "value": "leafForm"
+    },
+    {
+      "prefix": "tea",
+      "field": "diet",
+      "value": "dietVariant"
+    },
+    {
+      "prefix": "soft drink",
+      "field": "diet",
+      "value": "dietVariant"
+    },
+    {
+      "prefix": "water",
+      "field": "diet",
+      "value": "dietVariant"
+    },
+    {
+      "prefix": "candies",
+      "field": "prepared-from-recipe",
+      "value": "fromRecipe"
+    },
+    {
+      "prefix": "seaweed",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "lemon juice from concentrate",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "apple juice",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "salad dressing",
+      "field": "commercial",
+      "value": "commercialPrepared"
+    },
+    {
+      "prefix": "pineapple juice",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "grape juice",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "potatoes",
+      "field": "home-prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "puddings",
+      "field": "rice",
+      "value": {
+        "ingredientRecord": "i:rice",
+        "recordName": "Rice",
+        "prefixTerm": "includes"
+      }
+    },
+    {
+      "prefix": "pasta",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "macaroni",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "noodles",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "spaghetti",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "rice",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "tapioca",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "rice noodles",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "snacks, popcorn",
+      "field": "home-prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "sweet potato",
+      "field": "home-prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "milk",
+      "field": "commercial",
+      "value": "commercialPrepared"
+    },
+    {
+      "prefix": "soup",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "gravy",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "gravy",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "soup",
+      "field": "commercial",
+      "value": "commercialPrepared"
+    },
+    {
+      "prefix": "gravy",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "sauce",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "sauce",
+      "field": "hot",
+      "value": "hotSpicy"
+    },
+    {
+      "prefix": "cereals",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "diet",
+      "value": "dietVariant"
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "fish",
+      "field": "commercial",
+      "value": "commercialPrepared"
+    },
+    {
+      "prefix": "cheese, cottage",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "hummus",
+      "field": "home prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "falafel",
+      "field": "home-prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "soup",
+      "field": "home-prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "sausage",
+      "field": "hot",
+      "value": "hotSpicy"
+    },
+    {
+      "prefix": "salami",
+      "field": "dry",
+      "value": "dryState"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "egg",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "beans",
+      "field": "home prepared",
+      "value": "homePrepared"
+    },
+    {
+      "prefix": "sauce",
+      "field": "prepared-from-recipe",
+      "value": "fromRecipe"
+    },
+    {
+      "prefix": "grapefruit juice",
+      "field": "canned or bottled",
+      "value": {
+        "alternatives": [
+          "canned",
+          "bottled"
+        ]
+      }
+    },
+    {
+      "prefix": "beverages, lemonade",
+      "field": "powder",
+      "value": "powderForm"
+    },
+    {
+      "prefix": "lemonade",
+      "field": "powder",
+      "value": "powderForm"
+    }
+  ]
+}

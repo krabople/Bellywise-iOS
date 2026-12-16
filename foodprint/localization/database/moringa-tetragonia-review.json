@@ -1,0 +1,780 @@
+{
+  "schema": 1,
+  "method": "Pinned taxonomy descriptions identify both drumstick vegetables as Moringa oleifera, never chicken legs. New Zealand spinach is Tetragonia tetragonioides, not ordinary Spinacia or a manufacture-origin claim. Whole names only, no ingredient IDs, recipes, nutrition or medical advice changed.",
+  "records": [
+    {
+      "lang": "ar",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "أوراق المورينغا"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "قرون المورينغا"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "سبانخ نيوزيلندية (Tetragonia tetragonioides)"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "সজনে পাতা"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "সজনে ডাঁটা"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "নিউজিল্যান্ড পালং (Tetragonia tetragonioides)"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "fulles de moringa"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "beines de moringa"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "espinac de Nova Zelanda (tetràgona)"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "辣木叶"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "辣木荚"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "番杏"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "辣木葉"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "辣木莢"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "番杏"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "listovi moringe"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "mahune moringe"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "novozelandski špinat"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "listy moringy"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "lusky moringy"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "čtyřboč rozložitá (novozélandský špenát)"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringablade"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringabælge"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "newzealandsk spinat"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringabladeren"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringapeulen"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "Nieuw-Zeelandse spinazie"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringan lehdet"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringan palot"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "uudenseelanninpinaatti"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "feuilles de moringa"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "gousses de moringa"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "tétragone cornue (épinard de Nouvelle-Zélande)"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "Moringablätter"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "Moringaschoten"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "Neuseeländer Spinat"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "φύλλα μορίνγκα"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "λοβοί μορίνγκα"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "σπανάκι Νέας Ζηλανδίας (τετραγώνια)"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "સરગવાનાં પાન"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "સરગવાની શીંગો"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ન્યૂઝીલેન્ડ સ્પિનચ (ટેટ્રાગોનિયા)"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "עלי מורינגה"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "תרמילי מורינגה"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "תרד ניו זילנדי"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "सहजन के पत्ते"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "सहजन की फलियाँ"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "न्यूज़ीलैंड पालक (टेट्रागोनिया)"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringalevelek"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringahüvelyek"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "új-zélandi spenót"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "daun kelor"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "polong kelor"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "bayam Selandia Baru (Tetragonia tetragonioides)"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "foglie di moringa"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "baccelli di moringa"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "tetragonia (spinacio della Nuova Zelanda)"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "モリンガの葉"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "モリンガのさや"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ツルナ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "ನುಗ್ಗೆ ಸೊಪ್ಪು"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "ನುಗ್ಗೆಕಾಯಿ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ನ್ಯೂಜಿಲೆಂಡ್ ಪಾಲಕ್ (ಟೆಟ್ರಗೋನಿಯಾ)"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "모링가 잎"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "모링가 꼬투리"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "번행초"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "daun kelor"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "buah kelor"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "bayam New Zealand (Tetragonia tetragonioides)"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "മുരിങ്ങയില"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "മുരിങ്ങക്കായ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ന്യൂസിലൻഡ് ചീര (ടെട്രഗോണിയ)"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "शेवग्याची पाने"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "शेवग्याच्या शेंगा"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "न्यूझीलंड पालक (टेट्रागोनिया)"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringablader"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringabelger"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "newzealandsk spinat"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "ସଜନା ପତ୍ର"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "ସଜନା ଛୁଇଁ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ନ୍ୟୁଜିଲାଣ୍ଡ ପାଳଙ୍ଗ (Tetragonia tetragonioides)"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "liście moringi"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "strąki moringi"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "trętwian czterorożny (szpinak nowozelandzki)"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "folhas de moringa"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "vagens de moringa"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "espinafre da Nova Zelândia"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "ਸਹਿਜਣ ਦੇ ਪੱਤੇ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "ਸਹਿਜਣ ਦੀਆਂ ਫਲੀਆਂ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ਨਿਊਜ਼ੀਲੈਂਡ ਪਾਲਕ (ਟੈਟਰਾਗੋਨੀਆ)"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "frunze de moringa"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "păstăi de moringa"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "spanac de Noua Zeelandă"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "листья моринги"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "стручки моринги"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "новозеландский шпинат (тетрагония)"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "listy moringy"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "struky moringy"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "novozélandský špenát"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "listi moringe"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "stroki moringe"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "novozelandska špinača"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "hojas de moringa"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "vainas de moringa"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "espinaca de Nueva Zelanda"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringablad"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringaskidor"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "nyzeeländsk spenat"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "முருங்கைக் கீரை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "முருங்கைக்காய்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "நியூசிலாந்து பசலை (டெட்ரகோனியா)"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "మునగ ఆకులు"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "మునగకాయలు"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "న్యూజిలాండ్ పాలకూర (టెట్రాగోనియా)"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "ใบมะรุม"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "ฝักมะรุม"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "ผักโขมนิวซีแลนด์"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "moringa yaprakları"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "moringa meyve kapsülleri"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "Yeni Zelanda ıspanağı"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "листя моринги"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "стручки моринги"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "новозеландський шпинат (тетрагонія)"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "سوہانجنا کے پتے"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "سوہانجنا کی پھلیاں"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "نیوزیلینڈ پالک (ٹیٹراگونیا)"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-drumstick-leaves",
+      "source": "drumstick leaves",
+      "translation": "lá chùm ngây"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-drumstick-pods",
+      "source": "drumstick pods",
+      "translation": "quả chùm ngây"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-new-zealand-spinach",
+      "source": "new zealand spinach",
+      "translation": "rau bina New Zealand (Tetragonia tetragonioides)"
+    }
+  ]
+}

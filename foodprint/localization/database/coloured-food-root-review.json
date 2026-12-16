@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "added": 128,
+  "method": "Reviewed complete native noun phrases for three frozen food varieties. White grape is not white grape juice or wine; red beetroot is not sugar beet; black carrot is not black salsify or scorzonera. Colours and food identities both retained. Native grammar authored as whole names, not blind word substitution. Existing complete direct terms retained.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "عنب أبيض"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "شمندر أحمر"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "جزر أسود"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "সাদা আঙুর"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "লাল বিট"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "কালো গাজর"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "raïm blanc"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "remolatxa vermella"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "pastanaga negra"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "白葡萄"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "红甜菜根"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "黑胡萝卜"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "白葡萄"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "紅甜菜根"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "黑胡蘿蔔"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "bijelo grožđe"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "crvena cikla"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "crna mrkva"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "bílé hrozny"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "červená řepa"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "černá mrkev"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "hvide druer"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "rødbede"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "sort gulerod"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "witte druiven"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "rode biet"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "zwarte wortel"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "valkoinen viinirypäle"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "punajuuri"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "musta porkkana"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "raisin blanc"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "betterave rouge"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "carotte noire"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "weiße Weintraube"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "Rote Bete"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "schwarze Karotte"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "λευκό σταφύλι"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "κόκκινο παντζάρι"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "μαύρο καρότο"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "સફેદ દ્રાક્ષ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "લાલ બીટરૂટ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "કાળા ગાજર"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "ענבים לבנים"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "סלק אדום"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "גזר שחור"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "सफ़ेद अंगूर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "लाल चुकंदर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "काली गाजर"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "fehér szőlő"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "vörös cékla"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "fekete sárgarépa"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "anggur putih"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "bit merah"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "wortel hitam"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "uva bianca"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "barbabietola rossa"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "carota nera"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "白ブドウ"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "赤ビーツ"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "黒ニンジン"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "ಬಿಳಿ ದ್ರಾಕ್ಷಿ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ಕೆಂಪು ಬೀಟ್‌ರೂಟ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "ಕಪ್ಪು ಕ್ಯಾರೆಟ್"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "백포도"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "적비트"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "검은 당근"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "anggur putih"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ubi bit merah"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "lobak merah hitam"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "വെളുത്ത മുന്തിരി"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ചുവന്ന ബീറ്റ്റൂട്ട്"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "കറുത്ത കാരറ്റ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "पांढरी द्राक्षे"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "लाल बीट"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "काळे गाजर"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "hvite druer"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "rødbete"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "svart gulrot"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "ଧଳା ଅଙ୍ଗୁର"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ଲାଲ ବିଟ୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "କଳା ଗାଜର"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "białe winogrono"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "burak ćwikłowy"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "czarna marchew"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "uva branca"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "beterraba vermelha"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "cenoura preta"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "ਚਿੱਟੇ ਅੰਗੂਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ਲਾਲ ਚੁਕੰਦਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "ਕਾਲੀ ਗਾਜਰ"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "strugure alb"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "sfeclă roșie"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "morcov negru"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "белый виноград"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "красная свёкла"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "чёрная морковь"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "biele hrozno"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "červená repa"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "čierna mrkva"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "belo grozdje"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "rdeča pesa"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "črno korenje"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "uva blanca"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "remolacha roja"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "zanahoria negra"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "vita vindruvor"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "rödbeta"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "svart morot"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "வெள்ளைத் திராட்சை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "சிவப்பு பீட்ரூட்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "கருப்பு கேரட்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "తెల్ల ద్రాక్ష"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "ఎర్ర బీట్‌రూట్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "నల్ల క్యారెట్"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "องุ่นขาว"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "บีตรูตแดง"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "แครอทดำ"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "beyaz üzüm"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "kırmızı pancar"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "siyah havuç"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "білий виноград"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "червоний буряк"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "чорна морква"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "سفید انگور"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "سرخ چقندر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "کالی گاجر"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-white-grape",
+      "source": "white grape",
+      "label": "nho trắng"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-red-beetroot",
+      "source": "red beetroot",
+      "label": "củ dền đỏ"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-black-carrot",
+      "source": "black carrot",
+      "label": "cà rốt đen"
+    }
+  ]
+}

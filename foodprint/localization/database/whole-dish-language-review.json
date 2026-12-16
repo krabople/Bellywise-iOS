@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "method": "Whole-food meaning corrections only. No stored diary IDs changed, no recipe inferred for an unknown tea. Italian exact native peperoni takes precedence over an English lookalike only when Italian is selected.",
+  "changes": [
+    {
+      "name": "pizza ai peperoni",
+      "old": "pepperoni pizza",
+      "replacement": "pizza with bell pepper",
+      "reason": "Italian peperoni are Capsicum vegetables, not American pepperoni sausage."
+    },
+    {
+      "name": "കുരുമുളക് ചായ",
+      "old": "peppermint tea",
+      "reason": "This names black-pepper tea, not peppermint tea. Remove the false recipe alias; do not invent a recipe."
+    }
+  ]
+}

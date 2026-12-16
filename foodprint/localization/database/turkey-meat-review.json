@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "key": "i:turkey",
+  "source": "Turkey poultry meat",
+  "method": "Whole food name explicitly identifies turkey poultry meat. Not the country, chicken or an assumed ingredient of a recipe.",
+  "reviewed": {
+    "hi": "टर्की पक्षी का मांस",
+    "gu": "ટર્કી પક્ષીનું માંસ",
+    "bn": "টার্কি পাখির মাংস",
+    "kn": "ಟರ್ಕಿ ಹಕ್ಕಿಯ ಮಾಂಸ",
+    "ml": "ടർക്കി പക്ഷിയുടെ മാംസം",
+    "mr": "टर्की पक्ष्याचे मांस",
+    "pa": "ਟਰਕੀ ਪੰਛੀ ਦਾ ਮਾਸ",
+    "ta": "வான்கோழி இறைச்சி",
+    "te": "టర్కీ పక్షి మాంసం",
+    "ur": "ٹرکی پرندے کا گوشت"
+  }
+}

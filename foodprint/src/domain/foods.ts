@@ -2,10 +2,14 @@ import { t } from '../i18n';
 import { Confidence, FoodResolution, IngredientExposure } from './types';
 import { extraRecipes, type Recipe } from './extraRecipes';
 import extendedGuide from '../data/extendedFoodGuide.json';
+import aliasCorrections from '../data/catalogueAliasCorrections.json';
+import reviewedClassifiedRoots from '../data/reviewedClassifiedFoodRoots.json';
 import { spellingDistance, foodQualifierKey } from './catalogMatching';
 import { canonicalMealName } from '../i18n/foodNames';
+import {publishedFoodName} from '../i18n/publishedFoodNames';
+import { databaseLabel, databaseSuggestions, databaseExactKeys, isSearchableCatalogueQuery } from '../i18n/database';
 
-import { findIngredientRecord, ingredientCatalog, ingredientFromText, ingredientsFromNames, normalizeIngredientText, ingredientExclusions } from './ingredients';
+import { findIngredientRecord, ingredientCatalog, ingredientFromText, ingredientsFromNames, normalizeIngredientText, ingredientExclusions, catalogueIngredientRecord } from './ingredients';
 export { ingredientCatalog, ingredientFromText, ingredientsFromNames } from './ingredients';
 
 const normalize = (value: string) => normalizeIngredientText(value.replace(/&/g, ' and '));
@@ -115,6 +119,9 @@ const CURATED_RECIPES: Recipe[] = [...extraRecipes,
   { names: ['vodka', 'gin', 'rum', 'whisky', 'whiskey', 'tequila', 'brandy'], ingredients: ['alcohol'] },
 ];
 const RECIPES: Recipe[] = [...CURATED_RECIPES, ...extendedGuide.records];
+/** Public catalogue inventory for bundled, build-time database translations. */
+export const foodRecipeCatalog: readonly Recipe[] = RECIPES;
+export const curatedFoodRecipeCatalog: readonly Recipe[] = CURATED_RECIPES;
 /** Import mapping stays independent of previously generated catalogue records. */
 export function curatedRecipeIngredients(input: string): string[] | undefined {
   const key = normalize(input);
@@ -122,11 +129,39 @@ export function curatedRecipeIngredients(input: string): string[] | undefined {
 }
 
 const recipeAliases = new Map<string, Recipe>();
+const rejectedMealLinks = new Set(aliasCorrections.filter(x=>x.key.startsWith('m:')).map(x=>x.key+'\t'+normalize(x.alias)));
 for (const recipe of RECIPES) for (const alias of recipe.names) {
   const key = normalize(alias);
+  if (rejectedMealLinks.has('m:'+recipe.names[0]+'\t'+key)) continue;
   if (!recipeAliases.has(key)) recipeAliases.set(key, recipe);
 }
+const whiskey = recipeAliases.get('whiskey');
+if (whiskey && !recipeAliases.has('whisky')) recipeAliases.set('whisky',whiskey);
+// Keep the same editable ingredients, but never display the template's name
+// in place of the dish the user actually chose.
+for (const {key,alias,templateNames} of aliasCorrections) {
+  if (!templateNames) continue;
+  const template=recipeAliases.get(normalize(key.slice(2)));
+  if (template && !recipeAliases.has(normalize(alias))) {
+    recipeAliases.set(normalize(alias),{...template,names:[alias]});
+  }
+}
 const aliasRows = [...recipeAliases].map(([alias, recipe]) => ({ alias, recipe }));
+const ingredientClassificationMeals=new Set(extendedGuide.records.filter(record=>/^(?:spices|nuts|seeds|fish|mollusks|crustaceans|beverages),/i.test(record.name)).map(record=>normalize(record.names[0])));
+const isIngredientClassification=(name:string)=>ingredientClassificationMeals.has(normalize(recipeAliases.get(normalize(name))?.names[0]??name));
+/** Native labels resolve through the same first English alias owner as recipes. */
+export const canonicalFoodName=(input:string)=>{
+  const owner=canonicalMealName(input,name=>recipeAliases.get(normalize(name))?.names[0],isIngredientClassification);
+  // The legacy multilingual index can still suggest an obsolete English link.
+  return rejectedMealLinks.has('m:'+owner+'\t'+normalize(input)) ? input.trim() : owner;
+};
+/** A deliberately selected catalogue meal remains distinct from a bare ingredient. */
+export function catalogueMealDisplayName(name:string):string{
+ const published=publishedFoodName(name);if(published)return published;
+ const local=databaseLabel('m:'+name);if(!local)return t(name);
+ const ambiguous=databaseExactKeys('m',local).length>1||(isIngredientClassification(name)&&databaseExactKeys('i',local).length>0);
+ return ambiguous?`${local} (${name})`:local;
+}
 const qualifierMatches = (a: string, b: string) => foodQualifierKey(a) === foodQualifierKey(b);
 export const addedFoodRecordCount = extendedGuide.records.length;
 export const foodRecipeRecordCount = RECIPES.length;
@@ -134,8 +169,11 @@ export const foodRecipeRecordCount = RECIPES.length;
 export const foodCatalogSize = RECIPES.length + ingredientCatalog.length;
 
 export function suggestFoodNames(input: string): string[] {
-  const query = normalize(canonicalMealName(input)); if (query.length < 3) return [];
+  const query = normalize(canonicalFoodName(input)); if (!isSearchableCatalogueQuery(input, 3)) return [];
   const results = new Map<Recipe, number>();
+  for (const id of databaseSuggestions('m', input)) {
+    const recipe = recipeAliases.get(normalize(id.slice(2))); if (recipe) results.set(recipe, .99);
+  }
   const tokens = query.split(' ');
   for (const { alias, recipe } of aliasRows) {
     if (!qualifierMatches(query, alias)) continue;
@@ -143,7 +181,10 @@ export function suggestFoodNames(input: string): string[] {
     const score = alias.startsWith(query) ? .98 - (alias.length - query.length) / 1000 : overlap === 1 ? .82 : spellingDistance(query, alias, 2) <= 2 ? .9 : overlap >= .5 ? .55 : 0;
     if (score > (results.get(recipe) ?? 0)) results.set(recipe, score);
   }
-  return [...results].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([recipe]) => recipe.names === undefined ? '' : ('name' in recipe ? String(recipe.name) : recipe.names[0]));
+  return [...results].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([recipe]) => {
+    if(databaseLabel('m:'+recipe.names[0])||publishedFoodName(recipe.names[0]))return catalogueMealDisplayName(recipe.names[0]);
+    return t('name' in recipe ? String(recipe.name) : recipe.names[0]);
+  });
 }
 const grainOptions = [{ id: 'standard', label: 'Regular recipe' }, { id: 'gluten-free', label: 'Gluten-free' }];
 const milkOptions = [{ id: 'standard', label: 'Regular dairy' }, { id: 'lactose-free', label: 'Lactose-free dairy' }, { id: 'oat', label: 'Oat' }, { id: 'soy', label: 'Soy' }, { id: 'almond', label: 'Almond' }, { id: 'dairy-free', label: 'Other dairy-free' }];
@@ -157,10 +198,10 @@ function makeIngredient(id: string, confidence: Confidence = 'inferred'): Ingred
 /** Resolve whole dish names before individual words, so peanut butter never becomes dairy. */
 export function resolveFood(input: string, variant?: string): FoodResolution {
   const name = input.trim();
-  const query = normalize(canonicalMealName(name));
+  const query = normalize(canonicalFoodName(name));
   const variantText = normalize(variant ?? '');
   const exclusionsOnName = ingredientExclusions(`${query} ${variantText}`);
-  const glutenFree = exclusionsOnName.includes('gluten') || /\b(?:without|no) gluten\b/.test(`${query} ${variantText}`);
+  const glutenFree = exclusionsOnName.includes('gluten') || /\bno gluten\b(?!\s+added\b)/.test(`${query} ${variantText}`);
   const lactoseFree = exclusionsOnName.includes('lactose');
   const vegan = /\bvegan\b/.test(`${query} ${variantText}`);
   const vegetarian = vegan || /\b(?:vegetarian|veggie|meat free|meatfree|meatless|plant based)\b/.test(query);
@@ -176,6 +217,11 @@ export function resolveFood(input: string, variant?: string): FoodResolution {
   const recipe = exactRecipe ?? recipeAliases.get(stripped) ?? fuzzy;
   const exactIngredient = findIngredientRecord(stripped);
   let ids = recipe ? [...recipe.ingredients] : exactIngredient ? [exactIngredient.id] : [];
+  const classifiedRoot=recipe?(reviewedClassifiedRoots.records as Record<string,{source:string;ingredientIds:string[]}>)[recipe.names[0]]:undefined;
+  if(classifiedRoot&&recipe&&'name' in recipe&&recipe.name===classifiedRoot.source){
+    const specific=classifiedRoot.ingredientIds.map(catalogueIngredientRecord);
+    if(specific.every(Boolean))ids=[...new Set(specific.map(record=>record!.id))];
+  }
   let matched = Boolean(recipe || exactIngredient);
   const compositeIngredients = new Map<string, IngredientExposure>();
 

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "roots": [
+    [
+      "i:off-pork-sausage",
+      "pork sausage"
+    ],
+    [
+      "i:off-pistachio-nuts",
+      "pistachio nuts"
+    ],
+    [
+      "i:off-lima-bean",
+      "lima bean"
+    ]
+  ],
+  "method": "Whole generic food names; sausage retains pork, pistachio is not peanut, and Lima bean is not generic dried bean. No provenance/origin certification is inferred from conventional food names. Published names remain preferred; source records and IDs unchanged.",
+  "rows": [
+    "ar|نقانق لحم الخنزير|فستق حلبي|فاصوليا ليما",
+    "bn|শূকরের মাংসের সসেজ|পেস্তা বাদাম|লিমা বিন",
+    "ca|salsitxa de porc|festucs|mongeta de Lima",
+    "zh-CN|猪肉香肠|开心果|利马豆",
+    "zh-TW|豬肉香腸|開心果|利馬豆",
+    "hr|svinjska kobasica|pistacije|lima grah",
+    "cs|vepřová klobása|pistácie|fazol měsíční (lima)",
+    "da|svinekødspølse|pistacienødder|limabønne",
+    "nl|varkensworst|pistachenoten|limaboon",
+    "fi|sianlihamakkara|pistaasipähkinät|limanpapu",
+    "fr|saucisse de porc|pistaches|haricot de Lima",
+    "de|Wurst aus Schweinefleisch|Pistazien|Limabohne",
+    "el|χοιρινό λουκάνικο|φιστίκια Αιγίνης|φασόλι λίμα",
+    "gu|ડુક્કરના માંસનું સૉસેજ|પિસ્તા|લિમા બીન",
+    "he|נקניקיית חזיר|פיסטוקים|שעועית לימה",
+    "hi|सूअर के मांस का सॉसेज|पिस्ता|लीमा बीन्स",
+    "hu|sertéskolbász|pisztácia|limabab",
+    "id|sosis babi|kacang pistacio|kacang lima",
+    "it|salsiccia di maiale|pistacchi|fagiolo di Lima",
+    "ja|豚肉ソーセージ|ピスタチオ|ライマメ",
+    "kn|ಹಂದಿ ಮಾಂಸದ ಸಾಸೇಜ್|ಪಿಸ್ತಾ ಬೀಜಗಳು|ಲಿಮಾ ಬೀನ್ಸ್",
+    "ko|돼지고기 소시지|피스타치오|리마콩",
+    "ms|sosej daging babi|kacang pistachio|kacang lima",
+    "ml|പന്നിയിറച്ചി സോസേജ്|പിസ്ത|ലിമ ബീൻസ്",
+    "mr|डुकराच्या मांसाचे सॉसेज|पिस्ता|लिमा बीन्स",
+    "no|svinekjøttpølse|pistasjnøtter|limabønne",
+    "or|ଘୁଷୁରି ମାଂସ ସସେଜ୍|ପିସ୍ତା ବାଦାମ|ଲିମା ବିନ୍ସ",
+    "pl|kiełbasa wieprzowa|orzechy pistacjowe|fasola lima",
+    "pt|salsicha de porco|pistácios|feijão-de-lima",
+    "pa|ਸੂਰ ਦੇ ਮਾਸ ਦਾ ਸੌਸੇਜ|ਪਿਸਤਾ|ਲੀਮਾ ਬੀਨਜ਼",
+    "ro|cârnat de porc|fistic|fasole de Lima",
+    "ru|свиная колбаса|фисташки|лимская фасоль",
+    "sk|bravčová klobása|pistáciové orechy|fazuľa lima",
+    "sl|svinjska klobasa|pistacije|fižol lima",
+    "es|salchicha de cerdo|pistachos|frijol de Lima",
+    "sv|korv av fläskkött|pistaschnötter|limaböna",
+    "ta|பன்றி இறைச்சி சாசேஜ்|பிஸ்தா பருப்புகள்|லிமா பீன்ஸ்",
+    "te|పంది మాంసం సాసేజ్|పిస్తా పప్పులు|లిమా బీన్స్",
+    "th|ไส้กรอกหมู|ถั่วพิสตาชิโอ|ถั่วลิมา",
+    "tr|domuz eti sosisi|Antep fıstığı|lima fasulyesi",
+    "uk|свиняча ковбаса|фісташки|лімська квасоля",
+    "ur|سور کے گوشت کا ساسیج|پستہ|لیما بینز",
+    "vi|xúc xích thịt lợn|hạt dẻ cười|đậu Lima"
+  ]
+}

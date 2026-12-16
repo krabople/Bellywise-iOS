@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "candidateSha256": "64cd8bad7571e11dc5a0b5b8be678abf3fd96401488ada42b1de9774faf9ef99",
+  "method": "Reviewed exact enrichment state for bagels/cakes and whole-grain French toast. Existing native descriptors only; no inferred nutrients, quantities, recipes or omitted unknown fields.",
+  "mappings": [
+    {
+      "family": "cake",
+      "field": "enriched",
+      "descriptor": "enriched",
+      "donors": [
+        "rice",
+        "bread",
+        "vermicelli",
+        "pasta",
+        "rice noodles",
+        "cereal",
+        "quinoa",
+        "oats",
+        "cornmeal",
+        "rye flour",
+        "wheat",
+        "macaroni",
+        "spaghetti",
+        "sorghum flour",
+        "barley",
+        "pancakes",
+        "noodles",
+        "crackers",
+        "cookie",
+        "cookies",
+        "muffin",
+        "muffins",
+        "wheat flour",
+        "oatmeal",
+        "roll",
+        "rolls",
+        "cereals ready-to-eat",
+        "cereals",
+        "muffin, english",
+        "muffins, english",
+        "cookie, oatmeal",
+        "cookie, chocolate chip",
+        "cookie, peanut butter",
+        "cookies, oatmeal",
+        "cookies, chocolate chip",
+        "cookies, peanut butter",
+        "wheat flours"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:cake coffeecake cinnamon with crumb topping commercially prepared enriched",
+          "name": "cake coffeecake cinnamon with crumb topping commercially prepared enriched",
+          "source": "Cake, coffeecake, cinnamon with crumb topping, commercially prepared, enriched"
+        },
+        {
+          "key": "m:cake pudding type white enriched dry mix",
+          "name": "cake pudding type white enriched dry mix",
+          "source": "Cake, pudding-type, white, enriched, dry mix"
+        },
+        {
+          "key": "m:cake pound commercially prepared other than all butter enriched",
+          "name": "cake pound commercially prepared other than all butter enriched",
+          "source": "Cake, pound, commercially prepared, other than all butter, enriched"
+        },
+        {
+          "key": "m:cake yellow enriched dry mix",
+          "name": "cake yellow enriched dry mix",
+          "source": "Cake, yellow, enriched, dry mix"
+        }
+      ]
+    },
+    {
+      "family": "cake",
+      "field": "unenriched",
+      "descriptor": "unenriched",
+      "donors": [
+        "rice",
+        "bread",
+        "vermicelli",
+        "pasta",
+        "rice noodles",
+        "cereal",
+        "quinoa",
+        "oats",
+        "cornmeal",
+        "rye flour",
+        "wheat",
+        "macaroni",
+        "spaghetti",
+        "sorghum flour",
+        "barley",
+        "pancakes",
+        "noodles",
+        "crackers",
+        "cookie",
+        "cookies",
+        "muffin",
+        "muffins",
+        "wheat flour",
+        "oatmeal",
+        "roll",
+        "rolls",
+        "cereals ready-to-eat",
+        "cereals",
+        "muffin, english",
+        "muffins, english",
+        "cookie, oatmeal",
+        "cookie, chocolate chip",
+        "cookie, peanut butter",
+        "cookies, oatmeal",
+        "cookies, chocolate chip",
+        "cookies, peanut butter",
+        "wheat flours"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:cake coffeecake cinnamon with crumb topping commercially prepared unenriched",
+          "name": "cake coffeecake cinnamon with crumb topping commercially prepared unenriched",
+          "source": "Cake, coffeecake, cinnamon with crumb topping, commercially prepared, unenriched"
+        },
+        {
+          "key": "m:cake pound commercially prepared other than all butter unenriched",
+          "name": "cake pound commercially prepared other than all butter unenriched",
+          "source": "Cake, pound, commercially prepared, other than all butter, unenriched"
+        },
+        {
+          "key": "m:cake pudding type white unenriched dry mix",
+          "name": "cake pudding type white unenriched dry mix",
+          "source": "Cake, pudding-type, white, unenriched, dry mix"
+        },
+        {
+          "key": "m:cake yellow unenriched dry mix",
+          "name": "cake yellow unenriched dry mix",
+          "source": "Cake, yellow, unenriched, dry mix"
+        }
+      ]
+    },
+    {
+      "family": "bagels",
+      "field": "enriched",
+      "descriptor": "enriched",
+      "donors": [
+        "rice",
+        "bread",
+        "vermicelli",
+        "pasta",
+        "rice noodles",
+        "cereal",
+        "quinoa",
+        "oats",
+        "cornmeal",
+        "rye flour",
+        "wheat",
+        "macaroni",
+        "spaghetti",
+        "sorghum flour",
+        "barley",
+        "pancakes",
+        "noodles",
+        "crackers",
+        "cookie",
+        "cookies",
+        "muffin",
+        "muffins",
+        "wheat flour",
+        "oatmeal",
+        "roll",
+        "rolls",
+        "cereals ready-to-eat",
+        "cereals",
+        "muffin, english",
+        "muffins, english",
+        "cookie, oatmeal",
+        "cookie, chocolate chip",
+        "cookie, peanut butter",
+        "cookies, oatmeal",
+        "cookies, chocolate chip",
+        "cookies, peanut butter",
+        "wheat flours"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:bagels plain enriched with calcium propionate includes onion poppy sesame",
+          "name": "bagels plain enriched with calcium propionate includes onion poppy sesame",
+          "source": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
+        },
+        {
+          "key": "m:bagels plain enriched with calcium propionate includes onion poppy sesame toasted",
+          "name": "bagels plain enriched with calcium propionate includes onion poppy sesame toasted",
+          "source": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame), toasted"
+        },
+        {
+          "key": "m:bagels plain enriched without calcium propionate includes onion poppy sesame",
+          "name": "bagels plain enriched without calcium propionate includes onion poppy sesame",
+          "source": "Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)"
+        }
+      ]
+    },
+    {
+      "family": "bagels",
+      "field": "unenriched",
+      "descriptor": "unenriched",
+      "donors": [
+        "rice",
+        "bread",
+        "vermicelli",
+        "pasta",
+        "rice noodles",
+        "cereal",
+        "quinoa",
+        "oats",
+        "cornmeal",
+        "rye flour",
+        "wheat",
+        "macaroni",
+        "spaghetti",
+        "sorghum flour",
+        "barley",
+        "pancakes",
+        "noodles",
+        "crackers",
+        "cookie",
+        "cookies",
+        "muffin",
+        "muffins",
+        "wheat flour",
+        "oatmeal",
+        "roll",
+        "rolls",
+        "cereals ready-to-eat",
+        "cereals",
+        "muffin, english",
+        "muffins, english",
+        "cookie, oatmeal",
+        "cookie, chocolate chip",
+        "cookie, peanut butter",
+        "cookies, oatmeal",
+        "cookies, chocolate chip",
+        "cookies, peanut butter",
+        "wheat flours"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:bagels plain unenriched with calcium propionate includes onion poppy sesame",
+          "name": "bagels plain unenriched with calcium propionate includes onion poppy sesame",
+          "source": "Bagels, plain, unenriched, with calcium propionate (includes onion, poppy, sesame)"
+        },
+        {
+          "key": "m:bagels plain unenriched without calcium propionate includes onion poppy sesame",
+          "name": "bagels plain unenriched without calcium propionate includes onion poppy sesame",
+          "source": "Bagels, plain, unenriched, without calcium propionate(includes onion, poppy, sesame)"
+        }
+      ]
+    },
+    {
+      "family": "french toast",
+      "field": "whole grain",
+      "descriptor": "wholeGrain",
+      "donors": [
+        "rice",
+        "bread",
+        "vermicelli",
+        "waffle",
+        "pasta",
+        "rice noodles",
+        "cereal",
+        "quinoa",
+        "oats",
+        "cornmeal",
+        "rye flour",
+        "wheat",
+        "macaroni",
+        "spaghetti",
+        "sorghum flour",
+        "barley",
+        "pancakes",
+        "noodles",
+        "crackers",
+        "cookie",
+        "cookies",
+        "muffin",
+        "muffins",
+        "wheat flour",
+        "oatmeal",
+        "roll",
+        "rolls",
+        "cereals ready-to-eat",
+        "cereals",
+        "muffin, english",
+        "muffins, english",
+        "cookie, oatmeal",
+        "cookie, chocolate chip",
+        "cookie, peanut butter",
+        "cookies, oatmeal",
+        "cookies, chocolate chip",
+        "cookies, peanut butter",
+        "waffles",
+        "wheat flours"
+      ],
+      "sourceRows": [
+        {
+          "key": "m:french toast whole grain",
+          "name": "french toast whole grain",
+          "source": "French toast, whole grain"
+        }
+      ]
+    }
+  ]
+}

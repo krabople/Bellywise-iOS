@@ -9,6 +9,27 @@ import { parseIngredientLabel } from '../src/services/labelParser';
 import guide from '../src/data/extendedFoodGuide.json';
 import offBrands from '../src/data/openFoodFactsBrands.json';
 import offIngredients from '../src/data/openFoodFactsIngredients.json';
+import {findIngredientRecord,expandIngredientExposuresForAnalysis} from '../src/domain/ingredients';
+
+test('analysis respects positive free-from claims without upgrading negated or no-added claims',()=>{
+ const wheat=[{id:'wheat',name:'Wheat',confidence:'confirmed' as const}];
+ for(const context of ['not gluten-free','never gluten free','without gluten added','nicht glutenfrei','ليس خاليا من الغلوتين','不是无麸质','グルテンフリーではない'])
+  assert.ok(expandIngredientExposuresForAnalysis(wheat,context).some(i=>i.id==='gluten'),context);
+ for(const context of ['gluten-free','sans gluten','خالٍ من الغلوتين'])
+  assert.ok(!expandIngredientExposuresForAnalysis(wheat,context).some(i=>i.id==='gluten'),context);
+});
+
+test('aniseed spelling equivalents share one substance without merging star anise',()=>{
+ const aniseed=findIngredientRecord('aniseed')!;
+ assert.equal(findIngredientRecord('aniseseed')?.id,aniseed.id);
+ assert.notEqual(findIngredientRecord('star anise')?.id,aniseed.id);
+ const exposures=expandIngredientExposuresForAnalysis([
+  {id:'off-aniseseed',name:'Aniseseed',confidence:'confirmed'},
+  {id:'off-aniseed',name:'Aniseed',confidence:'confirmed'},
+ ]);
+ assert.deepEqual(exposures.map(row=>row.id),[aniseed.id]);
+ assert.equal(findIngredientRecord('aniseseed',[{id:'custom-spice',name:'Aniseseed',aliases:[]}])?.id,'custom-spice');
+});
 
 test('thousands of distinct source foods and real brand/product records are available', () => {
   assert.equal(addedFoodRecordCount, 12713);

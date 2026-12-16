@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "method": "Bagel precision review: a doughnut, generic roll/ring bread, pretzel, obwarzanek, bublik, baranka or sushka is not an exact name for a bagel. Keep the source-specific bagel name instead of this approximation or different bread.",
+  "blocked": 17,
+  "authoredWholeNames": {
+    "hu": "bagel",
+    "ar": "خبز البيغل"
+  },
+  "scope": "Frozen Bagel food name only. No ingredients, recipes or source IDs are changed. Both source primary names and source query aliases use the existing exact-sense exclusion lists."
+}

@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "taxonomySha256": "35089fe24ee2cbe8cc104006d76147e5f5abf2a0173e5e33c6aa085365a0121b",
+  "method": "Review native published paragraphs for the same whole food and same English source. Native source paragraphs may be phrased differently; retain meaningful background, reject wrong food/subtype, recipe overgeneralisation, medical claims and copied UI artifacts. These paragraphs never infer ingredients or exposures.",
+  "notes": [
+    "Reviewed all100French candidate paragraphs. Held Bifidus family claim, generic cake/quatre-quarts mismatch, boiled versus hard-boiled egg, tree/species narrowing, generic raclette raw-milk overclaim, marzipan universal egg implication, atypical pesto recipe, source citation/Listen artifacts, uncertain certification claims and shallow one-line summaries. Selected substantive native background only; English source text remains frozen.",
+    "Reviewed all 93 German candidates. Selected substantive same-food background paragraphs, retaining the original published wording and exact English identity checks. Held uncertain certification/history or market-share claims, Cantal breed restriction, Saint-Marcellin goat/cow mismatch, generic Tomme soft-cheese narrowing, avocados with a stale market-share statement, short uninformative summaries, over-specific recipes and source grammar issues. Native paragraphs are reference background, never manufacturer ingredient or exposure evidence."
+  ],
+  "selections": [
+    {
+      "key": "d:off-lightly-salted-butter",
+      "lang": "fr",
+      "textSha256": "f875b364f8ee7804f76d967e138c1fa515ad46843c82c1c252f2d566d7b30102"
+    },
+    {
+      "key": "d:off-goat-milk",
+      "lang": "fr",
+      "textSha256": "0aadbaaa5245115df947e93d37f5c18bdbd72dd4959e8954c368376c38879615"
+    },
+    {
+      "key": "d:cream",
+      "lang": "fr",
+      "textSha256": "292795f9a92b28550282c5a1224a1c04f4c5278e42e3ab55cf29c424508d8506"
+    },
+    {
+      "key": "d:off-picodon",
+      "lang": "fr",
+      "textSha256": "78608aa37a2f827dc3b8f47c883bed1dd2df832e095708569e4fbba2cf635e28"
+    },
+    {
+      "key": "d:off-asiago",
+      "lang": "fr",
+      "textSha256": "9a5d800de456d3703299fad15d94aff3c59999608c9ca9ce51edbb08712a1360"
+    },
+    {
+      "key": "d:off-beaufort",
+      "lang": "fr",
+      "textSha256": "a7ebc9a6facb626f71cbc6aaeba8ac9f5a56a666696d8ed17bac13fbe398d88e"
+    },
+    {
+      "key": "d:off-brie",
+      "lang": "fr",
+      "textSha256": "6b78cd58267e433512c2f98c41236cb7f31299253dbc355415d1db35e223bcda"
+    },
+    {
+      "key": "d:off-brie-de-melun",
+      "lang": "fr",
+      "textSha256": "200e898b606b885c338a82709f03cd68768eb3bd04ba76ef1562be3f883860ff"
+    },
+    {
+      "key": "d:off-camembert",
+      "lang": "fr",
+      "textSha256": "c3f9f7cad0885aa1113efdf9698b4897fad7102d701c73c6bc7d87ee839b6a56"
+    },
+    {
+      "key": "d:off-emmental",
+      "lang": "fr",
+      "textSha256": "f9fa1814d4789fde369bf01466b5c98935c1f3e80c5796357a56d7f36036124f"
+    },
+    {
+      "key": "d:off-feta",
+      "lang": "fr",
+      "textSha256": "72ad04a792a58080698f4e225bd2ba1fd904156fbee7e22210f90785755d7650"
+    },
+    {
+      "key": "d:off-gorgonzola",
+      "lang": "fr",
+      "textSha256": "26db2cc79082711a19d118bd685ad22cb62463de211afa5ce156820184bba862"
+    },
+    {
+      "key": "d:off-grana-padano",
+      "lang": "fr",
+      "textSha256": "36b3c6c733d787dee92e37bfd0f13e94785d5ecbaedf34a481628bc83be24d3f"
+    },
+    {
+      "key": "d:off-gruyere-aop",
+      "lang": "fr",
+      "textSha256": "34bb5948f18143905e616819ee6f2ee3fbd3e07fe3834e54971b4199760e694e"
+    },
+    {
+      "key": "d:off-livarot",
+      "lang": "fr",
+      "textSha256": "312db82fd3c1d001fbea75f2632a4f9800368a15cf35c5391541b7731ffadca9"
+    },
+    {
+      "key": "d:off-maasdam",
+      "lang": "fr",
+      "textSha256": "007e0afbad00ef144902b5bebe79882c58c84f597fbc0b4cefb769023644cf12"
+    },
+    {
+      "key": "d:off-maroilles",
+      "lang": "fr",
+      "textSha256": "d5db81564bbbabd9b392bc566b347d3eff92f3da93ae61f024997e105e189371"
+    },
+    {
+      "key": "d:off-mimolette",
+      "lang": "fr",
+      "textSha256": "89ac22259b596668a92b6abb705698880df588d43f7fe16de477fc948808e3d3"
+    },
+    {
+      "key": "d:mozzarella",
+      "lang": "fr",
+      "textSha256": "15895453f8cc353df188ab9e935fd75ae544c8badfe28fb7bf1c7ba160dfc216"
+    },
+    {
+      "key": "d:off-munster",
+      "lang": "fr",
+      "textSha256": "ec22b3e67921448e5d6f64fabe2aae55a6d989a481f1a3c95af927611bd511fa"
+    },
+    {
+      "key": "d:off-neufchatel",
+      "lang": "fr",
+      "textSha256": "81968a920fdb73cc3ab2c6816f45982a4b1fd5b16f73a4d9fa9e48e36546d45e"
+    },
+    {
+      "key": "d:off-ossau-iraty",
+      "lang": "fr",
+      "textSha256": "4bc6f3ffde686751373b42e81ca0c18a9959622c6aed322e669dc7ff90929ce4"
+    },
+    {
+      "key": "d:off-pont-leveque",
+      "lang": "fr",
+      "textSha256": "fd371a4acff8047bf4796d456234a707dbd90dc194f0004a5d5410d4650c6d55"
+    },
+    {
+      "key": "d:off-salers",
+      "lang": "fr",
+      "textSha256": "a3fa2376d86b249fe719627ff5b6bbe518781548810e818065e4a7c86373a276"
+    },
+    {
+      "key": "d:off-tomme",
+      "lang": "fr",
+      "textSha256": "ce630bbf11a1ec9ace254c04d8f321273eb05d75d2c445f4329915b85b8a1aa7"
+    },
+    {
+      "key": "d:off-fourme-dambert",
+      "lang": "fr",
+      "textSha256": "40d2a49f2173f5273eee010b3a0427ae43684b934d9da5b376e4017d2f3c4d92"
+    },
+    {
+      "key": "d:off-bleu-de-gex",
+      "lang": "fr",
+      "textSha256": "5ba796e7eab4372488118f1e76cafe5decf18c83bad4e272795b14e1195c373f"
+    },
+    {
+      "key": "d:off-corn-oil",
+      "lang": "fr",
+      "textSha256": "5857327d448e849a4e90512071b2d70b24c1a7288720ceae6664feae117b82c7"
+    },
+    {
+      "key": "d:olive-oil",
+      "lang": "fr",
+      "textSha256": "19ad07d613bf5d680e4f47d4e19ce3f14ab2b8ee7b259737d78c5db374b8bee1"
+    },
+    {
+      "key": "d:off-soya-oil",
+      "lang": "fr",
+      "textSha256": "37d8154e1201f60c0a023cd7b3ab27da4a2dc11fe0a48a8fea7b2932fc886602"
+    },
+    {
+      "key": "d:off-liquid-smoke",
+      "lang": "fr",
+      "textSha256": "db8fb54cc4bbb5d54955b896333cf94e3db12b1e98fe65c28949c5f63733afa9"
+    },
+    {
+      "key": "d:off-peach",
+      "lang": "fr",
+      "textSha256": "6fde593148aa7d9e8e4eeb325063eeced8183fcdef7dc158b549340a091b2028"
+    },
+    {
+      "key": "d:off-artichoke",
+      "lang": "fr",
+      "textSha256": "f174e0ad28d9dbbd12e113d2fc622bed5476dc29b463dcc62015e5a8f9e5e716"
+    },
+    {
+      "key": "d:avocado",
+      "lang": "fr",
+      "textSha256": "059683b5c7290ba240d634f62f942f5649fb81200034ee341e484c4fe90c3b35"
+    },
+    {
+      "key": "d:off-borage",
+      "lang": "fr",
+      "textSha256": "84fa00b264603660cdc26ae51a18c6152fcaa005660c7e9f3faca01830c81296"
+    },
+    {
+      "key": "d:off-sundried-tomatoes",
+      "lang": "fr",
+      "textSha256": "09e34c2e81a36bd8a0f82094cf7788251b5cedce766c613772097400073bd233"
+    },
+    {
+      "key": "d:almond",
+      "lang": "fr",
+      "textSha256": "2c41c1e810be9155ebfa9870f9c86e902248bc00edebae2d3db6f7d068939570"
+    },
+    {
+      "key": "d:walnut",
+      "lang": "fr",
+      "textSha256": "f99bcd992a51d70515ffcfff933b0f4bd8082ce7a9fb135f6589df95206b8519"
+    },
+    {
+      "key": "d:off-flax-seed",
+      "lang": "fr",
+      "textSha256": "8bd8ea5b7641efb78524fc2b26b3603642eea8ebcfe53921512b8d98a55a5471"
+    },
+    {
+      "key": "d:off-glasswort",
+      "lang": "fr",
+      "textSha256": "8ca1e00f4633de432f65a6c13873f09225d2846b857c70477c5a81cf2396ab79"
+    },
+    {
+      "key": "d:off-european-perch",
+      "lang": "fr",
+      "textSha256": "0459ae4af37b8cc521ea3008732fad3a19aa80662f44590ae5a2cbcf020be6e9"
+    },
+    {
+      "key": "d:off-european-seabass",
+      "lang": "fr",
+      "textSha256": "385d52ece9249daecb6ae0ae722808405e320299268fbe6c90e2be0b755cf24f"
+    },
+    {
+      "key": "d:off-striped-bass",
+      "lang": "fr",
+      "textSha256": "bb74ae50ac51dd0a76e5965b658144748c41692049fa3642129c1a65ff253959"
+    },
+    {
+      "key": "d:off-greenland-halibut",
+      "lang": "fr",
+      "textSha256": "a0f169744619f85d9824d1cca15518ecd1836c1b74f17f7a826fe9df972467ec"
+    },
+    {
+      "key": "d:off-skipjack-tuna",
+      "lang": "fr",
+      "textSha256": "3194020a9d975b8195f237d5bd2ac46409649a9e8486badd5c0640da02c47c7b"
+    },
+    {
+      "key": "d:off-yellowfin-tuna",
+      "lang": "fr",
+      "textSha256": "4e73295c8338809582027bd989bafcd494dbba1367aec5fd2f27de3e8e4ade47"
+    },
+    {
+      "key": "d:off-freshwater-bream",
+      "lang": "fr",
+      "textSha256": "81ae121615dc9babcabdf2b24808d9be8b347fa23e6887e7d1ebabaaf157ece6"
+    },
+    {
+      "key": "d:off-black-seabream",
+      "lang": "fr",
+      "textSha256": "762093ac8b9b0ffe835eb88ecb5586ea801aed7dac98a688ceb1be31f986524f"
+    },
+    {
+      "key": "d:off-common-dentex",
+      "lang": "fr",
+      "textSha256": "28058ed3aca8fbdbfdde298990e7fd8a1749f055db845904652f1dc6d154b4a5"
+    },
+    {
+      "key": "d:off-arctic-char",
+      "lang": "fr",
+      "textSha256": "0768281bcb4c1f3b4c0585a68ec196bf4619da28530416273316b1a34ce25d04"
+    },
+    {
+      "key": "d:off-peruvian-scallop",
+      "lang": "fr",
+      "textSha256": "3c226e00e185038c79f2dd555f61a88771a229c16eddf4f8c62be510106037df"
+    },
+    {
+      "key": "d:honey",
+      "lang": "fr",
+      "textSha256": "c0e5cbe5b06469d829b2390add75f0cc1a4254e3f847368cc9ed41abec094903"
+    },
+    {
+      "key": "d:cucumber",
+      "lang": "fr",
+      "textSha256": "19ad74e765b5f63deb8e489e441400d7e3d6319c2e349dde5dc679cef51e4f9a"
+    },
+    {
+      "key": "d:off-meringue",
+      "lang": "fr",
+      "textSha256": "9aa51b5b070fc81e7451a24f7b2383d3a5f309ca7028a518a19cea53edd238ac"
+    },
+    {
+      "key": "d:off-brioche",
+      "lang": "fr",
+      "textSha256": "f714f90ead6bc222a465bb07aa2ab9726c833909fe7006ee8b7f2a6640014ebe"
+    },
+    {
+      "key": "d:off-biscuit",
+      "lang": "fr",
+      "textSha256": "857af9d060814624b72bdbf72fde676668e12316ddc2392e5f73bcbc6f9fbca6"
+    },
+    {
+      "key": "d:off-crouton",
+      "lang": "fr",
+      "textSha256": "3aef23b3ce5389b72601265803c66d8af3981bb1aa63c5055390977a7b42017f"
+    },
+    {
+      "key": "d:off-mayonnaise",
+      "lang": "fr",
+      "textSha256": "98e6324273208c6100aaf22739fad73bf5c66d2fd0c586416c5bbc1cc35c671c"
+    },
+    {
+      "key": "d:off-bearnaise-sauce",
+      "lang": "fr",
+      "textSha256": "89860feca2768d21b3b68b61f3e895fa5d254885edf67c056cc2460e1b38acf9"
+    },
+    {
+      "key": "d:off-goat-milk",
+      "lang": "de",
+      "textSha256": "82339d19b9ef3e377ce0e2571716e7136c74b14a8aaf07bfcbf135aabdcc7852"
+    },
+    {
+      "key": "d:off-sheeps-milk",
+      "lang": "de",
+      "textSha256": "186cc99e2ff4edd051974e56486312d12c87f69a176d11b6bec5f05fed38904e"
+    },
+    {
+      "key": "d:cream",
+      "lang": "de",
+      "textSha256": "45125b9901edaaf07c8b59e49e3fc9862878e4056c330b1810c88f91e110046c"
+    },
+    {
+      "key": "d:off-brie",
+      "lang": "de",
+      "textSha256": "461d41523f46501053e0aedebf021aa6a9693949d3b1bc2b7131047648fca08e"
+    },
+    {
+      "key": "d:off-comte",
+      "lang": "de",
+      "textSha256": "b33be281055d2d24382efbda22e786a139d8cb786c391021739d3835604fe954"
+    },
+    {
+      "key": "d:off-emmental",
+      "lang": "de",
+      "textSha256": "dd11ee2cd15f4356be16429f45d65b20a8a34bc18c6d870a7948b1e382ca64ac"
+    },
+    {
+      "key": "d:off-grana-padano",
+      "lang": "de",
+      "textSha256": "c06eadf03d91baa7505b9fc127a166860c488ff34b8cd4b72ce65460c170fb83"
+    },
+    {
+      "key": "d:off-langres",
+      "lang": "de",
+      "textSha256": "4c01d95bc8908bf08faf356ef53d1afdfd5ee9ddb1bee8e86a754c6fb6b38edb"
+    },
+    {
+      "key": "d:off-livarot",
+      "lang": "de",
+      "textSha256": "236466320e0f0b1b51629bc13e98b38b3d0e5e4e0020905ae4e8160a94ba17ed"
+    },
+    {
+      "key": "d:off-maroilles",
+      "lang": "de",
+      "textSha256": "28d1e7ade7c5fbc3dc5052811ca0fac492223d8602d421d07fbeee63353aa61a"
+    },
+    {
+      "key": "d:off-mimolette",
+      "lang": "de",
+      "textSha256": "1ab9c6308631db2f95378bf9da4a530f637fe7c9afd4c22c3f141d8f2e8cd2e3"
+    },
+    {
+      "key": "d:mozzarella",
+      "lang": "de",
+      "textSha256": "59fa013b675aa75eb9294f1ec904ac1553e2ca1648a74fc4f59ab8cbf9f546cf"
+    },
+    {
+      "key": "d:off-munster",
+      "lang": "de",
+      "textSha256": "08548925366702be4ac58333e76d26313442438f72f67e6a1af57b5767f61dda"
+    },
+    {
+      "key": "d:off-pont-leveque",
+      "lang": "de",
+      "textSha256": "2fb7e14ffcabbef12fa958dc7fd2ffe173869075f15d908606788ebd3ed052ea"
+    },
+    {
+      "key": "d:off-blue-cheese",
+      "lang": "de",
+      "textSha256": "c30bd2091bb421a397ca5ad872af09f476108fa8c901a96689be7f7e0b34c843"
+    },
+    {
+      "key": "d:off-fourme-de-montbrison",
+      "lang": "de",
+      "textSha256": "279eb5c06d1ea8db66467c3fc0cb515f8b7a0b22b4b46b9bf32c9cd34192d22b"
+    },
+    {
+      "key": "d:off-bleu-de-bresse",
+      "lang": "de",
+      "textSha256": "b8baad24789887fd5ce9ff613462209f1fbc5e7b9d470e1f0de46a17b5ce85ee"
+    },
+    {
+      "key": "d:off-corn-oil",
+      "lang": "de",
+      "textSha256": "bf167f83608c775d653f9ec2584483fc22d0d434c7fa4e0e076c3cacedc57ba3"
+    },
+    {
+      "key": "d:off-soya-oil",
+      "lang": "de",
+      "textSha256": "661548179bd00e440deb2a15afee8382f8d21469f81763a72155dc3631d0fd29"
+    },
+    {
+      "key": "d:off-vermouth",
+      "lang": "de",
+      "textSha256": "4944a110143cd759b66d80694f9fdbcd520ef918f51ea2a10c15c02eb8a758bc"
+    },
+    {
+      "key": "d:off-liquid-smoke",
+      "lang": "de",
+      "textSha256": "76e6f913ebc862354465c79eb65e7e3df344129aca2faa1080bf8419297b6a49"
+    },
+    {
+      "key": "d:off-chestnut-flour",
+      "lang": "de",
+      "textSha256": "a384672eae84a515bc21b0ab35edd72cd8f9f5c0fc35631fc9b7f3dec302f76d"
+    },
+    {
+      "key": "d:off-peach",
+      "lang": "de",
+      "textSha256": "bdf41be24e2c4a0cea038372af885356f258a012573466177b4e0bcbef53f932"
+    },
+    {
+      "key": "d:almond",
+      "lang": "de",
+      "textSha256": "98202e12e5f189b71256ca5659f0494d4b6f705e5e40152638ef335a203c79b0"
+    },
+    {
+      "key": "d:off-flax-seed",
+      "lang": "de",
+      "textSha256": "3d66113e17f0f5ce3ea4e610b7afbd55eeb7ac187f6131077302a9c15a1fb8d7"
+    },
+    {
+      "key": "d:off-mustard-seed",
+      "lang": "de",
+      "textSha256": "4b42e08e2d23d67cb376e5d3a86a3dd2fe894feeb830731e6f28496db9b11088"
+    },
+    {
+      "key": "d:off-nile-perch",
+      "lang": "de",
+      "textSha256": "9c9702f6f025120c5e51978942f8782173e03e0d8aa159ee18d72ebe8b5cdd0b"
+    },
+    {
+      "key": "d:off-european-perch",
+      "lang": "de",
+      "textSha256": "aae933001a4dfdb230a20fa3732b5a1a4989eecfb76de7d35d4ea7b076d40fad"
+    },
+    {
+      "key": "d:off-greenland-halibut",
+      "lang": "de",
+      "textSha256": "de94dba8a203aafba32a403abd8f7ec0ee4ca9b4604cffabb17862b18eee3846"
+    },
+    {
+      "key": "d:off-skipjack-tuna",
+      "lang": "de",
+      "textSha256": "6535ebacef624c4953e4ee88c1c6ac5fb65b227a48cec6a583a398cb7160f394"
+    },
+    {
+      "key": "d:off-yellowfin-tuna",
+      "lang": "de",
+      "textSha256": "5ddf444fd31d152a6ac91bd85ce46f431bef2f9659e18f837934b11fe4a084ef"
+    },
+    {
+      "key": "d:off-black-seabream",
+      "lang": "de",
+      "textSha256": "39b7809c07a4c5e4b45305437d6863f8b12e231c690d578efc2f0839e0e337b7"
+    },
+    {
+      "key": "d:off-common-dentex",
+      "lang": "de",
+      "textSha256": "e78e9a25473e8e8a7702758af81fc5978072aa4c6bec2ccce8bc545d0cea6341"
+    },
+    {
+      "key": "d:honey",
+      "lang": "de",
+      "textSha256": "0fa3555f38649c8a1858438f3ffeda2b39c02e5c4fc734430456f6c8a252fee2"
+    },
+    {
+      "key": "d:cucumber",
+      "lang": "de",
+      "textSha256": "2c381a309d2d7388c030b9cfa2fe25ae340f2d9076a266fa51d97f34e4fcf2c2"
+    },
+    {
+      "key": "d:off-boiled-egg",
+      "lang": "de",
+      "textSha256": "7aa3167592925f57094f5c1107bfba549e361d67f67f0b86c8b0510aa0bf5d68"
+    },
+    {
+      "key": "d:off-speculoos",
+      "lang": "de",
+      "textSha256": "1b09da7cd8e8780ab7ac5d15cff17f441def59efc628855536826770118adad9"
+    },
+    {
+      "key": "d:off-crouton",
+      "lang": "de",
+      "textSha256": "e6832f56a1b7c09adbafc0f95ceb7dd294897b6c0e18621e06bc6f537be63d61"
+    },
+    {
+      "key": "d:off-marzipan",
+      "lang": "de",
+      "textSha256": "ec36d04547e0656bdd8dfbd59384d804112f64d5c8aff20b0fa5801cee2f0b9f"
+    },
+    {
+      "key": "d:off-mayonnaise",
+      "lang": "de",
+      "textSha256": "1ad362fa1d786c67c54e344ea9768c8ed67d9e255e15510fc1f2d9fb1976d649"
+    },
+    {
+      "key": "d:off-margarine",
+      "lang": "de",
+      "textSha256": "dc2016436b1144cee539621f0c6024b8d3e1568d1f5df285d94cea938f69e60f"
+    }
+  ]
+}

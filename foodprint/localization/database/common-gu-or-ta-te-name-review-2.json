@@ -1,0 +1,1304 @@
+{
+  "schema": 1,
+  "authoredNames": 144,
+  "addedExactSourceKeys": 144,
+  "method": "Complete generic frozen ingredient names in Gujarati/Odia/Tamil/Telugu. Explicit British/California source qualifiers retained, not inferred. Named cheese, plant, fish and cultivar loanwords preserve type without substituting a superficially similar local food. Caraway is not cumin/black cumin; butterfish is not forced to one regional species; burdock is not beetroot; camelina is not camellia. Manufacturer/published names excluded, existing authored translations preserved; ingredient IDs, recipes and exposures untouched.",
+  "rows": [
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bramley-apple"
+      ],
+      "source": "bramley apple",
+      "authoredLabel": "બ્રેમ્લી સફરજન",
+      "appliedLabel": "બ્રેમ્લી સફરજન"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bramley-apple"
+      ],
+      "source": "bramley apple",
+      "authoredLabel": "ବ୍ରାମ୍ଲି ସେଓ",
+      "appliedLabel": "ବ୍ରାମ୍ଲି ସେଓ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bramley-apple"
+      ],
+      "source": "bramley apple",
+      "authoredLabel": "பிராம்லி ஆப்பிள்",
+      "appliedLabel": "பிராம்லி ஆப்பிள்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bramley-apple"
+      ],
+      "source": "bramley apple",
+      "authoredLabel": "బ్రామ్లీ ఆపిల్",
+      "appliedLabel": "బ్రామ్లీ ఆపిల్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brassica"
+      ],
+      "source": "brassica",
+      "authoredLabel": "બ્રાસિકા",
+      "appliedLabel": "બ્રાસિકા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brassica"
+      ],
+      "source": "brassica",
+      "authoredLabel": "ବ୍ରାସିକା",
+      "appliedLabel": "ବ୍ରାସିକା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brassica"
+      ],
+      "source": "brassica",
+      "authoredLabel": "பிராசிக்கா",
+      "appliedLabel": "பிராசிக்கா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brassica"
+      ],
+      "source": "brassica",
+      "authoredLabel": "బ్రాసికా",
+      "appliedLabel": "బ్రాసికా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bresaola"
+      ],
+      "source": "bresaola",
+      "authoredLabel": "બ્રેઝાઓલા",
+      "appliedLabel": "બ્રેઝાઓલા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bresaola"
+      ],
+      "source": "bresaola",
+      "authoredLabel": "ବ୍ରେସାଓଲା",
+      "appliedLabel": "ବ୍ରେସାଓଲା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bresaola"
+      ],
+      "source": "bresaola",
+      "authoredLabel": "பிரெசாவோலா",
+      "appliedLabel": "பிரெசாவோலா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bresaola"
+      ],
+      "source": "bresaola",
+      "authoredLabel": "బ్రెసావోలా",
+      "appliedLabel": "బ్రెసావోలా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bretzel"
+      ],
+      "source": "bretzel",
+      "authoredLabel": "પ્રેટ્ઝલ",
+      "appliedLabel": "પ્રેટ્ઝલ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bretzel"
+      ],
+      "source": "bretzel",
+      "authoredLabel": "ପ୍ରେଟ୍ଜେଲ୍",
+      "appliedLabel": "ପ୍ରେଟ୍ଜେଲ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bretzel"
+      ],
+      "source": "bretzel",
+      "authoredLabel": "பிரெட்செல்",
+      "appliedLabel": "பிரெட்செல்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bretzel"
+      ],
+      "source": "bretzel",
+      "authoredLabel": "ప్రెట్జెల్",
+      "appliedLabel": "ప్రెట్జెల్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brie"
+      ],
+      "source": "Brie",
+      "authoredLabel": "બ્રિ",
+      "appliedLabel": "બ્રિ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brie"
+      ],
+      "source": "Brie",
+      "authoredLabel": "ବ୍ରି",
+      "appliedLabel": "ବ୍ରି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brie"
+      ],
+      "source": "Brie",
+      "authoredLabel": "ப்ரீ",
+      "appliedLabel": "ப்ரீ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brie"
+      ],
+      "source": "Brie",
+      "authoredLabel": "బ్రీ",
+      "appliedLabel": "బ్రీ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-beef"
+      ],
+      "source": "british beef",
+      "authoredLabel": "બ્રિટિશ બીફ",
+      "appliedLabel": "બ્રિટિશ બીફ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-beef"
+      ],
+      "source": "british beef",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ବିଫ୍",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ବିଫ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-beef"
+      ],
+      "source": "british beef",
+      "authoredLabel": "பிரிட்டிஷ் மாட்டிறைச்சி",
+      "appliedLabel": "பிரிட்டிஷ் மாட்டிறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-beef"
+      ],
+      "source": "british beef",
+      "authoredLabel": "బ్రిటిష్ బీఫ్",
+      "appliedLabel": "బ్రిటిష్ బీఫ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-chicken"
+      ],
+      "source": "british chicken",
+      "authoredLabel": "બ્રિટિશ ચિકન",
+      "appliedLabel": "બ્રિટિશ ચિકન"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-chicken"
+      ],
+      "source": "british chicken",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଚିକେନ୍",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଚିକେନ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-chicken"
+      ],
+      "source": "british chicken",
+      "authoredLabel": "பிரிட்டிஷ் கோழி",
+      "appliedLabel": "பிரிட்டிஷ் கோழி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-chicken"
+      ],
+      "source": "british chicken",
+      "authoredLabel": "బ్రిటిష్ చికెన్",
+      "appliedLabel": "బ్రిటిష్ చికెన్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-chicken-breast"
+      ],
+      "source": "british chicken breast",
+      "authoredLabel": "બ્રિટિશ ચિકનનું છાતીનું માંસ",
+      "appliedLabel": "બ્રિટિશ ચિકનનું છાતીનું માંસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-chicken-breast"
+      ],
+      "source": "british chicken breast",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଚିକେନ୍ ଛାତି ମାଂସ",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଚିକେନ୍ ଛାତି ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-chicken-breast"
+      ],
+      "source": "british chicken breast",
+      "authoredLabel": "பிரிட்டிஷ் கோழி நெஞ்சிறைச்சி",
+      "appliedLabel": "பிரிட்டிஷ் கோழி நெஞ்சிறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-chicken-breast"
+      ],
+      "source": "british chicken breast",
+      "authoredLabel": "బ్రిటిష్ కోడి ఛాతీ మాంసం",
+      "appliedLabel": "బ్రిటిష్ కోడి ఛాతీ మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-cream"
+      ],
+      "source": "british cream",
+      "authoredLabel": "બ્રિટિશ ક્રીમ",
+      "appliedLabel": "બ્રિટિશ ક્રીમ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-cream"
+      ],
+      "source": "british cream",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ କ୍ରିମ୍",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ କ୍ରିମ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-cream"
+      ],
+      "source": "british cream",
+      "authoredLabel": "பிரிட்டிஷ் கிரீம்",
+      "appliedLabel": "பிரிட்டிஷ் கிரீம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-cream"
+      ],
+      "source": "british cream",
+      "authoredLabel": "బ్రిటిష్ క్రీమ్",
+      "appliedLabel": "బ్రిటిష్ క్రీమ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-ham"
+      ],
+      "source": "british ham",
+      "authoredLabel": "બ્રિટિશ હૅમ",
+      "appliedLabel": "બ્રિટિશ હૅમ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-ham"
+      ],
+      "source": "british ham",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ହାମ୍",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ହାମ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-ham"
+      ],
+      "source": "british ham",
+      "authoredLabel": "பிரிட்டிஷ் ஹாம்",
+      "appliedLabel": "பிரிட்டிஷ் ஹாம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-ham"
+      ],
+      "source": "british ham",
+      "authoredLabel": "బ్రిటిష్ హామ్",
+      "appliedLabel": "బ్రిటిష్ హామ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-lamb"
+      ],
+      "source": "british lamb",
+      "authoredLabel": "બ્રિટિશ લૅમ્બ",
+      "appliedLabel": "બ્રિટિશ લૅમ્બ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-lamb"
+      ],
+      "source": "british lamb",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଲାମ୍ବ୍",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଲାମ୍ବ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-lamb"
+      ],
+      "source": "british lamb",
+      "authoredLabel": "பிரிட்டிஷ் செம்மறி ஆட்டுக்குட்டி இறைச்சி",
+      "appliedLabel": "பிரிட்டிஷ் செம்மறி ஆட்டுக்குட்டி இறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-lamb"
+      ],
+      "source": "british lamb",
+      "authoredLabel": "బ్రిటిష్ గొర్రెపిల్ల మాంసం",
+      "appliedLabel": "బ్రిటిష్ గొర్రెపిల్ల మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-pork"
+      ],
+      "source": "british pork",
+      "authoredLabel": "બ્રિટિશ ડુક્કરનું માંસ",
+      "appliedLabel": "બ્રિટિશ ડુક્કરનું માંસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-pork"
+      ],
+      "source": "british pork",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଘୁଷୁରି ମାଂସ",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଘୁଷୁରି ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-pork"
+      ],
+      "source": "british pork",
+      "authoredLabel": "பிரிட்டிஷ் பன்றியிறைச்சி",
+      "appliedLabel": "பிரிட்டிஷ் பன்றியிறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-pork"
+      ],
+      "source": "british pork",
+      "authoredLabel": "బ్రిటిష్ పంది మాంసం",
+      "appliedLabel": "బ్రిటిష్ పంది మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-pork-belly"
+      ],
+      "source": "british pork belly",
+      "authoredLabel": "બ્રિટિશ ડુક્કરના પેટનો ભાગ",
+      "appliedLabel": "બ્રિટિશ ડુક્કરના પેટનો ભાગ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-pork-belly"
+      ],
+      "source": "british pork belly",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଘୁଷୁରି ପେଟ ଭାଗର ମାଂସ",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଘୁଷୁରି ପେଟ ଭାଗର ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-pork-belly"
+      ],
+      "source": "british pork belly",
+      "authoredLabel": "பிரிட்டிஷ் பன்றியின் வயிற்றுப்பகுதி இறைச்சி",
+      "appliedLabel": "பிரிட்டிஷ் பன்றியின் வயிற்றுப்பகுதி இறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-pork-belly"
+      ],
+      "source": "british pork belly",
+      "authoredLabel": "బ్రిటిష్ పంది పొట్ట భాగం మాంసం",
+      "appliedLabel": "బ్రిటిష్ పంది పొట్ట భాగం మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-potato"
+      ],
+      "source": "British potato",
+      "authoredLabel": "બ્રિટિશ બટાટા",
+      "appliedLabel": "બ્રિટિશ બટાટા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-potato"
+      ],
+      "source": "British potato",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଆଳୁ",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଆଳୁ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-potato"
+      ],
+      "source": "British potato",
+      "authoredLabel": "பிரிட்டிஷ் உருளைக்கிழங்கு",
+      "appliedLabel": "பிரிட்டிஷ் உருளைக்கிழங்கு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-potato"
+      ],
+      "source": "British potato",
+      "authoredLabel": "బ్రిటిష్ బంగాళాదుంప",
+      "appliedLabel": "బ్రిటిష్ బంగాళాదుంప"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-british-yogurt"
+      ],
+      "source": "british yogurt",
+      "authoredLabel": "બ્રિટિશ યોગર્ટ",
+      "appliedLabel": "બ્રિટિશ યોગર્ટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-british-yogurt"
+      ],
+      "source": "british yogurt",
+      "authoredLabel": "ବ୍ରିଟିଶ୍ ଦହି",
+      "appliedLabel": "ବ୍ରିଟିଶ୍ ଦହି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-british-yogurt"
+      ],
+      "source": "british yogurt",
+      "authoredLabel": "பிரிட்டிஷ் யோகர்ட்",
+      "appliedLabel": "பிரிட்டிஷ் யோகர்ட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-british-yogurt"
+      ],
+      "source": "british yogurt",
+      "authoredLabel": "బ్రిటిష్ యోగర్ట్",
+      "appliedLabel": "బ్రిటిష్ యోగర్ట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-broccoli-floret"
+      ],
+      "source": "broccoli floret",
+      "authoredLabel": "બ્રોકોલીનો ફૂલવાળો ભાગ",
+      "appliedLabel": "બ્રોકોલીનો ફૂલવાળો ભાગ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-broccoli-floret"
+      ],
+      "source": "broccoli floret",
+      "authoredLabel": "ବ୍ରକୋଲି ଫୁଲ ଭାଗ",
+      "appliedLabel": "ବ୍ରକୋଲି ଫୁଲ ଭାଗ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-broccoli-floret"
+      ],
+      "source": "broccoli floret",
+      "authoredLabel": "ப்ரோக்கோலியின் பூப்பகுதி",
+      "appliedLabel": "ப்ரோக்கோலியின் பூப்பகுதி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-broccoli-floret"
+      ],
+      "source": "broccoli floret",
+      "authoredLabel": "బ్రోకలీ పుష్ప భాగం",
+      "appliedLabel": "బ్రోకలీ పుష్ప భాగం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-broccoli-stalks"
+      ],
+      "source": "broccoli stalks",
+      "authoredLabel": "બ્રોકોલીનાં ડાંઠાં",
+      "appliedLabel": "બ્રોકોલીનાં ડાંઠાં"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-broccoli-stalks"
+      ],
+      "source": "broccoli stalks",
+      "authoredLabel": "ବ୍ରକୋଲି ଡାଳି",
+      "appliedLabel": "ବ୍ରକୋଲି ଡାଳି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-broccoli-stalks"
+      ],
+      "source": "broccoli stalks",
+      "authoredLabel": "ப்ரோக்கோலி தண்டுகள்",
+      "appliedLabel": "ப்ரோக்கோலி தண்டுகள்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-broccoli-stalks"
+      ],
+      "source": "broccoli stalks",
+      "authoredLabel": "బ్రోకలీ కాండాలు",
+      "appliedLabel": "బ్రోకలీ కాండాలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brown-cowpea"
+      ],
+      "source": "brown cowpea",
+      "authoredLabel": "ભૂરા ચોળા",
+      "appliedLabel": "ભૂરા ચોળા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brown-cowpea"
+      ],
+      "source": "brown cowpea",
+      "authoredLabel": "ବାଦାମୀ ଝୁଡ଼ଙ୍ଗ",
+      "appliedLabel": "ବାଦାମୀ ଝୁଡ଼ଙ୍ଗ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brown-cowpea"
+      ],
+      "source": "brown cowpea",
+      "authoredLabel": "பழுப்பு நிறக் காராமணி",
+      "appliedLabel": "பழுப்பு நிறக் காராமணி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brown-cowpea"
+      ],
+      "source": "brown cowpea",
+      "authoredLabel": "గోధుమ రంగు అలసందలు",
+      "appliedLabel": "గోధుమ రంగు అలసందలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brown-mustard"
+      ],
+      "source": "brown mustard",
+      "authoredLabel": "ભૂરી રાઈ",
+      "appliedLabel": "ભૂરી રાઈ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brown-mustard"
+      ],
+      "source": "brown mustard",
+      "authoredLabel": "ବାଦାମୀ ସୋରିଷ",
+      "appliedLabel": "ବାଦାମୀ ସୋରିଷ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brown-mustard"
+      ],
+      "source": "brown mustard",
+      "authoredLabel": "பழுப்பு நிறக் கடுகு",
+      "appliedLabel": "பழுப்பு நிறக் கடுகு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brown-mustard"
+      ],
+      "source": "brown mustard",
+      "authoredLabel": "గోధుమ రంగు ఆవాలు",
+      "appliedLabel": "గోధుమ రంగు ఆవాలు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buckwheat-honey"
+      ],
+      "source": "buckwheat honey",
+      "authoredLabel": "બકવીટનું મધ",
+      "appliedLabel": "બકવીટનું મધ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buckwheat-honey"
+      ],
+      "source": "buckwheat honey",
+      "authoredLabel": "ବକ୍‌ହ୍ୱିଟ୍ ମହୁ",
+      "appliedLabel": "ବକ୍‌ହ୍ୱିଟ୍ ମହୁ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buckwheat-honey"
+      ],
+      "source": "buckwheat honey",
+      "authoredLabel": "பக்வீட் தேன்",
+      "appliedLabel": "பக்வீட் தேன்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buckwheat-honey"
+      ],
+      "source": "buckwheat honey",
+      "authoredLabel": "బక్‌వీట్ తేనె",
+      "appliedLabel": "బక్‌వీట్ తేనె"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bull-meat"
+      ],
+      "source": "bull meat",
+      "authoredLabel": "સાંઢનું માંસ",
+      "appliedLabel": "સાંઢનું માંસ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bull-meat"
+      ],
+      "source": "bull meat",
+      "authoredLabel": "ଷଣ୍ଢ ମାଂସ",
+      "appliedLabel": "ଷଣ୍ଢ ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bull-meat"
+      ],
+      "source": "bull meat",
+      "authoredLabel": "காளை இறைச்சி",
+      "appliedLabel": "காளை இறைச்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bull-meat"
+      ],
+      "source": "bull meat",
+      "authoredLabel": "ఎద్దు మాంసం",
+      "appliedLabel": "ఎద్దు మాంసం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-burdock"
+      ],
+      "source": "burdock",
+      "authoredLabel": "બર્ડોક",
+      "appliedLabel": "બર્ડોક"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-burdock"
+      ],
+      "source": "burdock",
+      "authoredLabel": "ବର୍ଡକ୍",
+      "appliedLabel": "ବର୍ଡକ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-burdock"
+      ],
+      "source": "burdock",
+      "authoredLabel": "பர்டாக்",
+      "appliedLabel": "பர்டாக்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-burdock"
+      ],
+      "source": "burdock",
+      "authoredLabel": "బర్డాక్",
+      "appliedLabel": "బర్డాక్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-burdock-root"
+      ],
+      "source": "burdock root",
+      "authoredLabel": "બર્ડોકનું મૂળ",
+      "appliedLabel": "બર્ડોકનું મૂળ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-burdock-root"
+      ],
+      "source": "burdock root",
+      "authoredLabel": "ବର୍ଡକ୍ ମୂଳ",
+      "appliedLabel": "ବର୍ଡକ୍ ମୂଳ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-burdock-root"
+      ],
+      "source": "burdock root",
+      "authoredLabel": "பர்டாக் வேர்",
+      "appliedLabel": "பர்டாக் வேர்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-burdock-root"
+      ],
+      "source": "burdock root",
+      "authoredLabel": "బర్డాక్ వేరు",
+      "appliedLabel": "బర్డాక్ వేరు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-butterfish"
+      ],
+      "source": "butterfish",
+      "authoredLabel": "બટરફિશ",
+      "appliedLabel": "બટરફિશ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-butterfish"
+      ],
+      "source": "butterfish",
+      "authoredLabel": "ବଟରଫିଶ୍",
+      "appliedLabel": "ବଟରଫିଶ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-butterfish"
+      ],
+      "source": "butterfish",
+      "authoredLabel": "பட்டர்ஃபிஷ்",
+      "appliedLabel": "பட்டர்ஃபிஷ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-butterfish"
+      ],
+      "source": "butterfish",
+      "authoredLabel": "బటర్‌ఫిష్",
+      "appliedLabel": "బటర్‌ఫిష్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-calamansi"
+      ],
+      "source": "calamansi",
+      "authoredLabel": "કલમન્સી",
+      "appliedLabel": "કલમન્સી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-calamansi"
+      ],
+      "source": "calamansi",
+      "authoredLabel": "କାଲାମାନ୍ସି",
+      "appliedLabel": "କାଲାମାନ୍ସି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-calamansi"
+      ],
+      "source": "calamansi",
+      "authoredLabel": "கலமன்சி",
+      "appliedLabel": "கலமன்சி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-calamansi"
+      ],
+      "source": "calamansi",
+      "authoredLabel": "కలమాన్సి",
+      "appliedLabel": "కలమాన్సి"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-calf-fat"
+      ],
+      "source": "calf fat",
+      "authoredLabel": "વાછરડાની ચરબી",
+      "appliedLabel": "વાછરડાની ચરબી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-calf-fat"
+      ],
+      "source": "calf fat",
+      "authoredLabel": "ବାଛୁରି ଚର୍ବି",
+      "appliedLabel": "ବାଛୁରି ଚର୍ବି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-calf-fat"
+      ],
+      "source": "calf fat",
+      "authoredLabel": "கன்றின் கொழுப்பு",
+      "appliedLabel": "கன்றின் கொழுப்பு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-calf-fat"
+      ],
+      "source": "calf fat",
+      "authoredLabel": "దూడ కొవ్వు",
+      "appliedLabel": "దూడ కొవ్వు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-calf-rennet"
+      ],
+      "source": "calf rennet",
+      "authoredLabel": "વાછરડાનું રેનેટ",
+      "appliedLabel": "વાછરડાનું રેનેટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-calf-rennet"
+      ],
+      "source": "calf rennet",
+      "authoredLabel": "ବାଛୁରିର ରେନେଟ୍",
+      "appliedLabel": "ବାଛୁରିର ରେନେଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-calf-rennet"
+      ],
+      "source": "calf rennet",
+      "authoredLabel": "கன்றிலிருந்து பெறப்படும் ரென்னெட்",
+      "appliedLabel": "கன்றிலிருந்து பெறப்படும் ரென்னெட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-calf-rennet"
+      ],
+      "source": "calf rennet",
+      "authoredLabel": "దూడ నుంచి లభించే రెన్నెట్",
+      "appliedLabel": "దూడ నుంచి లభించే రెన్నెట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-california-avocado"
+      ],
+      "source": "california avocado",
+      "authoredLabel": "કૅલિફોર્નિયા એવોકાડો",
+      "appliedLabel": "કૅલિફોર્નિયા એવોકાડો"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-california-avocado"
+      ],
+      "source": "california avocado",
+      "authoredLabel": "କାଲିଫର୍ନିଆ ଆଭୋକାଡୋ",
+      "appliedLabel": "କାଲିଫର୍ନିଆ ଆଭୋକାଡୋ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-california-avocado"
+      ],
+      "source": "california avocado",
+      "authoredLabel": "கலிஃபோர்னியா அவகாடோ",
+      "appliedLabel": "கலிஃபோர்னியா அவகாடோ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-california-avocado"
+      ],
+      "source": "california avocado",
+      "authoredLabel": "కాలిఫోర్నియా అవకాడో",
+      "appliedLabel": "కాలిఫోర్నియా అవకాడో"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-camelina-oil"
+      ],
+      "source": "camelina oil",
+      "authoredLabel": "કૅમેલિના તેલ",
+      "appliedLabel": "કૅમેલિના તેલ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-camelina-oil"
+      ],
+      "source": "camelina oil",
+      "authoredLabel": "କାମେଲିନା ତେଲ",
+      "appliedLabel": "କାମେଲିନା ତେଲ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-camelina-oil"
+      ],
+      "source": "camelina oil",
+      "authoredLabel": "கமெலினா எண்ணெய்",
+      "appliedLabel": "கமெலினா எண்ணெய்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-camelina-oil"
+      ],
+      "source": "camelina oil",
+      "authoredLabel": "కామెలినా నూనె",
+      "appliedLabel": "కామెలినా నూనె"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-camembert"
+      ],
+      "source": "camembert",
+      "authoredLabel": "કૅમેમ્બેર",
+      "appliedLabel": "કૅમેમ્બેર"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-camembert"
+      ],
+      "source": "camembert",
+      "authoredLabel": "କାମେମ୍ବେର୍",
+      "appliedLabel": "କାମେମ୍ବେର୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-camembert"
+      ],
+      "source": "camembert",
+      "authoredLabel": "காமெம்பேர்",
+      "appliedLabel": "காமெம்பேர்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-camembert"
+      ],
+      "source": "camembert",
+      "authoredLabel": "కామెంబేర్",
+      "appliedLabel": "కామెంబేర్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-canned-capers"
+      ],
+      "source": "canned capers",
+      "authoredLabel": "ડબ્બાબંધ કેપર્સ",
+      "appliedLabel": "ડબ્બાબંધ કેપર્સ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-canned-capers"
+      ],
+      "source": "canned capers",
+      "authoredLabel": "ଡବାବନ୍ଦ କେପର୍ସ",
+      "appliedLabel": "ଡବାବନ୍ଦ କେପର୍ସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-canned-capers"
+      ],
+      "source": "canned capers",
+      "authoredLabel": "டின்னில் பதப்படுத்திய கேப்பர்ஸ்",
+      "appliedLabel": "டின்னில் பதப்படுத்திய கேப்பர்ஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-canned-capers"
+      ],
+      "source": "canned capers",
+      "authoredLabel": "డబ్బాలో నిల్వ చేసిన కేపర్స్",
+      "appliedLabel": "డబ్బాలో నిల్వ చేసిన కేపర్స్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-canned-tuna"
+      ],
+      "source": "Canned tuna",
+      "authoredLabel": "ડબ્બાબંધ ટ્યુના",
+      "appliedLabel": "ડબ્બાબંધ ટ્યુના"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-canned-tuna"
+      ],
+      "source": "Canned tuna",
+      "authoredLabel": "ଡବାବନ୍ଦ ଟୁନା",
+      "appliedLabel": "ଡବାବନ୍ଦ ଟୁନା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-canned-tuna"
+      ],
+      "source": "Canned tuna",
+      "authoredLabel": "டின்னில் பதப்படுத்திய டூனா",
+      "appliedLabel": "டின்னில் பதப்படுத்திய டூனா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-canned-tuna"
+      ],
+      "source": "Canned tuna",
+      "authoredLabel": "డబ్బాలో నిల్వ చేసిన ట్యూనా",
+      "appliedLabel": "డబ్బాలో నిల్వ చేసిన ట్యూనా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cape-gooseberry"
+      ],
+      "source": "Cape gooseberry",
+      "authoredLabel": "કેપ ગુઝબેરી",
+      "appliedLabel": "કેપ ગુઝબેરી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cape-gooseberry"
+      ],
+      "source": "Cape gooseberry",
+      "authoredLabel": "କେପ୍ ଗୁସ୍‌ବେରି",
+      "appliedLabel": "କେପ୍ ଗୁସ୍‌ବେରି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cape-gooseberry"
+      ],
+      "source": "Cape gooseberry",
+      "authoredLabel": "கேப் கூஸ்பெர்ரி",
+      "appliedLabel": "கேப் கூஸ்பெர்ரி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cape-gooseberry"
+      ],
+      "source": "Cape gooseberry",
+      "authoredLabel": "కేప్ గూస్‌బెర్రీ",
+      "appliedLabel": "కేప్ గూస్‌బెర్రీ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caraway"
+      ],
+      "source": "caraway",
+      "authoredLabel": "કારવે",
+      "appliedLabel": "કારવે"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caraway"
+      ],
+      "source": "caraway",
+      "authoredLabel": "କାରାୱେ",
+      "appliedLabel": "କାରାୱେ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caraway"
+      ],
+      "source": "caraway",
+      "authoredLabel": "காரவே",
+      "appliedLabel": "காரவே"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caraway"
+      ],
+      "source": "caraway",
+      "authoredLabel": "కారవే",
+      "appliedLabel": "కారవే"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-caraway-seed"
+      ],
+      "source": "caraway seed",
+      "authoredLabel": "કારવેનાં બીજ",
+      "appliedLabel": "કારવેનાં બીજ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-caraway-seed"
+      ],
+      "source": "caraway seed",
+      "authoredLabel": "କାରାୱେ ମଞ୍ଜି",
+      "appliedLabel": "କାରାୱେ ମଞ୍ଜି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-caraway-seed"
+      ],
+      "source": "caraway seed",
+      "authoredLabel": "காரவே விதை",
+      "appliedLabel": "காரவே விதை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-caraway-seed"
+      ],
+      "source": "caraway seed",
+      "authoredLabel": "కారవే గింజ",
+      "appliedLabel": "కారవే గింజ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cardoon"
+      ],
+      "source": "cardoon",
+      "authoredLabel": "કાર્ડૂન",
+      "appliedLabel": "કાર્ડૂન"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cardoon"
+      ],
+      "source": "cardoon",
+      "authoredLabel": "କାର୍ଡୁନ୍",
+      "appliedLabel": "କାର୍ଡୁନ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cardoon"
+      ],
+      "source": "cardoon",
+      "authoredLabel": "கார்டூன்",
+      "appliedLabel": "கார்டூன்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cardoon"
+      ],
+      "source": "cardoon",
+      "authoredLabel": "కార్డూన్",
+      "appliedLabel": "కార్డూన్"
+    }
+  ]
+}

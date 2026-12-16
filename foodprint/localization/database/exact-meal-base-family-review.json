@@ -1,0 +1,1013 @@
+{
+  "schema": 1,
+  "method": "Explicit frozen whole meal names, including only reviewed plural headings. Existing authentic generic native labels are reused, never invented from individual words. Every source qualifier remains required. Biscuit is excluded due to US/UK food-type ambiguity; Popsicle and branded examples are excluded. No diary recipes, IDs, ingredients or correlations changed.",
+  "headings": [
+    {
+      "prefix": "ham",
+      "key": "m:ham",
+      "name": "ham",
+      "source": "Ham",
+      "fields": [
+        "cooked",
+        "canned",
+        "low sodium",
+        "reduced sodium",
+        "smoked",
+        "chopped",
+        "sliced"
+      ]
+    },
+    {
+      "prefix": "doughnut",
+      "key": "m:doughnut",
+      "name": "doughnut",
+      "source": "doughnut",
+      "fields": [
+        "nfs",
+        "plain"
+      ]
+    },
+    {
+      "prefix": "doughnuts",
+      "key": "m:doughnut",
+      "name": "doughnut",
+      "source": "doughnut",
+      "fields": [
+        "plain"
+      ]
+    },
+    {
+      "prefix": "cheeseburger",
+      "key": "m:cheeseburger",
+      "name": "cheeseburger",
+      "source": "cheeseburger",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "peanut butter",
+      "key": "m:peanut butter",
+      "name": "peanut butter",
+      "source": "peanut butter",
+      "fields": [
+        "with salt",
+        "without salt",
+        "reduced sodium",
+        "reduced fat"
+      ]
+    },
+    {
+      "prefix": "bagel",
+      "key": "m:bagel",
+      "name": "bagel",
+      "source": "Bagel",
+      "fields": [
+        "with raisins"
+      ]
+    },
+    {
+      "prefix": "bagels",
+      "key": "m:bagel",
+      "name": "bagel",
+      "source": "Bagel",
+      "fields": [
+        "toasted",
+        "plain"
+      ]
+    },
+    {
+      "prefix": "quesadilla",
+      "key": "m:quesadilla",
+      "name": "quesadilla",
+      "source": "quesadilla",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "cheese sandwich",
+      "key": "m:cheese sandwich",
+      "name": "cheese sandwich",
+      "source": "cheese sandwich",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "sushi",
+      "key": "m:sushi",
+      "name": "sushi",
+      "source": "sushi",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "peanut butter sandwich",
+      "key": "m:peanut butter sandwich",
+      "name": "peanut butter sandwich",
+      "source": "peanut butter sandwich",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "congee",
+      "key": "m:congee",
+      "name": "congee",
+      "source": "Congee",
+      "fields": []
+    },
+    {
+      "prefix": "crab",
+      "key": "m:crab",
+      "name": "crab",
+      "source": "Crab",
+      "fields": [
+        "canned"
+      ]
+    },
+    {
+      "prefix": "croissant",
+      "key": "m:croissant",
+      "name": "croissant",
+      "source": "croissant",
+      "fields": []
+    },
+    {
+      "prefix": "cheesecake",
+      "key": "m:cheesecake",
+      "name": "cheesecake",
+      "source": "cheesecake",
+      "fields": [
+        "plain"
+      ]
+    },
+    {
+      "prefix": "baked beans",
+      "key": "m:baked beans",
+      "name": "baked beans",
+      "source": "baked beans",
+      "fields": [
+        "reduced sodium"
+      ]
+    },
+    {
+      "prefix": "pad thai",
+      "key": "m:pad thai",
+      "name": "pad thai",
+      "source": "pad thai",
+      "fields": [
+        "nfs"
+      ]
+    },
+    {
+      "prefix": "coleslaw",
+      "key": "m:coleslaw",
+      "name": "coleslaw",
+      "source": "coleslaw",
+      "fields": [
+        "with fruit"
+      ]
+    },
+    {
+      "prefix": "thousand island dressing",
+      "key": "m:thousand island dressing",
+      "name": "thousand island dressing",
+      "source": "Thousand Island dressing",
+      "fields": [
+        "fat free"
+      ]
+    },
+    {
+      "prefix": "chewing gum",
+      "key": "m:chewing gum",
+      "name": "chewing gum",
+      "source": "Chewing gum",
+      "fields": []
+    },
+    {
+      "prefix": "leeks",
+      "key": "m:leeks",
+      "name": "leeks",
+      "source": "Leeks",
+      "fields": [
+        "cooked",
+        "raw",
+        "boiled",
+        "drained",
+        "with salt",
+        "without salt"
+      ]
+    }
+  ],
+  "sourceRows": [
+    {
+      "key": "m:ham",
+      "name": "ham",
+      "source": "Ham"
+    },
+    {
+      "key": "m:ham prosciutto",
+      "name": "ham prosciutto",
+      "source": "Ham, prosciutto"
+    },
+    {
+      "key": "m:ham canned",
+      "name": "ham canned",
+      "source": "Ham, canned"
+    },
+    {
+      "key": "m:ham ground",
+      "name": "ham ground",
+      "source": "Ham, ground"
+    },
+    {
+      "key": "m:ham prepackaged or deli luncheon meat",
+      "name": "ham prepackaged or deli luncheon meat",
+      "source": "Ham, prepackaged or deli, luncheon meat"
+    },
+    {
+      "key": "m:ham prepackaged or deli luncheon meat reduced sodium",
+      "name": "ham prepackaged or deli luncheon meat reduced sodium",
+      "source": "Ham, prepackaged or deli, luncheon meat, reduced sodium"
+    },
+    {
+      "key": "m:ham potatoes and vegetables excluding carrots broccoli and dark green leafy no sauce",
+      "name": "ham potatoes and vegetables excluding carrots broccoli and dark green leafy no sauce",
+      "source": "Ham, potatoes, and vegetables excluding carrots, broccoli, and dark-green leafy; no sauce"
+    },
+    {
+      "key": "m:ham potatoes and vegetables including carrots broccoli and or dark green leafy no sauce",
+      "name": "ham potatoes and vegetables including carrots broccoli and or dark green leafy no sauce",
+      "source": "Ham, potatoes, and vegetables including carrots, broccoli, and/or dark-green leafy; no sauce"
+    },
+    {
+      "key": "m:ham for use with vegetables",
+      "name": "ham for use with vegetables",
+      "source": "Ham, for use with vegetables"
+    },
+    {
+      "key": "m:ham turkey sliced extra lean prepackaged or deli",
+      "name": "ham turkey sliced extra lean prepackaged or deli",
+      "source": "Ham, turkey, sliced, extra lean, prepackaged or deli"
+    },
+    {
+      "key": "m:ham chopped canned",
+      "name": "ham chopped canned",
+      "source": "Ham, chopped, canned"
+    },
+    {
+      "key": "m:ham chopped not canned",
+      "name": "ham chopped not canned",
+      "source": "Ham, chopped, not canned"
+    },
+    {
+      "key": "m:ham sliced pre packaged deli meat 96 fat free water added",
+      "name": "ham sliced pre packaged deli meat 96 fat free water added",
+      "source": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)"
+    },
+    {
+      "key": "m:ham sliced regular approximately 11 fat",
+      "name": "ham sliced regular approximately 11 fat",
+      "source": "Ham, sliced, regular (approximately 11% fat)"
+    },
+    {
+      "key": "m:ham minced",
+      "name": "ham minced",
+      "source": "Ham, minced"
+    },
+    {
+      "key": "m:ham smoked extra lean low sodium",
+      "name": "ham smoked extra lean low sodium",
+      "source": "Ham, smoked, extra lean, low sodium"
+    },
+    {
+      "key": "m:ham honey smoked cooked",
+      "name": "ham honey smoked cooked",
+      "source": "Ham, honey, smoked, cooked"
+    },
+    {
+      "key": "m:doughnut",
+      "name": "doughnut",
+      "source": "doughnut"
+    },
+    {
+      "key": "m:doughnut nfs",
+      "name": "doughnut nfs",
+      "source": "Doughnut, NFS"
+    },
+    {
+      "key": "m:doughnut cake type plain",
+      "name": "doughnut cake type plain",
+      "source": "Doughnut, cake type, plain"
+    },
+    {
+      "key": "m:doughnut chocolate",
+      "name": "doughnut chocolate",
+      "source": "Doughnut, chocolate"
+    },
+    {
+      "key": "m:doughnut cake type powdered sugar",
+      "name": "doughnut cake type powdered sugar",
+      "source": "Doughnut, cake type, powdered sugar"
+    },
+    {
+      "key": "m:doughnut cake type with icing",
+      "name": "doughnut cake type with icing",
+      "source": "Doughnut, cake type, with icing"
+    },
+    {
+      "key": "m:doughnut cake type chocolate icing",
+      "name": "doughnut cake type chocolate icing",
+      "source": "Doughnut, cake type, chocolate icing"
+    },
+    {
+      "key": "m:doughnut chocolate with chocolate icing",
+      "name": "doughnut chocolate with chocolate icing",
+      "source": "Doughnut, chocolate, with chocolate icing"
+    },
+    {
+      "key": "m:doughnut yeast type",
+      "name": "doughnut yeast type",
+      "source": "Doughnut, yeast type"
+    },
+    {
+      "key": "m:doughnut yeast type with chocolate icing",
+      "name": "doughnut yeast type with chocolate icing",
+      "source": "Doughnut, yeast type, with chocolate icing"
+    },
+    {
+      "key": "m:doughnut jelly",
+      "name": "doughnut jelly",
+      "source": "Doughnut, jelly"
+    },
+    {
+      "key": "m:doughnut custard filled",
+      "name": "doughnut custard filled",
+      "source": "Doughnut, custard-filled"
+    },
+    {
+      "key": "m:doughnut custard filled with icing",
+      "name": "doughnut custard filled with icing",
+      "source": "Doughnut, custard-filled, with icing"
+    },
+    {
+      "key": "m:doughnuts french crullers glazed",
+      "name": "doughnuts french crullers glazed",
+      "source": "Doughnuts, french crullers, glazed"
+    },
+    {
+      "key": "m:doughnuts yeast leavened with creme filling",
+      "name": "doughnuts yeast leavened with creme filling",
+      "source": "Doughnuts, yeast-leavened, with creme filling"
+    },
+    {
+      "key": "m:doughnuts yeast leavened glazed enriched includes honey buns",
+      "name": "doughnuts yeast leavened glazed enriched includes honey buns",
+      "source": "Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)"
+    },
+    {
+      "key": "m:doughnuts yeast leavened with jelly filling",
+      "name": "doughnuts yeast leavened with jelly filling",
+      "source": "Doughnuts, yeast-leavened, with jelly filling"
+    },
+    {
+      "key": "m:doughnuts cake type plain includes unsugared old fashioned",
+      "name": "doughnuts cake type plain includes unsugared old fashioned",
+      "source": "Doughnuts, cake-type, plain (includes unsugared, old-fashioned)"
+    },
+    {
+      "key": "m:doughnuts cake type plain chocolate coated or frosted",
+      "name": "doughnuts cake type plain chocolate coated or frosted",
+      "source": "Doughnuts, cake-type, plain, chocolate-coated or frosted"
+    },
+    {
+      "key": "m:doughnuts cake type plain sugared or glazed",
+      "name": "doughnuts cake type plain sugared or glazed",
+      "source": "Doughnuts, cake-type, plain, sugared or glazed"
+    },
+    {
+      "key": "m:doughnuts cake type chocolate sugared or glazed",
+      "name": "doughnuts cake type chocolate sugared or glazed",
+      "source": "Doughnuts, cake-type, chocolate, sugared or glazed"
+    },
+    {
+      "key": "m:doughnuts yeast leavened glazed unenriched includes honey buns",
+      "name": "doughnuts yeast leavened glazed unenriched includes honey buns",
+      "source": "Doughnuts, yeast-leavened, glazed, unenriched (includes honey buns)"
+    },
+    {
+      "key": "m:cheeseburger",
+      "name": "cheeseburger",
+      "source": "cheeseburger"
+    },
+    {
+      "key": "m:cheeseburger nfs",
+      "name": "cheeseburger nfs",
+      "source": "Cheeseburger, NFS"
+    },
+    {
+      "key": "m:cheeseburger from fast food 1 small patty",
+      "name": "cheeseburger from fast food 1 small patty",
+      "source": "Cheeseburger, from fast food, 1 small patty"
+    },
+    {
+      "key": "m:cheeseburger from school cafeteria",
+      "name": "cheeseburger from school cafeteria",
+      "source": "Cheeseburger, from school cafeteria"
+    },
+    {
+      "key": "m:cheeseburger on white bun 1 small patty",
+      "name": "cheeseburger on white bun 1 small patty",
+      "source": "Cheeseburger, on white bun, 1 small patty"
+    },
+    {
+      "key": "m:cheeseburger on wheat bun 1 small patty",
+      "name": "cheeseburger on wheat bun 1 small patty",
+      "source": "Cheeseburger, on wheat bun, 1 small patty"
+    },
+    {
+      "key": "m:cheeseburger from fast food 1 medium patty",
+      "name": "cheeseburger from fast food 1 medium patty",
+      "source": "Cheeseburger, from fast food, 1 medium patty"
+    },
+    {
+      "key": "m:cheeseburger on white bun 1 medium patty",
+      "name": "cheeseburger on white bun 1 medium patty",
+      "source": "Cheeseburger, on white bun, 1 medium patty"
+    },
+    {
+      "key": "m:cheeseburger on wheat bun 1 medium patty",
+      "name": "cheeseburger on wheat bun 1 medium patty",
+      "source": "Cheeseburger, on wheat bun, 1 medium patty"
+    },
+    {
+      "key": "m:cheeseburger on white bun 1 large patty",
+      "name": "cheeseburger on white bun 1 large patty",
+      "source": "Cheeseburger, on white bun, 1 large patty"
+    },
+    {
+      "key": "m:cheeseburger on wheat bun 1 large patty",
+      "name": "cheeseburger on wheat bun 1 large patty",
+      "source": "Cheeseburger, on wheat bun, 1 large patty"
+    },
+    {
+      "key": "m:cheeseburger from fast food 1 large patty",
+      "name": "cheeseburger from fast food 1 large patty",
+      "source": "Cheeseburger, from fast food, 1 large patty"
+    },
+    {
+      "key": "m:peanut butter",
+      "name": "peanut butter",
+      "source": "peanut butter"
+    },
+    {
+      "key": "m:peanut butter lower sodium",
+      "name": "peanut butter lower sodium",
+      "source": "Peanut butter, lower sodium"
+    },
+    {
+      "key": "m:peanut butter lower sodium and lower sugar",
+      "name": "peanut butter lower sodium and lower sugar",
+      "source": "Peanut butter, lower sodium and lower sugar"
+    },
+    {
+      "key": "m:peanut butter lower sugar",
+      "name": "peanut butter lower sugar",
+      "source": "Peanut butter, lower sugar"
+    },
+    {
+      "key": "m:peanut butter reduced fat",
+      "name": "peanut butter reduced fat",
+      "source": "Peanut butter, reduced fat"
+    },
+    {
+      "key": "m:peanut butter vitamin and mineral fortified",
+      "name": "peanut butter vitamin and mineral fortified",
+      "source": "Peanut butter, vitamin and mineral fortified"
+    },
+    {
+      "key": "m:peanut butter reduced sodium",
+      "name": "peanut butter reduced sodium",
+      "source": "Peanut butter, reduced sodium"
+    },
+    {
+      "key": "m:peanut butter smooth reduced fat",
+      "name": "peanut butter smooth reduced fat",
+      "source": "Peanut butter, smooth, reduced fat"
+    },
+    {
+      "key": "m:peanut butter smooth vitamin and mineral fortified",
+      "name": "peanut butter smooth vitamin and mineral fortified",
+      "source": "Peanut butter, smooth, vitamin and mineral fortified"
+    },
+    {
+      "key": "m:peanut butter chunky vitamin and mineral fortified",
+      "name": "peanut butter chunky vitamin and mineral fortified",
+      "source": "Peanut butter, chunky, vitamin and mineral fortified"
+    },
+    {
+      "key": "m:peanut butter chunk style without salt",
+      "name": "peanut butter chunk style without salt",
+      "source": "Peanut butter, chunk style, without salt"
+    },
+    {
+      "key": "m:peanut butter smooth style without salt",
+      "name": "peanut butter smooth style without salt",
+      "source": "Peanut butter, smooth style, without salt"
+    },
+    {
+      "key": "m:peanut butter chunk style with salt",
+      "name": "peanut butter chunk style with salt",
+      "source": "Peanut butter, chunk style, with salt"
+    },
+    {
+      "key": "m:peanut butter smooth style with salt includes foods for usdas food distribution program",
+      "name": "peanut butter smooth style with salt includes foods for usdas food distribution program",
+      "source": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)"
+    },
+    {
+      "key": "m:peanut butter smooth includes foods for usdas food distribution program",
+      "name": "peanut butter smooth includes foods for usdas food distribution program",
+      "source": "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)"
+    },
+    {
+      "key": "m:bagel",
+      "name": "bagel",
+      "source": "Bagel"
+    },
+    {
+      "key": "m:bagel with raisins",
+      "name": "bagel with raisins",
+      "source": "Bagel, with raisins"
+    },
+    {
+      "key": "m:bagel with fruit other than raisins",
+      "name": "bagel with fruit other than raisins",
+      "source": "Bagel, with fruit other than raisins"
+    },
+    {
+      "key": "m:bagel whole grain white",
+      "name": "bagel whole grain white",
+      "source": "Bagel, whole grain white"
+    },
+    {
+      "key": "m:bagel wheat",
+      "name": "bagel wheat",
+      "source": "Bagel, wheat"
+    },
+    {
+      "key": "m:bagel whole wheat",
+      "name": "bagel whole wheat",
+      "source": "Bagel, whole wheat"
+    },
+    {
+      "key": "m:bagel wheat with raisins",
+      "name": "bagel wheat with raisins",
+      "source": "Bagel, wheat, with raisins"
+    },
+    {
+      "key": "m:bagel whole wheat with raisins",
+      "name": "bagel whole wheat with raisins",
+      "source": "Bagel, whole wheat, with raisins"
+    },
+    {
+      "key": "m:bagel wheat with fruit and nuts",
+      "name": "bagel wheat with fruit and nuts",
+      "source": "Bagel, wheat, with fruit and nuts"
+    },
+    {
+      "key": "m:bagel wheat bran",
+      "name": "bagel wheat bran",
+      "source": "Bagel, wheat bran"
+    },
+    {
+      "key": "m:bagel pumpernickel",
+      "name": "bagel pumpernickel",
+      "source": "Bagel, pumpernickel"
+    },
+    {
+      "key": "m:bagel oat bran",
+      "name": "bagel oat bran",
+      "source": "Bagel, oat bran"
+    },
+    {
+      "key": "m:bagel multigrain",
+      "name": "bagel multigrain",
+      "source": "Bagel, multigrain"
+    },
+    {
+      "key": "m:bagel multigrain with raisins",
+      "name": "bagel multigrain with raisins",
+      "source": "Bagel, multigrain, with raisins"
+    },
+    {
+      "key": "m:bagels wheat",
+      "name": "bagels wheat",
+      "source": "Bagels, wheat"
+    },
+    {
+      "key": "m:bagels multigrain",
+      "name": "bagels multigrain",
+      "source": "Bagels, multigrain"
+    },
+    {
+      "key": "m:bagels cinnamon raisin",
+      "name": "bagels cinnamon raisin",
+      "source": "Bagels, cinnamon-raisin"
+    },
+    {
+      "key": "m:bagels cinnamon raisin toasted",
+      "name": "bagels cinnamon raisin toasted",
+      "source": "Bagels, cinnamon-raisin, toasted"
+    },
+    {
+      "key": "m:bagels oat bran",
+      "name": "bagels oat bran",
+      "source": "Bagels, oat bran"
+    },
+    {
+      "key": "m:bagels whole grain white",
+      "name": "bagels whole grain white",
+      "source": "Bagels, whole grain white"
+    },
+    {
+      "key": "m:bagels plain enriched with calcium propionate includes onion poppy sesame",
+      "name": "bagels plain enriched with calcium propionate includes onion poppy sesame",
+      "source": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
+    },
+    {
+      "key": "m:bagels plain enriched with calcium propionate includes onion poppy sesame toasted",
+      "name": "bagels plain enriched with calcium propionate includes onion poppy sesame toasted",
+      "source": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame), toasted"
+    },
+    {
+      "key": "m:bagels egg",
+      "name": "bagels egg",
+      "source": "Bagels, egg"
+    },
+    {
+      "key": "m:bagels plain enriched without calcium propionate includes onion poppy sesame",
+      "name": "bagels plain enriched without calcium propionate includes onion poppy sesame",
+      "source": "Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)"
+    },
+    {
+      "key": "m:bagels plain unenriched with calcium propionate includes onion poppy sesame",
+      "name": "bagels plain unenriched with calcium propionate includes onion poppy sesame",
+      "source": "Bagels, plain, unenriched, with calcium propionate (includes onion, poppy, sesame)"
+    },
+    {
+      "key": "m:bagels plain unenriched without calcium propionate includes onion poppy sesame",
+      "name": "bagels plain unenriched without calcium propionate includes onion poppy sesame",
+      "source": "Bagels, plain, unenriched, without calcium propionate(includes onion, poppy, sesame)"
+    },
+    {
+      "key": "m:quesadilla",
+      "name": "quesadilla",
+      "source": "quesadilla"
+    },
+    {
+      "key": "m:quesadilla nfs",
+      "name": "quesadilla nfs",
+      "source": "Quesadilla, NFS"
+    },
+    {
+      "key": "m:quesadilla cheese only",
+      "name": "quesadilla cheese only",
+      "source": "Quesadilla, cheese only"
+    },
+    {
+      "key": "m:quesadilla beef or pork",
+      "name": "quesadilla beef or pork",
+      "source": "Quesadilla, beef or pork"
+    },
+    {
+      "key": "m:quesadilla chicken",
+      "name": "quesadilla chicken",
+      "source": "Quesadilla, chicken"
+    },
+    {
+      "key": "m:quesadilla with vegetables",
+      "name": "quesadilla with vegetables",
+      "source": "Quesadilla, with vegetables"
+    },
+    {
+      "key": "m:quesadilla beef or pork with vegetables",
+      "name": "quesadilla beef or pork with vegetables",
+      "source": "Quesadilla, beef or pork, with vegetables"
+    },
+    {
+      "key": "m:quesadilla chicken with vegetables",
+      "name": "quesadilla chicken with vegetables",
+      "source": "Quesadilla, chicken, with vegetables"
+    },
+    {
+      "key": "m:quesadilla egg",
+      "name": "quesadilla egg",
+      "source": "Quesadilla, egg"
+    },
+    {
+      "key": "m:quesadilla egg with meat",
+      "name": "quesadilla egg with meat",
+      "source": "Quesadilla, egg, with meat"
+    },
+    {
+      "key": "m:cheese sandwich",
+      "name": "cheese sandwich",
+      "source": "cheese sandwich"
+    },
+    {
+      "key": "m:cheese sandwich nfs",
+      "name": "cheese sandwich nfs",
+      "source": "Cheese sandwich, NFS"
+    },
+    {
+      "key": "m:cheese sandwich american cheese on white bread",
+      "name": "cheese sandwich american cheese on white bread",
+      "source": "Cheese sandwich, American cheese, on white bread"
+    },
+    {
+      "key": "m:cheese sandwich american cheese on wheat bread",
+      "name": "cheese sandwich american cheese on wheat bread",
+      "source": "Cheese sandwich, American cheese, on wheat bread"
+    },
+    {
+      "key": "m:cheese sandwich cheddar cheese on white bread",
+      "name": "cheese sandwich cheddar cheese on white bread",
+      "source": "Cheese sandwich, cheddar cheese, on white bread"
+    },
+    {
+      "key": "m:cheese sandwich cheddar cheese on wheat bread",
+      "name": "cheese sandwich cheddar cheese on wheat bread",
+      "source": "Cheese sandwich, cheddar cheese, on wheat bread"
+    },
+    {
+      "key": "m:cheese sandwich reduced fat cheese on white bread",
+      "name": "cheese sandwich reduced fat cheese on white bread",
+      "source": "Cheese sandwich, reduced fat cheese, on white bread"
+    },
+    {
+      "key": "m:cheese sandwich reduced fat cheese on wheat bread",
+      "name": "cheese sandwich reduced fat cheese on wheat bread",
+      "source": "Cheese sandwich, reduced fat cheese, on wheat bread"
+    },
+    {
+      "key": "m:sushi",
+      "name": "sushi",
+      "source": "sushi"
+    },
+    {
+      "key": "m:sushi nfs",
+      "name": "sushi nfs",
+      "source": "Sushi, NFS"
+    },
+    {
+      "key": "m:sushi topped with crab",
+      "name": "sushi topped with crab",
+      "source": "Sushi, topped with crab"
+    },
+    {
+      "key": "m:sushi topped with eel",
+      "name": "sushi topped with eel",
+      "source": "Sushi, topped with eel"
+    },
+    {
+      "key": "m:sushi topped with salmon",
+      "name": "sushi topped with salmon",
+      "source": "Sushi, topped with salmon"
+    },
+    {
+      "key": "m:sushi topped with shrimp",
+      "name": "sushi topped with shrimp",
+      "source": "Sushi, topped with shrimp"
+    },
+    {
+      "key": "m:sushi topped with tuna",
+      "name": "sushi topped with tuna",
+      "source": "Sushi, topped with tuna"
+    },
+    {
+      "key": "m:sushi topped with egg",
+      "name": "sushi topped with egg",
+      "source": "Sushi, topped with egg"
+    },
+    {
+      "key": "m:peanut butter sandwich",
+      "name": "peanut butter sandwich",
+      "source": "peanut butter sandwich"
+    },
+    {
+      "key": "m:peanut butter sandwich nfs",
+      "name": "peanut butter sandwich nfs",
+      "source": "Peanut butter sandwich, NFS"
+    },
+    {
+      "key": "m:peanut butter sandwich with regular peanut butter on white bread",
+      "name": "peanut butter sandwich with regular peanut butter on white bread",
+      "source": "Peanut butter sandwich, with regular peanut butter, on white bread"
+    },
+    {
+      "key": "m:peanut butter sandwich with regular peanut butter on wheat bread",
+      "name": "peanut butter sandwich with regular peanut butter on wheat bread",
+      "source": "Peanut butter sandwich, with regular peanut butter, on wheat bread"
+    },
+    {
+      "key": "m:peanut butter sandwich with reduced fat peanut butter on white bread",
+      "name": "peanut butter sandwich with reduced fat peanut butter on white bread",
+      "source": "Peanut butter sandwich, with reduced fat peanut butter, on white bread"
+    },
+    {
+      "key": "m:peanut butter sandwich with reduced fat peanut butter on wheat bread",
+      "name": "peanut butter sandwich with reduced fat peanut butter on wheat bread",
+      "source": "Peanut butter sandwich, with reduced fat peanut butter, on wheat bread"
+    },
+    {
+      "key": "m:congee",
+      "name": "congee",
+      "source": "Congee"
+    },
+    {
+      "key": "m:congee with meat poultry and or seafood",
+      "name": "congee with meat poultry and or seafood",
+      "source": "Congee, with meat, poultry, and/or seafood"
+    },
+    {
+      "key": "m:congee with meat poultry and or seafood and vegetables",
+      "name": "congee with meat poultry and or seafood and vegetables",
+      "source": "Congee, with meat, poultry, and/or seafood, and vegetables"
+    },
+    {
+      "key": "m:congee with vegetables",
+      "name": "congee with vegetables",
+      "source": "Congee, with vegetables"
+    },
+    {
+      "key": "m:congee with egg",
+      "name": "congee with egg",
+      "source": "Congee, with egg"
+    },
+    {
+      "key": "m:crab",
+      "name": "crab",
+      "source": "Crab"
+    },
+    {
+      "key": "m:crab canned",
+      "name": "crab canned",
+      "source": "Crab, canned"
+    },
+    {
+      "key": "m:crab soft shell",
+      "name": "crab soft shell",
+      "source": "Crab, soft shell"
+    },
+    {
+      "key": "m:crab cake",
+      "name": "crab cake",
+      "source": "Crab, cake"
+    },
+    {
+      "key": "m:croissant",
+      "name": "croissant",
+      "source": "croissant"
+    },
+    {
+      "key": "m:croissant cheese",
+      "name": "croissant cheese",
+      "source": "Croissant, cheese"
+    },
+    {
+      "key": "m:croissant chocolate",
+      "name": "croissant chocolate",
+      "source": "Croissant, chocolate"
+    },
+    {
+      "key": "m:croissant fruit",
+      "name": "croissant fruit",
+      "source": "Croissant, fruit"
+    },
+    {
+      "key": "m:cheesecake",
+      "name": "cheesecake",
+      "source": "cheesecake"
+    },
+    {
+      "key": "m:cheesecake plain",
+      "name": "cheesecake plain",
+      "source": "Cheesecake, plain"
+    },
+    {
+      "key": "m:cheesecake fruit",
+      "name": "cheesecake fruit",
+      "source": "Cheesecake, fruit"
+    },
+    {
+      "key": "m:cheesecake chocolate",
+      "name": "cheesecake chocolate",
+      "source": "Cheesecake, chocolate"
+    },
+    {
+      "key": "m:baked beans",
+      "name": "baked beans",
+      "source": "baked beans"
+    },
+    {
+      "key": "m:baked beans vegetarian",
+      "name": "baked beans vegetarian",
+      "source": "Baked beans, vegetarian"
+    },
+    {
+      "key": "m:baked beans reduced sodium",
+      "name": "baked beans reduced sodium",
+      "source": "Baked beans, reduced sodium"
+    },
+    {
+      "key": "m:pad thai",
+      "name": "pad thai",
+      "source": "pad thai"
+    },
+    {
+      "key": "m:pad thai nfs",
+      "name": "pad thai nfs",
+      "source": "Pad Thai, NFS"
+    },
+    {
+      "key": "m:pad thai meatless",
+      "name": "pad thai meatless",
+      "source": "Pad Thai, meatless"
+    },
+    {
+      "key": "m:coleslaw",
+      "name": "coleslaw",
+      "source": "coleslaw"
+    },
+    {
+      "key": "m:coleslaw fast food restaurant",
+      "name": "coleslaw fast food restaurant",
+      "source": "Coleslaw, fast food / restaurant"
+    },
+    {
+      "key": "m:coleslaw with fruit",
+      "name": "coleslaw with fruit",
+      "source": "Coleslaw, with fruit"
+    },
+    {
+      "key": "m:thousand island dressing",
+      "name": "thousand island dressing",
+      "source": "Thousand Island dressing"
+    },
+    {
+      "key": "m:thousand island dressing light",
+      "name": "thousand island dressing light",
+      "source": "Thousand Island dressing, light"
+    },
+    {
+      "key": "m:thousand island dressing fat free",
+      "name": "thousand island dressing fat free",
+      "source": "Thousand Island dressing, fat free"
+    },
+    {
+      "key": "m:chewing gum",
+      "name": "chewing gum",
+      "source": "Chewing gum"
+    },
+    {
+      "key": "m:chewing gum sugar free",
+      "name": "chewing gum sugar free",
+      "source": "Chewing gum, sugar free"
+    },
+    {
+      "key": "m:chewing gum sugarless",
+      "name": "chewing gum sugarless",
+      "source": "Chewing gum, sugarless"
+    },
+    {
+      "key": "m:leeks",
+      "name": "leeks",
+      "source": "Leeks"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion cooked boiled drained without salt",
+      "name": "leeks bulb and lower leaf portion cooked boiled drained without salt",
+      "source": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion cooked boiled drained with salt",
+      "name": "leeks bulb and lower leaf portion cooked boiled drained with salt",
+      "source": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, with salt"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion raw",
+      "name": "leeks bulb and lower leaf portion raw",
+      "source": "Leeks, (bulb and lower leaf-portion), raw"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion freeze dried",
+      "name": "leeks bulb and lower leaf portion freeze dried",
+      "source": "Leeks, (bulb and lower-leaf portion), freeze-dried"
+    }
+  ],
+  "sourceDigest": "218e8a0e273a73ea0826c8aa5281608c1eb007b72843fbfe9872041da15a5737"
+}

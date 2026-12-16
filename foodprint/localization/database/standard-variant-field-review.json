@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "method": "Finite complete source fields occurring in frozen generic food descriptions. Standard variant remains standard, without assigning a fat level or caffeine status. Existing native low-fat, reduced-fat, fat-free, sodium and added-salt properties are reused with their full meanings; low and reduced remain separate, and no-added-salt is not zero salt. Existing family-specific translations take priority. No numeric threshold, brand, manufacturer text or ingredient exposure is inferred.",
+  "addedFamilyFieldMappings": 28,
+  "rows": [
+    {
+      "prefix": "mayonnaise",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "water",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "puddings",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "salad dressing",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "muffin",
+      "field": "low-fat",
+      "term": "lowFat"
+    },
+    {
+      "prefix": "salad dressing",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "pudding",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "snacks, potato chips",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "rice",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "noodles",
+      "field": "with added salt",
+      "term": "withSalt"
+    },
+    {
+      "prefix": "noodles",
+      "field": "without added salt",
+      "term": "noAddedSalt"
+    },
+    {
+      "prefix": "pasta",
+      "field": "without added salt",
+      "term": "noAddedSalt"
+    },
+    {
+      "prefix": "popcorn",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with added salt",
+      "term": "withSalt"
+    },
+    {
+      "prefix": "tomato juice",
+      "field": "with salt added",
+      "term": "withSalt"
+    },
+    {
+      "prefix": "margarine",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "cereals",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "cake",
+      "field": "low-fat",
+      "term": "lowFat"
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "fish",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "cookies",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "chicken breast",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "cake",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "cheese",
+      "field": "low-sodium",
+      "term": "lowSodium"
+    },
+    {
+      "prefix": "crackers",
+      "field": "regular",
+      "term": "regularVariant"
+    },
+    {
+      "prefix": "crackers",
+      "field": "fat-free",
+      "term": "fatFree"
+    },
+    {
+      "prefix": "crackers",
+      "field": "low-sodium",
+      "term": "lowSodium"
+    }
+  ]
+}

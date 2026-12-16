@@ -1,0 +1,3878 @@
+{
+  "schema": 1,
+  "authoredNames": 430,
+  "addedExactSourceKeys": 390,
+  "method": "Complete frozen generic ingredient names in all43 native bundles, preserving existing authored values. Broth does not assume an animal/vegetable species; brine does not assert concentration or fermentation; bran is not forced to wheat/rice; breadcrumbs do not assume toasted/panko/seasoned; brewer yeast is not baking yeast or a live/probiotic/B12 claim; butterfat is milk fat, not ghee; buttermilk solids are not whey or necessarily a dried powder; buffalo milk is not cow milk; button mushroom stays the culinary champignon type, not any fungus; burger sauce is not assumed mayonnaise or a branded sauce. No IDs, ingredient graph, recipes or clinical calculations changed.",
+  "rows": [
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "مرق",
+      "appliedLabel": "مرق"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "محلول ملحي",
+      "appliedLabel": "محلول ملحي"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "فتات الخبز",
+      "appliedLabel": "فتات الخبز"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "نخالة",
+      "appliedLabel": "نخالة"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "خميرة البيرة",
+      "appliedLabel": "خميرة البيرة"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "دهن الحليب",
+      "appliedLabel": "دهن الحليب"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "المواد الصلبة في مخيض اللبن",
+      "appliedLabel": "المواد الصلبة في مخيض اللبن"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "حليب الجاموس",
+      "appliedLabel": "حليب الجاموس"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "فطر الأزرار",
+      "appliedLabel": "فطر الأزرار"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "صلصة البرغر",
+      "appliedLabel": "صلصة البرغر"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ঝোলের স্টক",
+      "appliedLabel": "ঝোলের স্টক"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "লবণপানি",
+      "appliedLabel": "লবণপানি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ব্রেডের গুঁড়ো",
+      "appliedLabel": "ব্রেডের গুঁড়ো"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "ভুসি",
+      "appliedLabel": "ভুসি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "বিয়ার তৈরির ইস্ট",
+      "appliedLabel": "বিয়ার তৈরির ইস্ট"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "দুধের চর্বি",
+      "appliedLabel": "দুধের চর্বি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "বাটারমিল্কের কঠিন উপাদান",
+      "appliedLabel": "বাটারমিল্কের কঠিন উপাদান"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "মহিষের দুধ",
+      "appliedLabel": "মহিষের দুধ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "বাটন মাশরুম",
+      "appliedLabel": "বাটন মাশরুম"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "বার্গার সস",
+      "appliedLabel": "বার্গার সস"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "brou",
+      "appliedLabel": "brou"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salmorra",
+      "appliedLabel": "salmorra"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "pa ratllat",
+      "appliedLabel": "pa ratllat"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "segó",
+      "appliedLabel": "segó"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "llevat de cervesa",
+      "appliedLabel": "llevat de cervesa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "greix de la llet",
+      "appliedLabel": "greix de la llet"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "sòlids de la llet de mantega",
+      "appliedLabel": "sòlids de la llet de mantega"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "llet de búfala",
+      "appliedLabel": "llet de búfala"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "xampinyó",
+      "appliedLabel": "xampinyó"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "salsa per a hamburguesa",
+      "appliedLabel": "salsa per a hamburguesa"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "高汤",
+      "appliedLabel": "高汤"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "盐水",
+      "appliedLabel": "盐水"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "面包屑",
+      "appliedLabel": "面包屑"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "麸皮",
+      "appliedLabel": "麸皮"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "啤酒酵母",
+      "appliedLabel": "啤酒酵母"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "乳脂",
+      "appliedLabel": "乳脂"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "酪乳固形物",
+      "appliedLabel": "酪乳固形物"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "水牛奶",
+      "appliedLabel": "水牛奶"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "双孢蘑菇",
+      "appliedLabel": "双孢蘑菇"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "汉堡酱",
+      "appliedLabel": "汉堡酱"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "高湯",
+      "appliedLabel": "高湯"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "鹽水",
+      "appliedLabel": "鹽水"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "麵包屑",
+      "appliedLabel": "麵包屑"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "麩皮",
+      "appliedLabel": "麩皮"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "啤酒酵母",
+      "appliedLabel": "啤酒酵母"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "乳脂",
+      "appliedLabel": "乳脂"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "酪乳固形物",
+      "appliedLabel": "酪乳固形物"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "水牛奶",
+      "appliedLabel": "水牛奶"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "洋菇",
+      "appliedLabel": "洋菇"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "漢堡醬",
+      "appliedLabel": "漢堡醬"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "temeljac",
+      "appliedLabel": "temeljac"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salamura",
+      "appliedLabel": "salamura"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "krušne mrvice",
+      "appliedLabel": "krušne mrvice"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "mekinje",
+      "appliedLabel": "mekinje"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "pivski kvasac",
+      "appliedLabel": "pivski kvasac"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mliječna mast",
+      "appliedLabel": "mliječna mast"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "krute tvari mlaćenice",
+      "appliedLabel": "krute tvari mlaćenice"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "bivolje mlijeko",
+      "appliedLabel": "bivolje mlijeko"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "šampinjon",
+      "appliedLabel": "šampinjon"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "umak za burger",
+      "appliedLabel": "umak za burger"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "vývar",
+      "appliedLabel": "vývar"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "solný nálev",
+      "appliedLabel": "solný nálev"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "strouhanka",
+      "appliedLabel": "strouhanka"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "otruby",
+      "appliedLabel": "otruby"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "pivovarské kvasnice",
+      "appliedLabel": "pivovarské kvasnice"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mléčný tuk",
+      "appliedLabel": "mléčný tuk"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "pevné složky podmáslí",
+      "appliedLabel": "pevné složky podmáslí"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "buvolí mléko",
+      "appliedLabel": "buvolí mléko"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "žampion",
+      "appliedLabel": "žampion"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "omáčka na burger",
+      "appliedLabel": "omáčka na burger"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "bouillon",
+      "appliedLabel": "bouillon"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "saltlage",
+      "appliedLabel": "saltlage"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "brødkrummer",
+      "appliedLabel": "brødkrummer"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "klid",
+      "appliedLabel": "klid"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ølgær",
+      "appliedLabel": "ølgær"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mælkefedt",
+      "appliedLabel": "mælkefedt"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "kærnemælkens tørstof",
+      "appliedLabel": "kærnemælkens tørstof"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "bøffelmælk",
+      "appliedLabel": "bøffelmælk"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champignon",
+      "appliedLabel": "champignon"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "burgersauce",
+      "appliedLabel": "burgersauce"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "bouillon",
+      "appliedLabel": "bouillon"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "pekel",
+      "appliedLabel": "pekel"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "broodkruimels",
+      "appliedLabel": "broodkruimels"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "zemelen",
+      "appliedLabel": "zemelen"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "biergist",
+      "appliedLabel": "biergist"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "melkvet",
+      "appliedLabel": "melkvet"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "vaste bestanddelen van karnemelk",
+      "appliedLabel": "vaste bestanddelen van karnemelk"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "buffelmelk",
+      "appliedLabel": "buffelmelk"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champignon",
+      "appliedLabel": "champignon"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "burgersaus",
+      "appliedLabel": "burgersaus"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "liemi",
+      "appliedLabel": "liemi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "suolaliuos",
+      "appliedLabel": "suolaliuos"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "leivänmurut",
+      "appliedLabel": "leivänmurut"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "lese",
+      "appliedLabel": "lese"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "oluthiiva",
+      "appliedLabel": "oluthiiva"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "maitorasva",
+      "appliedLabel": "maitorasva"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "kirnupiimän kuiva-aineet",
+      "appliedLabel": "kirnupiimän kuiva-aineet"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "puhvelinmaito",
+      "appliedLabel": "puhvelinmaito"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "herkkusieni",
+      "appliedLabel": "herkkusieni"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "hampurilaiskastike",
+      "appliedLabel": "hampurilaiskastike"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "bouillon",
+      "appliedLabel": "bouillon"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "saumure",
+      "appliedLabel": "saumure"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "chapelure",
+      "appliedLabel": "chapelure"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "son de céréales",
+      "appliedLabel": "son de céréales"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "levure de bière",
+      "appliedLabel": "levure de bière"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "matière grasse du lait",
+      "appliedLabel": "matière grasse du lait"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "matières solides du babeurre",
+      "appliedLabel": "matières solides du babeurre"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "lait de bufflonne",
+      "appliedLabel": "lait de bufflonne"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champignon de Paris",
+      "appliedLabel": "champignon de Paris"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "sauce pour burger",
+      "appliedLabel": "sauce pour burger"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "Brühe",
+      "appliedLabel": "Brühe"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "Salzlake",
+      "appliedLabel": "Salzlake"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "Brotkrümel",
+      "appliedLabel": "Brotkrümel"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "Kleie",
+      "appliedLabel": "Kleie"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "Bierhefe",
+      "appliedLabel": "Bierhefe"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "Milchfett",
+      "appliedLabel": "Milchfett"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "feste Bestandteile der Buttermilch",
+      "appliedLabel": "feste Bestandteile der Buttermilch"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "Büffelmilch",
+      "appliedLabel": "Büffelmilch"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "Champignon",
+      "appliedLabel": "Champignon"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "Burgersauce",
+      "appliedLabel": "Burgersauce"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ζωμός",
+      "appliedLabel": "ζωμός"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "άλμη",
+      "appliedLabel": "άλμη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "τρίμματα ψωμιού",
+      "appliedLabel": "τρίμματα ψωμιού"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "πίτουρο",
+      "appliedLabel": "πίτουρο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "μαγιά μπύρας",
+      "appliedLabel": "μαγιά μπύρας"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "λίπος γάλακτος",
+      "appliedLabel": "λίπος γάλακτος"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "στερεά συστατικά βουτυρογάλακτος",
+      "appliedLabel": "στερεά συστατικά βουτυρογάλακτος"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "βουβαλίσιο γάλα",
+      "appliedLabel": "βουβαλίσιο γάλα"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "μανιτάρι σαμπινιόν",
+      "appliedLabel": "μανιτάρι σαμπινιόν"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "σάλτσα για μπέργκερ",
+      "appliedLabel": "σάλτσα για μπέργκερ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "બ્રોથ",
+      "appliedLabel": "બ્રોથ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "મીઠાનું પાણી",
+      "appliedLabel": "મીઠાનું પાણી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "બ્રેડનો ભૂકો",
+      "appliedLabel": "બ્રેડનો ભૂકો"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "થૂલું",
+      "appliedLabel": "થૂલું"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "બીયર બનાવવાનું યીસ્ટ",
+      "appliedLabel": "બીયર બનાવવાનું યીસ્ટ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "દૂધની ચરબી",
+      "appliedLabel": "દૂધની ચરબી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "છાશના ઘન પદાર્થો",
+      "appliedLabel": "છાશના ઘન પદાર્થો"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ભેંસનું દૂધ",
+      "appliedLabel": "ભેંસનું દૂધ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "બટન મશરૂમ",
+      "appliedLabel": "બટન મશરૂમ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "બર્ગર સોસ",
+      "appliedLabel": "બર્ગર સોસ"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ציר",
+      "appliedLabel": "ציר"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "תמלחת",
+      "appliedLabel": "תמלחת"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "פירורי לחם",
+      "appliedLabel": "פירורי לחם"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "סובין",
+      "appliedLabel": "סובין"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "שמרי בירה",
+      "appliedLabel": "שמרי בירה"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "שומן חלב",
+      "appliedLabel": "שומן חלב"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "המוצקים שברוויון",
+      "appliedLabel": "המוצקים שברוויון"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "חלב תאו",
+      "appliedLabel": "חלב תאו"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "פטריית שמפיניון",
+      "appliedLabel": "פטריית שמפיניון"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "רוטב להמבורגר",
+      "appliedLabel": "רוטב להמבורגר"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "शोरबा",
+      "appliedLabel": "शोरबा"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "नमक का घोल",
+      "appliedLabel": "नमक का घोल"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ब्रेड का चूरा",
+      "appliedLabel": "ब्रेड का चूरा"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "चोकर",
+      "appliedLabel": "चोकर"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "बीयर बनाने का यीस्ट",
+      "appliedLabel": "बीयर बनाने का यीस्ट"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "दूध की वसा",
+      "appliedLabel": "दूध की वसा"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "बटरमिल्क के ठोस अंश",
+      "appliedLabel": "बटरमिल्क के ठोस अंश"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "भैंस का दूध",
+      "appliedLabel": "भैंस का दूध"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "बटन मशरूम",
+      "appliedLabel": "बटन मशरूम"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "बर्गर सॉस",
+      "appliedLabel": "बर्गर सॉस"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "alaplé",
+      "appliedLabel": "alaplé"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "sólé",
+      "appliedLabel": "sólé"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "kenyérmorzsa",
+      "appliedLabel": "kenyérmorzsa"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "korpa",
+      "appliedLabel": "korpa"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "sörélesztő",
+      "appliedLabel": "sörélesztő"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "tejzsír",
+      "appliedLabel": "tejzsír"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "az író szilárd összetevői",
+      "appliedLabel": "az író szilárd összetevői"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "bivalytej",
+      "appliedLabel": "bivalytej"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "csiperkegomba",
+      "appliedLabel": "csiperkegomba"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "hamburgerszósz",
+      "appliedLabel": "hamburgerszósz"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "kaldu",
+      "appliedLabel": "kaldu"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "air garam",
+      "appliedLabel": "air garam"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "remah roti",
+      "appliedLabel": "remah roti"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "dedak biji-bijian",
+      "appliedLabel": "dedak biji-bijian"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ragi bir",
+      "appliedLabel": "ragi bir"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "lemak susu",
+      "appliedLabel": "lemak susu"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "padatan buttermilk",
+      "appliedLabel": "padatan buttermilk"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "susu kerbau",
+      "appliedLabel": "susu kerbau"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "jamur kancing",
+      "appliedLabel": "jamur kancing"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "saus burger",
+      "appliedLabel": "saus burger"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "brodo",
+      "appliedLabel": "brodo"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salamoia",
+      "appliedLabel": "salamoia"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "pangrattato",
+      "appliedLabel": "pangrattato"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "crusca",
+      "appliedLabel": "crusca"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "lievito di birra",
+      "appliedLabel": "lievito di birra"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "grasso del latte",
+      "appliedLabel": "grasso del latte"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "solidi del latticello",
+      "appliedLabel": "solidi del latticello"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "latte di bufala",
+      "appliedLabel": "latte di bufala"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champignon",
+      "appliedLabel": "champignon"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "salsa per hamburger",
+      "appliedLabel": "salsa per hamburger"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "だし汁",
+      "appliedLabel": "だし汁"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "塩水",
+      "appliedLabel": "塩水"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "パンくず",
+      "appliedLabel": "パンくず"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "穀物のぬか",
+      "appliedLabel": "穀物のぬか"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ビール酵母",
+      "appliedLabel": "ビール酵母"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "乳脂肪",
+      "appliedLabel": "乳脂肪"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "バターミルク固形分",
+      "appliedLabel": "バターミルク固形分"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "水牛乳",
+      "appliedLabel": "水牛乳"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "マッシュルーム",
+      "appliedLabel": "マッシュルーム"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "バーガーソース",
+      "appliedLabel": "バーガーソース"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ಸೂಪಿನ ಸ್ಟಾಕ್",
+      "appliedLabel": "ಸೂಪಿನ ಸ್ಟಾಕ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ಉಪ್ಪುನೀರು",
+      "appliedLabel": "ಉಪ್ಪುನೀರು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ಬ್ರೆಡ್ ಚೂರುಗಳು",
+      "appliedLabel": "ಬ್ರೆಡ್ ಚೂರುಗಳು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "ತವುಡು",
+      "appliedLabel": "ತವುಡು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ಬಿಯರ್ ತಯಾರಿಕೆಯ ಈಸ್ಟ್",
+      "appliedLabel": "ಬಿಯರ್ ತಯಾರಿಕೆಯ ಈಸ್ಟ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "ಹಾಲಿನ ಕೊಬ್ಬು",
+      "appliedLabel": "ಹಾಲಿನ ಕೊಬ್ಬು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ಮಜ್ಜಿಗೆಯ ಘನಾಂಶಗಳು",
+      "appliedLabel": "ಮಜ್ಜಿಗೆಯ ಘನಾಂಶಗಳು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ಎಮ್ಮೆಯ ಹಾಲು",
+      "appliedLabel": "ಎಮ್ಮೆಯ ಹಾಲು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ಬಟನ್ ಅಣಬೆ",
+      "appliedLabel": "ಬಟನ್ ಅಣಬೆ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ಬರ್ಗರ್ ಸಾಸ್",
+      "appliedLabel": "ಬರ್ಗರ್ ಸಾಸ್"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "육수",
+      "appliedLabel": "육수"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "소금물",
+      "appliedLabel": "소금물"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "빵 부스러기",
+      "appliedLabel": "빵 부스러기"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "겨",
+      "appliedLabel": "겨"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "맥주 효모",
+      "appliedLabel": "맥주 효모"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "유지방",
+      "appliedLabel": "유지방"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "버터밀크 고형분",
+      "appliedLabel": "버터밀크 고형분"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "물소젖",
+      "appliedLabel": "물소젖"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "양송이버섯",
+      "appliedLabel": "양송이버섯"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "버거 소스",
+      "appliedLabel": "버거 소스"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "stok sup",
+      "appliedLabel": "stok sup"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "air garam",
+      "appliedLabel": "air garam"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "serbuk roti",
+      "appliedLabel": "serbuk roti"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "dedak bijirin",
+      "appliedLabel": "dedak bijirin"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "yis bir",
+      "appliedLabel": "yis bir"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "lemak susu",
+      "appliedLabel": "lemak susu"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "pepejal susu mentega",
+      "appliedLabel": "pepejal susu mentega"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "susu kerbau",
+      "appliedLabel": "susu kerbau"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "cendawan butang",
+      "appliedLabel": "cendawan butang"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "sos burger",
+      "appliedLabel": "sos burger"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "शोरबा",
+      "appliedLabel": "शोरबा"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "मिठाचे पाणी",
+      "appliedLabel": "मिठाचे पाणी"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ब्रेडचा चुरा",
+      "appliedLabel": "ब्रेडचा चुरा"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "कोंडा",
+      "appliedLabel": "कोंडा"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "बिअर बनवण्याचे यीस्ट",
+      "appliedLabel": "बिअर बनवण्याचे यीस्ट"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "दुधातील चरबी",
+      "appliedLabel": "दुधातील चरबी"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "बटरमिल्कमधील घनांश",
+      "appliedLabel": "बटरमिल्कमधील घनांश"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "म्हशीचे दूध",
+      "appliedLabel": "म्हशीचे दूध"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "बटन मशरूम",
+      "appliedLabel": "बटन मशरूम"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "बर्गर सॉस",
+      "appliedLabel": "बर्गर सॉस"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "kraft",
+      "appliedLabel": "kraft"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "saltlake",
+      "appliedLabel": "saltlake"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "brødsmuler",
+      "appliedLabel": "brødsmuler"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "kli",
+      "appliedLabel": "kli"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ølgjær",
+      "appliedLabel": "ølgjær"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "melkefett",
+      "appliedLabel": "melkefett"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "kjernemelkens tørrstoff",
+      "appliedLabel": "kjernemelkens tørrstoff"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "bøffelmelk",
+      "appliedLabel": "bøffelmelk"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "sjampinjong",
+      "appliedLabel": "sjampinjong"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "burgersaus",
+      "appliedLabel": "burgersaus"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ବ୍ରଥ୍",
+      "appliedLabel": "ବ୍ରଥ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ଲୁଣପାଣି",
+      "appliedLabel": "ଲୁଣପାଣି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ବ୍ରେଡ୍ ଗୁଣ୍ଡ",
+      "appliedLabel": "ବ୍ରେଡ୍ ଗୁଣ୍ଡ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "ଚୋକଡ଼",
+      "appliedLabel": "ଚୋକଡ଼"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ବିୟର ତିଆରି ପାଇଁ ଇଷ୍ଟ",
+      "appliedLabel": "ବିୟର ତିଆରି ପାଇଁ ଇଷ୍ଟ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "କ୍ଷୀର ଚର୍ବି",
+      "appliedLabel": "କ୍ଷୀର ଚର୍ବି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ଛାଛର ଘନ ପଦାର୍ଥ",
+      "appliedLabel": "ଛାଛର ଘନ ପଦାର୍ଥ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ମଇଁଷି କ୍ଷୀର",
+      "appliedLabel": "ମଇଁଷି କ୍ଷୀର"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ବଟନ୍ ଛତୁ",
+      "appliedLabel": "ବଟନ୍ ଛତୁ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ବର୍ଗର ସସ୍",
+      "appliedLabel": "ବର୍ଗର ସସ୍"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "bulion",
+      "appliedLabel": "bulion"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "solanka",
+      "appliedLabel": "solanka"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "okruchy chleba",
+      "appliedLabel": "okruchy chleba"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "otręby",
+      "appliedLabel": "otręby"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "drożdże piwowarskie",
+      "appliedLabel": "drożdże piwowarskie"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "tłuszcz mleczny",
+      "appliedLabel": "tłuszcz mleczny"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "suche składniki maślanki",
+      "appliedLabel": "suche składniki maślanki"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "mleko bawole",
+      "appliedLabel": "mleko bawole"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "pieczarka",
+      "appliedLabel": "pieczarka"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "sos do burgera",
+      "appliedLabel": "sos do burgera"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "caldo",
+      "appliedLabel": "caldo"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salmoura",
+      "appliedLabel": "salmoura"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "migalhas de pão",
+      "appliedLabel": "migalhas de pão"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "farelo",
+      "appliedLabel": "farelo"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "levedura de cerveja",
+      "appliedLabel": "levedura de cerveja"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "gordura do leite",
+      "appliedLabel": "gordura do leite"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "sólidos do leitelho",
+      "appliedLabel": "sólidos do leitelho"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "leite de búfala",
+      "appliedLabel": "leite de búfala"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "cogumelo-de-paris",
+      "appliedLabel": "cogumelo-de-paris"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "molho para hambúrguer",
+      "appliedLabel": "molho para hambúrguer"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "supă de bază",
+      "appliedLabel": "supă de bază"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "saramură",
+      "appliedLabel": "saramură"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "firimituri de pâine",
+      "appliedLabel": "firimituri de pâine"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "tărâțe",
+      "appliedLabel": "tărâțe"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "drojdie de bere",
+      "appliedLabel": "drojdie de bere"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "grăsime din lapte",
+      "appliedLabel": "grăsime din lapte"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "substanțe solide din lapte bătut de tip buttermilk",
+      "appliedLabel": "substanțe solide din lapte bătut de tip buttermilk"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "lapte de bivoliță",
+      "appliedLabel": "lapte de bivoliță"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ciupercă champignon",
+      "appliedLabel": "ciupercă champignon"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "sos pentru burger",
+      "appliedLabel": "sos pentru burger"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "бульон",
+      "appliedLabel": "бульон"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "рассол",
+      "appliedLabel": "рассол"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "хлебные крошки",
+      "appliedLabel": "хлебные крошки"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "отруби",
+      "appliedLabel": "отруби"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "пивные дрожжи",
+      "appliedLabel": "пивные дрожжи"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "молочный жир",
+      "appliedLabel": "молочный жир"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "сухие вещества пахты",
+      "appliedLabel": "сухие вещества пахты"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "буйволиное молоко",
+      "appliedLabel": "буйволиное молоко"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "шампиньон",
+      "appliedLabel": "шампиньон"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "соус для бургера",
+      "appliedLabel": "соус для бургера"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "vývar",
+      "appliedLabel": "vývar"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "soľný nálev",
+      "appliedLabel": "soľný nálev"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "chlebové omrvinky",
+      "appliedLabel": "chlebové omrvinky"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "otruby",
+      "appliedLabel": "otruby"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "pivovarské kvasnice",
+      "appliedLabel": "pivovarské kvasnice"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mliečny tuk",
+      "appliedLabel": "mliečny tuk"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "pevné zložky cmaru",
+      "appliedLabel": "pevné zložky cmaru"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "byvolie mlieko",
+      "appliedLabel": "byvolie mlieko"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "šampiňón",
+      "appliedLabel": "šampiňón"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "omáčka na burger",
+      "appliedLabel": "omáčka na burger"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "jušna osnova",
+      "appliedLabel": "jušna osnova"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "slanica",
+      "appliedLabel": "slanica"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "krušne drobtine",
+      "appliedLabel": "krušne drobtine"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "otrobi",
+      "appliedLabel": "otrobi"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "pivski kvas",
+      "appliedLabel": "pivski kvas"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mlečna maščoba",
+      "appliedLabel": "mlečna maščoba"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "trdne snovi pinjenca",
+      "appliedLabel": "trdne snovi pinjenca"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "bivolje mleko",
+      "appliedLabel": "bivolje mleko"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "šampinjon",
+      "appliedLabel": "šampinjon"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "omaka za burger",
+      "appliedLabel": "omaka za burger"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "caldo",
+      "appliedLabel": "caldo"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salmuera",
+      "appliedLabel": "salmuera"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "migas de pan",
+      "appliedLabel": "migas de pan"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "salvado",
+      "appliedLabel": "salvado"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "levadura de cerveza",
+      "appliedLabel": "levadura de cerveza"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "grasa de la leche",
+      "appliedLabel": "grasa de la leche"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "sólidos del suero de mantequilla (buttermilk)",
+      "appliedLabel": "sólidos del suero de mantequilla (buttermilk)"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "leche de búfala",
+      "appliedLabel": "leche de búfala"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champiñón",
+      "appliedLabel": "champiñón"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "salsa para hamburguesa",
+      "appliedLabel": "salsa para hamburguesa"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "buljong",
+      "appliedLabel": "buljong"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "saltlake",
+      "appliedLabel": "saltlake"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "brödsmulor",
+      "appliedLabel": "brödsmulor"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "kli",
+      "appliedLabel": "kli"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "öljäst",
+      "appliedLabel": "öljäst"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "mjölkfett",
+      "appliedLabel": "mjölkfett"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "kärnmjölkens torrsubstans",
+      "appliedLabel": "kärnmjölkens torrsubstans"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "buffelmjölk",
+      "appliedLabel": "buffelmjölk"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "champinjon",
+      "appliedLabel": "champinjon"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "hamburgersås",
+      "appliedLabel": "hamburgersås"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "സൂപ്പിനുള്ള സ്റ്റോക്ക്",
+      "appliedLabel": "സൂപ്പിനുള്ള സ്റ്റോക്ക്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ഉപ്പുവെള്ളം",
+      "appliedLabel": "ഉപ്പുവെള്ളം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ബ്രെഡ് നുറുക്കുകൾ",
+      "appliedLabel": "ബ്രെഡ് നുറുക്കുകൾ"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "തവിട്",
+      "appliedLabel": "തവിട്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ബിയർ നിർമ്മാണത്തിലെ യീസ്റ്റ്",
+      "appliedLabel": "ബിയർ നിർമ്മാണത്തിലെ യീസ്റ്റ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "പാലിലെ കൊഴുപ്പ്",
+      "appliedLabel": "പാലിലെ കൊഴുപ്പ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ബട്ടർമിൽക്കിലെ ഖരാംശങ്ങൾ",
+      "appliedLabel": "ബട്ടർമിൽക്കിലെ ഖരാംശങ്ങൾ"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "എരുമപ്പാൽ",
+      "appliedLabel": "എരുമപ്പാൽ"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ബട്ടൺ കൂൺ",
+      "appliedLabel": "ബട്ടൺ കൂൺ"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ബർഗർ സോസ്",
+      "appliedLabel": "ബർഗർ സോസ്"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "ਸ਼ੋਰਬਾ",
+      "appliedLabel": "ਸ਼ੋਰਬਾ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ਲੂਣ ਵਾਲਾ ਪਾਣੀ",
+      "appliedLabel": "ਲੂਣ ਵਾਲਾ ਪਾਣੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ਬਰੈੱਡ ਦਾ ਚੂਰਾ",
+      "appliedLabel": "ਬਰੈੱਡ ਦਾ ਚੂਰਾ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "ਛਾਣ",
+      "appliedLabel": "ਛਾਣ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ਬੀਅਰ ਬਣਾਉਣ ਵਾਲਾ ਖਮੀਰ",
+      "appliedLabel": "ਬੀਅਰ ਬਣਾਉਣ ਵਾਲਾ ਖਮੀਰ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "ਦੁੱਧ ਦੀ ਚਰਬੀ",
+      "appliedLabel": "ਦੁੱਧ ਦੀ ਚਰਬੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ਬਟਰਮਿਲਕ ਦੇ ਠੋਸ ਅੰਸ਼",
+      "appliedLabel": "ਬਟਰਮਿਲਕ ਦੇ ਠੋਸ ਅੰਸ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "ਮੱਝ ਦਾ ਦੁੱਧ",
+      "appliedLabel": "ਮੱਝ ਦਾ ਦੁੱਧ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "ਬਟਨ ਖੁੰਬ",
+      "appliedLabel": "ਬਟਨ ਖੁੰਬ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ਬਰਗਰ ਸਾਸ",
+      "appliedLabel": "ਬਰਗਰ ਸਾਸ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "பிராத்",
+      "appliedLabel": "பிராத்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "உப்புநீர்",
+      "appliedLabel": "உப்புநீர்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ரொட்டித் துகள்கள்",
+      "appliedLabel": "ரொட்டித் துகள்கள்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "தவிடு",
+      "appliedLabel": "தவிடு"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "பீர் தயாரிப்புக்கான ஈஸ்ட்",
+      "appliedLabel": "பீர் தயாரிப்புக்கான ஈஸ்ட்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "பால் கொழுப்பு",
+      "appliedLabel": "பால் கொழுப்பு"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "மோரின் திடப்பொருட்கள்",
+      "appliedLabel": "மோரின் திடப்பொருட்கள்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "எருமைப் பால்",
+      "appliedLabel": "எருமைப் பால்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "பட்டன் காளான்",
+      "appliedLabel": "பட்டன் காளான்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "பர்கர் சாஸ்",
+      "appliedLabel": "பர்கர் சாஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "బ్రోత్",
+      "appliedLabel": "బ్రోత్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "ఉప్పునీరు",
+      "appliedLabel": "ఉప్పునీరు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "బ్రెడ్ పొడి",
+      "appliedLabel": "బ్రెడ్ పొడి"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "తవుడు",
+      "appliedLabel": "తవుడు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "బీరు తయారీ ఈస్ట్",
+      "appliedLabel": "బీరు తయారీ ఈస్ట్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "పాల కొవ్వు",
+      "appliedLabel": "పాల కొవ్వు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "మజ్జిగ ఘన పదార్థాలు",
+      "appliedLabel": "మజ్జిగ ఘన పదార్థాలు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "గేదె పాలు",
+      "appliedLabel": "గేదె పాలు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "బటన్ పుట్టగొడుగు",
+      "appliedLabel": "బటన్ పుట్టగొడుగు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "బర్గర్ సాస్",
+      "appliedLabel": "బర్గర్ సాస్"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "น้ำสต็อก",
+      "appliedLabel": "น้ำสต็อก"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "น้ำเกลือ",
+      "appliedLabel": "น้ำเกลือ"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "เศษขนมปัง",
+      "appliedLabel": "เศษขนมปัง"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "รำธัญพืช",
+      "appliedLabel": "รำธัญพืช"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "ยีสต์เบียร์",
+      "appliedLabel": "ยีสต์เบียร์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "ไขมันนม",
+      "appliedLabel": "ไขมันนม"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "ของแข็งในบัตเตอร์มิลก์",
+      "appliedLabel": "ของแข็งในบัตเตอร์มิลก์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "นมควาย",
+      "appliedLabel": "นมควาย"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "เห็ดแชมปิญอง",
+      "appliedLabel": "เห็ดแชมปิญอง"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "ซอสเบอร์เกอร์",
+      "appliedLabel": "ซอสเบอร์เกอร์"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "et veya sebze suyu",
+      "appliedLabel": "et veya sebze suyu"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "salamura",
+      "appliedLabel": "salamura"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "ekmek kırıntıları",
+      "appliedLabel": "ekmek kırıntıları"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "kepek",
+      "appliedLabel": "kepek"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "bira mayası",
+      "appliedLabel": "bira mayası"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "süt yağı",
+      "appliedLabel": "süt yağı"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "yayıkaltı sütü katıları",
+      "appliedLabel": "yayıkaltı sütü katıları"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "manda sütü",
+      "appliedLabel": "manda sütü"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "kültür mantarı (champignon)",
+      "appliedLabel": "kültür mantarı (champignon)"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "burger sosu",
+      "appliedLabel": "burger sosu"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "бульйон",
+      "appliedLabel": "бульйон"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "розсіл",
+      "appliedLabel": "розсіл"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "хлібні крихти",
+      "appliedLabel": "хлібні крихти"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "висівки",
+      "appliedLabel": "висівки"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "пивні дріжджі",
+      "appliedLabel": "пивні дріжджі"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "молочний жир",
+      "appliedLabel": "молочний жир"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "сухі речовини маслянки",
+      "appliedLabel": "сухі речовини маслянки"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "буйволяче молоко",
+      "appliedLabel": "буйволяче молоко"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "печериця",
+      "appliedLabel": "печериця"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "соус для бургера",
+      "appliedLabel": "соус для бургера"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "شوربہ",
+      "appliedLabel": "شوربہ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "نمکین پانی",
+      "appliedLabel": "نمکین پانی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "بریڈ کا چورا",
+      "appliedLabel": "بریڈ کا چورا"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "چوکر",
+      "appliedLabel": "چوکر"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "بیئر بنانے والا خمیر",
+      "appliedLabel": "بیئر بنانے والا خمیر"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "دودھ کی چکنائی",
+      "appliedLabel": "دودھ کی چکنائی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "بٹرملک کے ٹھوس اجزا",
+      "appliedLabel": "بٹرملک کے ٹھوس اجزا"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "بھینس کا دودھ",
+      "appliedLabel": "بھینس کا دودھ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "بٹن مشروم",
+      "appliedLabel": "بٹن مشروم"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "برگر ساس",
+      "appliedLabel": "برگر ساس"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-broth"
+      ],
+      "source": "broth",
+      "authoredLabel": "nước dùng",
+      "appliedLabel": "nước dùng"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-brine"
+      ],
+      "source": "brine",
+      "authoredLabel": "nước muối",
+      "appliedLabel": "nước muối"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-breadcrumbs"
+      ],
+      "source": "breadcrumbs",
+      "authoredLabel": "vụn bánh mì",
+      "appliedLabel": "vụn bánh mì"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-bran"
+      ],
+      "source": "bran",
+      "authoredLabel": "cám",
+      "appliedLabel": "cám"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-brewers-yeast"
+      ],
+      "source": "brewer's yeast",
+      "authoredLabel": "men bia",
+      "appliedLabel": "men bia"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-butterfat"
+      ],
+      "source": "butterfat",
+      "authoredLabel": "chất béo sữa",
+      "appliedLabel": "chất béo sữa"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-buttermilk-solids"
+      ],
+      "source": "buttermilk solids",
+      "authoredLabel": "chất rắn trong sữa bơ",
+      "appliedLabel": "chất rắn trong sữa bơ"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-buffalo-milk"
+      ],
+      "source": "buffalo milk",
+      "authoredLabel": "sữa trâu",
+      "appliedLabel": "sữa trâu"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-button-mushroom"
+      ],
+      "source": "button mushroom",
+      "authoredLabel": "nấm mỡ",
+      "appliedLabel": "nấm mỡ"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-burger-sauce"
+      ],
+      "source": "burger sauce",
+      "authoredLabel": "sốt burger",
+      "appliedLabel": "sốt burger"
+    }
+  ]
+}

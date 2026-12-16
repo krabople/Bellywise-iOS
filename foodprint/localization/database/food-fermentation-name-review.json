@@ -1,0 +1,2071 @@
+{
+  "schema": 1,
+  "wholeNativeFoodNames": 301,
+  "method": "Complete food-fermentation ingredient names, anchored by canonical key and unchanged English source. Microbial is not restricted to bacteria. Rhizopus remains a named fungus; no species are invented for the other cultures. Tempeh is not renamed as Chinese fermented black beans. Cultured sour cream retains fermentation rather than education or social culture. No probiotic, live-organism, symptom, health or medical claim is inferred. Existing deliberately authored native aliases are retained; cached wrong-context aliases are replaced. Published brand/product names and diary/exposure/recipe data are untouched.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "مزرعة ميكروبية"
+    },
+    {
+      "lang": "ar",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "مزرعة ميكروبية"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "بادئ تخمير الزبادي"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "مزرعة ميكروبية للكمبوتشا"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "مزرعة فطر ريزوبس (Rhizopus)"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "بادئ تخمير التمبيه"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "بادئات تخمير سكير (Skyr)"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "كريمة حامضة مخمّرة"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "অণুজীবের কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "অণুজীবের কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "দই তৈরির স্টার্টার কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "কম্বুচার অণুজীব কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "রাইজোপাস ছত্রাকের কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "টেম্পেহ তৈরির স্টার্টার কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "স্কির তৈরির স্টার্টার কালচার"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "গাঁজন করা সাওয়ার ক্রিম"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "cultiu microbià"
+    },
+    {
+      "lang": "ca",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "cultiu microbià"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ferment per a iogurt"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "cultiu de kombutxa"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "cultiu del fong Rhizopus"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ferment per a tempeh"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ferments per a skyr"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "nata agra fermentada"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "微生物培养物"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "微生物培养物"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "酸奶发酵菌种"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "康普茶发酵菌种"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "根霉属（Rhizopus）培养物"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "天贝发酵菌种"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "斯基尔酸奶（Skyr）发酵菌种"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "发酵酸奶油"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "微生物培養物"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "微生物培養物"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "優格發酵菌種"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "康普茶發酵菌種"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "根黴屬（Rhizopus）培養物"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "天貝發酵菌種"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "斯基爾優格（Skyr）發酵菌種"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "發酵酸奶油"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobna kultura"
+    },
+    {
+      "lang": "hr",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobna kultura"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "starter kultura za jogurt"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultura za kombuchu"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultura gljive Rhizopus"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "starter kultura za tempeh"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "starter kulture za skyr"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "fermentirano kiselo vrhnje"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiální kultura"
+    },
+    {
+      "lang": "cs",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiální kultura"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "jogurtová startovací kultura"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultura pro kombuchu"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultura plísně Rhizopus"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "startovací kultura pro tempeh"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "startovací kultury pro skyr"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "zakysaná smetana fermentovaná kulturou"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiel kultur"
+    },
+    {
+      "lang": "da",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiel kultur"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "yoghurtstarterkultur"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchakultur"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultur af svampeslægten Rhizopus"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "starterkultur til tempeh"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "starterkulturer til skyr"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "syrnet fløde fermenteret med kultur"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "microbiële cultuur"
+    },
+    {
+      "lang": "nl",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "microbiële cultuur"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "yoghurtstartercultuur"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchacultuur"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "cultuur van de schimmel Rhizopus"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "startercultuur voor tempeh"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "starterculturen voor skyr"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "met cultuur gefermenteerde zure room"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiviljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiviljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "jogurtin hapatteena käytettävä viljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchan mikrobiviljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "Rhizopus-sieniviljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "tempehin valmistuksen aloitusviljelmä"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "skyrin valmistuksen aloitusviljelmät"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "hapatteella fermentoitu hapankerma"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "culture microbienne"
+    },
+    {
+      "lang": "fr",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "culture microbienne"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ferment pour yaourt"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "culture de kombucha"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "culture de champignon Rhizopus"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ferment pour tempeh"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ferments pour skyr"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "crème aigre fermentée"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobielle Kultur"
+    },
+    {
+      "lang": "de",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobielle Kultur"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "Joghurt-Starterkultur"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "Kombucha-Kultur"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "Kultur des Pilzes Rhizopus"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "Starterkultur für Tempeh"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "Starterkulturen für Skyr"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "mit Kulturen fermentierter Sauerrahm"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "μικροβιακή καλλιέργεια"
+    },
+    {
+      "lang": "el",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "μικροβιακή καλλιέργεια"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "καλλιέργεια εκκίνησης για γιαούρτι"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "καλλιέργεια κομπούχα"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "καλλιέργεια μύκητα Rhizopus"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "καλλιέργεια εκκίνησης για τέμπε"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "καλλιέργειες εκκίνησης για σκυρ"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "ξινή κρέμα που έχει υποστεί ζύμωση με καλλιέργεια"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "સૂક્ષ્મજીવ કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "સૂક્ષ્મજીવ કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "દહીં બનાવવાનું સ્ટાર્ટર કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "કોમ્બુચાનું સૂક્ષ્મજીવ કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "રાઇઝોપસ ફૂગનું કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ટેમ્પે બનાવવાનું સ્ટાર્ટર કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "સ્કિર બનાવવાનાં સ્ટાર્ટર કલ્ચર"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "કલ્ચરથી આથવેલી ખાટી ક્રીમ"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "תרבית מיקרוביאלית"
+    },
+    {
+      "lang": "he",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "תרבית מיקרוביאלית"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "תרבית מחמצת ליוגורט"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "תרבית לקומבוצ'ה"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "תרבית פטריית Rhizopus"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "תרבית מחמצת לטמפה"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "תרביות מחמצת לסקיר"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "שמנת חמוצה מותססת בתרבית"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "दही बनाने का स्टार्टर कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "कोम्बुचा का सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "राइज़ोपस फफूँद का कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "टेम्पेह बनाने का स्टार्टर कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "स्किर बनाने के स्टार्टर कल्चर"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "कल्चर से किण्वित खट्टी क्रीम"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiális kultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiális kultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "joghurt-indítókultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchakultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "Rhizopus-gombakultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "tempeh-indítókultúra"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "skyr-indítókultúrák"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "kultúrával fermentált tejföl"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "kultur mikroba"
+    },
+    {
+      "lang": "id",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "kultur mikroba"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "kultur starter yoghurt"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultur kombucha"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultur kapang Rhizopus"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "kultur starter tempe"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "kultur starter skyr"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "krim asam yang difermentasi dengan kultur"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "coltura microbica"
+    },
+    {
+      "lang": "it",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "coltura microbica"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "coltura starter per yogurt"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "coltura di kombucha"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "coltura del fungo Rhizopus"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "coltura starter per tempeh"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "colture starter per skyr"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "panna acida fermentata con colture"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "微生物培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "微生物培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ヨーグルト用スターター培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "コンブチャ（紅茶キノコ）用培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "リゾプス属（Rhizopus）の培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "テンペ用スターター培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "スキール用スターター培養物"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "発酵サワークリーム"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "ಸೂಕ್ಷ್ಮಜೀವಿ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "ಸೂಕ್ಷ್ಮಜೀವಿ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ಮೊಸರು ತಯಾರಿಸುವ ಸ್ಟಾರ್ಟರ್ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "ಕೊಂಬುಚಾ ಸೂಕ್ಷ್ಮಜೀವಿ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "ರೈಜೋಪಸ್ ಶಿಲೀಂಧ್ರದ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ಟೆಂಪೆ ತಯಾರಿಸುವ ಸ್ಟಾರ್ಟರ್ ಕಲ್ಚರ್"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ಸ್ಕಿರ್ ತಯಾರಿಸುವ ಸ್ಟಾರ್ಟರ್ ಕಲ್ಚರ್‌ಗಳು"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "ಕಲ್ಚರ್‌ನಿಂದ ಹುದುಗಿಸಿದ ಹುಳಿ ಕ್ರೀಮ್"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "미생물 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "미생물 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "요구르트 스타터 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "콤부차 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "리조푸스속(Rhizopus) 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "템페 스타터 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "스키르 스타터 배양물"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "배양물로 발효한 사워크림"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "kultur mikrob"
+    },
+    {
+      "lang": "ms",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "kultur mikrob"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "kultur pemula yogurt"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultur kombucha"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultur kulat Rhizopus"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "kultur pemula tempe"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "kultur pemula skyr"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "krim masam yang ditapai dengan kultur"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "दही बनवण्याचे स्टार्टर कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "कोंबुचाचे सूक्ष्मजीव कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "रायझोपस बुरशीचे कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "टेम्पे बनवण्याचे स्टार्टर कल्चर"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "स्किर बनवण्याची स्टार्टर कल्चर्स"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "कल्चरने आंबवलेली सॉर क्रीम"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiell kultur"
+    },
+    {
+      "lang": "no",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiell kultur"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "startkultur til yoghurt"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchakultur"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultur av muggsoppen Rhizopus"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "startkultur til tempeh"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "startkulturer til skyr"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "rømme fermentert med kultur"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "ଅଣୁଜୀବ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "ଅଣୁଜୀବ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ଦହି ତିଆରିର ଷ୍ଟାର୍ଟର୍ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "କମ୍ବୁଚାର ଅଣୁଜୀବ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "ରାଇଜୋପସ୍ ଫଙ୍ଗସ୍‌ର କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ଟେମ୍ପେ ତିଆରିର ଷ୍ଟାର୍ଟର୍ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ସ୍କିର୍ ତିଆରିର ଷ୍ଟାର୍ଟର୍ କଲ୍ଚର୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "କଲ୍ଚର୍ ଦ୍ୱାରା କିଣ୍ୱିତ ଖଟା କ୍ରିମ୍"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "kultura drobnoustrojów"
+    },
+    {
+      "lang": "pl",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "kultura drobnoustrojów"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "kultura starterowa do jogurtu"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultura do kombuchy"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultura grzyba Rhizopus"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "kultura starterowa do tempehu"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "kultury starterowe do skyru"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "śmietana ukwaszona kulturami"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "cultura microbiana"
+    },
+    {
+      "lang": "pt",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "cultura microbiana"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "cultura iniciadora de iogurte"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "cultura de kombucha"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "cultura do fungo Rhizopus"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "cultura iniciadora de tempeh"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "culturas iniciadoras de skyr"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "natas ácidas fermentadas com culturas"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "cultură microbiană"
+    },
+    {
+      "lang": "ro",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "cultură microbiană"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "cultură starter pentru iaurt"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "cultură de kombucha"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "cultură a ciupercii Rhizopus"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "cultură starter pentru tempeh"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "culturi starter pentru skyr"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "smântână acră fermentată cu culturi"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "микробная культура"
+    },
+    {
+      "lang": "ru",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "микробная культура"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "закваска для йогурта"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "культура для комбучи"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "культура грибов рода Rhizopus"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "закваска для темпе"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "закваски для скира"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "сметана, сквашенная закваской"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiálna kultúra"
+    },
+    {
+      "lang": "sk",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiálna kultúra"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "jogurtová štartovacia kultúra"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultúra na kombuchu"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultúra plesne Rhizopus"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "štartovacia kultúra na tempeh"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "štartovacie kultúry na skyr"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "kyslá smotana fermentovaná kultúrou"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobna kultura"
+    },
+    {
+      "lang": "sl",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobna kultura"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "začetna kultura za jogurt"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kultura za kombučo"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultura glive Rhizopus"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "začetna kultura za tempeh"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "začetne kulture za skyr"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "kisla smetana, fermentirana s kulturo"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "cultivo microbiano"
+    },
+    {
+      "lang": "es",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "cultivo microbiano"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "cultivo iniciador de yogur"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "cultivo de kombucha"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "cultivo del hongo Rhizopus"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "cultivo iniciador de tempeh"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "cultivos iniciadores de skyr"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "nata agria fermentada con cultivos"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiell kultur"
+    },
+    {
+      "lang": "sv",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiell kultur"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "startkultur för yoghurt"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombuchakultur"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "kultur av mögelsvampen Rhizopus"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "startkultur för tempeh"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "startkulturer för skyr"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "syrad grädde fermenterad med kultur"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "സൂക്ഷ്മജീവി കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "സൂക്ഷ്മജീവി കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "തൈര് ഉണ്ടാക്കാനുള്ള സ്റ്റാർട്ടർ കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "കൊംബുച്ച സൂക്ഷ്മജീവി കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "റൈസോപ്പസ് ഫംഗസിന്റെ കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ടെംപെ ഉണ്ടാക്കാനുള്ള സ്റ്റാർട്ടർ കൾച്ചർ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "സ്കിർ ഉണ്ടാക്കാനുള്ള സ്റ്റാർട്ടർ കൾച്ചറുകൾ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "കൾച്ചർ ഉപയോഗിച്ച് പുളിപ്പിച്ച സവർ ക്രീം"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "ਸੂਖਮਜੀਵ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "ਸੂਖਮਜੀਵ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "ਦਹੀਂ ਬਣਾਉਣ ਦਾ ਸਟਾਰਟਰ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "ਕੋਂਬੂਚਾ ਦਾ ਸੂਖਮਜੀਵ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "ਰਾਈਜ਼ੋਪਸ ਉੱਲੀ ਦਾ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ਟੈਂਪੇ ਬਣਾਉਣ ਦਾ ਸਟਾਰਟਰ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ਸਕਿਰ ਬਣਾਉਣ ਦੇ ਸਟਾਰਟਰ ਕਲਚਰ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "ਕਲਚਰ ਨਾਲ ਖਮੀਰ ਕੀਤੀ ਖੱਟੀ ਕ੍ਰੀਮ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "நுண்ணுயிர் வளர்ப்புக் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "நுண்ணுயிர் வளர்ப்புக் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "தயிர் தயாரிக்கும் தொடக்க நுண்ணுயிர்க் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "கொம்புச்சா நுண்ணுயிர் வளர்ப்புக் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "ரைசோபஸ் பூஞ்சை வளர்ப்புக் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "டெம்பே தயாரிக்கும் தொடக்க நுண்ணுயிர்க் கலவை"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "ஸ்கிர் தயாரிக்கும் தொடக்க நுண்ணுயிர்க் கலவைகள்"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "நுண்ணுயிர்க் கலவையால் புளிக்கவைத்த சவர் கிரீம்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "సూక్ష్మజీవుల కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "సూక్ష్మజీవుల కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "పెరుగు తయారీ స్టార్టర్ కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "కొంబుచా సూక్ష్మజీవుల కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "రైజోపస్ శిలీంధ్రపు కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "టెంపె తయారీ స్టార్టర్ కల్చర్"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "స్కిర్ తయారీ స్టార్టర్ కల్చర్లు"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "కల్చర్‌తో పులియబెట్టిన సవర్ క్రీమ్"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "จุลินทรีย์เพาะเลี้ยง"
+    },
+    {
+      "lang": "th",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "จุลินทรีย์เพาะเลี้ยง"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "หัวเชื้อโยเกิร์ต"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "หัวเชื้อคอมบูชา"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "เชื้อราสกุลไรโซปัส (Rhizopus) ที่เพาะเลี้ยง"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "หัวเชื้อเทมเป้"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "หัวเชื้อสกีร์"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "ซาวร์ครีมที่หมักด้วยหัวเชื้อ"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "mikrobiyal kültür"
+    },
+    {
+      "lang": "tr",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "mikrobiyal kültür"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "yoğurt başlangıç kültürü"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "kombu çayı kültürü"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "Rhizopus mantarı kültürü"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "tempeh başlangıç kültürü"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "skyr başlangıç kültürleri"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "kültürle fermente edilmiş ekşi krema"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "мікробна культура"
+    },
+    {
+      "lang": "uk",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "мікробна культура"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "закваска для йогурту"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "культура для комбучі"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "культура грибів роду Rhizopus"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "закваска для темпе"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "закваски для скиру"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "сметана, сквашена закваскою"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "خرد نامیوں کا کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "خرد نامیوں کا کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "دہی بنانے کا اسٹارٹر کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "کومبوچا کا خرد نامیوں کا کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "رائیزوپس پھپھوندی کا کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "ٹیمپے بنانے کا اسٹارٹر کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "اسکیر بنانے کے اسٹارٹر کلچر"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "کلچر سے خمیر کی گئی کھٹی کریم"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-microbial-culture",
+      "source": "microbial culture",
+      "label": "hệ vi sinh vật nuôi cấy"
+    },
+    {
+      "lang": "vi",
+      "key": "g:microbial culture",
+      "source": "microbial culture",
+      "label": "hệ vi sinh vật nuôi cấy"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-yogurt-culture",
+      "source": "yogurt culture",
+      "label": "giống khởi động làm sữa chua"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-kombucha-culture",
+      "source": "kombucha culture",
+      "label": "hệ vi sinh nuôi cấy làm kombucha"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-rhizopus-culture",
+      "source": "rhizopus culture",
+      "label": "nấm Rhizopus nuôi cấy"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-tempeh-culture",
+      "source": "tempeh culture",
+      "label": "giống khởi động làm tempeh"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-skyr-cultures",
+      "source": "skyr cultures",
+      "label": "các giống khởi động làm skyr"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-cultured-sour-cream",
+      "source": "cultured sour cream",
+      "label": "kem chua lên men bằng giống vi sinh"
+    }
+  ]
+}

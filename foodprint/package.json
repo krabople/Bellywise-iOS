@@ -6,6 +6,7 @@
     "@expo-google-fonts/dm-sans": "^0.4.2",
     "@expo-google-fonts/lora": "^0.4.2",
     "@react-native-community/datetimepicker": "9.1.0",
+    "base64-js": "1.5.1",
     "expo": "~57.0.24",
     "expo-build-properties": "~57.0.21",
     "expo-camera": "~57.0.5",
@@ -22,6 +23,7 @@
     "expo-sharing": "~57.0.21",
     "expo-sqlite": "~57.0.3",
     "expo-status-bar": "~57.0.1",
+    "fflate": "0.8.3",
     "lucide-react-native": "^1.47.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -33,6 +35,7 @@
   "devDependencies": {
     "@types/node": "^26.6.2",
     "@types/react": "~19.2.2",
+    "opencc-js": "1.4.2",
     "sharp": "^0.35.4",
     "tsx": "^4.23.13",
     "typescript": "~6.0.3"
@@ -43,10 +46,11 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test tests/*.test.ts",
+    "test": "node --import tsx --test tests/*.test.ts tests/*.test.mjs",
     "export:web": "expo export --platform web --output-dir dist/web",
     "export:ios": "expo export --platform ios --output-dir dist/ios",
     "check:localization": "node scripts/check-localization.mjs",
+    "check:database": "node --import tsx scripts/check-database-localization.mts",
     "localization:finalize": "node --import tsx scripts/finalize-localization.mts",
     "localization:assets": "node scripts/prepare-international-listing.mjs"
   },

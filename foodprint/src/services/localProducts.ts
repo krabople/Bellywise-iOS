@@ -1,4 +1,6 @@
 import { t } from '../i18n';
+import { isSearchableCatalogueQuery, catalogueSearchWordsMatch, hasUnspacedScript } from '../i18n/database';
+import {catalogueSearchQueries} from '../domain/catalogueSearch';
 import products from '../data/brandedProducts.json';
 import { brandInQuery } from '../domain/brands';
 import { normalizeIngredientText } from '../domain/ingredients';
@@ -14,15 +16,18 @@ const indexed = rows.map(product => ({ product, name: normalizeIngredientText(pr
 const byBrand = new Map<string, typeof indexed>();
 for (const row of indexed) { const key = row.brand; const bucket = byBrand.get(key) ?? []; bucket.push(row); byBrand.set(key, bucket); }
 export function searchLocalProducts(query: string, options: { limit?: number; country?: string } = {}): { products: CatalogProduct[]; total: number } {
-  const key = normalizeIngredientText(query); if (key.length < 2) return { products: [], total: 0 };
+  const key = normalizeIngredientText(query); if (!isSearchableCatalogueQuery(query)) return { products: [], total: 0 };
   const parsed = brandInQuery(query), terms = (parsed?.remaining ?? key).split(' ').filter(Boolean);
   const candidates = parsed ? byBrand.get(parsed.brand.key) ?? [] : indexed;
+  const queries = catalogueSearchQueries(parsed?.remaining ?? query);
+  const queryWords = queries.map(text => ({words:text.split(' ').filter(Boolean),unspaced:hasUnspacedScript(text)}));
   const hits = candidates.flatMap(row => {
     if (options.country && row.product.country !== options.country) return [];
     const words = row.name.split(' ');
-    const matches = !terms.length || terms.every(term => words.some(word => word.startsWith(term) || (term.length >= 5 && spellingDistance(term, word, 1) <= 1)));
+    const matchTerms = (needles: string[], haystack: string[]) => !needles.length || needles.every(term => haystack.some(word => word.startsWith(term) || (term.length >= 5 && spellingDistance(term, word, 1) <= 1)));
+    const matches = matchTerms(terms, words) || queryWords.some(query => catalogueSearchWordsMatch(query.words,words,query.unspaced));
     if (!matches) return [];
-    return [{ product: row.product, score: (row.product.country === 'United Kingdom' ? 10 : 0) + (row.name === terms.join(' ') ? 4 : 0) }];
+    return [{ product: row.product, score: (row.product.country === 'United Kingdom' ? 10 : 0) + (queries.includes(row.name) ? 4 : 0) }];
   }).sort((a, b) => b.score - a.score || a.product.name.localeCompare(b.product.name));
   return { products: hits.slice(0, options.limit ?? 12).map(hit => hit.product), total: hits.length };
 }

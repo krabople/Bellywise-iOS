@@ -1,0 +1,622 @@
+{
+  "schema": 1,
+  "method": "Whole generic food names with native-script borrowed names for imported foods. Grapefruit is not replaced with pomelo, parsley with coriander, millet with only pearl millet, or peach with plum. No product or brand renaming.",
+  "rows": [
+    {
+      "lang": "gu",
+      "key": "i:off-french-toast",
+      "name": "French toast",
+      "source": "French toast",
+      "label": "ફ્રેન્ચ ટોસ્ટ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-french-toast",
+      "name": "French toast",
+      "source": "French toast",
+      "label": "ଫ୍ରେଞ୍ଚ ଟୋଷ୍ଟ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-almond-milk",
+      "name": "almond milk",
+      "source": "almond milk",
+      "label": "બદામનું દૂધ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-almond-milk",
+      "name": "almond milk",
+      "source": "almond milk",
+      "label": "ବାଦାମ କ୍ଷୀର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-soy-milk",
+      "name": "soy milk",
+      "source": "soy milk",
+      "label": "સોયાનું દૂધ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-soy-milk",
+      "name": "soy milk",
+      "source": "soy milk",
+      "label": "ସୋୟା କ୍ଷୀର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:blueberry",
+      "name": "Blueberries",
+      "source": "Blueberries",
+      "label": "બ્લૂબેરી"
+    },
+    {
+      "lang": "or",
+      "key": "i:blueberry",
+      "name": "Blueberries",
+      "source": "Blueberries",
+      "label": "ବ୍ଲୁବେରି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-seaweed",
+      "name": "seaweed",
+      "source": "seaweed",
+      "label": "ખાદ્ય સમુદ્રી શેવાળ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-seaweed",
+      "name": "seaweed",
+      "source": "seaweed",
+      "label": "ଖାଇବାଯୋଗ୍ୟ ସାମୁଦ୍ରିକ ଶୈବାଳ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:celery",
+      "name": "Celery",
+      "source": "Celery",
+      "label": "સેલરી"
+    },
+    {
+      "lang": "or",
+      "key": "i:celery",
+      "name": "Celery",
+      "source": "Celery",
+      "label": "ସେଲେରି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "ગ્રેપફ્રૂટનો રસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-grapefruit-juice",
+      "name": "grapefruit juice",
+      "source": "grapefruit juice",
+      "label": "ଗ୍ରେପ୍‌ଫ୍ରୁଟ୍ ରସ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "પીચ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-peach",
+      "name": "peach",
+      "source": "peach",
+      "label": "ପିଚ୍ ଫଳ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-kohlrabi",
+      "name": "kohlrabi",
+      "source": "kohlrabi",
+      "label": "કોહલરાબી"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-kohlrabi",
+      "name": "kohlrabi",
+      "source": "kohlrabi",
+      "label": "କୋଲ୍‌ରାବି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:cream-cheese",
+      "name": "Cream cheese",
+      "source": "Cream cheese",
+      "label": "ક્રીમ ચીઝ"
+    },
+    {
+      "lang": "or",
+      "key": "i:cream-cheese",
+      "name": "Cream cheese",
+      "source": "Cream cheese",
+      "label": "କ୍ରିମ୍ ଚିଜ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:quinoa",
+      "name": "Quinoa",
+      "source": "Quinoa",
+      "label": "ક્વિનોઆ"
+    },
+    {
+      "lang": "or",
+      "key": "i:quinoa",
+      "name": "Quinoa",
+      "source": "Quinoa",
+      "label": "କ୍ୱିନୋଆ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:raspberry",
+      "name": "Raspberries",
+      "source": "Raspberries",
+      "label": "રાસ્પબેરી"
+    },
+    {
+      "lang": "or",
+      "key": "i:raspberry",
+      "name": "Raspberries",
+      "source": "Raspberries",
+      "label": "ରାସ୍ପ୍‌ବେରି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:strawberry",
+      "name": "Strawberries",
+      "source": "Strawberries",
+      "label": "સ્ટ્રોબેરી"
+    },
+    {
+      "lang": "or",
+      "key": "i:strawberry",
+      "name": "Strawberries",
+      "source": "Strawberries",
+      "label": "ଷ୍ଟ୍ରବେରି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-taro",
+      "name": "taro",
+      "source": "taro",
+      "label": "તારો કંદ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-taro",
+      "name": "taro",
+      "source": "taro",
+      "label": "ସାରୁ କନ୍ଦ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-salsa",
+      "name": "salsa",
+      "source": "salsa",
+      "label": "સાલ્સા"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-salsa",
+      "name": "salsa",
+      "source": "salsa",
+      "label": "ସାଲ୍‌ସା"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-noodle",
+      "name": "noodle",
+      "source": "noodle",
+      "label": "નૂડલ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-noodle",
+      "name": "noodle",
+      "source": "noodle",
+      "label": "ନୁଡଲ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-hummus",
+      "name": "hummus",
+      "source": "hummus",
+      "label": "હમસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-hummus",
+      "name": "hummus",
+      "source": "hummus",
+      "label": "ହୁମସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-pepperoni",
+      "name": "pepperoni",
+      "source": "pepperoni",
+      "label": "પેપરોની સૉસેજ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-pepperoni",
+      "name": "pepperoni",
+      "source": "pepperoni",
+      "label": "ପେପରୋନି ସସେଜ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-coconut-water",
+      "name": "coconut water",
+      "source": "coconut water",
+      "label": "નાળિયેરનું પાણી"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-coconut-water",
+      "name": "coconut water",
+      "source": "coconut water",
+      "label": "ନଡ଼ିଆ ପାଣି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-millet",
+      "name": "millet",
+      "source": "millet",
+      "label": "મિલેટ અનાજ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-millet",
+      "name": "millet",
+      "source": "millet",
+      "label": "ମିଲେଟ୍ ଶସ୍ୟ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-parsley",
+      "name": "parsley",
+      "source": "parsley",
+      "label": "પાર્સલી"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-parsley",
+      "name": "parsley",
+      "source": "parsley",
+      "label": "ପାର୍ସଲି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-drumstick-leaves",
+      "name": "drumstick leaves",
+      "source": "drumstick leaves",
+      "label": "સરગવાના પાન"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-drumstick-leaves",
+      "name": "drumstick leaves",
+      "source": "drumstick leaves",
+      "label": "ସଜନା ପତ୍ର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-drumstick-pods",
+      "name": "drumstick pods",
+      "source": "drumstick pods",
+      "label": "સરગવાની શીંગો"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-drumstick-pods",
+      "name": "drumstick pods",
+      "source": "drumstick pods",
+      "label": "ସଜନା ଛୁଇଁ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-macadamia-nut",
+      "name": "macadamia nut",
+      "source": "macadamia nut",
+      "label": "મેકાડેમિયા નટ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-macadamia-nut",
+      "name": "macadamia nut",
+      "source": "macadamia nut",
+      "label": "ମାକାଡାମିଆ ବାଦାମ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-pecan-nut",
+      "name": "pecan nut",
+      "source": "pecan nut",
+      "label": "પેકાન નટ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-pecan-nut",
+      "name": "pecan nut",
+      "source": "pecan nut",
+      "label": "ପେକାନ୍ ବାଦାମ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-ginkgo-nuts",
+      "name": "ginkgo nuts",
+      "source": "ginkgo nuts",
+      "label": "ગિન્કો નટ્સ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-ginkgo-nuts",
+      "name": "ginkgo nuts",
+      "source": "ginkgo nuts",
+      "label": "ଗିଙ୍କୋ ବାଦାମ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-fig",
+      "name": "fig",
+      "source": "fig",
+      "label": "અંજીર"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-fig",
+      "name": "fig",
+      "source": "fig",
+      "label": "ଅଞ୍ଜିର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-taro-leaves",
+      "name": "taro leaves",
+      "source": "taro leaves",
+      "label": "તારોના પાન"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-taro-leaves",
+      "name": "taro leaves",
+      "source": "taro leaves",
+      "label": "ସାରୁ ପତ୍ର"
+    },
+    {
+      "lang": "gu",
+      "key": "i:cucumber",
+      "name": "Cucumber",
+      "source": "Cucumber",
+      "label": "કાકડી"
+    },
+    {
+      "lang": "or",
+      "key": "i:cucumber",
+      "name": "Cucumber",
+      "source": "Cucumber",
+      "label": "କାକୁଡ଼ି"
+    },
+    {
+      "lang": "gu",
+      "key": "i:lettuce",
+      "name": "Lettuce",
+      "source": "Lettuce",
+      "label": "લેટ્યુસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:lettuce",
+      "name": "Lettuce",
+      "source": "Lettuce",
+      "label": "ଲେଟୁସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-amaranth-leaves",
+      "name": "amaranth leaves",
+      "source": "amaranth leaves",
+      "label": "રાજગીરાના પાન"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-amaranth-leaves",
+      "name": "amaranth leaves",
+      "source": "amaranth leaves",
+      "label": "ଖଡ଼ା ଶାଗ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:cashew",
+      "name": "Cashew",
+      "source": "Cashew",
+      "label": "કાજુ"
+    },
+    {
+      "lang": "or",
+      "key": "i:cashew",
+      "name": "Cashew",
+      "source": "Cashew",
+      "label": "କାଜୁ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-nachos",
+      "name": "nachos",
+      "source": "nachos",
+      "label": "નાચોઝ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-nachos",
+      "name": "nachos",
+      "source": "nachos",
+      "label": "ନାଚୋସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-guacamole",
+      "name": "Guacamole",
+      "source": "Guacamole",
+      "label": "ગ્વાકામોલે"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-guacamole",
+      "name": "Guacamole",
+      "source": "Guacamole",
+      "label": "ଗୁଆକାମୋଲେ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-rice-noodles",
+      "name": "rice noodles",
+      "source": "rice noodles",
+      "label": "ચોખાના નૂડલ્સ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-rice-noodles",
+      "name": "rice noodles",
+      "source": "rice noodles",
+      "label": "ଚାଉଳ ନୁଡଲ୍ସ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-mayonnaise",
+      "name": "mayonnaise",
+      "source": "mayonnaise",
+      "label": "મેયોનેઝ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-mayonnaise",
+      "name": "mayonnaise",
+      "source": "mayonnaise",
+      "label": "ମେୟୋନେଜ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-soy-sauce",
+      "name": "soy sauce",
+      "source": "soy sauce",
+      "label": "સોયા સૉસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-soy-sauce",
+      "name": "soy sauce",
+      "source": "soy sauce",
+      "label": "ସୋୟା ସସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-grape-juice",
+      "name": "grape juice",
+      "source": "grape juice",
+      "label": "દ્રાક્ષનો રસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-grape-juice",
+      "name": "grape juice",
+      "source": "grape juice",
+      "label": "ଅଙ୍ଗୁର ରସ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-sour-cream",
+      "name": "sour cream",
+      "source": "sour cream",
+      "label": "સાવર ક્રીમ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sour-cream",
+      "name": "sour cream",
+      "source": "sour cream",
+      "label": "ସାୱର୍ କ୍ରିମ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-cheese-sauce",
+      "name": "cheese sauce",
+      "source": "cheese sauce",
+      "label": "ચીઝ સૉસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-cheese-sauce",
+      "name": "cheese sauce",
+      "source": "cheese sauce",
+      "label": "ଚିଜ୍ ସସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-teriyaki-sauce",
+      "name": "teriyaki sauce",
+      "source": "teriyaki sauce",
+      "label": "ટેરિયાકી સૉસ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-teriyaki-sauce",
+      "name": "teriyaki sauce",
+      "source": "teriyaki sauce",
+      "label": "ଟେରିୟାକି ସସ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-grapefruit",
+      "name": "grapefruit",
+      "source": "grapefruit",
+      "label": "ગ્રેપફ્રૂટ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-grapefruit",
+      "name": "grapefruit",
+      "source": "grapefruit",
+      "label": "ଗ୍ରେପ୍‌ଫ୍ରୁଟ୍"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-fruit",
+      "name": "fruit",
+      "source": "fruit",
+      "label": "ફળ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-fruit",
+      "name": "fruit",
+      "source": "fruit",
+      "label": "ଫଳ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-plum",
+      "name": "plum",
+      "source": "plum",
+      "label": "પ્લમ"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-plum",
+      "name": "plum",
+      "source": "plum",
+      "label": "ପ୍ଲମ୍ ଫଳ"
+    }
+  ]
+}

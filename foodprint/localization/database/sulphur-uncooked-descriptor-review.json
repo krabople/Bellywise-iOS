@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Exact complete food-source process fields only. Sulphur treatment does not select a specific sulphite compound, dose, application method or measured residual content. No treatment is not a sulphur/sulphite-free claim. Uncooked does not mean unprocessed: cured/dried/other source qualifiers remain mandatory. No actual product ingredients, exposure graph, allergy or health claims changed.",
+  "mappings": [
+    {
+      "prefix": "beef",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "prunes",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "plums",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "rice",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "peaches",
+      "field": "sulfured",
+      "value": "sulphurTreated"
+    },
+    {
+      "prefix": "pears",
+      "field": "sulfured",
+      "value": "sulphurTreated"
+    },
+    {
+      "prefix": "pears",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "peaches",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "apples",
+      "field": "sulfured",
+      "value": "sulphurTreated"
+    },
+    {
+      "prefix": "apples",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "apricots",
+      "field": "sulfured",
+      "value": "sulphurTreated"
+    },
+    {
+      "prefix": "apricots",
+      "field": "uncooked",
+      "value": "uncookedState"
+    },
+    {
+      "prefix": "figs",
+      "field": "uncooked",
+      "value": "uncookedState"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "method": "Finite whole source preparation fields only. Cooking with peel does not mean eating peel. Undiluted does not mean unconcentrated. Degerming is distinct from removing bran or defatting. No changes to ingredients, recipes or exposure inference.",
+  "mappings": [
+    {
+      "family": "potatoes",
+      "field": "cooked in skin",
+      "term": "cookedWithPeel",
+      "sourceRows": [
+        {
+          "key": "m:potatoes microwaved cooked in skin skin without salt",
+          "name": "potatoes microwaved cooked in skin skin without salt",
+          "source": "Potatoes, microwaved, cooked in skin, skin, without salt"
+        },
+        {
+          "key": "m:potatoes microwaved cooked in skin flesh and skin without salt",
+          "name": "potatoes microwaved cooked in skin flesh and skin without salt",
+          "source": "Potatoes, microwaved, cooked in skin, flesh and skin, without salt"
+        },
+        {
+          "key": "m:potatoes boiled cooked in skin flesh with salt",
+          "name": "potatoes boiled cooked in skin flesh with salt",
+          "source": "Potatoes, boiled, cooked in skin, flesh, with salt"
+        },
+        {
+          "key": "m:potatoes boiled cooked in skin flesh without salt",
+          "name": "potatoes boiled cooked in skin flesh without salt",
+          "source": "Potatoes, boiled, cooked in skin, flesh, without salt"
+        },
+        {
+          "key": "m:potatoes boiled cooked in skin skin without salt",
+          "name": "potatoes boiled cooked in skin skin without salt",
+          "source": "Potatoes, boiled, cooked in skin, skin, without salt"
+        },
+        {
+          "key": "m:potatoes microwaved cooked in skin flesh without salt",
+          "name": "potatoes microwaved cooked in skin flesh without salt",
+          "source": "Potatoes, microwaved, cooked in skin, flesh, without salt"
+        },
+        {
+          "key": "m:potatoes boiled cooked in skin skin with salt",
+          "name": "potatoes boiled cooked in skin skin with salt",
+          "source": "Potatoes, boiled, cooked in skin, skin, with salt"
+        },
+        {
+          "key": "m:potatoes microwaved cooked in skin flesh with salt",
+          "name": "potatoes microwaved cooked in skin flesh with salt",
+          "source": "Potatoes, microwaved, cooked in skin, flesh, with salt"
+        }
+      ]
+    },
+    {
+      "family": "apple juice",
+      "field": "undiluted",
+      "term": "undilutedState",
+      "sourceRows": [
+        {
+          "key": "m:apple juice frozen concentrate unsweetened undiluted with added ascorbic acid",
+          "name": "apple juice frozen concentrate unsweetened undiluted with added ascorbic acid",
+          "source": "Apple juice, frozen concentrate, unsweetened, undiluted, with added ascorbic acid"
+        },
+        {
+          "key": "m:apple juice frozen concentrate unsweetened undiluted without added ascorbic acid",
+          "name": "apple juice frozen concentrate unsweetened undiluted without added ascorbic acid",
+          "source": "Apple juice, frozen concentrate, unsweetened, undiluted, without added ascorbic acid"
+        }
+      ]
+    },
+    {
+      "family": "orange juice",
+      "field": "undiluted",
+      "term": "undilutedState",
+      "sourceRows": [
+        {
+          "key": "m:orange juice frozen concentrate unsweetened undiluted with added calcium",
+          "name": "orange juice frozen concentrate unsweetened undiluted with added calcium",
+          "source": "Orange juice, frozen concentrate, unsweetened, undiluted, with added calcium"
+        },
+        {
+          "key": "m:orange juice frozen concentrate unsweetened undiluted",
+          "name": "orange juice frozen concentrate unsweetened undiluted",
+          "source": "Orange juice, frozen concentrate, unsweetened, undiluted"
+        }
+      ]
+    },
+    {
+      "family": "pineapple juice",
+      "field": "undiluted",
+      "term": "undilutedState",
+      "sourceRows": [
+        {
+          "key": "m:pineapple juice frozen concentrate unsweetened undiluted",
+          "name": "pineapple juice frozen concentrate unsweetened undiluted",
+          "source": "Pineapple juice, frozen concentrate, unsweetened, undiluted"
+        }
+      ]
+    },
+    {
+      "family": "grapefruit juice",
+      "field": "undiluted",
+      "term": "undilutedState",
+      "sourceRows": [
+        {
+          "key": "m:grapefruit juice white frozen concentrate unsweetened undiluted",
+          "name": "grapefruit juice white frozen concentrate unsweetened undiluted",
+          "source": "Grapefruit juice, white, frozen concentrate, unsweetened, undiluted"
+        }
+      ]
+    },
+    {
+      "family": "corn",
+      "field": "kernels on cob",
+      "term": "kernelsStillOnCob",
+      "sourceRows": [
+        {
+          "key": "m:corn sweet yellow frozen kernels on cob unprepared",
+          "name": "corn sweet yellow frozen kernels on cob unprepared",
+          "source": "Corn, sweet, yellow, frozen, kernels on cob, unprepared"
+        },
+        {
+          "key": "m:corn sweet yellow frozen kernels on cob cooked boiled drained without salt",
+          "name": "corn sweet yellow frozen kernels on cob cooked boiled drained without salt",
+          "source": "Corn, sweet, yellow, frozen, kernels on cob, cooked, boiled, drained, without salt"
+        },
+        {
+          "key": "m:corn sweet yellow frozen kernels on cob cooked boiled drained with salt",
+          "name": "corn sweet yellow frozen kernels on cob cooked boiled drained with salt",
+          "source": "Corn, sweet, yellow, frozen, kernels on cob, cooked, boiled, drained, with salt"
+        },
+        {
+          "key": "m:corn sweet white frozen kernels on cob unprepared",
+          "name": "corn sweet white frozen kernels on cob unprepared",
+          "source": "Corn, sweet, white, frozen, kernels on cob, unprepared"
+        },
+        {
+          "key": "m:corn sweet white frozen kernels on cob cooked boiled drained without salt",
+          "name": "corn sweet white frozen kernels on cob cooked boiled drained without salt",
+          "source": "Corn, sweet, white, frozen, kernels on cob, cooked, boiled, drained, without salt"
+        },
+        {
+          "key": "m:corn sweet white frozen kernels on cob cooked boiled drained with salt",
+          "name": "corn sweet white frozen kernels on cob cooked boiled drained with salt",
+          "source": "Corn, sweet, white, frozen, kernels on cob, cooked, boiled, drained, with salt"
+        }
+      ]
+    },
+    {
+      "family": "cornmeal",
+      "field": "degermed",
+      "term": "germRemoved",
+      "sourceRows": [
+        {
+          "key": "m:cornmeal degermed enriched yellow",
+          "name": "cornmeal degermed enriched yellow",
+          "source": "Cornmeal, degermed, enriched, yellow"
+        },
+        {
+          "key": "m:cornmeal yellow self rising degermed enriched",
+          "name": "cornmeal yellow self rising degermed enriched",
+          "source": "Cornmeal, yellow, self-rising, degermed, enriched"
+        },
+        {
+          "key": "m:cornmeal degermed enriched white",
+          "name": "cornmeal degermed enriched white",
+          "source": "Cornmeal, degermed, enriched, white"
+        },
+        {
+          "key": "m:cornmeal white self rising degermed enriched",
+          "name": "cornmeal white self rising degermed enriched",
+          "source": "Cornmeal, white, self-rising, degermed, enriched"
+        },
+        {
+          "key": "m:cornmeal degermed unenriched yellow",
+          "name": "cornmeal degermed unenriched yellow",
+          "source": "Cornmeal, degermed, unenriched, yellow"
+        },
+        {
+          "key": "m:cornmeal degermed unenriched white",
+          "name": "cornmeal degermed unenriched white",
+          "source": "Cornmeal, degermed, unenriched, white"
+        }
+      ]
+    }
+  ]
+}

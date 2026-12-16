@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "nativeTerms": 301,
+  "method": "Finite whole generic flour source fields only. Bleaching is not whole-grain status. Self-rising identifies added raising agent without selecting yeast or a particular chemical. Bread/all-purpose/industrial refer to the stated flour use, not a prepared bread ingredient. Protein percentages copied literally from frozen source fields, no guessed gluten amount or nutrition. Unknown percentages and qualifiers stay held. No recipe/ingredient/exposure changes.",
+  "mappings": [
+    {
+      "prefix": "cornmeal",
+      "field": "self-rising",
+      "value": "selfRisingFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "all-purpose",
+      "value": "allPurposeFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "bleached",
+      "value": "bleachedFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "self-rising",
+      "value": "selfRisingFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "bread",
+      "value": "breadMakingFlour"
+    },
+    {
+      "prefix": "wheat flours",
+      "field": "bread",
+      "value": "breadMakingFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "unbleached",
+      "value": "unbleachedFlour"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "white (industrial)",
+      "value": [
+        "white",
+        "industrialFlourUse"
+      ]
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "10% protein",
+      "value": {
+        "term": "proteinContent",
+        "suffix": "10%"
+      }
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "11.5% protein",
+      "value": {
+        "term": "proteinContent",
+        "suffix": "11.5%"
+      }
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "13% protein",
+      "value": {
+        "term": "proteinContent",
+        "suffix": "13%"
+      }
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "9% protein",
+      "value": {
+        "term": "proteinContent",
+        "suffix": "9%"
+      }
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "15% protein",
+      "value": {
+        "term": "proteinContent",
+        "suffix": "15%"
+      }
+    }
+  ]
+}

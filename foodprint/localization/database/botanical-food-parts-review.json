@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "candidateSha256": "313482fdc4db4f71921df9ee980bbb8abf4b051bac5da09766468f174018c9e3",
+  "method": "Each complete English record reviewed before selecting a known plant and part. Compiler freezes source/root IDs and names; native full names retain precedence. No dynamic parsing of label or diary text.",
+  "selected": 72,
+  "held": {
+    "i:off-bergamot-leaf": "Bergamot may mean Citrus fruit or an unrelated aromatic herb; do not infer a species from the fruit root.",
+    "i:off-mustard-seed": "The core Mustard root is a condiment, not a plant. Existing whole seed translations remain authoritative.",
+    "g:mustard seed": "Condiment root cannot describe botanical seeds.",
+    "i:off-bamboo-shoot": "Prefer the actual whole edible-shoot name; a generic shoot term needs language-specific food context.",
+    "i:off-taro-shoots": "Edible taro shoots/petioles require whole anatomical context, not a guessed generic bud."
+  },
+  "nativeTerms": 172
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "nativeTerms": 43,
+  "method": "Retains the actual supplied light food-variant category only in the explicitly reviewed food/drink families. Does not decide what is reduced, declare a nutrient percentage/threshold, equate light with fat-free/low-fat/sugar-free, or infer alcohol/caffeine absence. Uses the genuine culinary/label term light where a literal local colour/brightness/mild-taste word would change meaning. Does NOT reinterpret light cream as this generic variant, pale rye flour, light tuna, wine body/colour or light poultry meat. Every other source qualifier remains required; no ingredients, recipe or exposure graph changes.",
+  "mappings": [
+    {
+      "prefix": "sour cream",
+      "field": "light"
+    },
+    {
+      "prefix": "cream cheese",
+      "field": "light"
+    },
+    {
+      "prefix": "popcorn",
+      "field": "light"
+    },
+    {
+      "prefix": "butter",
+      "field": "light"
+    },
+    {
+      "prefix": "margarine",
+      "field": "light"
+    },
+    {
+      "prefix": "salad dressing",
+      "field": "light"
+    },
+    {
+      "prefix": "mayonnaise",
+      "field": "light"
+    },
+    {
+      "prefix": "coffee",
+      "field": "light"
+    },
+    {
+      "prefix": "lemonade",
+      "field": "light"
+    },
+    {
+      "prefix": "beer",
+      "field": "light"
+    },
+    {
+      "prefix": "ice cream",
+      "field": "light"
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "light"
+    },
+    {
+      "prefix": "beverages, orange juice",
+      "field": "light"
+    },
+    {
+      "prefix": "cake",
+      "field": "light"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Physical preparation states of the explicitly scoped milk, coffee and juice catalogue families. Reconstituted and not-reconstituted remain opposites; frozen concentrate retains both concentration and frozen state. No dilution ratio, added water quantity, vitamin content, fresh-squeezed claim or actual recipe composition inferred. Unreviewed dilution/fortification qualifiers continue to hold the entire name.",
+  "mappings": [
+    {
+      "prefix": "milk",
+      "field": "not reconstituted"
+    },
+    {
+      "prefix": "orange juice",
+      "field": "reconstituted"
+    },
+    {
+      "prefix": "orange juice",
+      "field": "not reconstituted"
+    },
+    {
+      "prefix": "coffee",
+      "field": "reconstituted"
+    },
+    {
+      "prefix": "coffee",
+      "field": "not reconstituted"
+    },
+    {
+      "prefix": "lemonade",
+      "field": "frozen concentrate"
+    },
+    {
+      "prefix": "lemonade",
+      "field": "not reconstituted"
+    },
+    {
+      "prefix": "apple juice",
+      "field": "frozen concentrate"
+    },
+    {
+      "prefix": "orange juice",
+      "field": "frozen concentrate"
+    },
+    {
+      "prefix": "pineapple juice",
+      "field": "frozen concentrate"
+    },
+    {
+      "prefix": "beverages, lemonade",
+      "field": "frozen concentrate"
+    },
+    {
+      "prefix": "grapefruit juice",
+      "field": "frozen concentrate"
+    }
+  ]
+}

@@ -1,0 +1,1057 @@
+{
+  "schema": 1,
+  "candidateSha256": "987b679c04941abfca7dccbf35641b383e5a8b279a712beb7af78421a4054db7",
+  "method": "Manually reviewed complete food subtypes, with frozen source-name guards. Whole names replace only their generic guide class; all other processing, variety, origin, percentage and free-from fields remain required. Ordinary prefixed components do not replace the base. Missing native names and conflicting subtypes remain held. This is catalogue presentation only: stored IDs, recipes and exposures remain unchanged.",
+  "heldReasons": [
+    "Generic beans cannot replace kidney/navy/great-northern bean varieties.",
+    "Generic vegetable oil cannot replace sunflower or canola oil.",
+    "Generic tea, egg, water, wasabi or walnut cannot erase green/yolk/tap/root/English qualifiers.",
+    "Half-and-half or heavy-whipping cream cannot be renamed as one exact fat percentage.",
+    "A not-from-concentrate juice is not necessarily the same claim as pure juice.",
+    "US round knuckle must not be substituted with another national beef-knuckle cut.",
+    "Swiss-style cheese is not a claim of Swiss manufacturing origin.",
+    "Light mayonnaise and culturally ambiguous wild-blueberry species remain held."
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "family": "cream",
+      "field": "light",
+      "key": "i:off-light-cream",
+      "name": "light cream",
+      "source": "light cream"
+    },
+    {
+      "index": 2,
+      "family": "moose",
+      "field": "meat",
+      "key": "i:off-moose-meat",
+      "name": "moose meat",
+      "source": "moose meat"
+    },
+    {
+      "index": 3,
+      "family": "bear",
+      "field": "meat",
+      "key": "i:off-bear-meat",
+      "name": "bear meat",
+      "source": "bear meat"
+    },
+    {
+      "index": 4,
+      "family": "caribou",
+      "field": "meat",
+      "key": "i:off-caribou-meat",
+      "name": "caribou meat",
+      "source": "caribou meat"
+    },
+    {
+      "index": 6,
+      "family": "cherries",
+      "field": "sweet",
+      "key": "i:off-sweet-cherry",
+      "name": "sweet cherry",
+      "source": "sweet cherry"
+    },
+    {
+      "index": 7,
+      "family": "whey",
+      "field": "sweet",
+      "key": "i:off-sweet-whey",
+      "name": "sweet whey",
+      "source": "sweet whey"
+    },
+    {
+      "index": 8,
+      "family": "beef",
+      "field": "grass-fed",
+      "key": "i:off-grass-fed-beef",
+      "name": "grass-fed beef",
+      "source": "grass-fed beef"
+    },
+    {
+      "index": 9,
+      "family": "sausage",
+      "field": "pork",
+      "key": "i:off-pork-sausage",
+      "name": "pork sausage",
+      "source": "pork sausage"
+    },
+    {
+      "index": 10,
+      "family": "liver",
+      "field": "beef",
+      "key": "i:off-beef-liver",
+      "name": "beef liver",
+      "source": "beef liver"
+    },
+    {
+      "index": 12,
+      "family": "tortilla",
+      "field": "corn",
+      "key": "i:off-corn-tortilla",
+      "name": "corn tortilla",
+      "source": "corn tortilla"
+    },
+    {
+      "index": 13,
+      "family": "oil",
+      "field": "corn",
+      "key": "i:off-corn-oil",
+      "name": "corn oil",
+      "source": "corn oil"
+    },
+    {
+      "index": 14,
+      "family": "oil",
+      "field": "vegetable",
+      "key": "i:vegetable-oil",
+      "name": "Vegetable oil",
+      "source": "Vegetable oil"
+    },
+    {
+      "index": 15,
+      "family": "shortening",
+      "field": "vegetable",
+      "key": "i:off-vegetable-shortening",
+      "name": "vegetable shortening",
+      "source": "vegetable shortening"
+    },
+    {
+      "index": 16,
+      "family": "fat",
+      "field": "turkey",
+      "key": "i:off-turkey-fat",
+      "name": "turkey fat",
+      "source": "turkey fat"
+    },
+    {
+      "index": 17,
+      "family": "rice",
+      "field": "wild",
+      "key": "i:off-wild-rice",
+      "name": "wild rice",
+      "source": "wild rice"
+    },
+    {
+      "index": 19,
+      "family": "beans",
+      "field": "pink",
+      "key": "i:off-pink-bean",
+      "name": "pink bean",
+      "source": "pink bean"
+    },
+    {
+      "index": 20,
+      "family": "cheese",
+      "field": "american",
+      "key": "i:off-american-cheese",
+      "name": "american cheese",
+      "source": "american cheese"
+    },
+    {
+      "index": 21,
+      "family": "liver",
+      "field": "chicken",
+      "key": "i:off-chicken-liver",
+      "name": "chicken liver",
+      "source": "chicken liver"
+    },
+    {
+      "index": 22,
+      "family": "fat",
+      "field": "chicken",
+      "key": "i:off-chicken-fat",
+      "name": "chicken fat",
+      "source": "chicken fat"
+    },
+    {
+      "index": 23,
+      "family": "nuts, chestnuts",
+      "field": "chinese",
+      "key": "i:off-chinese-chestnut",
+      "name": "chinese chestnut",
+      "source": "chinese chestnut"
+    },
+    {
+      "index": 24,
+      "family": "potatoes",
+      "field": "skin",
+      "key": "i:off-potato-skin",
+      "name": "potato skin",
+      "source": "potato skin"
+    },
+    {
+      "index": 25,
+      "family": "chicken",
+      "field": "skin",
+      "key": "i:off-chicken-skin",
+      "name": "chicken skin",
+      "source": "chicken skin"
+    },
+    {
+      "index": 26,
+      "family": "turkey",
+      "field": "skin",
+      "key": "i:off-turkey-skin",
+      "name": "turkey skin",
+      "source": "turkey skin"
+    },
+    {
+      "index": 28,
+      "family": "rye flour",
+      "field": "dark",
+      "key": "i:off-dark-rye-flour",
+      "name": "dark rye flour",
+      "source": "dark rye flour"
+    },
+    {
+      "index": 29,
+      "family": "chocolate",
+      "field": "dark",
+      "key": "i:off-dark-chocolate",
+      "name": "dark chocolate",
+      "source": "dark chocolate"
+    },
+    {
+      "index": 32,
+      "family": "cheese",
+      "field": "goat",
+      "key": "i:off-goat-cheese",
+      "name": "goat cheese",
+      "source": "goat cheese"
+    },
+    {
+      "index": 34,
+      "family": "sour cream",
+      "field": "cultured",
+      "key": "i:off-cultured-sour-cream",
+      "name": "cultured sour cream",
+      "source": "cultured sour cream"
+    },
+    {
+      "index": 39,
+      "family": "cake",
+      "field": "sponge",
+      "key": "i:off-sponge-cake",
+      "name": "sponge cake",
+      "source": "sponge cake"
+    },
+    {
+      "index": 42,
+      "family": "marmalade",
+      "field": "orange",
+      "key": "i:off-orange-marmalade",
+      "name": "orange marmalade",
+      "source": "orange marmalade"
+    },
+    {
+      "index": 43,
+      "family": "tomatoes",
+      "field": "orange",
+      "key": "i:off-orange-tomato",
+      "name": "orange tomato",
+      "source": "orange tomato"
+    },
+    {
+      "index": 44,
+      "family": "rice",
+      "field": "parboiled",
+      "key": "i:off-parboiled-rice",
+      "name": "parboiled rice",
+      "source": "parboiled rice"
+    },
+    {
+      "index": 45,
+      "family": "oil",
+      "field": "soybean",
+      "key": "i:off-soya-oil",
+      "name": "soya oil",
+      "source": "soya oil"
+    },
+    {
+      "index": 46,
+      "family": "oil",
+      "field": "cottonseed",
+      "key": "i:off-cottonseed-oil",
+      "name": "cottonseed oil",
+      "source": "cottonseed oil"
+    },
+    {
+      "index": 47,
+      "family": "oil",
+      "field": "soy",
+      "key": "i:off-soya-oil",
+      "name": "soya oil",
+      "source": "soya oil"
+    },
+    {
+      "index": 48,
+      "family": "peanuts",
+      "field": "spanish",
+      "key": "i:off-spanish-peanut",
+      "name": "spanish peanut",
+      "source": "spanish peanut"
+    },
+    {
+      "index": 49,
+      "family": "lamb",
+      "field": "sweetbread",
+      "key": "i:off-lamb-sweetbread",
+      "name": "lamb sweetbread",
+      "source": "lamb sweetbread"
+    },
+    {
+      "index": 50,
+      "family": "fish, trout",
+      "field": "rainbow",
+      "key": "i:off-rainbow-trout",
+      "name": "rainbow trout",
+      "source": "rainbow trout"
+    },
+    {
+      "index": 51,
+      "family": "oil",
+      "field": "peanut",
+      "key": "i:off-peanut-oil",
+      "name": "peanut oil",
+      "source": "peanut oil"
+    },
+    {
+      "index": 52,
+      "family": "wine",
+      "field": "rice",
+      "key": "i:off-rice-wine",
+      "name": "rice wine",
+      "source": "rice wine"
+    },
+    {
+      "index": 53,
+      "family": "rice",
+      "field": "glutinous",
+      "key": "i:off-glutinous-rice",
+      "name": "glutinous rice",
+      "source": "glutinous rice"
+    },
+    {
+      "index": 54,
+      "family": "cabbage",
+      "field": "savoy",
+      "key": "i:off-savoy-cabbage",
+      "name": "savoy cabbage",
+      "source": "savoy cabbage"
+    },
+    {
+      "index": 55,
+      "family": "goose",
+      "field": "liver",
+      "key": "i:off-goose-liver",
+      "name": "goose liver",
+      "source": "goose liver"
+    },
+    {
+      "index": 56,
+      "family": "orange juice",
+      "field": "chilled",
+      "key": "i:off-chilled-orange-juice",
+      "name": "chilled orange juice",
+      "source": "chilled orange juice"
+    },
+    {
+      "index": 59,
+      "family": "shortening",
+      "field": "household",
+      "key": "i:off-household-shortening",
+      "name": "household shortening",
+      "source": "household shortening"
+    },
+    {
+      "index": 60,
+      "family": "peas",
+      "field": "split",
+      "key": "i:off-split-pea",
+      "name": "split pea",
+      "source": "split pea"
+    },
+    {
+      "index": 61,
+      "family": "beans",
+      "field": "small white",
+      "key": "i:off-small-white-beans",
+      "name": "small white beans",
+      "source": "small white beans"
+    },
+    {
+      "index": 62,
+      "family": "cream",
+      "field": "heavy",
+      "key": "i:off-heavy-cream",
+      "name": "heavy cream",
+      "source": "heavy cream"
+    },
+    {
+      "index": 63,
+      "family": "cream",
+      "field": "whipped",
+      "key": "i:off-whipped-cream",
+      "name": "whipped cream",
+      "source": "whipped cream"
+    },
+    {
+      "index": 64,
+      "family": "peanuts",
+      "field": "honey roasted",
+      "key": "i:off-honey-roasted-peanut",
+      "name": "honey roasted peanut",
+      "source": "honey roasted peanut"
+    },
+    {
+      "index": 65,
+      "family": "oil",
+      "field": "almond",
+      "key": "i:off-almond-oil",
+      "name": "almond oil",
+      "source": "almond oil"
+    },
+    {
+      "index": 66,
+      "family": "mushrooms",
+      "field": "oyster",
+      "key": "i:off-oyster-mushroom",
+      "name": "oyster mushroom",
+      "source": "oyster mushroom"
+    },
+    {
+      "index": 67,
+      "family": "onions",
+      "field": "pearl",
+      "key": "i:off-pearl-onion",
+      "name": "pearl onion",
+      "source": "pearl onion"
+    },
+    {
+      "index": 68,
+      "family": "tea",
+      "field": "herbal",
+      "key": "i:off-herbal-tea",
+      "name": "herbal tea",
+      "source": "herbal tea"
+    },
+    {
+      "index": 70,
+      "family": "oil",
+      "field": "flaxseed",
+      "key": "i:off-linseed-oil",
+      "name": "linseed oil",
+      "source": "linseed oil"
+    },
+    {
+      "index": 71,
+      "family": "cherries",
+      "field": "pitted",
+      "key": "i:off-pitted-cherry",
+      "name": "Pitted cherry",
+      "source": "Pitted cherry"
+    },
+    {
+      "index": 72,
+      "family": "mollusks, octopus",
+      "field": "common",
+      "key": "i:off-common-octopus",
+      "name": "common octopus",
+      "source": "common octopus"
+    },
+    {
+      "index": 73,
+      "family": "rye flour",
+      "field": "medium",
+      "key": "i:off-medium-rye-flour",
+      "name": "medium rye flour",
+      "source": "medium rye flour"
+    },
+    {
+      "index": 74,
+      "family": "noodles",
+      "field": "soba",
+      "key": "i:off-soba",
+      "name": "soba",
+      "source": "soba"
+    },
+    {
+      "index": 75,
+      "family": "cocoa",
+      "field": "processed with alkali",
+      "key": "i:off-cocoa-processed-with-alkali",
+      "name": "cocoa processed with alkali",
+      "source": "cocoa processed with alkali"
+    },
+    {
+      "index": 76,
+      "family": "wheat",
+      "field": "khorasan",
+      "key": "i:off-khorasan-wheat",
+      "name": "khorasan wheat",
+      "source": "khorasan wheat"
+    },
+    {
+      "index": 77,
+      "family": "cabbage",
+      "field": "mustard",
+      "key": "i:off-mustard-cabbage",
+      "name": "mustard cabbage",
+      "source": "mustard cabbage"
+    },
+    {
+      "index": 78,
+      "family": "oil",
+      "field": "mustard",
+      "key": "i:off-mustard-oil",
+      "name": "mustard oil",
+      "source": "mustard oil"
+    },
+    {
+      "index": 79,
+      "family": "barley",
+      "field": "hulled",
+      "key": "i:off-hulled-barley",
+      "name": "hulled barley",
+      "source": "hulled barley"
+    },
+    {
+      "index": 80,
+      "family": "barley",
+      "field": "pearled",
+      "key": "i:off-pearl-barley",
+      "name": "pearl barley",
+      "source": "pearl barley"
+    },
+    {
+      "index": 81,
+      "family": "nuts, hazelnuts or filberts",
+      "field": "blanched",
+      "key": "i:off-blanched-hazelnut",
+      "name": "blanched hazelnut",
+      "source": "blanched hazelnut"
+    },
+    {
+      "index": 82,
+      "family": "beef",
+      "field": "tripe",
+      "key": "i:off-beef-tripe",
+      "name": "beef tripe",
+      "source": "beef tripe"
+    },
+    {
+      "index": 83,
+      "family": "oil",
+      "field": "wheat germ",
+      "key": "i:off-wheat-germ-oil",
+      "name": "wheat germ oil",
+      "source": "wheat germ oil"
+    },
+    {
+      "index": 84,
+      "family": "oil",
+      "field": "safflower",
+      "key": "i:off-safflower-oil",
+      "name": "safflower oil",
+      "source": "safflower oil"
+    },
+    {
+      "index": 86,
+      "family": "oil",
+      "field": "poppyseed",
+      "key": "i:off-poppyseed-oil",
+      "name": "poppyseed oil",
+      "source": "poppyseed oil"
+    },
+    {
+      "index": 87,
+      "family": "cream",
+      "field": "sour",
+      "key": "i:off-sour-cream",
+      "name": "sour cream",
+      "source": "sour cream"
+    },
+    {
+      "index": 88,
+      "family": "sauce",
+      "field": "chili",
+      "key": "i:chilli-sauce",
+      "name": "Chilli sauce",
+      "source": "Chilli sauce"
+    },
+    {
+      "index": 89,
+      "family": "sauce",
+      "field": "barbecue",
+      "key": "i:off-barbecue-sauce",
+      "name": "barbecue sauce",
+      "source": "barbecue sauce"
+    },
+    {
+      "index": 90,
+      "family": "fish, halibut",
+      "field": "greenland",
+      "key": "i:off-greenland-halibut",
+      "name": "Greenland halibut",
+      "source": "Greenland halibut"
+    },
+    {
+      "index": 91,
+      "family": "fish",
+      "field": "freshwater",
+      "key": "i:off-freshwater-fish",
+      "name": "freshwater fish",
+      "source": "freshwater fish"
+    },
+    {
+      "index": 92,
+      "family": "peanuts",
+      "field": "valencia",
+      "key": "i:off-valencia-peanut",
+      "name": "valencia peanut",
+      "source": "valencia peanut"
+    },
+    {
+      "index": 93,
+      "family": "peanuts",
+      "field": "virginia",
+      "key": "i:off-virginia-peanut",
+      "name": "virginia peanut",
+      "source": "virginia peanut"
+    },
+    {
+      "index": 94,
+      "family": "cheese",
+      "field": "muenster",
+      "key": "i:off-muenster-cheese",
+      "name": "Muenster cheese",
+      "source": "Muenster cheese"
+    },
+    {
+      "index": 95,
+      "family": "wine",
+      "field": "sparkling",
+      "key": "i:off-sparkling-wine",
+      "name": "sparkling wine",
+      "source": "sparkling wine"
+    },
+    {
+      "index": 96,
+      "family": "wine",
+      "field": "rose",
+      "key": "i:off-rose-wine",
+      "name": "rosé wine",
+      "source": "rosé wine"
+    },
+    {
+      "index": 97,
+      "family": "syrup",
+      "field": "cane",
+      "key": "i:off-cane-sugar-syrup",
+      "name": "cane sugar syrup",
+      "source": "cane sugar syrup"
+    },
+    {
+      "index": 98,
+      "family": "pork",
+      "field": "belly",
+      "key": "i:off-pork-belly",
+      "name": "pork belly",
+      "source": "pork belly"
+    },
+    {
+      "index": 99,
+      "family": "raisins",
+      "field": "golden",
+      "key": "i:off-golden-raisin",
+      "name": "golden raisin",
+      "source": "golden raisin"
+    },
+    {
+      "index": 100,
+      "family": "raisins",
+      "field": "seedless",
+      "key": "i:off-seedless-raisin",
+      "name": "seedless raisin",
+      "source": "seedless raisin"
+    },
+    {
+      "index": 101,
+      "family": "juice",
+      "field": "apple",
+      "key": "i:off-apple-juice",
+      "name": "apple juice",
+      "source": "apple juice"
+    },
+    {
+      "index": 103,
+      "family": "lettuce",
+      "field": "red leaf",
+      "key": "i:off-red-leaf-lettuce",
+      "name": "red leaf lettuce",
+      "source": "red leaf lettuce"
+    },
+    {
+      "index": 104,
+      "family": "mushrooms",
+      "field": "straw",
+      "key": "i:off-straw-mushroom",
+      "name": "straw mushroom",
+      "source": "straw mushroom"
+    },
+    {
+      "index": 106,
+      "family": "wheat",
+      "field": "hard red spring",
+      "key": "i:off-hard-red-spring-wheat",
+      "name": "hard red spring wheat",
+      "source": "hard red spring wheat"
+    },
+    {
+      "index": 107,
+      "family": "wheat",
+      "field": "hard red winter",
+      "key": "i:off-hard-red-winter-wheat",
+      "name": "hard red winter wheat",
+      "source": "hard red winter wheat"
+    },
+    {
+      "index": 108,
+      "family": "wheat",
+      "field": "soft red winter",
+      "key": "i:off-soft-red-winter-wheat",
+      "name": "soft red winter wheat",
+      "source": "soft red winter wheat"
+    },
+    {
+      "index": 109,
+      "family": "lettuce",
+      "field": "green leaf",
+      "key": "i:off-green-leaf-lettuce",
+      "name": "green leaf lettuce",
+      "source": "green leaf lettuce"
+    },
+    {
+      "index": 110,
+      "family": "mushrooms",
+      "field": "maitake",
+      "key": "i:off-maitake-mushroom",
+      "name": "maitake mushroom",
+      "source": "maitake mushroom"
+    },
+    {
+      "index": 111,
+      "family": "wheat",
+      "field": "hard white",
+      "key": "i:off-hard-white-wheat",
+      "name": "hard white wheat",
+      "source": "hard white wheat"
+    },
+    {
+      "index": 112,
+      "family": "wheat",
+      "field": "soft white",
+      "key": "i:off-soft-white-wheat",
+      "name": "soft white wheat",
+      "source": "soft white wheat"
+    },
+    {
+      "index": 114,
+      "family": "onions",
+      "field": "welsh",
+      "key": "i:off-welsh-onion",
+      "name": "Welsh onion",
+      "source": "Welsh onion"
+    },
+    {
+      "index": 116,
+      "family": "beef",
+      "field": "suet",
+      "key": "i:off-beef-suet",
+      "name": "beef suet",
+      "source": "beef suet"
+    },
+    {
+      "index": 117,
+      "family": "syrup",
+      "field": "maple",
+      "key": "i:maple",
+      "name": "Maple syrup",
+      "source": "Maple syrup"
+    },
+    {
+      "index": 118,
+      "family": "taro",
+      "field": "tahitian",
+      "key": "i:off-tahitian-taro",
+      "name": "tahitian taro",
+      "source": "tahitian taro"
+    },
+    {
+      "index": 119,
+      "family": "tomatoes",
+      "field": "crushed",
+      "key": "i:off-crushed-tomato",
+      "name": "crushed tomato",
+      "source": "crushed tomato"
+    },
+    {
+      "index": 120,
+      "family": "taro",
+      "field": "leaves",
+      "key": "i:off-taro-leaves",
+      "name": "taro leaves",
+      "source": "taro leaves"
+    },
+    {
+      "index": 121,
+      "family": "sausage",
+      "field": "cured",
+      "key": "i:off-cured-sausage",
+      "name": "Cured sausage",
+      "source": "Cured sausage"
+    },
+    {
+      "index": 122,
+      "family": "sugar",
+      "field": "turbinado",
+      "key": "i:off-turbinado-sugar",
+      "name": "turbinado sugar",
+      "source": "turbinado sugar"
+    },
+    {
+      "index": 124,
+      "family": "oil",
+      "field": "rice bran",
+      "key": "i:off-rice-bran-oil",
+      "name": "Rice bran oil",
+      "source": "Rice bran oil"
+    },
+    {
+      "index": 125,
+      "family": "oil",
+      "field": "sesame",
+      "key": "i:off-sesame-oil",
+      "name": "sesame oil",
+      "source": "sesame oil"
+    },
+    {
+      "index": 126,
+      "family": "oil",
+      "field": "walnut",
+      "key": "i:off-walnut-oil",
+      "name": "walnut oil",
+      "source": "walnut oil"
+    },
+    {
+      "index": 127,
+      "family": "oil",
+      "field": "apricot kernel",
+      "key": "i:off-apricot-kernel-oil",
+      "name": "apricot kernel oil",
+      "source": "apricot kernel oil"
+    },
+    {
+      "index": 129,
+      "family": "whey",
+      "field": "acid",
+      "key": "i:off-acid-whey",
+      "name": "acid whey",
+      "source": "acid whey"
+    },
+    {
+      "index": 130,
+      "family": "fat",
+      "field": "beef tallow",
+      "key": "i:off-beef-tallow-fat",
+      "name": "beef tallow fat",
+      "source": "beef tallow fat"
+    },
+    {
+      "index": 131,
+      "family": "oil",
+      "field": "olive",
+      "key": "i:olive-oil",
+      "name": "Olive oil",
+      "source": "Olive oil"
+    },
+    {
+      "index": 132,
+      "family": "oil",
+      "field": "tomatoseed",
+      "key": "i:off-tomatoseed-oil",
+      "name": "tomatoseed oil",
+      "source": "tomatoseed oil"
+    },
+    {
+      "index": 133,
+      "family": "oil",
+      "field": "teaseed",
+      "key": "i:off-teaseed-oil",
+      "name": "teaseed oil",
+      "source": "teaseed oil"
+    },
+    {
+      "index": 134,
+      "family": "oil",
+      "field": "hazelnut",
+      "key": "i:off-hazelnut-oil",
+      "name": "hazelnut oil",
+      "source": "hazelnut oil"
+    },
+    {
+      "index": 135,
+      "family": "oil",
+      "field": "babassu",
+      "key": "i:off-babassu-oil",
+      "name": "babassu oil",
+      "source": "babassu oil"
+    },
+    {
+      "index": 136,
+      "family": "oil",
+      "field": "sheanut",
+      "key": "i:off-shea-oil",
+      "name": "shea oil",
+      "source": "shea oil"
+    },
+    {
+      "index": 137,
+      "family": "sauce",
+      "field": "worcestershire",
+      "key": "i:off-worcestershire-sauce",
+      "name": "worcestershire sauce",
+      "source": "worcestershire sauce"
+    },
+    {
+      "index": 138,
+      "family": "egg",
+      "field": "poached",
+      "key": "i:off-poached-egg",
+      "name": "poached egg",
+      "source": "poached egg"
+    },
+    {
+      "index": 139,
+      "family": "vinegar",
+      "field": "distilled",
+      "key": "i:off-distilled-vinegar",
+      "name": "distilled vinegar",
+      "source": "distilled vinegar"
+    },
+    {
+      "index": 140,
+      "family": "shortening",
+      "field": "lard and vegetable oil",
+      "key": "i:off-lard-and-vegetable-oil-shortening",
+      "name": "lard and vegetable oil shortening",
+      "source": "lard and vegetable oil shortening"
+    },
+    {
+      "index": 141,
+      "family": "shortening",
+      "field": "fractionated palm",
+      "key": "i:off-fractionated-palm-shortening",
+      "name": "fractionated palm shortening",
+      "source": "fractionated palm shortening"
+    },
+    {
+      "index": 142,
+      "family": "oil",
+      "field": "nutmeg butter",
+      "key": "i:off-nutmeg-butter-oil",
+      "name": "nutmeg butter oil",
+      "source": "nutmeg butter oil"
+    },
+    {
+      "index": 143,
+      "family": "oil",
+      "field": "palm and palm kernel",
+      "key": "i:off-palm-and-palm-kernel-oil",
+      "name": "palm and palm kernel oil",
+      "source": "palm and palm kernel oil"
+    },
+    {
+      "index": 144,
+      "family": "egg",
+      "field": "hard-boiled",
+      "key": "i:off-hard-boiled-egg",
+      "name": "hard-boiled egg",
+      "source": "hard-boiled egg"
+    },
+    {
+      "index": 145,
+      "family": "oil",
+      "field": "cupu assu",
+      "key": "i:off-cupu-assu-oil",
+      "name": "cupu assu oil",
+      "source": "cupu assu oil"
+    },
+    {
+      "index": 146,
+      "family": "oil",
+      "field": "ucuhuba butter",
+      "key": "i:off-ucuhuba-butter-oil",
+      "name": "ucuhuba butter oil",
+      "source": "ucuhuba butter oil"
+    },
+    {
+      "index": 147,
+      "family": "fat",
+      "field": "goose",
+      "key": "i:off-goose-fat",
+      "name": "goose fat",
+      "source": "goose fat"
+    },
+    {
+      "index": 148,
+      "family": "oil",
+      "field": "avocado",
+      "key": "i:off-avocado-oil",
+      "name": "avocado oil",
+      "source": "avocado oil"
+    },
+    {
+      "index": 149,
+      "family": "oil",
+      "field": "oat",
+      "key": "i:off-oat-oil",
+      "name": "oat oil",
+      "source": "oat oil"
+    },
+    {
+      "index": 150,
+      "family": "oil",
+      "field": "palm kernel",
+      "key": "i:off-palm-kernel-oil",
+      "name": "palm kernel oil",
+      "source": "palm kernel oil"
+    },
+    {
+      "index": 151,
+      "family": "oil",
+      "field": "palm",
+      "key": "i:off-palm-oil",
+      "name": "palm oil",
+      "source": "palm oil"
+    },
+    {
+      "index": 153,
+      "family": "peanut flour",
+      "field": "defatted",
+      "key": "i:off-defatted-peanut-flour",
+      "name": "defatted peanut flour",
+      "source": "defatted peanut flour"
+    },
+    {
+      "index": 154,
+      "family": "sauce",
+      "field": "sweet and sour",
+      "key": "i:off-sweet-and-sour-sauce",
+      "name": "sweet and sour sauce",
+      "source": "sweet and sour sauce"
+    }
+  ]
+}

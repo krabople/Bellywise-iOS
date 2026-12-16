@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "nativeTerms": 301,
+  "method": "Exact source fortification/addition statements only in frozen milk, margarine, yogurt, cheese and juice families. No-added does not mean free-from or zero nutrient content. A vitamin pair keeps both named vitamins; ascorbic acid retains its actual chemical name. No amounts, chemical vitamin form, protein source, efficacy, legal nutrient thresholds or medical claims inferred. Extra calcium/potassium/fat/ratio qualifiers remain required and unknown ones hold the whole name. No manufacturer ingredients or food-exposure graph changes.",
+  "mappings": [
+    {
+      "prefix": "apple juice",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "pear nectar",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "pineapple juice",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "juice",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "pear nectar",
+      "field": "without added ascorbic acid"
+    },
+    {
+      "prefix": "pineapple juice",
+      "field": "without added ascorbic acid"
+    },
+    {
+      "prefix": "cheese",
+      "field": "fortified with vitamin d"
+    },
+    {
+      "prefix": "milk",
+      "field": "protein fortified"
+    },
+    {
+      "prefix": "milk",
+      "field": "with added vitamin a and vitamin d"
+    },
+    {
+      "prefix": "milk",
+      "field": "with added vitamin d"
+    },
+    {
+      "prefix": "milk",
+      "field": "without added vitamin a and vitamin d"
+    },
+    {
+      "prefix": "margarine",
+      "field": "with added vitamin d"
+    },
+    {
+      "prefix": "cheese",
+      "field": "without added vitamin d"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "yogurt",
+      "field": "fortified with vitamin d"
+    },
+    {
+      "prefix": "grape juice",
+      "field": "with added ascorbic acid"
+    },
+    {
+      "prefix": "grape juice",
+      "field": "without added ascorbic acid"
+    },
+    {
+      "prefix": "milk",
+      "field": "without added vitamin d"
+    },
+    {
+      "prefix": "apple juice",
+      "field": "without added ascorbic acid"
+    }
+  ]
+}

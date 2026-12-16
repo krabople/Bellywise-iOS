@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "revision": "b0c557fe6b54edf1b2e1ff4d1298ead345bd508a",
+  "candidateSha256": "3da64710fa6c6f50f185d3778d68ed4a5dff36baa07f731d02bbfbf737c47f69",
+  "observedSnapshotSha256": "9e7904caac41d6e111aeb3a2b4964bc6bdee0f3ffd29bad07f1dafea7a8a29a8",
+  "method": "Eight observed source-language corrections. Replace non-native/unclear labels with full Gujarati/Odia food names; preserve the exact ingredient identity. Shellfish is a broad class, not just crab, while its existing crab synonym remains valid for the established English family and is retained. Mollusc is not an arthropod; glaze is a food coating, not merely a shine. Native rennet does not select animal/microbial source, corn syrup not a fructose ratio, and smoke not liquid smoke. Correct both late public-name/query imports and matching legacy lookup names; preserve unrelated valid aliases and IDs.",
+  "candidates": [
+    {
+      "key": "i:off-rennet",
+      "lang": "gu",
+      "name": "rennet",
+      "source": "rennet",
+      "originalLabels": [
+        "Reenet"
+      ],
+      "labels": [
+        "રેનેટ"
+      ]
+    },
+    {
+      "key": "i:off-smoke",
+      "lang": "gu",
+      "name": "smoke",
+      "source": "smoke",
+      "originalLabels": [
+        "Tatatĩ"
+      ],
+      "labels": [
+        "ધુમાડો"
+      ]
+    },
+    {
+      "key": "i:off-corn-syrup",
+      "lang": "gu",
+      "name": "corn syrup",
+      "source": "corn syrup",
+      "originalLabels": [
+        "corn cyrup"
+      ],
+      "labels": [
+        "મકાઈની ચાસણી"
+      ]
+    },
+    {
+      "key": "i:off-white-cabbage",
+      "lang": "gu",
+      "name": "white cabbage",
+      "source": "white cabbage",
+      "originalLabels": [
+        "tajao"
+      ],
+      "labels": [
+        "સફેદ કોબી"
+      ]
+    },
+    {
+      "key": "i:shellfish",
+      "lang": "gu",
+      "name": "Shellfish",
+      "source": "Shellfish",
+      "originalLabels": [
+        "કરચલો"
+      ],
+      "labels": [
+        "શેલફિશ (કવચધારી જળચર)",
+        "શેલફિશ",
+        "કરચલો"
+      ]
+    },
+    {
+      "key": "i:off-mollusc",
+      "lang": "or",
+      "name": "mollusc",
+      "source": "mollusc",
+      "originalLabels": [
+        "ସନ୍ଧିପଦ"
+      ],
+      "labels": [
+        "ମୋଲସ୍କ (ନରମ ଦେହ ଥିବା ପ୍ରାଣୀ)",
+        "ମୋଲସ୍କ"
+      ]
+    },
+    {
+      "key": "i:off-atlantic-herring",
+      "lang": "or",
+      "name": "Atlantic herring",
+      "source": "Atlantic herring",
+      "originalLabels": [
+        "ହେରିଂଗ ସାଟନ"
+      ],
+      "labels": [
+        "ଆଟଲାଣ୍ଟିକ୍ ହେରିଂ"
+      ]
+    },
+    {
+      "key": "i:off-glaze",
+      "lang": "or",
+      "name": "glaze",
+      "source": "glaze",
+      "originalLabels": [
+        "ଚମକ"
+      ],
+      "labels": [
+        "ଖାଦ୍ୟର ଉପର ଆବରଣ (ଗ୍ଲେଜ୍)",
+        "ଗ୍ଲେଜ୍"
+      ]
+    }
+  ],
+  "records": {
+    "i:off-rennet": {
+      "name": "rennet",
+      "source": "rennet",
+      "labels": {
+        "gu": [
+          "રેનેટ"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "Reenet"
+        ]
+      }
+    },
+    "i:off-smoke": {
+      "name": "smoke",
+      "source": "smoke",
+      "labels": {
+        "gu": [
+          "ધુમાડો"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "Tatatĩ"
+        ]
+      }
+    },
+    "i:off-corn-syrup": {
+      "name": "corn syrup",
+      "source": "corn syrup",
+      "labels": {
+        "gu": [
+          "મકાઈની ચાસણી"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "corn cyrup"
+        ]
+      }
+    },
+    "i:off-white-cabbage": {
+      "name": "white cabbage",
+      "source": "white cabbage",
+      "labels": {
+        "gu": [
+          "સફેદ કોબી"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "tajao"
+        ]
+      }
+    },
+    "i:shellfish": {
+      "name": "Shellfish",
+      "source": "Shellfish",
+      "labels": {
+        "gu": [
+          "શેલફિશ (કવચધારી જળચર)",
+          "શેલફિશ",
+          "કરચલો"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": []
+      }
+    },
+    "i:off-mollusc": {
+      "name": "mollusc",
+      "source": "mollusc",
+      "labels": {
+        "or": [
+          "ମୋଲସ୍କ (ନରମ ଦେହ ଥିବା ପ୍ରାଣୀ)",
+          "ମୋଲସ୍କ"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "or": [
+          "ସନ୍ଧିପଦ"
+        ]
+      }
+    },
+    "i:off-atlantic-herring": {
+      "name": "Atlantic herring",
+      "source": "Atlantic herring",
+      "labels": {
+        "or": [
+          "ଆଟଲାଣ୍ଟିକ୍ ହେରିଂ"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "or": [
+          "ହେରିଂଗ ସାଟନ"
+        ]
+      }
+    },
+    "i:off-glaze": {
+      "name": "glaze",
+      "source": "glaze",
+      "labels": {
+        "or": [
+          "ଖାଦ୍ୟର ଉପର ଆବରଣ (ଗ୍ଲେଜ୍)",
+          "ଗ୍ଲେଜ୍"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "or": [
+          "ଚମକ"
+        ]
+      }
+    }
+  },
+  "decisions": [
+    {
+      "key": "i:off-rennet",
+      "lang": "gu",
+      "name": "rennet",
+      "source": "rennet",
+      "originalLabels": [
+        "Reenet"
+      ],
+      "labels": [
+        "રેનેટ"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-smoke",
+      "lang": "gu",
+      "name": "smoke",
+      "source": "smoke",
+      "originalLabels": [
+        "Tatatĩ"
+      ],
+      "labels": [
+        "ધુમાડો"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-corn-syrup",
+      "lang": "gu",
+      "name": "corn syrup",
+      "source": "corn syrup",
+      "originalLabels": [
+        "corn cyrup"
+      ],
+      "labels": [
+        "મકાઈની ચાસણી"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-white-cabbage",
+      "lang": "gu",
+      "name": "white cabbage",
+      "source": "white cabbage",
+      "originalLabels": [
+        "tajao"
+      ],
+      "labels": [
+        "સફેદ કોબી"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:shellfish",
+      "lang": "gu",
+      "name": "Shellfish",
+      "source": "Shellfish",
+      "originalLabels": [
+        "કરચલો"
+      ],
+      "labels": [
+        "શેલફિશ (કવચધારી જળચર)",
+        "શેલફિશ",
+        "કરચલો"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-mollusc",
+      "lang": "or",
+      "name": "mollusc",
+      "source": "mollusc",
+      "originalLabels": [
+        "ସନ୍ଧିପଦ"
+      ],
+      "labels": [
+        "ମୋଲସ୍କ (ନରମ ଦେହ ଥିବା ପ୍ରାଣୀ)",
+        "ମୋଲସ୍କ"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-atlantic-herring",
+      "lang": "or",
+      "name": "Atlantic herring",
+      "source": "Atlantic herring",
+      "originalLabels": [
+        "ହେରିଂଗ ସାଟନ"
+      ],
+      "labels": [
+        "ଆଟଲାଣ୍ଟିକ୍ ହେରିଂ"
+      ],
+      "decision": "corrected"
+    },
+    {
+      "key": "i:off-glaze",
+      "lang": "or",
+      "name": "glaze",
+      "source": "glaze",
+      "originalLabels": [
+        "ଚମକ"
+      ],
+      "labels": [
+        "ଖାଦ୍ୟର ଉପର ଆବରଣ (ଗ୍ଲେଜ୍)",
+        "ଗ୍ଲେଜ୍"
+      ],
+      "decision": "corrected"
+    }
+  ],
+  "legacyChanges": [
+    {
+      "id": "off-rennet",
+      "lang": "gu",
+      "previous": [
+        "રેનેટ"
+      ],
+      "names": [
+        "રેનેટ"
+      ]
+    },
+    {
+      "id": "off-smoke",
+      "lang": "gu",
+      "previous": [
+        "ધુમાડો"
+      ],
+      "names": [
+        "ધુમાડો"
+      ]
+    },
+    {
+      "id": "off-mollusc",
+      "lang": "or",
+      "previous": [
+        "ମୋଲସ୍କ (ନରମ ଦେହ ଥିବା ପ୍ରାଣୀ)"
+      ],
+      "names": [
+        "ମୋଲସ୍କ (ନରମ ଦେହ ଥିବା ପ୍ରାଣୀ)",
+        "ମୋଲସ୍କ"
+      ]
+    },
+    {
+      "id": "off-atlantic-herring",
+      "lang": "or",
+      "previous": [
+        "ଆଟଲାଣ୍ଟିକ୍ ହେରିଂ"
+      ],
+      "names": [
+        "ଆଟଲାଣ୍ଟିକ୍ ହେରିଂ"
+      ]
+    },
+    {
+      "id": "off-glaze",
+      "lang": "or",
+      "previous": [
+        "ଖାଦ୍ୟର ଉପର ଆବରଣ (ଗ୍ଲେଜ୍)"
+      ],
+      "names": [
+        "ଖାଦ୍ୟର ଉପର ଆବରଣ (ଗ୍ଲେଜ୍)",
+        "ଗ୍ଲେଜ୍"
+      ]
+    }
+  ]
+}

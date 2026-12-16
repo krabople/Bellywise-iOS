@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "method": "Finite complete source fields naming plain food types/components reuse their existing trusted native whole names. Explicitly reviewed families only. No generic fish flesh -> red meat mapping; no butter/fruit/gravy flavour fields treated as evidence of actual ingredients; no wheat -> whole wheat, oats -> gluten-free, turkey -> chicken, egg -> chicken egg, corn -> wheat, vegetable -> a specific vegetable, or meat -> a species. Separate source qualifiers remain mandatory. Generic catalogue display only, not manufacturer/diary extraction or ingredient/exposure inference.",
+  "mappings": [
+    {
+      "prefix": "crackers",
+      "field": "wheat",
+      "key": "i:wheat",
+      "recordName": "Wheat",
+      "recordSource": "Wheat",
+      "sourceExamples": [
+        "Crackers, wheat, reduced sodium",
+        "Crackers, wheat",
+        "Crackers, wheat, plain (Wheat Thins)",
+        "Crackers, wheat, flavored (Wheat Thins)",
+        "Crackers, wheat, reduced fat",
+        "Crackers, wheat, sandwich, with cheese filling",
+        "Crackers, wheat, sandwich, with peanut butter filling",
+        "Crackers, melba toast, wheat",
+        "Crackers, wheat, regular",
+        "Crackers, wheat, low salt"
+      ]
+    },
+    {
+      "prefix": "cereals ready-to-eat",
+      "field": "wheat",
+      "key": "i:wheat",
+      "recordName": "Wheat",
+      "recordSource": "Wheat",
+      "sourceExamples": [
+        "Cereals ready-to-eat, wheat, puffed, fortified"
+      ]
+    },
+    {
+      "prefix": "rolls",
+      "field": "wheat",
+      "key": "i:wheat",
+      "recordName": "Wheat",
+      "recordSource": "Wheat",
+      "sourceExamples": [
+        "Rolls, dinner, wheat"
+      ]
+    },
+    {
+      "prefix": "noodles",
+      "field": "egg",
+      "key": "i:egg",
+      "recordName": "Egg",
+      "recordSource": "Egg",
+      "sourceExamples": [
+        "Noodles, egg, cooked, enriched, with added salt",
+        "Noodles, egg, unenriched, cooked, without added salt",
+        "Noodles, egg, dry, enriched",
+        "Noodles, egg, enriched, cooked",
+        "Noodles, egg, spinach, enriched, dry",
+        "Noodles, egg, spinach, enriched, cooked",
+        "Noodles, egg, dry, unenriched",
+        "Noodles, egg, cooked, unenriched, with added salt"
+      ]
+    },
+    {
+      "prefix": "crackers",
+      "field": "egg",
+      "key": "i:egg",
+      "recordName": "Egg",
+      "recordSource": "Egg",
+      "sourceExamples": [
+        "Crackers, matzo, egg"
+      ]
+    },
+    {
+      "prefix": "rolls",
+      "field": "egg",
+      "key": "i:egg",
+      "recordName": "Egg",
+      "recordSource": "Egg",
+      "sourceExamples": [
+        "Rolls, dinner, egg"
+      ]
+    },
+    {
+      "prefix": "sausage",
+      "field": "beef",
+      "key": "i:beef",
+      "recordName": "Beef",
+      "recordSource": "Beef",
+      "sourceExamples": [
+        "Sausage, beef, cured, cooked, smoked",
+        "Sausage, Berliner, pork, beef",
+        "Sausage, Vienna, canned, chicken, beef, pork",
+        "Sausage, New england brand, pork, beef",
+        "Sausage, chicken, beef, pork, skinless, smoked",
+        "Sausage, breakfast sausage, beef, pre-cooked, unprepared",
+        "Sausage, beef, fresh, cooked"
+      ]
+    },
+    {
+      "prefix": "salami",
+      "field": "beef",
+      "key": "i:beef",
+      "recordName": "Beef",
+      "recordSource": "Beef",
+      "sourceExamples": [
+        "Salami, cooked, beef",
+        "Salami, dry or hard, pork, beef",
+        "Salami, pork, beef, less sodium"
+      ]
+    },
+    {
+      "prefix": "mortadella",
+      "field": "beef",
+      "key": "i:beef",
+      "recordName": "Beef",
+      "recordSource": "Beef",
+      "sourceExamples": [
+        "Mortadella, beef, pork"
+      ]
+    },
+    {
+      "prefix": "soup",
+      "field": "turkey",
+      "key": "i:turkey",
+      "recordName": "Turkey",
+      "recordSource": "Turkey poultry meat",
+      "sourceExamples": [
+        "Soup, turkey, chunky, canned, ready-to-serve"
+      ]
+    },
+    {
+      "prefix": "salami",
+      "field": "turkey",
+      "key": "i:turkey",
+      "recordName": "Turkey",
+      "recordSource": "Turkey poultry meat",
+      "sourceExamples": [
+        "Salami, cooked, turkey"
+      ]
+    },
+    {
+      "prefix": "sausage",
+      "field": "turkey",
+      "key": "i:turkey",
+      "recordName": "Turkey",
+      "recordSource": "Turkey poultry meat",
+      "sourceExamples": [
+        "Sausage, turkey, pork, and beef, low fat, smoked",
+        "Sausage, turkey, fresh, cooked",
+        "Sausage, pork, turkey, and beef, reduced sodium",
+        "Sausage, turkey, reduced fat, brown and serve, cooked",
+        "Sausage, turkey, breakfast links, mild, raw",
+        "Sausage, Italian, turkey, smoked",
+        "Sausage, turkey, hot, smoked",
+        "Sausage, turkey, fresh, raw"
+      ]
+    },
+    {
+      "prefix": "egg omelet or scrambled egg",
+      "field": "meat",
+      "key": "i:off-meat",
+      "recordName": "meat",
+      "recordSource": "meat",
+      "sourceExamples": [
+        "Egg omelet or scrambled egg, with cheese, meat, and tomatoes, fat added",
+        "Egg omelet or scrambled egg, with cheese, meat, and tomatoes, no added fat",
+        "Egg omelet or scrambled egg, with cheese, meat, and tomatoes, NS as to fat",
+        "Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, fat added",
+        "Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, no added fat",
+        "Egg omelet or scrambled egg, with cheese, meat, and dark-green vegetables, NS as to fat",
+        "Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, fat added",
+        "Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, no added fat",
+        "Egg omelet or scrambled egg, with cheese, meat, tomatoes, and dark-green vegetables, NS as to fat",
+        "Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, fat added",
+        "Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, no added fat",
+        "Egg omelet or scrambled egg, with cheese, meat, and vegetables other than dark-green and/or tomatoes, NS as to fat"
+      ]
+    },
+    {
+      "prefix": "taco",
+      "field": "meat",
+      "key": "i:off-meat",
+      "recordName": "meat",
+      "recordSource": "meat",
+      "sourceExamples": [
+        "Taco, meat, no cheese",
+        "Taco, meat, with beans, no cheese"
+      ]
+    },
+    {
+      "prefix": "burrito",
+      "field": "meat",
+      "key": "i:off-meat",
+      "recordName": "meat",
+      "recordSource": "meat",
+      "sourceExamples": [
+        "Burrito, meat, no cheese",
+        "Burrito, meat, with rice, no cheese",
+        "Burrito, meat, with beans, no cheese",
+        "Burrito, meat, with beans and rice, no cheese"
+      ]
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "corn",
+      "key": "i:maize",
+      "recordName": "Maize / corn",
+      "recordSource": "Maize / corn",
+      "sourceExamples": [
+        "Chicken or turkey, potatoes, corn, and cheese, with gravy",
+        "Chicken or turkey, rice, corn, and cheese, with gravy"
+      ]
+    },
+    {
+      "prefix": "stew",
+      "field": "corn",
+      "key": "i:maize",
+      "recordName": "Maize / corn",
+      "recordSource": "Maize / corn",
+      "sourceExamples": [
+        "Stew, mutton, corn, squash (Navajo)"
+      ]
+    },
+    {
+      "prefix": "pasta",
+      "field": "corn",
+      "key": "i:maize",
+      "recordName": "Maize / corn",
+      "recordSource": "Maize / corn",
+      "sourceExamples": [
+        "Pasta, gluten-free, corn, dry",
+        "Pasta, gluten-free, corn, cooked"
+      ]
+    },
+    {
+      "prefix": "muffins",
+      "field": "corn",
+      "key": "i:maize",
+      "recordName": "Maize / corn",
+      "recordSource": "Maize / corn",
+      "sourceExamples": [
+        "Muffins, corn, commercially prepared",
+        "Muffins, corn, dry mix, prepared",
+        "Muffins, corn, toaster-type",
+        "Muffins, corn, prepared from recipe, made with low fat (2%) milk"
+      ]
+    },
+    {
+      "prefix": "beef",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Beef, sliced, with gravy, potatoes, vegetable, frozen meal"
+      ]
+    },
+    {
+      "prefix": "chicken",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Chicken, fried, with potatoes, vegetable, frozen meal",
+        "Chicken, fried, with potatoes, vegetable, dessert, frozen meal, large meat portion"
+      ]
+    },
+    {
+      "prefix": "bread",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Bread, vegetable",
+        "Bread, vegetable, toasted"
+      ]
+    },
+    {
+      "prefix": "pasta",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Pasta, vegetable, cooked"
+      ]
+    },
+    {
+      "prefix": "stew",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Stew, vegetable"
+      ]
+    },
+    {
+      "prefix": "macaroni",
+      "field": "vegetable",
+      "key": "i:off-vegetable",
+      "recordName": "vegetable",
+      "recordSource": "vegetable",
+      "sourceExamples": [
+        "Macaroni, vegetable, enriched, dry",
+        "Macaroni, vegetable, enriched, cooked"
+      ]
+    },
+    {
+      "prefix": "pudding",
+      "field": "tapioca",
+      "key": "i:tapioca",
+      "recordName": "Tapioca",
+      "recordSource": "Tapioca",
+      "sourceExamples": [
+        "Pudding, tapioca, made from dry mix",
+        "Pudding, tapioca, ready-to-eat"
+      ]
+    },
+    {
+      "prefix": "puddings",
+      "field": "tapioca",
+      "key": "i:tapioca",
+      "recordName": "Tapioca",
+      "recordSource": "Tapioca",
+      "sourceExamples": [
+        "Puddings, tapioca, ready-to-eat, fat free",
+        "Puddings, tapioca, dry mix",
+        "Puddings, tapioca, dry mix, prepared with whole milk",
+        "Puddings, tapioca, dry mix, prepared with 2% milk",
+        "Puddings, tapioca, ready-to-eat",
+        "Puddings, tapioca, dry mix, with no added salt"
+      ]
+    },
+    {
+      "prefix": "cereals",
+      "field": "oats",
+      "key": "i:oats",
+      "recordName": "Oats",
+      "recordSource": "Oats",
+      "sourceExamples": [
+        "Cereals, oats, instant, fortified, plain, dry",
+        "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
+        "Cereals, oats, instant, fortified, with cinnamon and spice, dry",
+        "Cereals, oats, regular and quick and instant, unenriched, cooked with water (includes boiling and microwaving), with salt",
+        "Cereals, oats, regular and quick, not fortified, dry",
+        "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+        "Cereals, oats, instant, fortified, with cinnamon and spice, prepared with water",
+        "Cereals, oats, instant, fortified, with raisins and spice, prepared with water",
+        "Cereals, oats, instant, fortified, maple and brown sugar, dry"
+      ]
+    }
+  ]
+}

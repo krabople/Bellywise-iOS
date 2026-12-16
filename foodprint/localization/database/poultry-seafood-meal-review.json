@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "method": "Whole positive pasta clauses. Poultry remains a general food class, with no inferred bird species. Seafood is the broad fish/shellfish category, not a simultaneous claim that both are present or one particular crustacean. Generic class captions do not add actual stored ingredients, species/allergens, exposure IDs or quantities. Whole lists retain added vegetables and sauce type; no unreviewed field is omitted.",
+  "mappings": [
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce, poultry, and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with tomato-based sauce, seafood, and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce and poultry"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce, poultry, and added vegetables"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce and seafood"
+    },
+    {
+      "prefix": "pasta",
+      "field": "with cream sauce, seafood, and added vegetables"
+    }
+  ]
+}

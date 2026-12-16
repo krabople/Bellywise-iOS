@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "license": "ODbL-1.0",
+  "source": "https://world.openfoodfacts.org/data",
+  "taxonomySource": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/ingredients.txt",
+  "taxonomySha256": "35089fe24ee2cbe8cc104006d76147e5f5abf2a0173e5e33c6aa085365a0121b",
+  "method": "Published native background paragraphs selected by explicit text review, matching both the complete ingredient name and English description. No exposure or manufacturer-ingredient inference.",
+  "records": {
+    "d:off-lightly-salted-butter": {
+      "englishName": "lightly salted butter",
+      "source": "BEURRE DEMI-SEL is a butter with a salt percentage between 0,5 % and 3 %",
+      "labels": {
+        "fr": "BEURRE DEMI-SEL - beurre avec une salinité moyenne de 0,5 % à 3 %"
+      }
+    },
+    "d:off-goat-milk": {
+      "englishName": "goat milk",
+      "source": "Goat milk is the milk of domestic goats.",
+      "labels": {
+        "fr": "Le lait de chèvre est le lait que produit la femelle de la Chèvre domestique.",
+        "de": "Ziegenmilch ist die Milch von Hausziegen."
+      }
+    },
+    "d:cream": {
+      "englishName": "Cream",
+      "source": "CREAM is a dairy product composed of the higher-butterfat layer skimmed from the top of milk before homogenization.",
+      "labels": {
+        "fr": "La crème est un produit laitier, un concentré issu du lait riche en matière grasse.",
+        "de": "Als Rahm (Sahne, Obers, Nidel) wird die fetthaltige Phase der Milch bezeichnet, die beim Stehenlassen ungesäuerter Rohmilch natürlich an der Oberfläche aufschwimmt oder aus Rohmilch abzentrifugiert werden kann."
+      }
+    },
+    "d:off-picodon": {
+      "englishName": "Picodon",
+      "source": "Picodon is a goats-milk cheese made in the region around the Rhône in southern France.",
+      "labels": {
+        "fr": "Le picodon est un fromage au lait cru de chèvre à pâte molle et à croûte naturelle produit dans les Cévennes ardéchoises, une partie de la vallée du Rhône et les Préalpes drômoises, en France."
+      }
+    },
+    "d:off-asiago": {
+      "englishName": "Asiago",
+      "source": "Asiago is an Italian cow's milk cheese that can assume different textures, according to its aging, from smooth for the fresh Asiago to a crumbly texture for the aged cheese.",
+      "labels": {
+        "fr": "L'Asiago est un fromage à base de lait de vache, à pâte pressée cuite produit principalement dans les provinces au nord-est de l'Italie."
+      }
+    },
+    "d:off-beaufort": {
+      "englishName": "Beaufort",
+      "source": "Beaufort is a firm, raw cow's milk cheese associated with the gruyère family.",
+      "labels": {
+        "fr": "Beaufort est l'appellation d'origine d'un fromage au lait cru de vache, à pâte pressée cuite, élaboré en Savoie en France."
+      }
+    },
+    "d:off-brie": {
+      "englishName": "Brie",
+      "source": "Brie is a soft cow's-milk cheese named after Brie, the French region from which it originated. It is pale in color with a slight grayish tinge under a rind of white mould.",
+      "labels": {
+        "fr": "Les bries sont une famille de fromages à pâte molle à croûte fleurie, originaire de la région française de Brie.",
+        "de": "Brie ist die Bezeichnung für einen ursprünglich aus der gleichnamigen Region in Frankreich stammenden Weichkäse mit weißem Edelschimmel."
+      }
+    },
+    "d:off-brie-de-melun": {
+      "englishName": "Brie de Melun",
+      "source": "Brie de Melun is a brie made with unpasteurized milk.",
+      "labels": {
+        "fr": "Brie de Melun est une appellation d'origine désignant un fromage au lait cru de la plaine de Melun."
+      }
+    },
+    "d:off-camembert": {
+      "englishName": "camembert",
+      "source": "CAMEMBERT is a moist, soft, creamy, surface-ripened cow's milk cheese from Normandy, France.",
+      "labels": {
+        "fr": "Camembert est une appellation générique qui désigne généralement un fromage à pâte molle et à croûte fleurie."
+      }
+    },
+    "d:off-emmental": {
+      "englishName": "emmental",
+      "source": "EMMENTAL (Emmentaler or Emmenthal) is a yellow, medium-hard Swiss cheese that originated in the area around Emmental, Canton Bern.",
+      "labels": {
+        "fr": "L’emmental ou emmentaler est un fromage d'origine suisse à pâte dure dont le nom provient de la vallée de l'Emme, une région à l'est du canton de Berne.",
+        "de": "Emmentaler ist ein Hartkäse, der ursprünglich aus der Schweiz stammt und mittlerweile in verschiedenen Varianten weltweit hergestellt wird."
+      }
+    },
+    "d:off-feta": {
+      "englishName": "feta",
+      "source": "FETA is a greek brined curd white cheese from sheep's milk or from a mixture of sheep and goat's milk.",
+      "labels": {
+        "fr": "Feta désigne un fromage caillé en saumure originaire de Grèce."
+      }
+    },
+    "d:off-gorgonzola": {
+      "englishName": "gorgonzola",
+      "source": "GORGONZOLA is a veined Italian blue cheese, made from unskimmed cow's milk.",
+      "labels": {
+        "fr": "Le gorgonzola est l'appellation d'origine d'un fromage traditionnel à base de lait de vache, à pâte persillée, fabriqué dans les régions de Lombardie et du Piémont."
+      }
+    },
+    "d:off-grana-padano": {
+      "englishName": "Grana Padano",
+      "source": "GRANA PADANO is a hard, slow-ripened, semi-fat, cow's-milk cheese from Italy.",
+      "labels": {
+        "fr": "Le grana padano est un fromage italien traditionnel à base de lait de vache, à pâte pressée cuite, produit dans les vallées d'Italie septentrionale.",
+        "de": "Der Grana Padano ist ein langsam reifender, halbfetter Hart- und Reibkäse aus Kuhmilch der weitreichenden Po-Ebene."
+      }
+    },
+    "d:off-gruyere-aop": {
+      "englishName": "gruyère AOP",
+      "source": "GRUYÈRE is a hard yellow cheese that originated in the cantons of Fribourg, Vaud, Neuchâtel, Jura, and Bern in Switzerland.",
+      "labels": {
+        "fr": "Le gruyère est un fromage suisse qui tire son nom de la Gruyère, région du canton de Fribourg, d’où il provient originellement."
+      }
+    },
+    "d:off-livarot": {
+      "englishName": "livarot",
+      "source": "Livarot is a French cheese of the Normandy region, originating in the commune of Livarot.",
+      "labels": {
+        "fr": "Le livarot est un fromage français de Normandie, originaire de la commune de Livarot.",
+        "de": "Der Livarot ist ein französischer Käse aus der Normandie, der aus roher oder pasteurisierter Kuhmilch hergestellt wird."
+      }
+    },
+    "d:off-maasdam": {
+      "englishName": "maasdam",
+      "source": "MAASDAM cheese is a Swiss-style Dutch cheese.",
+      "labels": {
+        "fr": "Le Maasdam est un fromage des Pays-Bas. Il tient son nom de la localité de Maasdam, en Hollande-Méridionale, où il est fabriqué."
+      }
+    },
+    "d:off-maroilles": {
+      "englishName": "Maroilles",
+      "source": "Maroilles is a cow's-milk cheese made in the regions of Picardy and Nord-Pas-de-Calais in northern France.",
+      "labels": {
+        "fr": "Le maroilles ou marolles est une appellation d'origine désignant un fromage dont la production et la transformation s'effectuent dans la Thiérache française.",
+        "de": "Der Maroilles ist ein französischer Käse aus roher oder pasteurisierter Kuhmilch."
+      }
+    },
+    "d:off-mimolette": {
+      "englishName": "mimolette",
+      "source": "Mimolette is a cheese traditionally produced around the city of Lille, France.",
+      "labels": {
+        "fr": "La mimolette, appelée aussi « boule de Lille » ou « vieux hollande », est un fromage traditionnellement produit en Flandre française d'où elle est originaire, dans la région de Lille.",
+        "de": "Der Mimolette ist ein kugelförmiger französischer Schnittkäse/Hartkäse aus Kuhmilch."
+      }
+    },
+    "d:mozzarella": {
+      "englishName": "Mozzarella",
+      "source": "Mozzarella is a traditionally southern Italian cheese made from Italian buffalo's milk by the pasta filata method.",
+      "labels": {
+        "fr": "La mozzarella est un fromage à pâte filée d'origine italienne à base de lait de vache ou de bufflonne.",
+        "de": "Mozzarella ist ein ursprünglich italienischer Filata-Käse aus der Milch des Wasserbüffels oder des Hausrinds oder einem Gemisch beider Milcharten."
+      }
+    },
+    "d:off-munster": {
+      "englishName": "Munster",
+      "source": "Munster, Munster-géromé, or Minschterkaas, is a strong-smelling soft cheese with a subtle taste, made mainly from milk first produced in the Vosges.",
+      "labels": {
+        "fr": "Le munster et le munster-géromé constituent une appellation d'origine désignant un fromage de lait de vache de l'Est de la France.",
+        "de": "Munster oder Munster-Géromé ist ein französischer Weichkäse aus den Hochvogesen und traditionell besonders aus dem elsässischen Münstertal (Vallée de Munster)."
+      }
+    },
+    "d:off-neufchatel": {
+      "englishName": "neufchâtel",
+      "source": "Neufchâtel is a soft, slightly crumbly, mold-ripened cheese made in the Neufchâtel-en-Bray, French region of Normandy.",
+      "labels": {
+        "fr": "Le neufchâtel est un fromage français fabriqué dans le pays de Bray."
+      }
+    },
+    "d:off-ossau-iraty": {
+      "englishName": "Ossau-Iraty",
+      "source": "Ossau-Iraty is an Occitan-Basque cheese made from sheep milk.",
+      "labels": {
+        "fr": "Ossau-iraty est l'appellation d'origine d'un fromage français de lait de brebis à pâte pressée non cuite fabriqué dans le Pays basque français et le Béarn."
+      }
+    },
+    "d:off-pont-leveque": {
+      "englishName": "pont l'evêque",
+      "source": "Pont-l'Évêque is an uncooked, unpressed cow's-milk cheese, originally manufactured in the area around the commune of Pont-l'Évêque, in the Calvados département of Normandy.",
+      "labels": {
+        "fr": "Le pont-l’évêque est un fromage français de lait de vache produit et affiné sur le territoire de l'ancienne Normandie historique.",
+        "de": "Der Pont-l’Évêque ist ein französischer Käse aus der Normandie, der aus roher oder pasteurisierter Kuhmilch hergestellt wird."
+      }
+    },
+    "d:off-salers": {
+      "englishName": "Salers",
+      "source": "Salers is a French semi-hard com milk cheese originating from Salers, located in the volcanic region in the Cantal mountains of Massif Central, central France.",
+      "labels": {
+        "fr": "Le salers est un fromage au lait cru de vache à pâte pressée non cuite français du département du Cantal."
+      }
+    },
+    "d:off-tomme": {
+      "englishName": "tomme",
+      "source": "TOMME, occasionally spelled Tome, is a class of cheese produced mainly in the French Alps and in Switzerland.",
+      "labels": {
+        "fr": "La tomme ou tome est un fromage de montagne, existant en de multiples variétés."
+      }
+    },
+    "d:off-fourme-dambert": {
+      "englishName": "fourme d'ambert",
+      "source": "Fourme d'Ambert is a semi-hard French AOC blue cheese, made from raw cow's milk from the Auvergne region of France.",
+      "labels": {
+        "fr": "La fourme d'Ambert est un fromage français, à base de lait de vache, à pâte persillée, non cuite et non pressée, à croûte sèche et fleurie, créé à l'origine dans les environs d'Ambert."
+      }
+    },
+    "d:off-bleu-de-gex": {
+      "englishName": "bleu de gex",
+      "source": "Bleu de Gex (also Bleu du Haut-Jura or Bleu de Septmoncel) is a creamy, semi-soft blue cheese made from unpasteurized milk in the Jura region of France.",
+      "labels": {
+        "fr": "Le bleu de Gex Haut-Jura ou bleu de Septmoncel est un fromage au lait de vache à pâte persillée produit dans les plateaux du Haut-Jura."
+      }
+    },
+    "d:off-corn-oil": {
+      "englishName": "corn oil",
+      "source": "Corn oil (maize oil) is oil extracted from the germ of corn (maize).",
+      "labels": {
+        "fr": "L'huile de maïs est une huile végétale extraite du grain de maïs.",
+        "de": "Maiskeimöl (Maisöl) ist ein Speiseöl, das aus dem fetthaltigen Keim des Maiskorns gewonnen wird."
+      }
+    },
+    "d:olive-oil": {
+      "englishName": "Olive oil",
+      "source": "OLIVE OIL is a liquid fat obtained from olives (the fruit of Olea europaea).",
+      "labels": {
+        "fr": "L’huile d'olive est une variété d'huile alimentaire, à base de matière grasse végétale extraite des olives lors de la trituration dans un moulin à huile."
+      }
+    },
+    "d:off-soya-oil": {
+      "englishName": "soya oil",
+      "source": "SOYBEAN OIL is a vegetable oil extracted from the seeds of the soybean (Glycine max).",
+      "labels": {
+        "fr": "L'huile de soja est une huile végétale extraite du soja par trituration, et utilisée dans l'alimentation.",
+        "de": "Sojaöl (auch Sojabohnenöl, Oleum sojae) ist ein aus der Sojabohne (Glycine max) gewonnenes pflanzliches Öl, das hauptsächlich als Nahrungsmittel Verwendung findet."
+      }
+    },
+    "d:off-liquid-smoke": {
+      "englishName": "liquid smoke",
+      "source": "LIQUID SMOKE is a water-soluble yellow to red liquid used for flavoring. It is used as a substitute for cooking with wood smoke while retaining a similar flavor. It can be used to flavor any meat or vegetable. It is generally made by concentrating the smoke from wood, but can contain any number of food additives.",
+      "labels": {
+        "fr": "LA FUMÉE LIQUIDE est un liquide soluble dans l'eau de couleur jaune à rouge utilisé pour aromatiser. Il est utilisé comme substitut de la cuisson au fumage du bois tout en conservant une saveur similaire. Il peut être utilisé pour aromatiser n'importe quelle viande ou légume. Il est généralement fabriqué en concentrant la fumée du bois, mais peut contenir n'importe quel nombre d'additifs alimentaires.",
+        "de": "FLÜSSIGRAUCH ist eine wasserlösliche gelb bis rote Flüssigkeit, die zum Würzen verwendet wird. Es wird als Ersatz für das Kochen mit Holzrauch verwendet und behält dabei einen ähnlichen Geschmack. Es kann zum Würzen von Fleisch oder Gemüse verwendet werden. Es wird in der Regel durch Konzentration des Rauchs aus Holz hergestellt, kann aber auch beliebige Lebensmittelzusatzstoffe enthalten."
+      }
+    },
+    "d:off-peach": {
+      "englishName": "peach",
+      "source": "The peach (Prunus persica) is a deciduous tree native to the region of Northwest China. It bears edible juicy fruits with various characteristics, most called peaches and others (the glossy-skinned varieties), nectarines.",
+      "labels": {
+        "fr": "La pêche est un fruit comestible produit par le pêcher (Prunus persica) originaire de Chine.",
+        "de": "Der Pfirsich (Prunus persica) ist eine Pflanzenart aus der Gattung Prunus innerhalb der Familie der Rosengewächse. Seine Früchte werden Pfirsiche genannt und zählen zum Steinobst."
+      }
+    },
+    "d:off-artichoke": {
+      "englishName": "artichoke",
+      "source": "The globe ARTICHOKE (Cynara cardunculus var. scolymus), also known as French artichoke and green artichoke in the USA, is a variety of a species of thistle cultivated as a food. Leaves are often removed one at a time, and the fleshy base eaten, with hollandaise, vinegar, butter, mayonnaise, aioli, lemon juice, or other sauces. The fibrous upper part of each leaf is usually discarded. The heart is eaten when the inedible choke has been peeled away from the base and discarded. The thin leaves covering the choke are also edible.",
+      "labels": {
+        "fr": "L’artichaut (Cynara cardunculus var. scolymus (L.) Benth.) est une plante de la famille des Astéracées. On désigne sous le nom d'artichaut à la fois la plante entière et sa partie comestible. Les têtes d'artichaut sont consommées soit crues soit cuites."
+      }
+    },
+    "d:avocado": {
+      "englishName": "Avocado",
+      "source": "The AVOCADO (Persea americana) is a tree classified as a member of the flowering plant family Lauraceae. The fruit of the plant, also called an avocado, is botanically a large berry containing a single large seed.",
+      "labels": {
+        "fr": "L'avocatier (Persea americana) est une espèce d'arbres fruitiers de la famille des Lauracées, originaire du Mexique et d'Amérique centrale. Il est notamment cultivé pour ses fruits, les avocats, riches en lipides."
+      }
+    },
+    "d:off-borage": {
+      "englishName": "borage",
+      "source": "Borage, also known as a starflower, is an annual herb in the flowering plant family Boraginaceae. It is native to the Mediterranean region. Borage is used as either a fresh vegetable or a dried herb.",
+      "labels": {
+        "fr": "La Bourrache ou Bourrache officinale (Borago officinalis) est une espèce de plantes annuelles de la famille des Boraginacées. Les fleurs de bourrache et les jeunes feuilles se consomment traditionnellement à l'état frais."
+      }
+    },
+    "d:off-sundried-tomatoes": {
+      "englishName": "sundried tomatoes",
+      "source": "Sun-dried tomatoes are ripe tomatoes that lose most of their water content after spending a majority of their drying time in the sun.",
+      "labels": {
+        "fr": "Les tomates séchées sont un aliment déshydraté traditionnel, à base de tomates déshydratées par séchage au soleil."
+      }
+    },
+    "d:almond": {
+      "englishName": "Almond",
+      "source": "The almond (Prunus amygdalus, syn. Prunus dulcis) is a species of tree native to Iran and surrounding countries, but widely cultivated elsewhere. The almond is also the name of the edible and widely cultivated seed of this tree.",
+      "labels": {
+        "fr": "L'amandier (Prunus dulcis) est une espèce d'arbres de la famille des Rosaceae. Il produit un fruit charnu à noyau (ou drupe) dont la chair devient sèche à maturité et s’ouvre en deux valves, libérant un noyau contenant une amande comestible.",
+        "de": "Der Mandelbaum (Prunus dulcis) ist eine Pflanzenart der Gattung Prunus in der Familie der Rosengewächse (Rosaceae). Seine Samen, die Mandeln, auch Mandelkerne genannt, werden als Nahrungsmittel und Kosmetikum genutzt."
+      }
+    },
+    "d:walnut": {
+      "englishName": "Walnut",
+      "source": "A walnut is the nut of any tree of the genus Juglans. After full ripening for its edible seed when the shell has been discarded, it is used as a garnish or a snack.",
+      "labels": {
+        "fr": "La noix est un fruit comestible à coque. Elle est produite par les noyers, arbres du genre Juglans L."
+      }
+    },
+    "d:off-flax-seed": {
+      "englishName": "flax seed",
+      "source": "Flax, also known as common flax or linseed, is a flowering plant, Linum usitatissimum, in the family Linaceae. Flax seeds occur in two basic varieties/colors: brown or yellow (golden linseeds).",
+      "labels": {
+        "fr": "Le lin cultivé (Linum usitatissimum) est une espèce de la famille des Linaceae. C'est une plante, largement cultivée pour ses fibres textiles et ses graines oléagineuses.",
+        "de": "Gemeiner Lein (Linum usitatissimum), auch Saat-Lein oder Flachs genannt, ist eine alte Kulturpflanze, die zur Faser- (Faserlein) und zur Ölgewinnung (Öllein, Leinsamen, Leinöl) angebaut wird."
+      }
+    },
+    "d:off-glasswort": {
+      "englishName": "glasswort",
+      "source": "Salicornia is a genus of succulent, halophyte (salt tolerant) flowering plants in the family Amaranthaceae that grow in salt marshes, on beaches, and among mangroves. The main European species is often eaten and the main North American species is occasionally sold in grocery stores or appears on restaurant menus, usually as 'sea beans' or samphire greens or sea asparagus.",
+      "labels": {
+        "fr": "Le genre Salicornia regroupe une trentaine d'espèces de plantes halophytes appartenant à la famille des Amaranthaceae. En France, la majorité de la salicorne produite est ramassée en bords de mer et plus particulièrement dans les zones de marais salés."
+      }
+    },
+    "d:off-european-perch": {
+      "englishName": "European perch",
+      "source": "The European perch (Perca fluviatilis), also known as the common perch, redfin perch, big-scaled redfin, English perch, Eurasian perch, Eurasian river perch, Hatch or in Anglophone parts of Europe, simply the perch, is a predatory species of the freshwater perch native to Europe and northern Asia.",
+      "labels": {
+        "fr": "La perche commune, perche franche ou encore perche française en France (Perca fluviatilis) est une espèce de poissons d'eau douce.",
+        "de": "Der Flussbarsch (Perca fluviatilis), am Bodensee Kretzer, in der Schweiz auch Egli genannt, ist ein in ganz Europa vorkommender Süßwasserfisch."
+      }
+    },
+    "d:off-european-seabass": {
+      "englishName": "European seabass",
+      "source": "The European bass (Dicentrarchus labrax) is a primarily ocean-going fish native to the waters off Europe's western and southern and Africa's northern coasts.",
+      "labels": {
+        "fr": "Le bar commun ou bar européen (Dicentrarchus labrax), surnommé loup ou perche de mer, est une espèce de poissons principalement marins qui entrent parfois en eau saumâtre et en eau douce, appartenant à la famille des moronidés."
+      }
+    },
+    "d:off-striped-bass": {
+      "englishName": "striped bass",
+      "source": "The striped bass (Morone saxatilis), also called the Atlantic striped bass, striper, linesider, rock or rockfish, is an anadromous perciform fish of the family Moronidae found primarily along the Atlantic coast of North America.",
+      "labels": {
+        "fr": "Le bar rayé ou bar d'Amérique (Morone saxatilis) est une espèce de poissons anadromes de la famille des Moronidés."
+      }
+    },
+    "d:off-greenland-halibut": {
+      "englishName": "Greenland halibut",
+      "source": "The Greenland halibut or Greenland turbot (Reinhardtius hippoglossoides) belongs to the family Pleuronectidae.",
+      "labels": {
+        "fr": "Le flétan du Groenland (Reinhardtius hippoglossoides) est une espèce de poissons plats de la famille des Pleuronectidae.",
+        "de": "Der Schwarze Heilbutt (Reinhardtius hippoglossoides) ist ein großer Plattfisch, der in kalten Meeren der nördlichen Hemisphäre lebt."
+      }
+    },
+    "d:off-skipjack-tuna": {
+      "englishName": "skipjack tuna",
+      "source": "The skipjack tuna (Katsuwonus pelamis) is a medium-sized perciform fish in the tuna family, Scombridae.",
+      "labels": {
+        "fr": "Le Bonite à ventre rayé, thon listao, thon rose ou thon rosé (Katsuwonus pelamis), est une espèce de poissons de la famille des Scombridae.",
+        "de": "Der Echte Bonito (Katsuwonus pelamis) ist die einzige Art der damit monotypischen Gattung Katsuwonus innerhalb der Makrelen und Thunfische (Scombridae)."
+      }
+    },
+    "d:off-yellowfin-tuna": {
+      "englishName": "yellowfin tuna",
+      "source": "The yellowfin tuna (Thunnus albacares) is a species of tuna found in pelagic waters of tropical and subtropical oceans worldwide.",
+      "labels": {
+        "fr": "L'Albacore ou Thon jaune (Thunnus albacares) est une espèce de poissons de la famille des Scombridae.",
+        "de": "Der Gelbflossen-Thun (Thunnus albacares), auch Ahi genannt, ist eine Thunfischart und ein bedeutender Speisefisch."
+      }
+    },
+    "d:off-freshwater-bream": {
+      "englishName": "freshwater bream",
+      "source": "Bream are species of freshwater and marine fish belonging to a variety of genera.",
+      "labels": {
+        "fr": "Brème est un nom vernaculaire féminin, ambigu en français car il peut désigner différentes espèces de poissons d'eau douce"
+      }
+    },
+    "d:off-black-seabream": {
+      "englishName": "black seabream",
+      "source": "The black seabream (Spondyliosoma cantharus) is a species of Sparidae fishes. They live in northern Europe and in the Mediterranean.",
+      "labels": {
+        "fr": "La dorade grise (Spondyliosoma cantharus) est une espèce de poissons de la famille des Sparidae, également appelé canthère, griset ou tanude.",
+        "de": "Die Streifenbrasse (Spondyliosoma cantharus), ist ein Fisch aus der Familie der Meerbrassen (Sparidae), der im Ostatlantik und im Mittelmeer beheimatet ist."
+      }
+    },
+    "d:off-common-dentex": {
+      "englishName": "common dentex",
+      "source": "The common dentex (Dentex dentex) is a species of fish in the family Sparidae. Dentex is common in the Mediterranean Sea, but also seen in the Black Sea and the Eastern Atlantic Ocean from the British Isles to Mauritania.",
+      "labels": {
+        "fr": "Le denti ou denté commun (Dentex dentex) est une espèce de poissons de la famille des Sparidae.",
+        "de": "Die Zahnbrasse (Dentex dentex) ist ein Fisch aus der Familie der Meerbrassen (Sparidae). Ein gut schmeckender Speisefisch mit festem weißen Fleisch."
+      }
+    },
+    "d:off-arctic-char": {
+      "englishName": "arctic char",
+      "source": "The Arctic char or Arctic charr (Salvelinus alpinus) is a cold-water fish in the family Salmonidae, native to alpine lakes and arctic and subarctic coastal waters. The flesh is fine-flaked and medium firm. The colour is between light pink and deep red, and the taste is like something between trout and salmon.",
+      "labels": {
+        "fr": "L’Omble chevalier (Salvelinus alpinus) est une espèce de poissons de la famille des salmonidés. Les ombles de l'Arctique sont très populaires comme poissons d'élevage dans de nombreux pays pour plusieurs raisons. La chair de l'omble est souvent plus délicate dans la texture et la saveur que les autres salmonidés."
+      }
+    },
+    "d:off-peruvian-scallop": {
+      "englishName": "Peruvian scallop",
+      "source": "Argopecten purpuratus, common names the Peruvian scallop, is an edible species of saltwater clam, a scallop.",
+      "labels": {
+        "fr": "Le pétoncle chilien (Argopecten purpuratus) est un bivalve de la famille des pectinidés habitant les côtes pacifiques de l'Amérique du Sud, du Pérou au Chili."
+      }
+    },
+    "d:honey": {
+      "englishName": "Honey",
+      "source": "HONEY is a sweet, viscous food substance produced by bees and some related insects.",
+      "labels": {
+        "fr": "Le miel est une substance sucrée élaborée par les abeilles à miel à partir de nectar ou de miellat.",
+        "de": "Honig ist ein von Honigbienen zur eigenen Nahrungsvorsorge erzeugtes und vom Menschen genutztes Lebensmittel aus dem Nektar von Blüten oder den zuckerhaltigen Ausscheidungsprodukten verschiedener Insekten, dem sogenannten Honigtau."
+      }
+    },
+    "d:cucumber": {
+      "englishName": "Cucumber",
+      "source": "CUCUMBER (Cucumis sativus) is a widely cultivated plant in the gourd family, Cucurbitaceae.",
+      "labels": {
+        "fr": "Le concombre (Cucumis sativus) est une plante potagère herbacée, rampante, de la même famille que la calebasse africaine, le melon ou la courge (famille des Cucurbitacées).",
+        "de": "Die Gurke (Cucumis sativus), auch als Kukumer und Gartengurke bezeichnet, ist eine Art der Gattung Gurken (Cucumis) aus der Familie der Kürbisgewächse. Die Salatgurken werden vorwiegend frisch als Salat verzehrt."
+      }
+    },
+    "d:off-meringue": {
+      "englishName": "meringue",
+      "source": "Meringue is a type of dessert or candy, traditionally made from whipped egg whites and sugar.",
+      "labels": {
+        "fr": "La meringue est une pâtisserie très légère et très fine composée uniquement d'un mélange de blancs d'œufs et de sucre."
+      }
+    },
+    "d:off-brioche": {
+      "englishName": "brioche",
+      "source": "Brioche is a bread of French origin that is similar to a highly enriched pastry, and whose high egg and butter content give it a rich and tender crumb.",
+      "labels": {
+        "fr": "La brioche est une pâtisserie, à pâte levée et assez aérée, contenant du beurre et des œufs."
+      }
+    },
+    "d:off-biscuit": {
+      "englishName": "biscuit",
+      "source": "A BISCUIT is a flour-based baked food product, which is typically hard, flat and unleavened.",
+      "labels": {
+        "fr": "un biscuit est un petit gâteau sec, qui se décline dans plusieurs saveurs et formes."
+      }
+    },
+    "d:off-crouton": {
+      "englishName": "crouton",
+      "source": "A CROUTON is a piece of sautéed or rebaked bread, often cubed and seasoned, that is used to add texture and flavor to salads as an accompaniment to soups and stews, or eaten as a snack food.",
+      "labels": {
+        "fr": "Un croûton est un petit morceau de pain sec de forme variée, parfois assaisonné, doré au beurre, frit à l'huile ou séché au four, et qui sert de garniture à certains plats.",
+        "de": "Croûtons sind kleine Würfel von geröstetem oder in Fett gebratenem Brot."
+      }
+    },
+    "d:off-mayonnaise": {
+      "englishName": "mayonnaise",
+      "source": "MAYONNAISE, informally mayo, is a thick cold sauce or dressing usually used in sandwiches and composed salads or on chips. It is a stable emulsion of oil, egg yolk, and acid, either vinegar or lemon juice.",
+      "labels": {
+        "fr": "La mayonnaise est une sauce froide à base d'huile émulsionnée dans un mélange de jaune d'œuf et de vinaigre, ou de jus de citron, additionnée de moutarde dans certaines régions.",
+        "de": "Mayonnaise, auch als Mayo bzw. Majo bezeichnet, ist eine dickflüssige, kalt hergestellte Sauce auf der Basis von Eigelb und Öl."
+      }
+    },
+    "d:off-bearnaise-sauce": {
+      "englishName": "béarnaise sauce",
+      "source": "BÉARNAISE SAUCE is a sauce made of clarified butter emulsified in egg yolks and white wine vinegar and flavored with herbs.",
+      "labels": {
+        "fr": "La sauce béarnaise, ou la béarnaise, est une sauce émulsifiée chaude à base de beurre clarifié, de jaune d'œuf, d'échalote, d'estragon et de cerfeuil, servie pour relever les viandes."
+      }
+    },
+    "d:off-sheeps-milk": {
+      "englishName": "sheeps milk",
+      "source": "Sheep's milk (or ewes' milk) is the milk of domestic sheep.",
+      "labels": {
+        "de": "Schafmilch oder Schafsmilch ist die Milch von Schafen."
+      }
+    },
+    "d:off-comte": {
+      "englishName": "Comté",
+      "source": "COMTÉ (or Gruyère de Comté) is a French cheese made from unpasteurized cow's milk in the Franche-Comté region of eastern France.",
+      "labels": {
+        "de": "Comté ist ein Hart-Rohmilchkäse aus der französischen Region Franche-Comté."
+      }
+    },
+    "d:off-langres": {
+      "englishName": "langres",
+      "source": "Langres is a French cheese from the plateau of Langres in the region of Champagne-Ardenne.",
+      "labels": {
+        "de": "Langres ist ein französischer Weichkäse aus Kuhmilch mit Rotkultur aus dem Plateau von Langres."
+      }
+    },
+    "d:off-blue-cheese": {
+      "englishName": "blue cheese",
+      "source": "Blue cheese or bleu cheese is cheese made with cultures of the mold Penicillium, giving it spots or veins of the mold throughout the cheese, which can vary in color through various shades of blue and green.",
+      "labels": {
+        "de": "Blauschimmelkäse ist Schimmelkäse, bei dessen Herstellung blau bis grünlich erscheinende Edelschimmelpilze wie Penicillium roqueforti und Penicillium glaucum eingesetzt werden."
+      }
+    },
+    "d:off-fourme-de-montbrison": {
+      "englishName": "fourme de Montbrison",
+      "source": "Fourme de Montbrison is a cow's-milk cheese made in the regions of Rhône-Alpes and Auvergne in southern France.",
+      "labels": {
+        "de": "Fourme de Montbrison ist ein französischer Blauschimmelkäse aus Kuhmilch."
+      }
+    },
+    "d:off-bleu-de-bresse": {
+      "englishName": "bleu de Bresse",
+      "source": "Bleu de Bresse is a blue cheese made from whole milk.",
+      "labels": {
+        "de": "Der Bleu de Bresse, auch Bresse Bleu genannt, ist ein französischer Blauschimmelkäse aus der Bresse in Ostfrankreich."
+      }
+    },
+    "d:off-vermouth": {
+      "englishName": "vermouth",
+      "source": "A dry, or sweet apéritif wine flavored with aromatic herbs, and often used in mixed drinks.",
+      "labels": {
+        "de": "Wermut ist ein mit Gewürzen und Kräutern aromatisierter und aufgespriteter Wein"
+      }
+    },
+    "d:off-chestnut-flour": {
+      "englishName": "chestnut flour",
+      "source": "Chestnuts can be dried and milled into flour, which can then be used to prepare breads, cakes, pies, pancakes, pastas, polenta, or used as thickener for stews, soups, and sauces.",
+      "labels": {
+        "de": "Maronenmehl wird aus getrockneten und geschälten Kastanien hergestellt und meist mehrfach gemahlen."
+      }
+    },
+    "d:off-mustard-seed": {
+      "englishName": "mustard seed",
+      "source": "A small, round seed of the mustard plant.",
+      "labels": {
+        "de": "Als Senfkorn wird der Samen einiger Vertreter der Pflanzengattung Senf bezeichnet."
+      }
+    },
+    "d:off-nile-perch": {
+      "englishName": "nile perch",
+      "source": "The Nile perch (Lates niloticus), also known as the African snook, Goliath perch, Giant lates or the Victoria perch, is a species of freshwater fish in family Latidae of order Perciformes. It is widespread throughout much of the Afrotropical realm.",
+      "labels": {
+        "de": "Der Nilbarsch (Lates niloticus), in Deutschland als Speisefisch meist Viktoriabarsch genannt, ist ein Süßwasser-Raubfisch aus der Familie der Riesenbarsche (Latidae). Er kommt im tropischen und subtropischen Afrika in allen bedeutenden Flusssystemen vor."
+      }
+    },
+    "d:off-boiled-egg": {
+      "englishName": "boiled egg",
+      "source": "Boiled eggs are eggs, typically from a chicken, cooked with their shells unbroken, usually by immersion in boiling water.",
+      "labels": {
+        "de": "Als gekochtes Ei, teils auch als Frühstücksei, wird ein Ei (üblicherweise ein Hühnerei) bezeichnet, das in seiner Schale in kochendem Wasser oder unter Dampf, etwa in einem Eierkocher, gegart wurde."
+      }
+    },
+    "d:off-speculoos": {
+      "englishName": "speculoos",
+      "source": "Speculaas or its variant speculoos is a type of spiced shortcrust biscuit.",
+      "labels": {
+        "de": "Spekulatius ist ein flaches Formgebäck aus gewürztem Mürbeteig in Form von figürlichen Darstellungen."
+      }
+    },
+    "d:off-marzipan": {
+      "englishName": "marzipan",
+      "source": "MARZIPAN is a confection consisting primarily of sugar or honey and almond meal (ground almonds), sometimes augmented with almond oil or extract.",
+      "labels": {
+        "de": "Marzipan ist eine Süßware aus gemahlenen Mandeln, Zucker und – je nach Herkunft – beigefügten Aromastoffen."
+      }
+    },
+    "d:off-margarine": {
+      "englishName": "Margarine",
+      "source": "MARGARINE is a spread used for flavoring, baking, and cooking. Margarine is made mainly of refined vegetable oil and water.",
+      "labels": {
+        "de": "Margarine, Kunstbutter oder Oleomargarin ist ein industriell hergestelltes Streichfett. Sie dient als Ersatz für Butter und Schmalz."
+      }
+    }
+  }
+}

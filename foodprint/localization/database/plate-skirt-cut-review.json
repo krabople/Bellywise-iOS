@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "sources": [
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS100SeriesDraft2020.pdf",
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf"
+  ],
+  "method": "Beef-only source fields. Native anatomical descriptions retain the original US cut identifiers in parentheses instead of asserting an equivalent local cut. USDA121D inside skirt is the transversus abdominis;121C outside skirt is diaphragm. Plate steak retains its lower-rib/plate location and steak form; it is not renamed as brisket, flank steak or hanger steak. Other bone, fat, trim, grade and preparation fields remain required. No recipe or symptom-analysis changes.",
+  "terms": [
+    "plateSteakCut",
+    "insideSkirtCut",
+    "outsideSkirtCut"
+  ]
+}

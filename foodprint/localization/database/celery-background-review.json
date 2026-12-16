@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "wholeBackgrounds": 43,
+  "method": "Complete frozen background paragraph, retaining botanical species/family, wetland habitat and cultivation since antiquity. No food part, origin country, symptom/allergy risk, nutrient benefit or medical claim added. Scientific names retained verbatim; description fields never become ingredient-name entries. Existing explicitly authored descriptions preserved.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "الكرفس (Apium graveolens) نبات من الأراضي الرطبة ينتمي إلى الفصيلة الخيمية (Apiaceae)، ويُزرع بوصفه خضارًا منذ العصور القديمة.",
+      "appliedLabel": "الكرفس (Apium graveolens) نبات من الأراضي الرطبة ينتمي إلى الفصيلة الخيمية (Apiaceae)، ويُزرع بوصفه خضارًا منذ العصور القديمة."
+    },
+    {
+      "lang": "bn",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "সেলারি (Apium graveolens) Apiaceae পরিবারের একটি জলাভূমির উদ্ভিদ, যা প্রাচীনকাল থেকে সবজি হিসেবে চাষ করা হয়।",
+      "appliedLabel": "সেলারি (Apium graveolens) Apiaceae পরিবারের একটি জলাভূমির উদ্ভিদ, যা প্রাচীনকাল থেকে সবজি হিসেবে চাষ করা হয়।"
+    },
+    {
+      "lang": "ca",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "L’api (Apium graveolens) és una planta d’aiguamoll de la família Apiaceae que es cultiva com a hortalissa des de l’antiguitat.",
+      "appliedLabel": "L’api (Apium graveolens) és una planta d’aiguamoll de la família Apiaceae que es cultiva com a hortalissa des de l’antiguitat."
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "芹菜（Apium graveolens）是伞形科（Apiaceae）的一种湿地植物，自古以来就作为蔬菜栽培。",
+      "appliedLabel": "芹菜（Apium graveolens）是伞形科（Apiaceae）的一种湿地植物，自古以来就作为蔬菜栽培。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "芹菜（Apium graveolens）是繖形科（Apiaceae）的一種濕地植物，自古以來就作為蔬菜栽培。",
+      "appliedLabel": "芹菜（Apium graveolens）是繖形科（Apiaceae）的一種濕地植物，自古以來就作為蔬菜栽培。"
+    },
+    {
+      "lang": "hr",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Celer (Apium graveolens) močvarna je biljka iz porodice Apiaceae koja se od davnina uzgaja kao povrće.",
+      "appliedLabel": "Celer (Apium graveolens) močvarna je biljka iz porodice Apiaceae koja se od davnina uzgaja kao povrće."
+    },
+    {
+      "lang": "cs",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Celer (Apium graveolens) je mokřadní rostlina z čeledi miříkovitých (Apiaceae), která se od starověku pěstuje jako zelenina.",
+      "appliedLabel": "Celer (Apium graveolens) je mokřadní rostlina z čeledi miříkovitých (Apiaceae), která se od starověku pěstuje jako zelenina."
+    },
+    {
+      "lang": "da",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Selleri (Apium graveolens) er en vådområdeplante i skærmplantefamilien (Apiaceae), som har været dyrket som grøntsag siden oldtiden.",
+      "appliedLabel": "Selleri (Apium graveolens) er en vådområdeplante i skærmplantefamilien (Apiaceae), som har været dyrket som grøntsag siden oldtiden."
+    },
+    {
+      "lang": "nl",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Selderij (Apium graveolens) is een moerasplant uit de schermbloemenfamilie (Apiaceae) die al sinds de oudheid als groente wordt geteeld.",
+      "appliedLabel": "Selderij (Apium graveolens) is een moerasplant uit de schermbloemenfamilie (Apiaceae) die al sinds de oudheid als groente wordt geteeld."
+    },
+    {
+      "lang": "fi",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Selleri (Apium graveolens) on sarjakukkaiskasvien heimoon (Apiaceae) kuuluva kosteikkokasvi, jota on viljelty vihanneksena antiikin ajoista lähtien.",
+      "appliedLabel": "Selleri (Apium graveolens) on sarjakukkaiskasvien heimoon (Apiaceae) kuuluva kosteikkokasvi, jota on viljelty vihanneksena antiikin ajoista lähtien."
+    },
+    {
+      "lang": "fr",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Le céleri (Apium graveolens) est une plante des marais de la famille des Apiacées (Apiaceae), cultivée comme légume depuis l’Antiquité.",
+      "appliedLabel": "Le céleri (Apium graveolens) est une plante des marais de la famille des Apiacées (Apiaceae), cultivée comme légume depuis l’Antiquité."
+    },
+    {
+      "lang": "de",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Sellerie (Apium graveolens) ist eine Sumpfpflanze aus der Familie der Doldenblütler (Apiaceae), die seit der Antike als Gemüse angebaut wird.",
+      "appliedLabel": "Sellerie (Apium graveolens) ist eine Sumpfpflanze aus der Familie der Doldenblütler (Apiaceae), die seit der Antike als Gemüse angebaut wird."
+    },
+    {
+      "lang": "el",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Το σέλινο (Apium graveolens) είναι φυτό υγροτόπων της οικογένειας Apiaceae, που καλλιεργείται ως λαχανικό από την αρχαιότητα.",
+      "appliedLabel": "Το σέλινο (Apium graveolens) είναι φυτό υγροτόπων της οικογένειας Apiaceae, που καλλιεργείται ως λαχανικό από την αρχαιότητα."
+    },
+    {
+      "lang": "gu",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "સેલરી (Apium graveolens) Apiaceae કુળનો ભેજવાળા પ્રદેશોમાં થતો છોડ છે, જેની પ્રાચીન કાળથી શાકભાજી તરીકે ખેતી થાય છે.",
+      "appliedLabel": "સેલરી (Apium graveolens) Apiaceae કુળનો ભેજવાળા પ્રદેશોમાં થતો છોડ છે, જેની પ્રાચીન કાળથી શાકભાજી તરીકે ખેતી થાય છે."
+    },
+    {
+      "lang": "he",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "סלרי (Apium graveolens) הוא צמח ביצות ממשפחת הסוככיים (Apiaceae), שמגדלים כירק מאז העת העתיקה.",
+      "appliedLabel": "סלרי (Apium graveolens) הוא צמח ביצות ממשפחת הסוככיים (Apiaceae), שמגדלים כירק מאז העת העתיקה."
+    },
+    {
+      "lang": "hi",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "सेलेरी (Apium graveolens) Apiaceae परिवार का दलदली क्षेत्रों का पौधा है, जिसकी प्राचीन काल से सब्ज़ी के रूप में खेती होती आई है।",
+      "appliedLabel": "सेलेरी (Apium graveolens) Apiaceae परिवार का दलदली क्षेत्रों का पौधा है, जिसकी प्राचीन काल से सब्ज़ी के रूप में खेती होती आई है।"
+    },
+    {
+      "lang": "hu",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "A zeller (Apium graveolens) az ernyősvirágzatúak családjába (Apiaceae) tartozó mocsári növény, amelyet az ókor óta termesztenek zöldségként.",
+      "appliedLabel": "A zeller (Apium graveolens) az ernyősvirágzatúak családjába (Apiaceae) tartozó mocsári növény, amelyet az ókor óta termesztenek zöldségként."
+    },
+    {
+      "lang": "id",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Seledri (Apium graveolens) adalah tumbuhan lahan rawa dalam keluarga Apiaceae yang telah dibudidayakan sebagai sayuran sejak zaman kuno.",
+      "appliedLabel": "Seledri (Apium graveolens) adalah tumbuhan lahan rawa dalam keluarga Apiaceae yang telah dibudidayakan sebagai sayuran sejak zaman kuno."
+    },
+    {
+      "lang": "it",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Il sedano (Apium graveolens) è una pianta palustre della famiglia delle Apiaceae, coltivata come ortaggio fin dall’antichità.",
+      "appliedLabel": "Il sedano (Apium graveolens) è una pianta palustre della famiglia delle Apiaceae, coltivata come ortaggio fin dall’antichità."
+    },
+    {
+      "lang": "ja",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "セロリ（Apium graveolens）はセリ科（Apiaceae）の湿地に生える植物で、古代から野菜として栽培されています。",
+      "appliedLabel": "セロリ（Apium graveolens）はセリ科（Apiaceae）の湿地に生える植物で、古代から野菜として栽培されています。"
+    },
+    {
+      "lang": "kn",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "ಸೆಲರಿ (Apium graveolens) Apiaceae ಕುಟುಂಬದ ಜೌಗು ಪ್ರದೇಶದ ಸಸ್ಯವಾಗಿದ್ದು, ಪ್ರಾಚೀನ ಕಾಲದಿಂದ ತರಕಾರಿಯಾಗಿ ಬೆಳೆಯಲಾಗುತ್ತಿದೆ.",
+      "appliedLabel": "ಸೆಲರಿ (Apium graveolens) Apiaceae ಕುಟುಂಬದ ಜೌಗು ಪ್ರದೇಶದ ಸಸ್ಯವಾಗಿದ್ದು, ಪ್ರಾಚೀನ ಕಾಲದಿಂದ ತರಕಾರಿಯಾಗಿ ಬೆಳೆಯಲಾಗುತ್ತಿದೆ."
+    },
+    {
+      "lang": "ko",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "셀러리(Apium graveolens)는 미나리과(Apiaceae)에 속하는 습지 식물로, 고대부터 채소로 재배되어 왔습니다.",
+      "appliedLabel": "셀러리(Apium graveolens)는 미나리과(Apiaceae)에 속하는 습지 식물로, 고대부터 채소로 재배되어 왔습니다."
+    },
+    {
+      "lang": "ms",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Saderi (Apium graveolens) ialah tumbuhan tanah paya dalam keluarga Apiaceae yang telah ditanam sebagai sayuran sejak zaman purba.",
+      "appliedLabel": "Saderi (Apium graveolens) ialah tumbuhan tanah paya dalam keluarga Apiaceae yang telah ditanam sebagai sayuran sejak zaman purba."
+    },
+    {
+      "lang": "mr",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "सेलरी (Apium graveolens) ही Apiaceae कुळातील दलदलीच्या प्रदेशात वाढणारी वनस्पती असून प्राचीन काळापासून तिची भाजी म्हणून लागवड केली जाते.",
+      "appliedLabel": "सेलरी (Apium graveolens) ही Apiaceae कुळातील दलदलीच्या प्रदेशात वाढणारी वनस्पती असून प्राचीन काळापासून तिची भाजी म्हणून लागवड केली जाते."
+    },
+    {
+      "lang": "no",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Selleri (Apium graveolens) er en våtmarksplante i skjermplantefamilien (Apiaceae) som har vært dyrket som grønnsak siden oldtiden.",
+      "appliedLabel": "Selleri (Apium graveolens) er en våtmarksplante i skjermplantefamilien (Apiaceae) som har vært dyrket som grønnsak siden oldtiden."
+    },
+    {
+      "lang": "or",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "ସେଲେରି (Apium graveolens) Apiaceae ପରିବାରର ଏକ ଜଳାଭୂମି ଉଦ୍ଭିଦ, ଯାହାକୁ ପ୍ରାଚୀନ କାଳରୁ ପନିପରିବା ଭାବେ ଚାଷ କରାଯାଉଛି।",
+      "appliedLabel": "ସେଲେରି (Apium graveolens) Apiaceae ପରିବାରର ଏକ ଜଳାଭୂମି ଉଦ୍ଭିଦ, ଯାହାକୁ ପ୍ରାଚୀନ କାଳରୁ ପନିପରିବା ଭାବେ ଚାଷ କରାଯାଉଛି।"
+    },
+    {
+      "lang": "pl",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Seler (Apium graveolens) jest rośliną terenów podmokłych z rodziny selerowatych (Apiaceae), uprawianą jako warzywo od starożytności.",
+      "appliedLabel": "Seler (Apium graveolens) jest rośliną terenów podmokłych z rodziny selerowatych (Apiaceae), uprawianą jako warzywo od starożytności."
+    },
+    {
+      "lang": "pt",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "O aipo (Apium graveolens) é uma planta de zonas pantanosas da família Apiaceae, cultivada como hortaliça desde a Antiguidade.",
+      "appliedLabel": "O aipo (Apium graveolens) é uma planta de zonas pantanosas da família Apiaceae, cultivada como hortaliça desde a Antiguidade."
+    },
+    {
+      "lang": "ro",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Țelina (Apium graveolens) este o plantă de mlaștină din familia Apiaceae, cultivată ca legumă încă din Antichitate.",
+      "appliedLabel": "Țelina (Apium graveolens) este o plantă de mlaștină din familia Apiaceae, cultivată ca legumă încă din Antichitate."
+    },
+    {
+      "lang": "ru",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Сельдерей (Apium graveolens) — растение заболоченных мест из семейства зонтичных (Apiaceae), которое выращивают как овощ с древности.",
+      "appliedLabel": "Сельдерей (Apium graveolens) — растение заболоченных мест из семейства зонтичных (Apiaceae), которое выращивают как овощ с древности."
+    },
+    {
+      "lang": "sk",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Zeler (Apium graveolens) je mokraďová rastlina z čeľade mrkvovitých (Apiaceae), ktorá sa od staroveku pestuje ako zelenina.",
+      "appliedLabel": "Zeler (Apium graveolens) je mokraďová rastlina z čeľade mrkvovitých (Apiaceae), ktorá sa od staroveku pestuje ako zelenina."
+    },
+    {
+      "lang": "sl",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Zelena (Apium graveolens) je močvirska rastlina iz družine kobulnic (Apiaceae), ki jo že od antike gojijo kot vrtnino.",
+      "appliedLabel": "Zelena (Apium graveolens) je močvirska rastlina iz družine kobulnic (Apiaceae), ki jo že od antike gojijo kot vrtnino."
+    },
+    {
+      "lang": "es",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "El apio (Apium graveolens) es una planta de zonas pantanosas de la familia Apiaceae, cultivada como hortaliza desde la Antigüedad.",
+      "appliedLabel": "El apio (Apium graveolens) es una planta de zonas pantanosas de la familia Apiaceae, cultivada como hortaliza desde la Antigüedad."
+    },
+    {
+      "lang": "sv",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Selleri (Apium graveolens) är en våtmarksväxt i familjen flockblommiga växter (Apiaceae), som har odlats som grönsak sedan antiken.",
+      "appliedLabel": "Selleri (Apium graveolens) är en våtmarksväxt i familjen flockblommiga växter (Apiaceae), som har odlats som grönsak sedan antiken."
+    },
+    {
+      "lang": "ml",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "സെലറി (Apium graveolens) Apiaceae കുടുംബത്തിൽപ്പെട്ട ചതുപ്പുനില സസ്യമാണ്. പുരാതനകാലം മുതൽ ഇത് പച്ചക്കറിയായി കൃഷി ചെയ്തുവരുന്നു.",
+      "appliedLabel": "സെലറി (Apium graveolens) Apiaceae കുടുംബത്തിൽപ്പെട്ട ചതുപ്പുനില സസ്യമാണ്. പുരാതനകാലം മുതൽ ഇത് പച്ചക്കറിയായി കൃഷി ചെയ്തുവരുന്നു."
+    },
+    {
+      "lang": "pa",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "ਸੈਲਰੀ (Apium graveolens) Apiaceae ਪਰਿਵਾਰ ਦਾ ਦਲਦਲੀ ਇਲਾਕਿਆਂ ਦਾ ਬੂਟਾ ਹੈ, ਜਿਸ ਦੀ ਪੁਰਾਤਨ ਸਮੇਂ ਤੋਂ ਸਬਜ਼ੀ ਵਜੋਂ ਖੇਤੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+      "appliedLabel": "ਸੈਲਰੀ (Apium graveolens) Apiaceae ਪਰਿਵਾਰ ਦਾ ਦਲਦਲੀ ਇਲਾਕਿਆਂ ਦਾ ਬੂਟਾ ਹੈ, ਜਿਸ ਦੀ ਪੁਰਾਤਨ ਸਮੇਂ ਤੋਂ ਸਬਜ਼ੀ ਵਜੋਂ ਖੇਤੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    {
+      "lang": "ta",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "செலரி (Apium graveolens), Apiaceae குடும்பத்தைச் சேர்ந்த சதுப்புநிலத் தாவரமாகும். இது பழங்காலத்திலிருந்தே காய்கறியாகப் பயிரிடப்படுகிறது.",
+      "appliedLabel": "செலரி (Apium graveolens), Apiaceae குடும்பத்தைச் சேர்ந்த சதுப்புநிலத் தாவரமாகும். இது பழங்காலத்திலிருந்தே காய்கறியாகப் பயிரிடப்படுகிறது."
+    },
+    {
+      "lang": "te",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "సెలరీ (Apium graveolens) Apiaceae కుటుంబానికి చెందిన చిత్తడి నేలల మొక్క. పురాతన కాలం నుంచే దీనిని కూరగాయగా సాగు చేస్తున్నారు.",
+      "appliedLabel": "సెలరీ (Apium graveolens) Apiaceae కుటుంబానికి చెందిన చిత్తడి నేలల మొక్క. పురాతన కాలం నుంచే దీనిని కూరగాయగా సాగు చేస్తున్నారు."
+    },
+    {
+      "lang": "th",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "เซเลอรี (Apium graveolens) เป็นพืชพื้นที่ชุ่มน้ำในวงศ์ผักชี (Apiaceae) ที่มีการปลูกเป็นผักมาตั้งแต่สมัยโบราณ",
+      "appliedLabel": "เซเลอรี (Apium graveolens) เป็นพืชพื้นที่ชุ่มน้ำในวงศ์ผักชี (Apiaceae) ที่มีการปลูกเป็นผักมาตั้งแต่สมัยโบราณ"
+    },
+    {
+      "lang": "tr",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Kereviz (Apium graveolens), maydanozgiller (Apiaceae) familyasından, Antik Çağ’dan beri sebze olarak yetiştirilen bir bataklık bitkisidir.",
+      "appliedLabel": "Kereviz (Apium graveolens), maydanozgiller (Apiaceae) familyasından, Antik Çağ’dan beri sebze olarak yetiştirilen bir bataklık bitkisidir."
+    },
+    {
+      "lang": "uk",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Селера (Apium graveolens) — рослина заболочених місць із родини окружкових (Apiaceae), яку вирощують як овоч з античних часів.",
+      "appliedLabel": "Селера (Apium graveolens) — рослина заболочених місць із родини окружкових (Apiaceae), яку вирощують як овоч з античних часів."
+    },
+    {
+      "lang": "ur",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "سیلری (Apium graveolens) Apiaceae خاندان کا دلدلی علاقوں کا پودا ہے، جسے قدیم زمانے سے سبزی کے طور پر کاشت کیا جاتا ہے۔",
+      "appliedLabel": "سیلری (Apium graveolens) Apiaceae خاندان کا دلدلی علاقوں کا پودا ہے، جسے قدیم زمانے سے سبزی کے طور پر کاشت کیا جاتا ہے۔"
+    },
+    {
+      "lang": "vi",
+      "key": "d:celery",
+      "source": "CELERY (Apium graveolens) is a marshland plant in the family Apiaceae that has been cultivated as a vegetable since antiquity.",
+      "authoredLabel": "Cần tây (Apium graveolens) là một loài thực vật vùng đất ngập nước thuộc họ Hoa tán (Apiaceae), được trồng làm rau từ thời cổ đại.",
+      "appliedLabel": "Cần tây (Apium graveolens) là một loài thực vật vùng đất ngập nước thuộc họ Hoa tán (Apiaceae), được trồng làm rau từ thời cổ đại."
+    }
+  ]
+}

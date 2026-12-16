@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "nativeTerms": 215,
+  "method": "Finite complete frozen catalogue fields only. Fruit packed in juice does not imply 100% juice/no added sugar; heavy sugar syrup retains the concentrated-syrup class without a numerical concentration. Vacuum packing does not imply sterility or shelf life. Whole corn kernels do not mean whole-grain flour or corn on the cob. Refrigerated dough remains a product-form descriptor with baking/unprepared qualifiers independently retained. No recipe, packaging-text parser, branded name or nutrient calculation changes.",
+  "mappings": [
+    {
+      "prefix": "orange",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "peach",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "pear",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "raspberries",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "strawberries",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "sweet potato",
+      "field": "vacuum pack",
+      "term": "vacuumPacked"
+    },
+    {
+      "prefix": "corn",
+      "field": "whole kernel",
+      "term": "wholeCornKernels"
+    },
+    {
+      "prefix": "corn",
+      "field": "vacuum pack",
+      "term": "vacuumPacked"
+    },
+    {
+      "prefix": "pineapple",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "cherries, sour",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "cookies, peanut butter",
+      "field": "refrigerated dough",
+      "term": "refrigeratedDough"
+    },
+    {
+      "prefix": "cookies",
+      "field": "refrigerated dough",
+      "term": "refrigeratedDough"
+    },
+    {
+      "prefix": "grapefruit",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "cherries",
+      "field": "juice pack",
+      "term": "packedInJuice"
+    },
+    {
+      "prefix": "cherries",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "grapes",
+      "field": "heavy syrup pack",
+      "term": "packedInHeavySyrup"
+    },
+    {
+      "prefix": "cookies, chocolate chip",
+      "field": "refrigerated dough",
+      "term": "refrigeratedDough"
+    },
+    {
+      "prefix": "cookies, oatmeal",
+      "field": "refrigerated dough",
+      "term": "refrigeratedDough"
+    }
+  ]
+}

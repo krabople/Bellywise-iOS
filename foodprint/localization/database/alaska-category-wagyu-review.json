@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "primarySource": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg35.pdf",
+  "method": "USDA SR28 food group 35 identifies American Indian/Alaska Native foods; the frozen Alaska Native qualifier refers to Indigenous peoples food data, not native flora/fauna or a universal place-of-production claim. Raw state is retained separately. Wagyu remains a named cattle/beef type, not a claim of Japanese geographical origin, A5 grade, pure breed, certification or nutrient content; explicit Australian/imported/marbling source details remain required. Finite exact source fields, no source IDs/recipes/exposure changes.",
+  "mappings": [
+    {
+      "prefix": "moose",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "fish",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "blueberries",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "caribou",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "bear",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "cockles",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "cranberry",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "fish, lingcod",
+      "field": "raw (alaska native)",
+      "value": [
+        "raw",
+        "alaskaNativeFoodCategory"
+      ]
+    },
+    {
+      "prefix": "beef",
+      "field": "wagyu",
+      "value": "wagyuType"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "method": "Five finite whole-field reuses of existing native captions. Unsweetened plant drinks/coconut water are not sugar-free, lactose claims, or a choice of sweetener. Sweetened retains addition without selecting a sugar source. Pork-loin bone-in retains anatomy, not bonelessness or an edible-bone consumption claim. Every other source qualifier remains required; no new inferred ingredients, recipe or exposure changes.",
+  "mappings": [
+    {
+      "prefix": "beverages, rice milk",
+      "field": "unsweetened",
+      "term": "unsweetened",
+      "sources": [
+        "Beverages, rice milk, unsweetened"
+      ]
+    },
+    {
+      "prefix": "beverages, coconut water",
+      "field": "unsweetened",
+      "term": "unsweetened",
+      "sources": [
+        "Beverages, Coconut water, ready-to-drink, unsweetened"
+      ]
+    },
+    {
+      "prefix": "beverages, almond milk",
+      "field": "unsweetened",
+      "term": "unsweetened",
+      "sources": [
+        "Beverages, almond milk, unsweetened, shelf stable"
+      ]
+    },
+    {
+      "prefix": "beverages, almond milk",
+      "field": "sweetened",
+      "term": "sweetened",
+      "sources": [
+        "Beverages, almond milk, sweetened, vanilla flavor, ready-to-drink"
+      ]
+    },
+    {
+      "prefix": "pork loin",
+      "field": "bone-in",
+      "term": "boneIn",
+      "sources": [
+        "Pork loin, fresh, backribs, bone-in, raw, lean only",
+        "Pork loin, fresh, backribs, bone-in, cooked-roasted, lean only"
+      ]
+    }
+  ]
+}

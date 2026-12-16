@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "method": "Literal whole rapid-cooking method descriptions in the actual Lamb guide source only. Retains roast-versus-fry and rapid timing class without inventing minutes, temperature, pan type, oil identity/quantity, cooking equipment or a safety outcome. Native wording retains a source technique identifier where local food verbs would otherwise force an unsupported deep-fry/shallow-fry distinction. Other source cut, fat, trim, origin and preparation fields remain mandatory. No actual ingredients or exposures inferred.",
+  "fields": [
+    "fast roasted",
+    "fast fried"
+  ]
+}

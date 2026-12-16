@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "added": 44,
+  "method": "Whole frozen generic ingredient names only, targeting observed missing native bases. Margarine is not butter, gravy does not assume meat/vegetable recipe, courgette is zucchini rather than an arbitrary local gourd, butternut remains the squash type, sour cherry is not sweet cherry or jamun. Existing authored names preserved. No product names, IDs, recipes or exposure changes.",
+  "rows": [
+    {
+      "lang": "or",
+      "key": "i:off-popcorn",
+      "name": "popcorn",
+      "source": "popcorn",
+      "label": "ପପ୍‌କର୍ଣ୍ଣ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "മാർഗറിൻ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "मार्जरीन"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "ମାର୍ଜାରିନ୍"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "ਮਾਰਜਰੀਨ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "மார்கரின்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-margarine",
+      "name": "Margarine",
+      "source": "Margarine",
+      "label": "మార్గరీన్"
+    },
+    {
+      "lang": "hi",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ग्रेवी सॉस"
+    },
+    {
+      "lang": "kn",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ಗ್ರೇವಿ ಸಾಸ್"
+    },
+    {
+      "lang": "ml",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ഗ്രേവി സോസ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ग्रेव्ही सॉस"
+    },
+    {
+      "lang": "or",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ଗ୍ରେଭି ସସ୍"
+    },
+    {
+      "lang": "pa",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "ਗ੍ਰੇਵੀ ਸੌਸ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "கிரேவி சாஸ்"
+    },
+    {
+      "lang": "te",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "గ్రేవీ సాస్"
+    },
+    {
+      "lang": "ur",
+      "key": "i:gravy",
+      "name": "Gravy",
+      "source": "Gravy sauce",
+      "label": "گریوی ساس"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-noodle",
+      "name": "noodle",
+      "source": "noodle",
+      "label": "నూడిల్"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-fig",
+      "name": "fig",
+      "source": "fig",
+      "label": "انجیر"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sausage",
+      "name": "sausage",
+      "source": "sausage",
+      "label": "ସସେଜ୍"
+    },
+    {
+      "lang": "or",
+      "key": "i:courgette",
+      "name": "Courgette",
+      "source": "Courgette",
+      "label": "ଜୁକିନି"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "abóbora-manteiga"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "maslová tekvica"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "maslena buča"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "बटरनट स्क्वैश"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "ಬಟರ್‌ನಟ್ ಸ್ಕ್ವಾಶ್"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "ബട്ടർനട്ട് സ്ക്വാഷ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "बटरनट स्क्वॅश"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "ਬਟਰਨਟ ਸਕੁਐਸ਼"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-butternut-squash",
+      "name": "butternut squash",
+      "source": "butternut squash",
+      "label": "بٹرنٹ اسکواش"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "דובדבן חמוץ"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "사워체리"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "ceri masam"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "เชอร์รีเปรี้ยว"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "anh đào chua"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "खट्टी चेरी"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "ખાટી ચેરી"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "ಹುಳಿ ಚೆರ್ರಿ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "പുളിയുള്ള ചെറി"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "आंबट चेरी"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "ଖଟା ଚେରି"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "ਖੱਟੀ ਚੈਰੀ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "புளிப்பு செர்ரி"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "పుల్లని చెర్రీ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-sour-cherry",
+      "name": "sour cherry",
+      "source": "sour cherry",
+      "label": "کھٹی چیری"
+    }
+  ]
+}

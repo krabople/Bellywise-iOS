@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "method": "Closed source-field captions, finite actual catalogue families only. Reduced sugar is a relative reduction, not sugar-free, unsweetened, no-added-sugar or a numerical nutrition claim. Light salting means a small salt addition, not a verified low-sodium threshold or absence of naturally occurring sodium. Other source qualifiers remain mandatory. No nutrition calculation, recipe, ingredient graph, branded names or actual scanned label parsing changed.",
+  "mappings": [
+    {
+      "prefix": "peanuts",
+      "field": "lightly salted",
+      "term": "lightlySalted"
+    },
+    {
+      "prefix": "pistachio nuts",
+      "field": "lightly salted",
+      "term": "lightlySalted"
+    },
+    {
+      "prefix": "cookie, chocolate chip",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    },
+    {
+      "prefix": "cookie, oatmeal",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    },
+    {
+      "prefix": "cookie",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    },
+    {
+      "prefix": "pretzels",
+      "field": "lightly salted",
+      "term": "lightlySalted"
+    },
+    {
+      "prefix": "oatmeal",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    },
+    {
+      "prefix": "cereal",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    },
+    {
+      "prefix": "potato chips",
+      "field": "lightly salted",
+      "term": "lightlySalted"
+    },
+    {
+      "prefix": "milk",
+      "field": "reduced sugar",
+      "term": "reducedSugar"
+    }
+  ]
+}

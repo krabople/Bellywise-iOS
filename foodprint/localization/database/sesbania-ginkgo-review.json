@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "method": "Pinned English source identifies Sesbania grandiflora flowers; Latin species retained where ordinary names could refer to another plant. Ginkgo nuts are the edible seed food name, never ginkgo leaves. No medicinal, nutritional or allergy advice added and no source IDs changed.",
+  "records": [
+    {
+      "lang": "ar",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "أزهار سيسبانيا كبيرة الأزهار (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "بذور الجنكة"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "বকফুল (Sesbania grandiflora)"
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "গিঙ্কগো বীজ"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "flors de Sesbania grandiflora"
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "llavors de ginkgo"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "大花田菁花"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "白果（银杏种子）"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "大花田菁花"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "白果（銀杏種子）"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "cvjetovi vrste Sesbania grandiflora"
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "sjemenke ginka"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "květy druhu Sesbania grandiflora"
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semena jinanu"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "blomster af Sesbania grandiflora"
+    },
+    {
+      "lang": "da",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ginkgofrø"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "bloemen van Sesbania grandiflora"
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ginkgozaden"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "Sesbania grandiflora -kasvin kukat"
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "neidonhiuspuun siemenet"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "fleurs d’agati (Sesbania grandiflora)"
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "graines de ginkgo"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "Blüten von Sesbania grandiflora"
+    },
+    {
+      "lang": "de",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "Ginkgosamen"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "άνθη του φυτού Sesbania grandiflora"
+    },
+    {
+      "lang": "el",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "σπόροι γκίνγκο"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "અગથિયાનાં ફૂલ (Sesbania grandiflora)"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ગિન્કોનાં બીજ"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "פרחי ססבניה גדולת־פרחים (Sesbania grandiflora)"
+    },
+    {
+      "lang": "he",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "זרעי גינקו"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "अगस्त्य के फूल (Sesbania grandiflora)"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "गिंकगो के बीज"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "a Sesbania grandiflora virágai"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "páfrányfenyőmag"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "bunga turi (Sesbania grandiflora)"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "biji ginkgo"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "fiori di Sesbania grandiflora"
+    },
+    {
+      "lang": "it",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semi di ginkgo"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "セスバニア・グランディフロラの花"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ギンナン（銀杏の種子）"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "ಸೆಸ್ಬಾನಿಯಾ ಗ್ರಾಂಡಿಫ್ಲೋರಾ ಹೂಗಳು"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ಗಿಂಕ್ಗೊ ಬೀಜಗಳು"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "세스바니아 그란디플로라 꽃"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "은행 열매의 씨앗"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "bunga turi (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "biji ginkgo"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "അഗത്തിപ്പൂക്കൾ (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ഗിങ്കോ വിത്തുകൾ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "अगस्तीची फुले (Sesbania grandiflora)"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "गिंकोच्या बिया"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "blomster av Sesbania grandiflora"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ginkgofrø"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "ଅଗସ୍ତି ଫୁଲ (Sesbania grandiflora)"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ଗିଙ୍କୋ ବିହନ"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "kwiaty Sesbania grandiflora"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "nasiona miłorzębu"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "flores de Sesbania grandiflora"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "sementes de ginkgo"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "ਅਗਸਤਿਆ ਦੇ ਫੁੱਲ (Sesbania grandiflora)"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ਗਿੰਕਗੋ ਦੇ ਬੀਜ"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "flori de Sesbania grandiflora"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semințe de ginkgo"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "цветки сесбании крупноцветковой (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "семена гинкго"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "kvety druhu Sesbania grandiflora"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semená ginka"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "cvetovi vrste Sesbania grandiflora"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semena ginka"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "flores de Sesbania grandiflora"
+    },
+    {
+      "lang": "es",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "semillas de ginkgo"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "blommor av Sesbania grandiflora"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ginkgofrön"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "அகத்திப்பூ (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ஜின்கோ விதைகள்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "అగస్త్య పువ్వులు (Sesbania grandiflora)"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "జింకో విత్తనాలు"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "ดอกแค (Sesbania grandiflora)"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "เมล็ดแปะก๊วย"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "Sesbania grandiflora çiçekleri"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "ginkgo tohumları"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "квітки сесбанії великоквіткової (Sesbania grandiflora)"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "насіння гінкго"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "اگستیا کے پھول (Sesbania grandiflora)"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "گِنکگو کے بیج"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-sesbania-flower",
+      "source": "sesbania flower",
+      "translation": "bông so đũa (Sesbania grandiflora)"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-ginkgo-nuts",
+      "source": "ginkgo nuts",
+      "translation": "hạt bạch quả"
+    }
+  ]
+}

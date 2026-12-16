@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "method": "Whole native food names and native-script borrowed fish names. No substitution with a similar local species, no brand translation and no changes to ingredient IDs. Existing published taxonomy names remain preferred.",
+  "rows": [
+    [
+      "gu",
+      "m:pancake",
+      "pancake",
+      "પૅનકેક"
+    ],
+    [
+      "or",
+      "m:pancake",
+      "pancake",
+      "ପ୍ୟାନ୍‌କେକ୍"
+    ],
+    [
+      "th",
+      "i:off-kale",
+      "kale",
+      "เคล"
+    ],
+    [
+      "mr",
+      "i:off-turnip",
+      "turnip",
+      "शलगम"
+    ],
+    [
+      "or",
+      "m:pizza",
+      "pizza",
+      "ପିଜ୍ଜା"
+    ],
+    [
+      "te",
+      "i:off-turnip",
+      "turnip",
+      "టర్నిప్"
+    ],
+    [
+      "gu",
+      "i:off-waffle",
+      "waffle",
+      "વૉફલ"
+    ],
+    [
+      "or",
+      "i:off-waffle",
+      "waffle",
+      "ୱାଫଲ୍"
+    ],
+    [
+      "sk",
+      "i:off-whiting",
+      "whiting",
+      "treska merlang"
+    ],
+    [
+      "sk",
+      "i:off-tilapia",
+      "tilapia",
+      "tilapia"
+    ],
+    [
+      "sl",
+      "i:off-perch",
+      "perch",
+      "ostriž"
+    ],
+    [
+      "sl",
+      "i:off-tilapia",
+      "tilapia",
+      "tilapija"
+    ],
+    [
+      "hu",
+      "i:off-tilapia",
+      "tilapia",
+      "tilápia"
+    ],
+    [
+      "ro",
+      "i:off-tilapia",
+      "tilapia",
+      "tilapia"
+    ],
+    [
+      "he",
+      "i:off-whiting",
+      "whiting",
+      "דג מרלן"
+    ],
+    [
+      "ko",
+      "i:off-perch",
+      "perch",
+      "퍼치"
+    ],
+    [
+      "ko",
+      "i:off-whiting",
+      "whiting",
+      "화이팅 물고기"
+    ],
+    [
+      "id",
+      "i:off-perch",
+      "perch",
+      "ikan perch"
+    ],
+    [
+      "ms",
+      "i:off-perch",
+      "perch",
+      "ikan perch"
+    ],
+    [
+      "ms",
+      "i:off-whiting",
+      "whiting",
+      "ikan whiting"
+    ],
+    [
+      "th",
+      "i:off-perch",
+      "perch",
+      "ปลาเพิร์ช"
+    ],
+    [
+      "th",
+      "i:off-trout",
+      "trout",
+      "ปลาเทราต์"
+    ],
+    [
+      "th",
+      "i:off-whiting",
+      "whiting",
+      "ปลาไวทิง"
+    ],
+    [
+      "vi",
+      "i:off-perch",
+      "perch",
+      "cá perch"
+    ],
+    [
+      "hi",
+      "i:off-mackerel",
+      "mackerel",
+      "मैकेरल मछली"
+    ],
+    [
+      "hi",
+      "i:off-perch",
+      "perch",
+      "पर्च मछली"
+    ],
+    [
+      "hi",
+      "i:off-tilapia",
+      "tilapia",
+      "तिलापिया मछली"
+    ],
+    [
+      "gu",
+      "i:off-mackerel",
+      "mackerel",
+      "મૅકરલ માછલી"
+    ],
+    [
+      "gu",
+      "i:off-perch",
+      "perch",
+      "પર્ચ માછલી"
+    ],
+    [
+      "gu",
+      "i:off-trout",
+      "trout",
+      "ટ્રાઉટ માછલી"
+    ],
+    [
+      "gu",
+      "i:off-whiting",
+      "whiting",
+      "વ્હાઇટિંગ માછલી"
+    ],
+    [
+      "gu",
+      "i:off-tilapia",
+      "tilapia",
+      "ટિલાપિયા માછલી"
+    ],
+    [
+      "kn",
+      "i:off-perch",
+      "perch",
+      "ಪರ್ಚ್ ಮೀನು"
+    ],
+    [
+      "kn",
+      "i:off-whiting",
+      "whiting",
+      "ವೈಟಿಂಗ್ ಮೀನು"
+    ],
+    [
+      "kn",
+      "i:off-tilapia",
+      "tilapia",
+      "ಟಿಲಾಪಿಯಾ ಮೀನು"
+    ],
+    [
+      "ml",
+      "i:off-perch",
+      "perch",
+      "പെർച്ച് മത്സ്യം"
+    ],
+    [
+      "ml",
+      "i:off-whiting",
+      "whiting",
+      "വൈറ്റിങ് മത്സ്യം"
+    ],
+    [
+      "mr",
+      "i:off-perch",
+      "perch",
+      "पर्च मासा"
+    ],
+    [
+      "mr",
+      "i:off-trout",
+      "trout",
+      "ट्राउट मासा"
+    ],
+    [
+      "mr",
+      "i:off-whiting",
+      "whiting",
+      "व्हाइटिंग मासा"
+    ],
+    [
+      "mr",
+      "i:off-tilapia",
+      "tilapia",
+      "टिलापिया मासा"
+    ],
+    [
+      "or",
+      "i:off-mackerel",
+      "mackerel",
+      "ମ୍ୟାକେରେଲ୍ ମାଛ"
+    ],
+    [
+      "or",
+      "i:off-perch",
+      "perch",
+      "ପର୍ଚ୍ ମାଛ"
+    ],
+    [
+      "or",
+      "i:off-trout",
+      "trout",
+      "ଟ୍ରାଉଟ୍ ମାଛ"
+    ],
+    [
+      "or",
+      "i:off-whiting",
+      "whiting",
+      "ହ୍ୱାଇଟିଂ ମାଛ"
+    ]
+  ]
+}

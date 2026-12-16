@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Finite actual food-guide method fields. Microwave is a preparation method/type, not a claim that an unprepared product has already been cooked. Breaded retains a dry coating without inventing wheat, gluten, dairy, a binder or a specific grain. Prepared with water does not imply milk-free; other milk/butter fields stay mandatory. Moist heat retains the broad culinary method without choosing boiling, steaming, temperature, water quantity or a health/safety outcome. No manufacturer lists, food identity, recipe or exposure graph changes.",
+  "mappings": [
+    {
+      "prefix": "chicken fillet",
+      "field": "breaded"
+    },
+    {
+      "prefix": "turkey",
+      "field": "breaded"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "breaded"
+    },
+    {
+      "prefix": "chicken",
+      "field": "breaded"
+    },
+    {
+      "prefix": "popcorn",
+      "field": "microwave"
+    },
+    {
+      "prefix": "waffle",
+      "field": "microwave"
+    },
+    {
+      "prefix": "snacks, popcorn",
+      "field": "microwave"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "mollusks, clam",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "mollusks, oyster",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "crustaceans, spiny lobster",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "mollusks, cuttlefish",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "lemonade",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "beverages, lemonade",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "veal",
+      "field": "breaded"
+    },
+    {
+      "prefix": "cereals",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "crustaceans, crayfish",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "mollusks, octopus",
+      "field": "moist heat"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "prepared with water"
+    },
+    {
+      "prefix": "fish",
+      "field": "moist heat"
+    }
+  ]
+}

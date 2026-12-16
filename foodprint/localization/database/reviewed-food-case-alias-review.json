@@ -1,0 +1,2388 @@
+{
+  "schema": 1,
+  "candidateSha256": "fb155c6131ebdc01696bdad73893353610ebcce5a3b06e0fe141b4dca34bc26d",
+  "reviewedExactKeys": 89,
+  "owners": 263,
+  "method": "Only89 frozen new source/alias keys supported by newly authored complete food names,263 actual owners. English name, full source and alias source differ ONLY in letter case/whitespace; punctuation, qualifiers, ingredients and forms are not stripped. All reviewed native case values must agree; existing translations preserved, no runtime fallback or release-gate change. Includes the observed Ukrainian orange-blossom search gap. Previous170-candidate review/snapshot untouched.",
+  "rows": [
+    {
+      "lang": "gu",
+      "target": "Brioche",
+      "from": "brioche",
+      "label": "બ્રિઓશ",
+      "english": "brioche",
+      "owners": [
+        {
+          "key": "i:off-brioche",
+          "name": "brioche",
+          "source": "brioche",
+          "alias": "brioche"
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": null
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": "brioche"
+        }
+      ]
+    },
+    {
+      "lang": "or",
+      "target": "Brioche",
+      "from": "brioche",
+      "label": "ବ୍ରିଓଶ୍",
+      "english": "brioche",
+      "owners": [
+        {
+          "key": "i:off-brioche",
+          "name": "brioche",
+          "source": "brioche",
+          "alias": "brioche"
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": null
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": "brioche"
+        }
+      ]
+    },
+    {
+      "lang": "ta",
+      "target": "Brioche",
+      "from": "brioche",
+      "label": "பிரியோஷ்",
+      "english": "brioche",
+      "owners": [
+        {
+          "key": "i:off-brioche",
+          "name": "brioche",
+          "source": "brioche",
+          "alias": "brioche"
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": null
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": "brioche"
+        }
+      ]
+    },
+    {
+      "lang": "te",
+      "target": "Brioche",
+      "from": "brioche",
+      "label": "బ్రియోష్",
+      "english": "brioche",
+      "owners": [
+        {
+          "key": "i:off-brioche",
+          "name": "brioche",
+          "source": "brioche",
+          "alias": "brioche"
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": null
+        },
+        {
+          "key": "m:brioche",
+          "name": "brioche",
+          "source": "Brioche",
+          "alias": "brioche"
+        }
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "辣根",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "辣根",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "hr",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "hren",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "fi",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "piparjuuri",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "gu",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "હૉર્સરૅડિશ",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "el",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "χρένο",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "raifort",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "Meerrettich",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "rábano picante",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "rafano",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "rábano-picante",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "nl",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "mierikswortel",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "da",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "peberrod",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "sv",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "pepparrot",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "no",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "pepperrot",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "हॉर्सरैडिश",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "mr",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "हॉर्सरॅडिश",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ur",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ہارس ریڈش",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "kn",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ಹಾರ್ಸ್‌ರ್ಯಾಡಿಶ್",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ml",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ഹോഴ്സ്‌റാഡിഷ്",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "or",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ହର୍ସରାଡିଶ୍",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ta",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ஹார்ஸ்ரேடிஷ்",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "te",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "హార్స్‌రాడిష్",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ca",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "rave picant",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "cs",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "křen",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "hu",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "torma",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "pl",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "chrzan",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ro",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "hrean",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "хрен",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "sk",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "chren",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "sl",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "hren",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "uk",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "хрін",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "he",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "חזרת",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "horseradish",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "서양고추냉이",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "ms",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "horseradish",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "th",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "ฮอร์สแรดิช",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "target": "Horseradish",
+      "from": "horseradish",
+      "label": "cải ngựa",
+      "english": "horseradish",
+      "owners": [
+        {
+          "key": "i:off-horseradish",
+          "name": "horseradish",
+          "source": "horseradish",
+          "alias": "horseradish"
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": null
+        },
+        {
+          "key": "m:horseradish",
+          "name": "horseradish",
+          "source": "Horseradish",
+          "alias": "horseradish"
+        }
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "橙花",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "橙花",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "hr",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "cvijet naranče",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "fi",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "appelsiininkukka",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "gu",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "નારંગીનું ફૂલ",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "el",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "άνθος πορτοκαλιάς",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "fleur d’oranger",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "Orangenblüte",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "flor de naranjo",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "fiore d’arancio",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "flor de laranjeira",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "nl",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "oranjebloesem",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "da",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "appelsinblomst",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "sv",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "apelsinblomma",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "no",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "appelsinblomst",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "bn",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "কমলার ফুল",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "संतरे का फूल",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "mr",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "संत्र्याचे फूल",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "pa",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "ਸੰਤਰੇ ਦਾ ਫੁੱਲ",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ur",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "سنگترے کا پھول",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "kn",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "ಕಿತ್ತಳೆ ಹೂವು",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ml",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "ഓറഞ്ചുപൂവ്",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "or",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "କମଳା ଫୁଲ",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ta",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "ஆரஞ்சுப் பூ",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "te",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "నారింజ పువ్వు",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ca",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "flor de taronger",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "cs",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "pomerančový květ",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "hu",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "narancsvirág",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "pl",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "kwiat pomarańczy",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ro",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "floare de portocal",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "цветок апельсина",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "sk",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "pomarančový kvet",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "sl",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "pomarančni cvet",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "tr",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "portakal çiçeği",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "uk",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "квітка апельсина",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "زهرة البرتقال",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "he",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "פריחת תפוז",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "bunga jeruk",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "オレンジの花",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "오렌지꽃",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "ms",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "bunga oren",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "th",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "ดอกส้ม",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "target": "Orange Blossom",
+      "from": "orange blossom",
+      "label": "hoa cam",
+      "english": "orange blossom",
+      "owners": [
+        {
+          "key": "i:off-orange-blossom",
+          "name": "orange blossom",
+          "source": "orange blossom",
+          "alias": "orange blossom"
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": null
+        },
+        {
+          "key": "m:orange blossom",
+          "name": "orange blossom",
+          "source": "Orange Blossom",
+          "alias": "orange blossom"
+        }
+      ]
+    },
+    {
+      "lang": "gu",
+      "target": "Rum",
+      "from": "rum",
+      "label": "રમ",
+      "english": "rum",
+      "owners": [
+        {
+          "key": "i:off-rum",
+          "name": "rum",
+          "source": "rum",
+          "alias": "rum"
+        },
+        {
+          "key": "m:rum",
+          "name": "rum",
+          "source": "Rum",
+          "alias": null
+        }
+      ]
+    },
+    {
+      "lang": "or",
+      "target": "Rum",
+      "from": "rum",
+      "label": "ରମ୍",
+      "english": "rum",
+      "owners": [
+        {
+          "key": "i:off-rum",
+          "name": "rum",
+          "source": "rum",
+          "alias": "rum"
+        },
+        {
+          "key": "m:rum",
+          "name": "rum",
+          "source": "Rum",
+          "alias": null
+        }
+      ]
+    },
+    {
+      "lang": "ta",
+      "target": "Rum",
+      "from": "rum",
+      "label": "ரம்",
+      "english": "rum",
+      "owners": [
+        {
+          "key": "i:off-rum",
+          "name": "rum",
+          "source": "rum",
+          "alias": "rum"
+        },
+        {
+          "key": "m:rum",
+          "name": "rum",
+          "source": "Rum",
+          "alias": null
+        }
+      ]
+    },
+    {
+      "lang": "te",
+      "target": "Rum",
+      "from": "rum",
+      "label": "రమ్",
+      "english": "rum",
+      "owners": [
+        {
+          "key": "i:off-rum",
+          "name": "rum",
+          "source": "rum",
+          "alias": "rum"
+        },
+        {
+          "key": "m:rum",
+          "name": "rum",
+          "source": "Rum",
+          "alias": null
+        }
+      ]
+    }
+  ]
+}

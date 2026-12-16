@@ -1,0 +1,890 @@
+[
+  {
+    "key": "i:off-bilberry",
+    "alias": "huckleberries",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-boston-butt",
+    "alias": "pork rack",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-chinese-hibiscus",
+    "alias": "hawaiian hibiscus",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-chinese-hibiscus",
+    "alias": "rose mallow",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-chinese-yam",
+    "alias": "japanese mountain yam",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-chinese-yam",
+    "alias": "satsuma imo",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-chinese-yam",
+    "alias": "hawaii mountain yam",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-dewberry",
+    "alias": "youngberries",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-flat-bean",
+    "alias": "runner beans",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-friggitello",
+    "alias": "golden greek pepper",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-grass-pea",
+    "alias": "blue sweet pea",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-lactobacillus-lactis",
+    "alias": "lactobacillus delbrueckii",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-land-cress",
+    "alias": "winter cress",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-tub-gurnard",
+    "alias": "red mullet",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-turkey-thigh",
+    "alias": "turkey leg",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-turkey-thigh",
+    "alias": "turkey drumstick",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-white-soybean",
+    "alias": "yellow soybean",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-yomogi",
+    "alias": "korean wormwood",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-yomogi",
+    "alias": "korean mugwort",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-dewberry",
+    "alias": "youngberry",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-bilberry",
+    "alias": "huckleberry",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-rocket",
+    "alias": "colewort",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-humboldt-squid",
+    "alias": "giant squid",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-tub-gurnard",
+    "alias": "surmullet",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-flat-bean",
+    "alias": "runner bean",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-medlar",
+    "alias": "loquat",
+    "reason": "different species or cut"
+  },
+  {
+    "key": "i:off-babassu-oil",
+    "alias": "babassu",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-betaglucan",
+    "alias": "glucane",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-butterfat",
+    "alias": "pastry butter",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-carob-bean",
+    "alias": "carobin",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-chocolate-chunk",
+    "alias": "semisweet chocolate chips",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-corn-glucose-syrup",
+    "alias": "corn glucose",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-dark-wheat-flour",
+    "alias": "yeast bread wheat flour",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-glucose-fructose-syrup",
+    "alias": "fructose glucose syrup",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-grade-a-nonfat-milk",
+    "alias": "grade a lowfat milk",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-grade-a-nonfat-milk",
+    "alias": "grade a low fat milk",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-grape-juice",
+    "alias": "raisin juice",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-grape-sugar",
+    "alias": "raisin sugar",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-green-tea-aroma-oil",
+    "alias": "green tea oil",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-ground-vanilla-beans",
+    "alias": "vanilla bean pieces",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-illipe-oil",
+    "alias": "illipe",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-instant-oatmeal",
+    "alias": "thin rolled oats",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-koji",
+    "alias": "koji spores",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-mango-kernel-oil",
+    "alias": "mango kernel",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-palm-kernel-oil",
+    "alias": "palm kernel",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-paprika-oleoresin",
+    "alias": "capsanthin",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-pork-collagen",
+    "alias": "pork casing",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-pork-collagen",
+    "alias": "pork gut",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-raw-cacao-powder",
+    "alias": "instant cocoa powder without sugar",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-red-grape-juice",
+    "alias": "red grape fruit juice",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-skimmed-milk-soft-cheese",
+    "alias": "reduced fat soft cheese",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-skimmed-milk-soft-cheese",
+    "alias": "low fat soft cheese",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-skimmed-sheeps-milk",
+    "alias": "semi skimmed sheeps milk",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-skimmed-yogurt",
+    "alias": "low fat yogurt",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-vegetable-stearin",
+    "alias": "vegetable stearic acid",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-whey-permeate",
+    "alias": "milk permeate",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-whey-product",
+    "alias": "whey based formula",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-yeast-powder",
+    "alias": "raising powder",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-stir-fry",
+    "alias": "sofrito",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-shea-butter",
+    "alias": "shea",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-artichoke-heart",
+    "alias": "artichoke bottom",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-orange-zest",
+    "alias": "orange peel",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-coating",
+    "alias": "seasoning",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:granola",
+    "alias": "muesli",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-muesli",
+    "alias": "granola",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:wholemeal toast",
+    "alias": "white toast",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "સફેદ બ્રેડનો ટોસ્ટ",
+      "or": "ଧଳା ପାଉଁରୁଟି ଟୋଷ୍ଟ"
+    }
+  },
+  {
+    "key": "m:wholemeal toast",
+    "alias": "sourdough toast",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "સાવરડૉ ટોસ્ટ",
+      "or": "ସାୱାରଡୋ ଟୋଷ୍ଟ"
+    }
+  },
+  {
+    "key": "m:fudge",
+    "alias": "scottish tablet",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "સ્કોટિશ ટેબ્લેટ મીઠાઈ",
+      "or": "ସ୍କଟିଶ୍ ଟାବଲେଟ୍ ମିଠା"
+    }
+  },
+  {
+    "key": "m:fudge",
+    "alias": "tablet",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:toffee",
+    "alias": "butterscotch",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "બટરસ્કોચ",
+      "or": "ବଟରସ୍କଚ୍"
+    }
+  },
+  {
+    "key": "m:croissant",
+    "alias": "pain au chocolat",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:pancake",
+    "alias": "waffles",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "વૉફલ્સ",
+      "or": "ୱାଫଲ୍"
+    }
+  },
+  {
+    "key": "m:coconut milk",
+    "alias": "coconut cream",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:cheddar",
+    "alias": "parmesan",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:mozzarella",
+    "alias": "ricotta",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:mozzarella",
+    "alias": "cottage cheese",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:latte",
+    "alias": "cappuccino",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "કૅપુચીનો",
+      "or": "କାପୁଚିନୋ"
+    }
+  },
+  {
+    "key": "m:latte",
+    "alias": "flat white",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "ફ્લેટ વ્હાઇટ કૉફી",
+      "or": "ଫ୍ଲାଟ୍ ହ୍ୱାଇଟ୍ କଫି"
+    }
+  },
+  {
+    "key": "m:americano",
+    "alias": "espresso",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "એસ્પ્રેસો",
+      "or": "ଏସ୍ପ୍ରେସୋ"
+    }
+  },
+  {
+    "key": "m:americano",
+    "alias": "cold brew",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "કોલ્ડ બ્રૂ કૉફી",
+      "or": "କୋଲ୍ଡ ବ୍ରୁ କଫି"
+    }
+  },
+  {
+    "key": "m:oat latte",
+    "alias": "oat cappuccino",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "ઓટ મિલ્ક કૅપુચીનો",
+      "or": "ଓଟ୍ କ୍ଷୀର କାପୁଚିନୋ"
+    }
+  },
+  {
+    "key": "m:oat latte",
+    "alias": "oat flat white",
+    "reason": "different food or preparation",
+    "templateNames": {
+      "gu": "ઓટ મિલ્ક ફ્લેટ વ્હાઇટ",
+      "or": "ଓଟ୍ କ୍ଷୀର ଫ୍ଲାଟ୍ ହ୍ୱାଇଟ୍"
+    }
+  },
+  {
+    "key": "m:vodka",
+    "alias": "whiskey",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:vodka",
+    "alias": "tequila",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-carob-seed-flour",
+    "alias": "carob flour",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:vodka",
+    "alias": "gin",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "m:vodka",
+    "alias": "whisky",
+    "reason": "different food or preparation"
+  },
+  {
+    "key": "i:off-roasted-pistachio-nuts-in-shell",
+    "alias": "in shell pistachios",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-whole-dried-peas",
+    "alias": "whole peas",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-whole-goat-milk",
+    "alias": "raw goat milk",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:toffee",
+    "alias": "caramel sweets",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "કેરામેલની મીઠાઈ",
+      "or": "କ୍ୟାରାମେଲ୍ ମିଠା"
+    }
+  },
+  {
+    "key": "m:pancake",
+    "alias": "crepes",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "ક્રેપ્સ",
+      "or": "କ୍ରେପ୍"
+    }
+  },
+  {
+    "key": "i:off-lasagne",
+    "alias": "lasagna pasta",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-lasagne",
+    "alias": "lasagne sheets",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:bean",
+    "alias": "black field beans",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:grape",
+    "alias": "vine fruit",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-bifidobacterium-lactis",
+    "alias": "bifidobacterium animalis",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-bifidobacterium-lactis",
+    "alias": "b animalis",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-cape-gooseberry",
+    "alias": "groundcherries",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-carotenoids",
+    "alias": "tetraterpenoids",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-chinese-yam",
+    "alias": "yamaimo",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-chinese-yam",
+    "alias": "onagaimo",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-cloudberry",
+    "alias": "nordic berry",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-cream-with-10-milk-fat",
+    "alias": "half and half cream",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-creamy-honey",
+    "alias": "creamy nectar honey",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-creamy-honey",
+    "alias": "honey with creamy flowers",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-deep-sea-shrimp",
+    "alias": "gamba prawns",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-deep-sea-shrimp",
+    "alias": "gamba shrimps",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-farmed-wild-gilthead-seabream",
+    "alias": "wild gilthead seabream from farming",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-friggitello",
+    "alias": "sweet italian pepper",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-golden-syrup",
+    "alias": "partially inverted refiners syrup",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-humboldt-squid",
+    "alias": "chuka ika",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-hydrogenated-palm-kernel-oil",
+    "alias": "hydrogenated palm kernel",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-japanese-plum",
+    "alias": "susina",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-lactobacillus-lactis",
+    "alias": "l lactis",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-lingonberry",
+    "alias": "mountain xry",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-mammy-apple",
+    "alias": "mamey",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-meat-bean",
+    "alias": "chartreuse and oisan bean",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-microbial-coagulating-enzyme",
+    "alias": "microbial enzyme",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-microbial-coagulating-enzyme",
+    "alias": "microbial",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-molasses",
+    "alias": "black treacle",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-palm-or-palm-kernel-oil",
+    "alias": "palm or palm kernel",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-pink-clam",
+    "alias": "surf clam",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-psyllium",
+    "alias": "plantago",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-pure-pineapple-juice",
+    "alias": "pineapple juice not from concentrate",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-saithe",
+    "alias": "pollock",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-sea-lettuce",
+    "alias": "green laver",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-tonguesole",
+    "alias": "tropical sole",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-traditional-free-range-chicken",
+    "alias": "farm reared chicken",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-traditional-free-range-chicken",
+    "alias": "farm raised chicken",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-tree-gum",
+    "alias": "plant gum",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-tree-gum",
+    "alias": "vegetable gum",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-turkey-breast",
+    "alias": "turkey fillet",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-unfiltered-apple-juice",
+    "alias": "cloudy apple",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-virgin-coconut-oil",
+    "alias": "raw coconut oil",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-white-brugnon",
+    "alias": "clingstone nectarine",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-whole-dried-peas",
+    "alias": "matar",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-wild-strawberry",
+    "alias": "carpathian strawberry",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-savoy-cabbage",
+    "alias": "green cabbage",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-crust",
+    "alias": "rind",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-golden-syrup",
+    "alias": "treacle",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:off-chestnut-mushroom",
+    "alias": "pholiota",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "i:milk",
+    "alias": "dairy",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:wholemeal toast",
+    "alias": "toasted bread",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "શેકેલી બ્રેડ",
+      "or": "ସେକା ପାଉଁରୁଟି"
+    }
+  },
+  {
+    "key": "m:wholemeal toast",
+    "alias": "two slices of toast",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "ટોસ્ટની બે સ્લાઇસ",
+      "or": "ଦୁଇ ଖଣ୍ଡ ଟୋଷ୍ଟ"
+    }
+  },
+  {
+    "key": "m:wholemeal toast",
+    "alias": "slice of toast",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "ટોસ્ટની એક સ્લાઇસ",
+      "or": "ଏକ ଖଣ୍ଡ ଟୋଷ୍ଟ"
+    }
+  },
+  {
+    "key": "m:cornish pasty",
+    "alias": "beef pasty",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "બીફ પેસ્ટી",
+      "or": "ବିଫ୍ ପାଷ୍ଟି"
+    }
+  },
+  {
+    "key": "m:steak pie",
+    "alias": "beef pie",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "બીફ પાઇ",
+      "or": "ବିଫ୍ ପାଇ"
+    }
+  },
+  {
+    "key": "m:chicken fajitas",
+    "alias": "fajitas",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:chicken korma",
+    "alias": "korma",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:chicken tikka masala",
+    "alias": "tikka masala",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:chicken chow mein",
+    "alias": "chow mein",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:cheddar",
+    "alias": "aged cheese",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:latte",
+    "alias": "coffee with milk",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "દૂધવાળી કૉફી",
+      "or": "କ୍ଷୀର କଫି"
+    }
+  },
+  {
+    "key": "m:americano",
+    "alias": "black coffee",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "બ્લેક કૉફી",
+      "or": "କଳା କଫି"
+    }
+  },
+  {
+    "key": "m:americano",
+    "alias": "iced coffee",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "બરફવાળી કૉફી",
+      "or": "ବରଫ କଫି"
+    }
+  },
+  {
+    "key": "m:peppermint tea",
+    "alias": "mint tea",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:tea with milk",
+    "alias": "chai latte",
+    "reason": "ambiguous or underspecified identity",
+    "templateNames": {
+      "gu": "ચાય લાટે",
+      "or": "ଚା ଲାଟେ"
+    }
+  },
+  {
+    "key": "m:chicken curry",
+    "alias": "curry",
+    "reason": "ambiguous or underspecified identity"
+  },
+  {
+    "key": "m:vegetable samosa",
+    "alias": "samosa",
+    "reason": "ambiguous or underspecified identity"
+  }
+]

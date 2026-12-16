@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "source": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/e1ffee62-58cb-4e3e-b359-115c658388ad/download/food_name.csv",
+  "sourceSha256": "ee75a3208e8b79ee523ec5adffcf149f3f21806ac5d9942a9449077efe414c6c",
+  "license": "Open Government Licence - Canada 2.0",
+  "method": "All 58 complete source/name pairs reviewed. Only complete English phrases with punctuation/spacing differences were candidates. Direct French labels freeze each existing source; no fuzzy runtime matching or new ingredient inferences. Corrections retain purple/yellow, leaf portions and cooking state, avoid unverified species and remove unrelated hawthorn/acerola and watermelon/waxgourd implications.",
+  "records": [
+    {
+      "key": "m:turkey bacon cooked",
+      "source": "Turkey bacon, cooked",
+      "english": "Turkey, bacon, cooked",
+      "french": "Bacon, dinde, cuit",
+      "foodCode": "5462",
+      "translation": "Bacon, dinde, cuit",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:fish cake or patty",
+      "source": "Fish, cake or patty",
+      "english": "Fish cake or patty",
+      "french": "Poisson, beignet (fricadelle) ou croquette",
+      "foodCode": "6710",
+      "translation": "Gâteau ou galette de poisson",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:egg benedict",
+      "source": "Egg, Benedict",
+      "english": "Egg Benedict",
+      "french": "Oeuf à la bénédictine",
+      "foodCode": "6717",
+      "translation": "Oeuf à la bénédictine",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:soybean curd cheese",
+      "source": "Soybean curd cheese",
+      "english": "Soybean, curd cheese",
+      "french": "Fromage en grains, soya",
+      "foodCode": "5572",
+      "translation": "Fromage de caillé de soja",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:bread egg challah",
+      "source": "Bread, egg, Challah",
+      "english": "Bread, egg (challah)",
+      "french": "Pain, oeufs (challa)",
+      "foodCode": "3695",
+      "translation": "Pain, oeufs (challa)",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:bread egg challah toasted",
+      "source": "Bread, egg, Challah, toasted",
+      "english": "Bread, egg, (challah), toasted",
+      "french": "Pain, oeufs, (challa), grillé",
+      "foodCode": "3696",
+      "translation": "Pain, oeufs, (challa), grillé",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:cookie sugar wafer chocolate covered",
+      "source": "Cookie, sugar wafer, chocolate-covered",
+      "english": "Cookie, sugar wafer, chocolate covered",
+      "french": "Biscuit, gaufrette au sucre, enrobée de chocolat",
+      "foodCode": "7664",
+      "translation": "Biscuit, gaufrette au sucre, enrobée de chocolat",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:breakfast tart lowfat",
+      "source": "Breakfast tart, lowfat",
+      "english": "Breakfast tart, low fat",
+      "french": "Tartelette de petit déjeuner, faible en gras",
+      "foodCode": "5430",
+      "translation": "Tartelette de petit déjeuner, faible en gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:fennel bulb raw",
+      "source": "Fennel bulb, raw",
+      "english": "Fennel, bulb, raw",
+      "french": "Fenouil, bulbe, cru",
+      "foodCode": "2350",
+      "translation": "Fenouil, bulbe, cru",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:salad dressing blue or roquefort cheese dressing fat free",
+      "source": "Salad dressing, blue or roquefort cheese dressing, fat-free",
+      "english": "Salad dressing, blue or roquefort cheese dressing, fat free",
+      "french": "Vinaigrette, fromage bleu ou roquefort, sans gras",
+      "foodCode": "5489",
+      "translation": "Vinaigrette, fromage bleu ou roquefort, sans gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:mollusks scallop bay and sea cooked steamed",
+      "source": "Mollusks, scallop, (bay and sea), cooked, steamed",
+      "english": "Mollusks, scallop (bay and sea), cooked, steamed",
+      "french": "Mollusques, pétoncle (de baie ou géant), cuit à la vapeur",
+      "foodCode": "5634",
+      "translation": "Pétoncles (de baie et de mer), cuits à la vapeur",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:mango nectar canned",
+      "source": "Mango nectar, canned",
+      "english": "Mango, nectar, canned",
+      "french": "Mangue, nectar, en conserve",
+      "foodCode": "6205",
+      "translation": "Mangue, nectar, en conserve",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:pork cured ham patties unheated",
+      "source": "Pork, cured, ham, patties, unheated",
+      "english": "Pork, cured, ham patties, unheated",
+      "french": "Porc, salé, fricadelles de jambon haché, non chauffé",
+      "foodCode": "1868",
+      "translation": "Porc, salé, fricadelles de jambon haché, non chauffé",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:snacks pretzels hard whole wheat including both salted and unsalted",
+      "source": "Snacks, pretzels, hard, whole-wheat including both salted and unsalted",
+      "english": "Snacks, pretzels, hard, whole wheat, including both salted and unsalted",
+      "french": "Grignotises, bretzels, durs, blé entier, incluant salés et non salés",
+      "foodCode": "4123",
+      "translation": "Grignotises, bretzels, durs, blé entier, incluant salés et non salés",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:mustard spinach tendergreen raw",
+      "source": "Mustard spinach, (tendergreen), raw",
+      "english": "Mustard spinach (tendergreen), raw",
+      "french": "Moutarde joncée, crue",
+      "foodCode": "2130",
+      "translation": "Épinard-moutarde (Tendergreen), cru",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:passion fruit juice purple raw",
+      "source": "Passion-fruit juice, purple, raw",
+      "english": "Passion fruit juice, purple, raw",
+      "french": "Grenadille (fruit de la passion). jus, frais",
+      "foodCode": "1631",
+      "translation": "Jus de fruit de la passion violet, cru",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:passion fruit juice yellow raw",
+      "source": "Passion-fruit juice, yellow, raw",
+      "english": "Passion fruit juice, yellow, raw",
+      "french": "Grenadille (passiflora laurifolia), jaune, jus, frais",
+      "foodCode": "1632",
+      "translation": "Jus de fruit de la passion jaune, cru",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:pork pickled pork hocks",
+      "source": "Pork, pickled pork hocks",
+      "english": "Pork, pickled, pork hocks",
+      "french": "Porc, mariné, jarrets de porc",
+      "foodCode": "6206",
+      "translation": "Porc, mariné, jarrets de porc",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:kanpyo dried gourd strips",
+      "source": "Kanpyo, (dried gourd strips)",
+      "english": "Kanpyo (dried gourd strips)",
+      "french": "Kanpyo (tranches de courge séchées)",
+      "foodCode": "2108",
+      "translation": "Kanpyo (tranches de courge séchées)",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion raw",
+      "source": "Leeks, (bulb and lower leaf-portion), raw",
+      "english": "Leeks (bulb and lower-leaf portion), raw",
+      "french": "Poireaux (bulbe et portion inférieure), crus",
+      "foodCode": "2396",
+      "translation": "Poireaux (bulbe et partie inférieure des feuilles), crus",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:nuts mixed nuts oil roasted with peanuts lightly salted",
+      "source": "Nuts, mixed nuts, oil roasted, with peanuts, lightly salted",
+      "english": "Nuts, mixed nuts, oil roasted with peanuts, lightly salted",
+      "french": "Noix, noix mélangées, rôties dans l'huile avec arachides, légèrement salées",
+      "foodCode": "7127",
+      "translation": "Noix, noix mélangées, rôties dans l'huile avec arachides, légèrement salées",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:nuts mixed nuts oil roasted without peanuts lightly salted",
+      "source": "Nuts, mixed nuts, oil roasted, without peanuts, lightly salted",
+      "english": "Nuts, mixed nuts, oil roasted without peanuts, lightly salted",
+      "french": "Noix, noix mélangées, rôties dans l'huile sans arachides, légèrement salées",
+      "foodCode": "7128",
+      "translation": "Noix, noix mélangées, rôties dans l'huile sans arachides, légèrement salées",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:pineapple frozen chunks sweetened",
+      "source": "Pineapple, frozen, chunks, sweetened",
+      "english": "Pineapple, frozen chunks, sweetened",
+      "french": "Ananas, en morceaux, congelés, sucrés",
+      "foodCode": "1656",
+      "translation": "Ananas en morceaux, congelés, avec ajout d’un ingrédient sucrant",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:tomato products canned sauce with mushrooms",
+      "source": "Tomato products, canned, sauce, with mushrooms",
+      "english": "Tomato products, canned, sauce with mushrooms",
+      "french": "Produits à base de tomates, conserve, sauce avec champignons",
+      "foodCode": "2466",
+      "translation": "Produits à base de tomates, conserve, sauce avec champignons",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:tomato products canned sauce with herbs and cheese",
+      "source": "Tomato products, canned, sauce, with herbs and cheese",
+      "english": "Tomato products, canned, sauce with herbs and cheese",
+      "french": "Produits à base de tomates, conserve, sauce avec fines herbes et fromage",
+      "foodCode": "2467",
+      "translation": "Produits à base de tomates, conserve, sauce avec fines herbes et fromage",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:waxgourd chinese preserving melon raw",
+      "source": "Waxgourd, (chinese preserving melon), raw",
+      "english": "Waxgourd (Chinese preserving melon), raw",
+      "french": "Waxgourd (melon d'eau chinois), cru",
+      "foodCode": "2277",
+      "translation": "Courge cireuse (melon d’hiver chinois), crue",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:taro shoots cooked with salt",
+      "source": "Taro, shoots, cooked, with salt",
+      "english": "Taro shoots, cooked, with salt",
+      "french": "Taro, pousses, cuites, sel ajouté",
+      "foodCode": "6574",
+      "translation": "Taro, pousses, cuites, sel ajouté",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:butterbur fuki raw",
+      "source": "Butterbur, (fuki), raw",
+      "english": "Butterbur (fuki), raw",
+      "french": "Pétasite commun, cru",
+      "foodCode": "2031",
+      "translation": "Pétasite (fuki), cru",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:onion rings breaded par fried frozen unprepared",
+      "source": "Onion rings, breaded, par fried, frozen, unprepared",
+      "english": "Onion rings, breaded, par-fried, frozen, unprepared",
+      "french": "Oignons en rondelles, panés, pré-frits, congelés, non préparés",
+      "foodCode": "2403",
+      "translation": "Oignons en rondelles, panés, pré-frits, congelés, non préparés",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:tomato products canned sauce with onions green peppers and celery",
+      "source": "Tomato products, canned, sauce, with onions, green peppers, and celery",
+      "english": "Tomato products, canned, sauce with onions, green peppers and celery",
+      "french": "Produits à base de tomates, conserve, sauce avec oignons, poivrons verts et céleri",
+      "foodCode": "2468",
+      "translation": "Produits à base de tomates, conserve, sauce avec oignons, poivrons verts et céleri",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:tomato products canned sauce with tomato tidbits",
+      "source": "Tomato products, canned, sauce, with tomato tidbits",
+      "english": "Tomato products, canned, sauce with tomato tidbits",
+      "french": "Produits à base de tomates, conserve, sauce avec morceaux de tomates",
+      "foodCode": "2469",
+      "translation": "Produits à base de tomates, conserve, sauce avec morceaux de tomates",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:leeks bulb and lower leaf portion freeze dried",
+      "source": "Leeks, (bulb and lower-leaf portion), freeze-dried",
+      "english": "Leeks (bulb and lower-leaf portion), freeze-dried",
+      "french": "Poireaux (bulbe et portion inférieure), lyophilisés",
+      "foodCode": "2297",
+      "translation": "Poireaux (bulbe et partie inférieure des feuilles), lyophilisés",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:seeds sesame flour low fat",
+      "source": "Seeds, sesame flour, low-fat",
+      "english": "Seeds, sesame flour, low fat",
+      "french": "Graines, farine de sésame, faible en gras",
+      "foodCode": "2524",
+      "translation": "Graines, farine de sésame, faible en gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:nuts acorn flour full fat",
+      "source": "Nuts, acorn flour, full fat",
+      "english": "Nuts, acorn flour, full-fat",
+      "french": "Noix, farine de glands, non dégraissée",
+      "foodCode": "2533",
+      "translation": "Noix, farine de glands, non dégraissée",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:fast foods breakfast burrito with egg cheese and sausage",
+      "source": "Fast foods, breakfast burrito, with egg, cheese, and sausage",
+      "english": "Fast foods, breakfast, burrito, with egg, cheese, and sausage",
+      "french": "Aliments prêts à manger, déjeuner, burrito avec oeufs, fromage et saucisse",
+      "foodCode": "7643",
+      "translation": "Restauration rapide : burrito du petit déjeuner avec œufs, fromage et saucisse",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:salad dressing caesar fat free",
+      "source": "Salad dressing, caesar, fat-free",
+      "english": "Salad dressing, Caesar, fat free",
+      "french": "Vinaigrette, César, sans gras",
+      "foodCode": "7047",
+      "translation": "Vinaigrette, César, sans gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:squab pigeon meat only raw",
+      "source": "Squab, (pigeon), meat only, raw",
+      "english": "Squab (pigeon), meat only, raw",
+      "french": "Pigeonneaux (pigeon), viande seulement, crue",
+      "foodCode": "684",
+      "translation": "Pigeonneaux (pigeon), viande seulement, crue",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:sauce peanut made from coconut water sugar peanuts",
+      "source": "Sauce, peanut, made from coconut, water, sugar, peanuts",
+      "english": "Sauce, peanut (made from coconut, water, sugar, peanuts)",
+      "french": "Sauce, arachides (faite à partir de noix de coco, eau, sucre, arachides)",
+      "foodCode": "7206",
+      "translation": "Sauce, arachides (faite à partir de noix de coco, eau, sucre, arachides)",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:acerola west indian cherry raw",
+      "source": "Acerola, (west indian cherry), raw",
+      "english": "Acerola (West Indian cherry), raw",
+      "french": "Azerole, crue",
+      "foodCode": "1484",
+      "translation": "Acérola (cerise des Antilles), cru",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:cheese cottage creamed with fruit",
+      "source": "Cheese, cottage, creamed, with fruit",
+      "english": "Cheese, cottage, creamed with fruit",
+      "french": "Fromage cottage en crème avec fruits",
+      "foodCode": "26",
+      "translation": "Fromage cottage en crème avec fruits",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:shortening household soybean hydrogenated and palm",
+      "source": "Shortening household soybean (hydrogenated) and palm",
+      "english": "Shortening, household, soybean (hydrogenated) and palm",
+      "french": "Shortening, domestique, huile de soya (hydrogénée) et palme",
+      "foodCode": "446",
+      "translation": "Shortening, domestique, huile de soya (hydrogénée) et palme",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:salad dressing thousand island dressing fat free",
+      "source": "Salad dressing, thousand island dressing, fat-free",
+      "english": "Salad dressing, Thousand Island dressing, fat free",
+      "french": "Vinaigrette, Mille-Îles, sans gras",
+      "foodCode": "5327",
+      "translation": "Vinaigrette, Mille-Îles, sans gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:soy flour low fat",
+      "source": "Soy flour, low-fat",
+      "english": "Soy flour, low fat",
+      "french": "Soya, farine, faible en gras",
+      "foodCode": "3325",
+      "translation": "Soya, farine, faible en gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:bread stuffing cornbread dry mix prepared",
+      "source": "Bread, stuffing, cornbread, dry mix, prepared",
+      "english": "Bread stuffing, cornbread, dry mix, prepared",
+      "french": "Mélange à farce, pain de maïs, mélange sec, préparé",
+      "foodCode": "3743",
+      "translation": "Mélange à farce, pain de maïs, mélange sec, préparé",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:cracker meal",
+      "source": "Cracker, meal",
+      "english": "Cracker meal",
+      "french": "Chapelure de craquelins",
+      "foodCode": "3879",
+      "translation": "Chapelure de craquelins",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:bread crumbs dry grated seasoned",
+      "source": "Bread, crumbs, dry, grated, seasoned",
+      "english": "Bread crumbs, dry, grated, seasoned",
+      "french": "Pain, chapelure, séché, émiettée, assaisonnée",
+      "foodCode": "4060",
+      "translation": "Pain, chapelure, séché, émiettée, assaisonnée",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:bread protein includes gluten toasted",
+      "source": "Bread, protein, (includes gluten), toasted",
+      "english": "Bread, protein (includes gluten), toasted",
+      "french": "Pain, protéines (incluant gluten), grillé",
+      "foodCode": "4015",
+      "translation": "Pain, protéines (incluant gluten), grillé",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:salad dressing ranch dressing fat free",
+      "source": "Salad dressing, ranch dressing, fat-free",
+      "english": "Salad dressing, ranch dressing, fat free",
+      "french": "Vinaigrette, ranch, sans gras",
+      "foodCode": "5329",
+      "translation": "Vinaigrette, ranch, sans gras",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:cranberry orange relish canned",
+      "source": "Cranberry-orange relish, canned",
+      "english": "Cranberry orange relish, canned",
+      "french": "Canneberge et orange, relish, conserve",
+      "foodCode": "1540",
+      "translation": "Canneberge et orange, relish, conserve",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:sauce sweet and sour ready to serve",
+      "source": "Sauce, sweet and sour, ready-to-serve",
+      "english": "Sauce, sweet and sour, ready to serve",
+      "french": "Sauce, aigre-douce, prête-à-servir",
+      "foodCode": "7020",
+      "translation": "Sauce, aigre-douce, prête-à-servir",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:sauce peanut made from peanut butter water soy sauce",
+      "source": "Sauce, peanut, made from peanut butter, water, soy sauce",
+      "english": "Sauce, peanut (made from peanut butter, water, soy sauce)",
+      "french": "Sauce, arachides (faite à partir de beurre d'arachides, eau et sauce soya)",
+      "foodCode": "7249",
+      "translation": "Sauce, arachides (faite à partir de beurre d'arachides, eau et sauce soya)",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:soup beef barley ready to serve",
+      "source": "Soup, beef barley, ready to serve",
+      "english": "Soup, beef barley, ready-to-serve",
+      "french": "Soupe, boeuf et orge, prête-à-servir",
+      "foodCode": "7366",
+      "translation": "Soupe, boeuf et orge, prête-à-servir",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:sauce enchilada red mild ready to serve",
+      "source": "Sauce, enchilada, red, mild, ready to serve",
+      "english": "Sauce, enchilada, red, mild, ready-to-serve",
+      "french": "Sauce, enchilada, rouge, douce, prête-à-servir",
+      "foodCode": "7659",
+      "translation": "Sauce, enchilada, rouge, douce, prête-à-servir",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:soy sauce made from soy tamari",
+      "source": "Soy sauce made from soy (tamari)",
+      "english": "Soy sauce (made from soy), tamari",
+      "french": "Soya, sauce (fait de soya), tamari",
+      "foodCode": "3329",
+      "translation": "Soya, sauce (fait de soya), tamari",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:game meat bison ground raw",
+      "source": "Game meat , bison, ground, raw",
+      "english": "Game meat, bison, ground, raw",
+      "french": "Gibier, viande, bison, haché, cru",
+      "foodCode": "5715",
+      "translation": "Gibier, viande, bison, haché, cru",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:squab pigeon meat and skin raw",
+      "source": "Squab, (pigeon), meat and skin, raw",
+      "english": "Squab (pigeon), meat and skin, raw",
+      "french": "Pigeonneaux (pigeon), viander et peau, crues",
+      "foodCode": "683",
+      "translation": "Pigeonneau (pigeon), viande et peau, crus",
+      "decision": "corrected"
+    },
+    {
+      "key": "m:bread crumbs dry grated plain",
+      "source": "Bread, crumbs, dry, grated, plain",
+      "english": "Bread crumbs, dry, grated, plain",
+      "french": "Pain, chapelure, séchée, émiettée, nature",
+      "foodCode": "4069",
+      "translation": "Pain, chapelure, séchée, émiettée, nature",
+      "decision": "accepted"
+    },
+    {
+      "key": "m:bread stuffing dry mix prepared",
+      "source": "Bread, stuffing, dry mix, prepared",
+      "english": "Bread stuffing, dry mix, prepared",
+      "french": "Mélange à farce, mélange sec, préparé",
+      "foodCode": "3740",
+      "translation": "Mélange à farce, mélange sec, préparé",
+      "decision": "accepted"
+    }
+  ]
+}

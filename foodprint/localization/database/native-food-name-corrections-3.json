@@ -1,0 +1,941 @@
+{
+  "schema": 1,
+  "revision": "b0c557fe6b54edf1b2e1ff4d1298ead345bd508a",
+  "candidateSha256": "e0e70c86c8ec6905b12fec0c753301ffa77ae5298b5a13b28e7a7d59cb7d9531",
+  "observedSnapshotSha256": "21de8dae7660254f568ab26d8894bca96c7adbe97df78c9dd9a2d3a83153d2b5",
+  "method": "Seventeen observed whole-root label corrections. Potato is not starch/flour and Gujarati labels must not be Guarani/Spanish. Generic millet is not silently narrowed to a named cereal or mixed-grain flour. Safflower uses the named plant, not an ambiguous different colourant plant. Prefer an unambiguous walnut name. Exact IDs, English source-qualified family aliases and recipes remain unchanged; explicit potato-starch aliases retain their existing English family semantics. Corrected roots also repair their already-reviewed derived food forms. Other valid native aliases retained.",
+  "sources": [
+    "https://www.millets.res.in/millets_info.php",
+    "https://www.fao.org/millets-2023/about/",
+    "https://www.agritech.tnau.ac.in/ta/Agriculture/oilseeds_safflower_ta01.html",
+    "https://www.kew.org/plants/safflower"
+  ],
+  "candidates": [
+    {
+      "key": "i:potato",
+      "lang": "gu",
+      "name": "Potato",
+      "source": "Potato",
+      "aliasSources": {
+        "potato": "Potato",
+        "potatoes": "potatoes",
+        "potatoe": "potatoe",
+        "potato starch": "potato starch"
+      },
+      "originalLabel": "Yvy'a",
+      "originalAliases": [
+        "Yvy'a (Potato)",
+        "બટાટો"
+      ],
+      "labels": [
+        "બટાટા"
+      ],
+      "rejected": [
+        "Yvy'a"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "id",
+      "name": "Potato",
+      "source": "Potato",
+      "aliasSources": {
+        "potato": "Potato",
+        "potatoes": "potatoes",
+        "potatoe": "potatoe",
+        "potato starch": "potato starch"
+      },
+      "originalLabel": "Tepung kentang",
+      "originalAliases": [
+        "Tepung kentang (Potato)",
+        "kentang",
+        "tepung kentang"
+      ],
+      "labels": [
+        "kentang"
+      ],
+      "rejected": [
+        "Tepung kentang",
+        "tepung kentang"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "ms",
+      "name": "Potato",
+      "source": "Potato",
+      "aliasSources": {
+        "potato": "Potato",
+        "potatoes": "potatoes",
+        "potatoe": "potatoe",
+        "potato starch": "potato starch"
+      },
+      "originalLabel": "kanji kentang",
+      "originalAliases": [
+        "kanji kentang (Potato)",
+        "kentang"
+      ],
+      "labels": [
+        "kentang"
+      ],
+      "rejected": [
+        "kanji kentang"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "ko",
+      "name": "Potato",
+      "source": "Potato",
+      "aliasSources": {
+        "potato": "Potato",
+        "potatoes": "potatoes",
+        "potatoe": "potatoe",
+        "potato starch": "potato starch"
+      },
+      "originalLabel": "감자 녹말",
+      "originalAliases": [
+        "감자 녹말 (Potato)",
+        "감자",
+        "감자전분"
+      ],
+      "labels": [
+        "감자"
+      ],
+      "rejected": [
+        "감자 녹말",
+        "감자전분"
+      ]
+    },
+    {
+      "key": "i:tomato",
+      "lang": "gu",
+      "name": "Tomato",
+      "source": "Tomato",
+      "aliasSources": {
+        "tomato": "Tomato",
+        "tomatoes": "tomatoes",
+        "tomatoe": "tomatoe",
+        "tomato puree": "tomato puree",
+        "passata": "passata",
+        "tomato passata": "tomato passata"
+      },
+      "originalLabel": "tomate",
+      "originalAliases": [
+        "tomate (Tomato)",
+        "ટમેટું"
+      ],
+      "labels": [
+        "ટમેટા"
+      ],
+      "rejected": [
+        "tomate"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "hi",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "बाजरा",
+      "originalAliases": [
+        "बाजरा (millet)"
+      ],
+      "labels": [
+        "मिलेट अनाज"
+      ],
+      "rejected": [
+        "बाजरा"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "kn",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "ರಾಗಿ",
+      "originalAliases": [
+        "ರಾಗಿ (millet)"
+      ],
+      "labels": [
+        "ಮಿಲೆಟ್ ಧಾನ್ಯ"
+      ],
+      "rejected": [
+        "ರಾಗಿ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ml",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "ചാമ",
+      "originalAliases": [
+        "ചാമ (millet)"
+      ],
+      "labels": [
+        "മില്ലറ്റ് ധാന്യം"
+      ],
+      "rejected": [
+        "ചാമ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "or",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "ମାଣ୍ଡିଆ",
+      "originalAliases": [
+        "ମାଣ୍ଡିଆ (millet)",
+        "ମିଲେଟ୍ ଶସ୍ୟ"
+      ],
+      "labels": [
+        "ମିଲେଟ୍ ଶସ୍ୟ"
+      ],
+      "rejected": [
+        "ମାଣ୍ଡିଆ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "pa",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "ਬਾਜਰਾ",
+      "originalAliases": [
+        "ਬਾਜਰਾ (millet)"
+      ],
+      "labels": [
+        "ਮਿਲੇਟ ਅਨਾਜ"
+      ],
+      "rejected": [
+        "ਬਾਜਰਾ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ta",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "தினை",
+      "originalAliases": [
+        "தினை (millet)",
+        "வரகு"
+      ],
+      "labels": [
+        "மில்லெட் தானியம்"
+      ],
+      "rejected": [
+        "தினை",
+        "வரகு"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ur",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "باجرہ",
+      "originalAliases": [
+        "باجرہ (millet)",
+        "باجرا"
+      ],
+      "labels": [
+        "ملیٹ اناج"
+      ],
+      "rejected": [
+        "باجرہ",
+        "باجرا"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ja",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "雑穀",
+      "originalAliases": [
+        "雑穀 (millet)",
+        "黍"
+      ],
+      "labels": [
+        "ミレット"
+      ],
+      "rejected": [
+        "雑穀",
+        "黍"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ko",
+      "name": "millet",
+      "source": "millet",
+      "aliasSources": {
+        "millet": "Millet"
+      },
+      "originalLabel": "서곡",
+      "originalAliases": [
+        "서곡 (millet)",
+        "기장"
+      ],
+      "labels": [
+        "밀릿"
+      ],
+      "rejected": [
+        "서곡",
+        "기장"
+      ]
+    },
+    {
+      "key": "i:off-safflower",
+      "lang": "ml",
+      "name": "safflower",
+      "source": "safflower",
+      "aliasSources": {
+        "safflower": "safflower",
+        "carthamus": "carthamus"
+      },
+      "originalLabel": "ചെണ്ടൂരകം",
+      "originalAliases": [
+        "ചെണ്ടൂരകം (safflower)"
+      ],
+      "labels": [
+        "സാഫ്ലവർ"
+      ],
+      "rejected": [
+        "ചെണ്ടൂരകം"
+      ]
+    },
+    {
+      "key": "i:off-safflower",
+      "lang": "ta",
+      "name": "safflower",
+      "source": "safflower",
+      "aliasSources": {
+        "safflower": "safflower",
+        "carthamus": "carthamus"
+      },
+      "originalLabel": "செந்துருக்கம்",
+      "originalAliases": [
+        "செந்துருக்கம் (safflower)"
+      ],
+      "labels": [
+        "குசும்பா"
+      ],
+      "rejected": [
+        "செந்துருக்கம்"
+      ]
+    },
+    {
+      "key": "i:walnut",
+      "lang": "ta",
+      "name": "Walnut",
+      "source": "Walnut",
+      "aliasSources": {
+        "walnut": "Walnut",
+        "walnuts": "walnuts",
+        "english walnut": "english walnut",
+        "english walnuts": "english walnuts"
+      },
+      "originalLabel": "வாதுமைக் கொட்டை",
+      "originalAliases": [
+        "வாதுமைக் கொட்டை (Walnut)",
+        "அக்கரோட்டு"
+      ],
+      "labels": [
+        "அக்கரோட்டு"
+      ],
+      "rejected": [
+        "வாதுமைக் கொட்டை"
+      ]
+    }
+  ],
+  "records": {
+    "i:potato": {
+      "name": "Potato",
+      "source": "Potato",
+      "labels": {
+        "gu": [
+          "બટાટા"
+        ],
+        "id": [
+          "kentang"
+        ],
+        "ms": [
+          "kentang"
+        ],
+        "ko": [
+          "감자"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "Yvy'a"
+        ],
+        "id": [
+          "Tepung kentang",
+          "tepung kentang"
+        ],
+        "ms": [
+          "kanji kentang"
+        ],
+        "ko": [
+          "감자 녹말",
+          "감자전분"
+        ]
+      }
+    },
+    "i:tomato": {
+      "name": "Tomato",
+      "source": "Tomato",
+      "labels": {
+        "gu": [
+          "ટમેટા"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "gu": [
+          "tomate"
+        ]
+      }
+    },
+    "i:off-millet": {
+      "name": "millet",
+      "source": "millet",
+      "labels": {
+        "hi": [
+          "मिलेट अनाज"
+        ],
+        "kn": [
+          "ಮಿಲೆಟ್ ಧಾನ್ಯ"
+        ],
+        "ml": [
+          "മില്ലറ്റ് ധാന്യം"
+        ],
+        "or": [
+          "ମିଲେଟ୍ ଶସ୍ୟ"
+        ],
+        "pa": [
+          "ਮਿਲੇਟ ਅਨਾਜ"
+        ],
+        "ta": [
+          "மில்லெட் தானியம்"
+        ],
+        "ur": [
+          "ملیٹ اناج"
+        ],
+        "ja": [
+          "ミレット"
+        ],
+        "ko": [
+          "밀릿"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "hi": [
+          "बाजरा"
+        ],
+        "kn": [
+          "ರಾಗಿ"
+        ],
+        "ml": [
+          "ചാമ"
+        ],
+        "or": [
+          "ମାଣ୍ଡିଆ"
+        ],
+        "pa": [
+          "ਬਾਜਰਾ"
+        ],
+        "ta": [
+          "தினை",
+          "வரகு"
+        ],
+        "ur": [
+          "باجرہ",
+          "باجرا"
+        ],
+        "ja": [
+          "雑穀",
+          "黍"
+        ],
+        "ko": [
+          "서곡",
+          "기장"
+        ]
+      }
+    },
+    "i:off-safflower": {
+      "name": "safflower",
+      "source": "safflower",
+      "labels": {
+        "ml": [
+          "സാഫ്ലവർ"
+        ],
+        "ta": [
+          "குசும்பா"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "ml": [
+          "ചെണ്ടൂരകം"
+        ],
+        "ta": [
+          "செந்துருக்கம்"
+        ]
+      }
+    },
+    "i:walnut": {
+      "name": "Walnut",
+      "source": "Walnut",
+      "labels": {
+        "ta": [
+          "அக்கரோட்டு"
+        ]
+      },
+      "replacedPublishedAliases": {
+        "ta": [
+          "வாதுமைக் கொட்டை"
+        ]
+      }
+    }
+  },
+  "decisions": [
+    {
+      "key": "i:potato",
+      "lang": "gu",
+      "decision": "corrected",
+      "originalLabels": [
+        "Yvy'a"
+      ],
+      "labels": [
+        "બટાટા"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "id",
+      "decision": "corrected",
+      "originalLabels": [
+        "Tepung kentang",
+        "tepung kentang"
+      ],
+      "labels": [
+        "kentang"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "ms",
+      "decision": "corrected",
+      "originalLabels": [
+        "kanji kentang"
+      ],
+      "labels": [
+        "kentang"
+      ]
+    },
+    {
+      "key": "i:potato",
+      "lang": "ko",
+      "decision": "corrected",
+      "originalLabels": [
+        "감자 녹말",
+        "감자전분"
+      ],
+      "labels": [
+        "감자"
+      ]
+    },
+    {
+      "key": "i:tomato",
+      "lang": "gu",
+      "decision": "corrected",
+      "originalLabels": [
+        "tomate"
+      ],
+      "labels": [
+        "ટમેટા"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "hi",
+      "decision": "corrected",
+      "originalLabels": [
+        "बाजरा"
+      ],
+      "labels": [
+        "मिलेट अनाज"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "kn",
+      "decision": "corrected",
+      "originalLabels": [
+        "ರಾಗಿ"
+      ],
+      "labels": [
+        "ಮಿಲೆಟ್ ಧಾನ್ಯ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ml",
+      "decision": "corrected",
+      "originalLabels": [
+        "ചാമ"
+      ],
+      "labels": [
+        "മില്ലറ്റ് ധാന്യം"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "or",
+      "decision": "corrected",
+      "originalLabels": [
+        "ମାଣ୍ଡିଆ"
+      ],
+      "labels": [
+        "ମିଲେଟ୍ ଶସ୍ୟ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "pa",
+      "decision": "corrected",
+      "originalLabels": [
+        "ਬਾਜਰਾ"
+      ],
+      "labels": [
+        "ਮਿਲੇਟ ਅਨਾਜ"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ta",
+      "decision": "corrected",
+      "originalLabels": [
+        "தினை",
+        "வரகு"
+      ],
+      "labels": [
+        "மில்லெட் தானியம்"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ur",
+      "decision": "corrected",
+      "originalLabels": [
+        "باجرہ",
+        "باجرا"
+      ],
+      "labels": [
+        "ملیٹ اناج"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ja",
+      "decision": "corrected",
+      "originalLabels": [
+        "雑穀",
+        "黍"
+      ],
+      "labels": [
+        "ミレット"
+      ]
+    },
+    {
+      "key": "i:off-millet",
+      "lang": "ko",
+      "decision": "corrected",
+      "originalLabels": [
+        "서곡",
+        "기장"
+      ],
+      "labels": [
+        "밀릿"
+      ]
+    },
+    {
+      "key": "i:off-safflower",
+      "lang": "ml",
+      "decision": "corrected",
+      "originalLabels": [
+        "ചെണ്ടൂരകം"
+      ],
+      "labels": [
+        "സാഫ്ലവർ"
+      ]
+    },
+    {
+      "key": "i:off-safflower",
+      "lang": "ta",
+      "decision": "corrected",
+      "originalLabels": [
+        "செந்துருக்கம்"
+      ],
+      "labels": [
+        "குசும்பா"
+      ]
+    },
+    {
+      "key": "i:walnut",
+      "lang": "ta",
+      "decision": "corrected",
+      "originalLabels": [
+        "வாதுமைக் கொட்டை"
+      ],
+      "labels": [
+        "அக்கரோட்டு"
+      ]
+    }
+  ],
+  "legacyChanges": [
+    {
+      "id": "potato",
+      "lang": "gu",
+      "previous": [
+        "Yvy'a"
+      ],
+      "names": [
+        "બટાટા"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "gu",
+      "previous": [
+        "બટાકા"
+      ],
+      "names": [
+        "બટાટા",
+        "બટાકા"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "id",
+      "previous": [
+        "Tepung kentang"
+      ],
+      "names": [
+        "kentang"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "id",
+      "previous": [
+        "Kentang"
+      ],
+      "names": [
+        "kentang",
+        "Kentang"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "ms",
+      "previous": [
+        "kanji kentang"
+      ],
+      "names": [
+        "kentang"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "ms",
+      "previous": [
+        "Kentang"
+      ],
+      "names": [
+        "kentang",
+        "Kentang"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "ko",
+      "previous": [
+        "감자 녹말"
+      ],
+      "names": [
+        "감자"
+      ]
+    },
+    {
+      "id": "potato",
+      "lang": "ko",
+      "previous": [
+        "감자"
+      ],
+      "names": [
+        "감자"
+      ]
+    },
+    {
+      "id": "tomato",
+      "lang": "gu",
+      "previous": [
+        "tomate"
+      ],
+      "names": [
+        "ટમેટા"
+      ]
+    },
+    {
+      "id": "tomato",
+      "lang": "gu",
+      "previous": [
+        "ટામેટા"
+      ],
+      "names": [
+        "ટમેટા",
+        "ટામેટા"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "hi",
+      "previous": [
+        "बाजरा"
+      ],
+      "names": [
+        "मिलेट अनाज"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "kn",
+      "previous": [
+        "ರಾಗಿ"
+      ],
+      "names": [
+        "ಮಿಲೆಟ್ ಧಾನ್ಯ"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "ml",
+      "previous": [
+        "ചാമ"
+      ],
+      "names": [
+        "മില്ലറ്റ് ധാന്യം"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "pa",
+      "previous": [
+        "ਬਾਜਰਾ"
+      ],
+      "names": [
+        "ਮਿਲੇਟ ਅਨਾਜ"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "ta",
+      "previous": [
+        "தினை"
+      ],
+      "names": [
+        "மில்லெட் தானியம்"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "ur",
+      "previous": [
+        "باجرہ"
+      ],
+      "names": [
+        "ملیٹ اناج"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "ja",
+      "previous": [
+        "雑穀"
+      ],
+      "names": [
+        "ミレット"
+      ]
+    },
+    {
+      "id": "off-millet",
+      "lang": "ko",
+      "previous": [
+        "서곡"
+      ],
+      "names": [
+        "밀릿"
+      ]
+    },
+    {
+      "id": "off-safflower",
+      "lang": "ml",
+      "previous": [
+        "ചെണ്ടൂരകം"
+      ],
+      "names": [
+        "സാഫ്ലവർ"
+      ]
+    },
+    {
+      "id": "walnut",
+      "lang": "ta",
+      "previous": [
+        "வாதுமைக் கொட்டை"
+      ],
+      "names": [
+        "அக்கரோட்டு"
+      ]
+    },
+    {
+      "id": "walnut",
+      "lang": "ta",
+      "previous": [
+        "வால்நட்"
+      ],
+      "names": [
+        "அக்கரோட்டு",
+        "வால்நட்"
+      ]
+    }
+  ]
+}

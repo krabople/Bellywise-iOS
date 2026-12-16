@@ -1,0 +1,1039 @@
+{
+  "schema": 1,
+  "nativeWholeNames": 129,
+  "method": "Whole canonical cuts. Turkey remains distinct from chicken, breast from the upper-leg thigh, and thigh from drumstick or a whole leg. Chicken fillet does not assert tenderloin, breast, skin status, cooking or a preparation method. Existing explicitly authored whole native names are retained. No brand titles, meat source IDs, recipes or exposure graph changed.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "صدر الديك الرومي",
+      "appliedLabel": "صدر الديك الرومي",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "لحم فخذ الديك الرومي",
+      "appliedLabel": "لحم فخذ الديك الرومي",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "فيليه الدجاج",
+      "appliedLabel": "فيليه الدجاج",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "টার্কির বুকের মাংস",
+      "appliedLabel": "টার্কির বুকের মাংস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "টার্কির ঊরুর মাংস",
+      "appliedLabel": "টার্কির ঊরুর মাংস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "মুরগির ফিলে",
+      "appliedLabel": "মুরগির ফিলে",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "pit de gall dindi",
+      "appliedLabel": "pit de gall dindi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "cuixa superior de gall dindi",
+      "appliedLabel": "cuixa superior de gall dindi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filet de pollastre",
+      "appliedLabel": "filet de pollastre",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "火鸡胸肉",
+      "appliedLabel": "火鸡胸肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "火鸡大腿肉",
+      "appliedLabel": "火鸡大腿肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "鸡肉菲力",
+      "appliedLabel": "鸡肉菲力",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "火雞胸肉",
+      "appliedLabel": "火雞胸肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "火雞大腿肉",
+      "appliedLabel": "火雞大腿肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "雞肉菲力",
+      "appliedLabel": "雞肉菲力",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "pureća prsa",
+      "appliedLabel": "pureća prsa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "pureći zabatak",
+      "appliedLabel": "pureći zabatak",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "pileći file",
+      "appliedLabel": "pileći file",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "krůtí prsa",
+      "appliedLabel": "krůtí prsa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "krůtí stehno, horní díl nohy",
+      "appliedLabel": "krůtí stehno, horní díl nohy",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kuřecí filet",
+      "appliedLabel": "kuřecí filet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "kalkunbryst",
+      "appliedLabel": "kalkunbryst",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "kalkunoverlår",
+      "appliedLabel": "kalkunoverlår",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kyllingefilet",
+      "appliedLabel": "kyllingefilet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "kalkoenborst",
+      "appliedLabel": "kalkoenborst",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "kalkoendij",
+      "appliedLabel": "kalkoendij",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kipfilet",
+      "appliedLabel": "kipfilet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "kalkkunanrinta",
+      "appliedLabel": "kalkkunanrinta",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "kalkkunanreisi",
+      "appliedLabel": "kalkkunanreisi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kananfilee",
+      "appliedLabel": "kananfilee",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "poitrine de dinde",
+      "appliedLabel": "poitrine de dinde",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "haut de cuisse de dinde",
+      "appliedLabel": "haut de cuisse de dinde",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filet de poulet",
+      "appliedLabel": "filet de poulet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "Putenbrust",
+      "appliedLabel": "Putenbrust",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "Putenoberkeule",
+      "appliedLabel": "Putenoberkeule",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "Hühnerfilet",
+      "appliedLabel": "Hühnerfilet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "στήθος γαλοπούλας",
+      "appliedLabel": "στήθος γαλοπούλας",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "μηρός γαλοπούλας",
+      "appliedLabel": "μηρός γαλοπούλας",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "φιλέτο κοτόπουλου",
+      "appliedLabel": "φιλέτο κοτόπουλου",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ટર્કીની છાતીનું માંસ",
+      "appliedLabel": "ટર્કીની છાતીનું માંસ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ટર્કીની જાંઘનું માંસ",
+      "appliedLabel": "ટર્કીની જાંઘનું માંસ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "ચિકન ફિલે",
+      "appliedLabel": "ચિકન ફિલે",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "חזה הודו",
+      "appliedLabel": "חזה הודו",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "בשר ירך הודו",
+      "appliedLabel": "בשר ירך הודו",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "פילה עוף",
+      "appliedLabel": "פילה עוף",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "टर्की के सीने का मांस",
+      "appliedLabel": "टर्की के सीने का मांस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "टर्की की जाँघ का मांस",
+      "appliedLabel": "टर्की की जाँघ का मांस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "चिकन फ़िले",
+      "appliedLabel": "चिकन फ़िले",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "pulykamell",
+      "appliedLabel": "pulykamell",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "pulykafelsőcomb",
+      "appliedLabel": "pulykafelsőcomb",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "csirkefilé",
+      "appliedLabel": "csirkefilé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "dada kalkun",
+      "appliedLabel": "dada kalkun",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "paha atas kalkun",
+      "appliedLabel": "paha atas kalkun",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filet ayam",
+      "appliedLabel": "filet ayam",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "petto di tacchino",
+      "appliedLabel": "petto di tacchino",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "sovracoscia di tacchino",
+      "appliedLabel": "sovracoscia di tacchino",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filetto di pollo",
+      "appliedLabel": "filetto di pollo",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "七面鳥の胸肉",
+      "appliedLabel": "七面鳥の胸肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "七面鳥の上もも肉",
+      "appliedLabel": "七面鳥の上もも肉",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "鶏肉のフィレ",
+      "appliedLabel": "鶏肉のフィレ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ಟರ್ಕಿ ಹಕ್ಕಿಯ ಎದೆ ಮಾಂಸ",
+      "appliedLabel": "ಟರ್ಕಿ ಹಕ್ಕಿಯ ಎದೆ ಮಾಂಸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ಟರ್ಕಿ ಹಕ್ಕಿಯ ತೊಡೆಯ ಮಾಂಸ",
+      "appliedLabel": "ಟರ್ಕಿ ಹಕ್ಕಿಯ ತೊಡೆಯ ಮಾಂಸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "ಚಿಕನ್ ಫಿಲೆ",
+      "appliedLabel": "ಚಿಕನ್ ಫಿಲೆ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "칠면조 가슴살",
+      "appliedLabel": "칠면조 가슴살",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "칠면조 넓적다리살",
+      "appliedLabel": "칠면조 넓적다리살",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "닭고기 필레",
+      "appliedLabel": "닭고기 필레",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "dada ayam belanda",
+      "appliedLabel": "dada ayam belanda",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "paha atas ayam belanda",
+      "appliedLabel": "paha atas ayam belanda",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filet ayam",
+      "appliedLabel": "filet ayam",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "टर्कीच्या छातीचे मांस",
+      "appliedLabel": "टर्कीच्या छातीचे मांस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "टर्कीच्या मांडीचे मांस",
+      "appliedLabel": "टर्कीच्या मांडीचे मांस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "चिकन फिले",
+      "appliedLabel": "चिकन फिले",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "kalkunbryst",
+      "appliedLabel": "kalkunbryst",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "kalkunoverlår",
+      "appliedLabel": "kalkunoverlår",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kyllingfilet",
+      "appliedLabel": "kyllingfilet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ଟର୍କି ପକ୍ଷୀର ଛାତି ମାଂସ",
+      "appliedLabel": "ଟର୍କି ପକ୍ଷୀର ଛାତି ମାଂସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ଟର୍କି ପକ୍ଷୀର ଜଙ୍ଘ ମାଂସ",
+      "appliedLabel": "ଟର୍କି ପକ୍ଷୀର ଜଙ୍ଘ ମାଂସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "ଚିକେନ୍ ଫିଲେ",
+      "appliedLabel": "ଚିକେନ୍ ଫିଲେ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "pierś z indyka",
+      "appliedLabel": "pierś z indyka",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "udo indyka, górna część nogi",
+      "appliedLabel": "udo indyka, górna część nogi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filet z kurczaka",
+      "appliedLabel": "filet z kurczaka",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "peito de peru",
+      "appliedLabel": "peito de peru",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "sobrecoxa de peru (parte superior da perna)",
+      "appliedLabel": "sobrecoxa de peru (parte superior da perna)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filete de frango",
+      "appliedLabel": "filete de frango",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "piept de curcan",
+      "appliedLabel": "piept de curcan",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "pulpă superioară de curcan",
+      "appliedLabel": "pulpă superioară de curcan",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "file de pui",
+      "appliedLabel": "file de pui",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "грудка индейки",
+      "appliedLabel": "грудка индейки",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "бедро индейки",
+      "appliedLabel": "бедро индейки",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "куриное филе",
+      "appliedLabel": "куриное филе",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "morčacie prsia",
+      "appliedLabel": "morčacie prsia",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "morčacie stehno, horný diel nohy",
+      "appliedLabel": "morčacie stehno, horný diel nohy",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kuracie filé",
+      "appliedLabel": "kuracie filé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "puranje prsi",
+      "appliedLabel": "puranje prsi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "puranje stegno, zgornji del noge",
+      "appliedLabel": "puranje stegno, zgornji del noge",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "piščančji file",
+      "appliedLabel": "piščančji file",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "pechuga de pavo",
+      "appliedLabel": "pechuga de pavo",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "contramuslo de pavo",
+      "appliedLabel": "contramuslo de pavo",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "filete de pollo",
+      "appliedLabel": "filete de pollo",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "kalkonbröst",
+      "appliedLabel": "kalkonbröst",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "kalkonlår, övre delen av benet",
+      "appliedLabel": "kalkonlår, övre delen av benet",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "kycklingfilé",
+      "appliedLabel": "kycklingfilé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ടർക്കിയുടെ നെഞ്ചിറച്ചി",
+      "appliedLabel": "ടർക്കിയുടെ നെഞ്ചിറച്ചി",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ടർക്കിയുടെ തുടയിറച്ചി",
+      "appliedLabel": "ടർക്കിയുടെ തുടയിറച്ചി",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "ചിക്കൻ ഫിലെ",
+      "appliedLabel": "ചിക്കൻ ഫിലെ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ਟਰਕੀ ਦੇ ਸੀਨੇ ਦਾ ਮਾਸ",
+      "appliedLabel": "ਟਰਕੀ ਦੇ ਸੀਨੇ ਦਾ ਮਾਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ਟਰਕੀ ਦੀ ਰਾਨ ਦਾ ਮਾਸ",
+      "appliedLabel": "ਟਰਕੀ ਦੀ ਰਾਨ ਦਾ ਮਾਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "ਚਿਕਨ ਫਿਲੇ",
+      "appliedLabel": "ਚਿਕਨ ਫਿਲੇ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "வான்கோழி மார்பிறைச்சி",
+      "appliedLabel": "வான்கோழி மார்பிறைச்சி",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "வான்கோழித் தொடை இறைச்சி",
+      "appliedLabel": "வான்கோழித் தொடை இறைச்சி",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "சிக்கன் ஃபிலே",
+      "appliedLabel": "சிக்கன் ஃபிலே",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "టర్కీ పక్షి ఛాతి మాంసం",
+      "appliedLabel": "టర్కీ పక్షి ఛాతి మాంసం",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "టర్కీ పక్షి తొడ మాంసం",
+      "appliedLabel": "టర్కీ పక్షి తొడ మాంసం",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "చికెన్ ఫిలే",
+      "appliedLabel": "చికెన్ ఫిలే",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "เนื้ออกไก่งวง",
+      "appliedLabel": "เนื้ออกไก่งวง",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "เนื้อสะโพกไก่งวง",
+      "appliedLabel": "เนื้อสะโพกไก่งวง",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "เนื้อไก่ฟิลเลต์",
+      "appliedLabel": "เนื้อไก่ฟิลเลต์",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "hindi göğsü",
+      "appliedLabel": "hindi göğsü",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "hindi üst but eti",
+      "appliedLabel": "hindi üst but eti",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "tavuk fileto",
+      "appliedLabel": "tavuk fileto",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "грудка індички",
+      "appliedLabel": "грудка індички",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "стегно індички",
+      "appliedLabel": "стегно індички",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "куряче філе",
+      "appliedLabel": "куряче філе",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "ٹرکی کے سینے کا گوشت",
+      "appliedLabel": "ٹرکی کے سینے کا گوشت",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "ٹرکی کی ران کا گوشت",
+      "appliedLabel": "ٹرکی کی ران کا گوشت",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "چکن فلے",
+      "appliedLabel": "چکن فلے",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-turkey-breast",
+      "source": "turkey breast",
+      "authoredLabel": "thịt ức gà tây",
+      "appliedLabel": "thịt ức gà tây",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-turkey-thigh",
+      "source": "turkey thigh",
+      "authoredLabel": "thịt đùi trên gà tây",
+      "appliedLabel": "thịt đùi trên gà tây",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-chicken-fillet",
+      "source": "chicken fillet",
+      "authoredLabel": "phi lê gà",
+      "appliedLabel": "phi lê gà",
+      "keptExistingReviewedLabel": false
+    }
+  ]
+}

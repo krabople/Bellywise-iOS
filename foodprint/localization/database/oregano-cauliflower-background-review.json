@@ -1,0 +1,609 @@
+{
+  "schema": 1,
+  "wholeBackgrounds": 86,
+  "method": "Complete frozen background statements translated directly. Scientific genus/species/family identifiers are retained verbatim; botanical classification does not assert an ingredient mixture, mint content, culinary equivalence, symptom or medical benefit. No manufacturer names or source IDs changed.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "الأوريغانو (Origanum vulgare) نبات مزهر من الفصيلة الشفوية (Lamiaceae)، وهي فصيلة النعناع."
+    },
+    {
+      "lang": "ar",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "القرنبيط واحد من عدة خضروات تنتمي إلى النوع Brassica oleracea ضمن جنس Brassica."
+    },
+    {
+      "lang": "bn",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ওরেগানো (Origanum vulgare) পুদিনা পরিবারের (Lamiaceae) একটি সপুষ্পক উদ্ভিদ।"
+    },
+    {
+      "lang": "bn",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "ফুলকপি Brassica গণের Brassica oleracea প্রজাতির অন্তর্ভুক্ত কয়েকটি সবজির একটি।"
+    },
+    {
+      "lang": "ca",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "L’orenga (Origanum vulgare) és una planta amb flor de la família de les lamiàcies (Lamiaceae), la família de la menta."
+    },
+    {
+      "lang": "ca",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "La coliflor és una de diverses hortalisses de l’espècie Brassica oleracea, del gènere Brassica."
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "牛至（Origanum vulgare）是唇形科（Lamiaceae，即薄荷所属的科）的一种开花植物。"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "花椰菜是芸薹属（Brassica）甘蓝种（Brassica oleracea）所包含的多种蔬菜之一。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "奧勒岡（Origanum vulgare）是唇形科（Lamiaceae，即薄荷所屬的科）的一種開花植物。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "花椰菜是蕓薹屬（Brassica）甘藍種（Brassica oleracea）所包含的多種蔬菜之一。"
+    },
+    {
+      "lang": "hr",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Origano (Origanum vulgare) cvjetnica je iz porodice usnača (Lamiaceae), kojoj pripada i metvica."
+    },
+    {
+      "lang": "hr",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Cvjetača je jedno od nekoliko povrća vrste Brassica oleracea iz roda Brassica."
+    },
+    {
+      "lang": "cs",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Dobromysl obecná neboli oregano (Origanum vulgare) je kvetoucí rostlina z čeledi hluchavkovitých (Lamiaceae), do níž patří i máta."
+    },
+    {
+      "lang": "cs",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Květák je jednou z několika zelenin druhu Brassica oleracea z rodu Brassica."
+    },
+    {
+      "lang": "da",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) er en blomsterplante i læbeblomstfamilien (Lamiaceae), som også omfatter mynte."
+    },
+    {
+      "lang": "da",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Blomkål er en af flere grøntsager af arten Brassica oleracea i slægten Brassica."
+    },
+    {
+      "lang": "nl",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) is een bloeiende plant uit de lipbloemenfamilie (Lamiaceae), waartoe ook munt behoort."
+    },
+    {
+      "lang": "nl",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Bloemkool is een van verschillende groenten van de soort Brassica oleracea binnen het geslacht Brassica."
+    },
+    {
+      "lang": "fi",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano eli mäkimeirami (Origanum vulgare) on kukkiva kasvi huulikukkaiskasvien heimossa (Lamiaceae), johon myös mintut kuuluvat."
+    },
+    {
+      "lang": "fi",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Kukkakaali on yksi useista vihanneksista, jotka kuuluvat Brassica-suvun lajiin Brassica oleracea."
+    },
+    {
+      "lang": "fr",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "L’origan (Origanum vulgare) est une plante à fleurs de la famille des Lamiacées (Lamiaceae), à laquelle appartient aussi la menthe."
+    },
+    {
+      "lang": "fr",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Le chou-fleur est l’un des nombreux légumes appartenant à l’espèce Brassica oleracea, du genre Brassica."
+    },
+    {
+      "lang": "de",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) ist eine Blütenpflanze aus der Familie der Lippenblütler (Lamiaceae), zu der auch die Minze gehört."
+    },
+    {
+      "lang": "de",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Blumenkohl ist eines von mehreren Gemüsen der Art Brassica oleracea aus der Gattung Brassica."
+    },
+    {
+      "lang": "el",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Η ρίγανη (Origanum vulgare) είναι ανθοφόρο φυτό της οικογένειας Lamiaceae, στην οποία ανήκει και η μέντα."
+    },
+    {
+      "lang": "el",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Το κουνουπίδι είναι ένα από διάφορα λαχανικά του είδους Brassica oleracea, του γένους Brassica."
+    },
+    {
+      "lang": "gu",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ઓરેગાનો (Origanum vulgare) ફુદીનાના કુળ (Lamiaceae)નો એક ફૂલધારી છોડ છે."
+    },
+    {
+      "lang": "gu",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "ફૂલકોબી Brassica વંશની Brassica oleracea પ્રજાતિમાં આવતાં અનેક શાકભાજીમાંનું એક છે."
+    },
+    {
+      "lang": "he",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "אורגנו (Origanum vulgare) הוא צמח פורח ממשפחת השפתניים (Lamiaceae), שאליה שייכת גם הנענע."
+    },
+    {
+      "lang": "he",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "כרובית היא אחד מכמה ירקות המשתייכים למין Brassica oleracea בסוג Brassica."
+    },
+    {
+      "lang": "hi",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ओरेगानो (Origanum vulgare) पुदीना परिवार (Lamiaceae) का एक फूलदार पौधा है।"
+    },
+    {
+      "lang": "hi",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "फूलगोभी Brassica वंश की Brassica oleracea प्रजाति में शामिल कई सब्ज़ियों में से एक है।"
+    },
+    {
+      "lang": "hu",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Az oregánó (Origanum vulgare) az árvacsalánfélék (Lamiaceae) családjába tartozó virágos növény; ebbe a családba tartozik a menta is."
+    },
+    {
+      "lang": "hu",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "A karfiol a Brassica nemzetség Brassica oleracea fajához tartozó többféle zöldség egyike."
+    },
+    {
+      "lang": "id",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) adalah tumbuhan berbunga dalam keluarga mint (Lamiaceae)."
+    },
+    {
+      "lang": "id",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Kembang kol adalah salah satu dari beberapa sayuran dalam spesies Brassica oleracea, genus Brassica."
+    },
+    {
+      "lang": "it",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "L’origano (Origanum vulgare) è una pianta da fiore della famiglia delle Lamiaceae, a cui appartiene anche la menta."
+    },
+    {
+      "lang": "it",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Il cavolfiore è uno dei diversi ortaggi della specie Brassica oleracea, del genere Brassica."
+    },
+    {
+      "lang": "ja",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "オレガノ（Origanum vulgare）は、ミントも属するシソ科（Lamiaceae）の花を咲かせる植物です。"
+    },
+    {
+      "lang": "ja",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "カリフラワーは、アブラナ属（Brassica）の種 Brassica oleracea に含まれる複数の野菜の一つです。"
+    },
+    {
+      "lang": "kn",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ಓರೆಗಾನೊ (Origanum vulgare) ಪುದೀನಾ ಕುಟುಂಬದ (Lamiaceae) ಹೂಬಿಡುವ ಸಸ್ಯವಾಗಿದೆ."
+    },
+    {
+      "lang": "kn",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "ಹೂಕೋಸು Brassica ಕುಲದ Brassica oleracea ಪ್ರಭೇದಕ್ಕೆ ಸೇರಿದ ಹಲವು ತರಕಾರಿಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ."
+    },
+    {
+      "lang": "ko",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "오레가노(Origanum vulgare)는 민트도 속하는 꿀풀과(Lamiaceae)의 꽃피는 식물입니다."
+    },
+    {
+      "lang": "ko",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "콜리플라워는 배추속(Brassica)의 종 Brassica oleracea에 속하는 여러 채소 중 하나입니다."
+    },
+    {
+      "lang": "ms",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) ialah tumbuhan berbunga dalam keluarga pudina (Lamiaceae)."
+    },
+    {
+      "lang": "ms",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Bunga kubis ialah salah satu daripada beberapa sayuran dalam spesies Brassica oleracea, genus Brassica."
+    },
+    {
+      "lang": "mr",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ओरेगॅनो (Origanum vulgare) ही पुदिन्याच्या कुळातील (Lamiaceae) फुलणारी वनस्पती आहे."
+    },
+    {
+      "lang": "mr",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "फुलकोबी ही Brassica वंशाच्या Brassica oleracea प्रजातीतील अनेक भाज्यांपैकी एक आहे."
+    },
+    {
+      "lang": "no",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) er en blomsterplante i leppeblomstfamilien (Lamiaceae), som også omfatter mynte."
+    },
+    {
+      "lang": "no",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Blomkål er en av flere grønnsaker av arten Brassica oleracea i slekten Brassica."
+    },
+    {
+      "lang": "or",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ଓରେଗାନୋ (Origanum vulgare) ପୋଦିନା ପରିବାର (Lamiaceae)ର ଏକ ଫୁଲ ଫୁଟୁଥିବା ଉଦ୍ଭିଦ।"
+    },
+    {
+      "lang": "or",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "ଫୁଲକୋବି Brassica ଗଣର Brassica oleracea ପ୍ରଜାତିର ଅନେକ ପନିପରିବା ମଧ୍ୟରୁ ଗୋଟିଏ।"
+    },
+    {
+      "lang": "pl",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) jest rośliną kwitnącą z rodziny jasnotowatych (Lamiaceae), do której należy także mięta."
+    },
+    {
+      "lang": "pl",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Kalafior jest jednym z kilku warzyw należących do gatunku Brassica oleracea z rodzaju Brassica."
+    },
+    {
+      "lang": "pt",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Os orégãos (Origanum vulgare) são uma planta com flor da família das Lamiáceas (Lamiaceae), à qual também pertence a hortelã."
+    },
+    {
+      "lang": "pt",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "A couve-flor é uma de várias hortaliças da espécie Brassica oleracea, do género Brassica."
+    },
+    {
+      "lang": "ro",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) este o plantă cu flori din familia mentei (Lamiaceae)."
+    },
+    {
+      "lang": "ro",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Conopida este una dintre mai multe legume din specia Brassica oleracea, genul Brassica."
+    },
+    {
+      "lang": "ru",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Душица обыкновенная, или орегано (Origanum vulgare), — цветковое растение семейства яснотковых (Lamiaceae), к которому относится и мята."
+    },
+    {
+      "lang": "ru",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Цветная капуста — один из нескольких овощей, относящихся к виду Brassica oleracea рода Brassica."
+    },
+    {
+      "lang": "sk",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) je kvitnúca rastlina z čeľade hluchavkovitých (Lamiaceae), do ktorej patrí aj mäta."
+    },
+    {
+      "lang": "sk",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Karfiol je jednou z viacerých zelenín druhu Brassica oleracea z rodu Brassica."
+    },
+    {
+      "lang": "sl",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Origano (Origanum vulgare) je cvetnica iz družine ustnatic (Lamiaceae), v katero spada tudi meta."
+    },
+    {
+      "lang": "sl",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Cvetača je ena od več vrtnin vrste Brassica oleracea iz rodu Brassica."
+    },
+    {
+      "lang": "es",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "El orégano (Origanum vulgare) es una planta con flores de la familia de la menta (Lamiaceae)."
+    },
+    {
+      "lang": "es",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "La coliflor es una de varias hortalizas de la especie Brassica oleracea, del género Brassica."
+    },
+    {
+      "lang": "sv",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) är en blomväxt i familjen kransblommiga växter (Lamiaceae), där även mynta ingår."
+    },
+    {
+      "lang": "sv",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Blomkål är en av flera grönsaker av arten Brassica oleracea i släktet Brassica."
+    },
+    {
+      "lang": "ml",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ഒറിഗാനോ (Origanum vulgare) പുതിനയുടെ കുടുംബമായ Lamiaceae-യിൽപ്പെട്ട പൂക്കുന്ന ഒരു സസ്യമാണ്."
+    },
+    {
+      "lang": "ml",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Brassica ജനുസ്സിലെ Brassica oleracea സ്പീഷീസിൽപ്പെടുന്ന പല പച്ചക്കറികളിലൊന്നാണ് കോളിഫ്ലവർ."
+    },
+    {
+      "lang": "pa",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ਓਰੇਗਾਨੋ (Origanum vulgare) ਪੁਦੀਨੇ ਦੇ ਪਰਿਵਾਰ (Lamiaceae) ਦਾ ਇੱਕ ਫੁੱਲਦਾਰ ਬੂਟਾ ਹੈ।"
+    },
+    {
+      "lang": "pa",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "ਫੁੱਲ ਗੋਭੀ Brassica ਵੰਸ਼ ਦੀ Brassica oleracea ਪ੍ਰਜਾਤੀ ਦੀਆਂ ਕਈ ਸਬਜ਼ੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    },
+    {
+      "lang": "ta",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ஓரிகானோ (Origanum vulgare), புதினாவும் அடங்கும் Lamiaceae குடும்பத்தைச் சேர்ந்த பூக்கும் தாவரமாகும்."
+    },
+    {
+      "lang": "ta",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Brassica பேரினத்தின் Brassica oleracea சிற்றினத்தில் அடங்கும் பல காய்கறிகளில் காலிஃபிளவரும் ஒன்றாகும்."
+    },
+    {
+      "lang": "te",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ఒరేగానో (Origanum vulgare) పుదీనా కుటుంబానికి (Lamiaceae) చెందిన పుష్పించే మొక్క."
+    },
+    {
+      "lang": "te",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Brassica ప్రజాతిలోని Brassica oleracea జాతికి చెందిన అనేక కూరగాయల్లో కాలీఫ్లవర్ ఒకటి."
+    },
+    {
+      "lang": "th",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "ออริกาโน (Origanum vulgare) เป็นพืชมีดอกในวงศ์กะเพรา (Lamiaceae) ซึ่งเป็นวงศ์เดียวกับมินต์"
+    },
+    {
+      "lang": "th",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "กะหล่ำดอกเป็นผักชนิดหนึ่งในบรรดาผักหลายชนิดที่อยู่ในชนิด Brassica oleracea ของสกุล Brassica"
+    },
+    {
+      "lang": "tr",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare), naneyi de içeren ballıbabagiller (Lamiaceae) familyasından çiçekli bir bitkidir."
+    },
+    {
+      "lang": "tr",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Karnabahar, Brassica cinsinin Brassica oleracea türüne ait çeşitli sebzelerden biridir."
+    },
+    {
+      "lang": "uk",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Материнка звичайна, або орегано (Origanum vulgare), — квіткова рослина родини глухокропивових (Lamiaceae), до якої також належить м’ята."
+    },
+    {
+      "lang": "uk",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Цвітна капуста — один із кількох овочів виду Brassica oleracea роду Brassica."
+    },
+    {
+      "lang": "ur",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "اوریگانو (Origanum vulgare) پودینے کے خاندان (Lamiaceae) کا ایک پھول دار پودا ہے۔"
+    },
+    {
+      "lang": "ur",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "پھول گوبھی Brassica جنس کی Brassica oleracea نوع کی کئی سبزیوں میں سے ایک ہے۔"
+    },
+    {
+      "lang": "vi",
+      "key": "d:oregano",
+      "name": "Oregano",
+      "source": "Oregano (Origanum vulgare) is a flowering plant in the mint family (Lamiaceae).",
+      "label": "Oregano (Origanum vulgare) là một loài thực vật có hoa thuộc họ bạc hà (Lamiaceae)."
+    },
+    {
+      "lang": "vi",
+      "key": "d:cauliflower",
+      "name": "Cauliflower",
+      "source": "CAULIFLOWER is one of several vegetables in the species Brassica oleracea in the genus Brassica",
+      "label": "Súp lơ là một trong nhiều loại rau thuộc loài Brassica oleracea trong chi Brassica."
+    }
+  ]
+}

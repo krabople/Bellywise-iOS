@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Finite explicitly named vegetable-part source fields only: potato/sweet-potato inner flesh, potato flesh+peel or peel only, zucchini includes peel. No animal flesh/poultry skin mapped to vegetable peel; no botanical stem-vs-root assumption, peeling/cooking method, portions, nutrient or person-consumption confirmation inferred. All other preparation/salt/skin-baking qualifiers remain required. No IDs, ingredient/exposure graph or scanned-text parsing changes.",
+  "mappings": [
+    {
+      "prefix": "squash, summer, zucchini",
+      "field": "includes skin",
+      "term": "includesVegetablePeel"
+    },
+    {
+      "prefix": "sweet potato",
+      "field": "flesh",
+      "term": "vegetableFlesh"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "flesh and skin",
+      "term": "vegetableFleshAndPeel"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "flesh",
+      "term": "vegetableFlesh"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "skin only",
+      "term": "vegetablePeelOnly"
+    }
+  ]
+}

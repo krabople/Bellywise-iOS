@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "method": "Three complete source prefixes, with frozen native milk/yogurt identities and existing chocolate/strawberry/frozen captions. Generic catalogue names only, no OCR extraction, recipe guesses, nutrients or exposure changes. Unknown remaining qualifiers reject the entire rendering.",
+  "definitions": [
+    [
+      "chocolate milk",
+      "milk",
+      "i:milk",
+      "Milk",
+      [
+        "chocolate"
+      ]
+    ],
+    [
+      "strawberry milk",
+      "milk",
+      "i:milk",
+      "Milk",
+      [
+        {
+          "ingredientRecord": "i:strawberry",
+          "recordName": "Strawberries"
+        }
+      ]
+    ],
+    [
+      "frozen yogurt",
+      "yogurt",
+      null,
+      null,
+      [
+        "frozen"
+      ]
+    ]
+  ],
+  "sourceRows": [
+    {
+      "key": "m:chocolate milk nfs",
+      "name": "chocolate milk nfs",
+      "source": "Chocolate milk, NFS"
+    },
+    {
+      "key": "m:chocolate milk whole",
+      "name": "chocolate milk whole",
+      "source": "Chocolate milk, whole"
+    },
+    {
+      "key": "m:chocolate milk reduced fat 2",
+      "name": "chocolate milk reduced fat 2",
+      "source": "Chocolate milk, reduced fat (2%)"
+    },
+    {
+      "key": "m:chocolate milk fat free skim",
+      "name": "chocolate milk fat free skim",
+      "source": "Chocolate milk, fat free (skim)"
+    },
+    {
+      "key": "m:chocolate milk low fat 1",
+      "name": "chocolate milk low fat 1",
+      "source": "Chocolate milk, low fat (1%)"
+    },
+    {
+      "key": "m:chocolate milk reduced sugar nfs",
+      "name": "chocolate milk reduced sugar nfs",
+      "source": "Chocolate milk, reduced sugar, NFS"
+    },
+    {
+      "key": "m:chocolate milk reduced sugar whole",
+      "name": "chocolate milk reduced sugar whole",
+      "source": "Chocolate milk, reduced sugar, whole"
+    },
+    {
+      "key": "m:chocolate milk reduced sugar reduced fat 2",
+      "name": "chocolate milk reduced sugar reduced fat 2",
+      "source": "Chocolate milk, reduced sugar, reduced fat (2%)"
+    },
+    {
+      "key": "m:chocolate milk reduced sugar low fat 1",
+      "name": "chocolate milk reduced sugar low fat 1",
+      "source": "Chocolate milk, reduced sugar, low fat (1%)"
+    },
+    {
+      "key": "m:chocolate milk reduced sugar fat free skim",
+      "name": "chocolate milk reduced sugar fat free skim",
+      "source": "Chocolate milk, reduced sugar, fat free (skim)"
+    },
+    {
+      "key": "m:strawberry milk nfs",
+      "name": "strawberry milk nfs",
+      "source": "Strawberry milk, NFS"
+    },
+    {
+      "key": "m:strawberry milk whole",
+      "name": "strawberry milk whole",
+      "source": "Strawberry milk, whole"
+    },
+    {
+      "key": "m:strawberry milk reduced fat 2",
+      "name": "strawberry milk reduced fat 2",
+      "source": "Strawberry milk, reduced fat (2%)"
+    },
+    {
+      "key": "m:strawberry milk low fat 1",
+      "name": "strawberry milk low fat 1",
+      "source": "Strawberry milk, low fat (1%)"
+    },
+    {
+      "key": "m:strawberry milk fat free skim",
+      "name": "strawberry milk fat free skim",
+      "source": "Strawberry milk, fat free  (skim)"
+    },
+    {
+      "key": "m:strawberry milk reduced sugar",
+      "name": "strawberry milk reduced sugar",
+      "source": "Strawberry milk, reduced sugar"
+    },
+    {
+      "key": "m:frozen yogurt nfs",
+      "name": "frozen yogurt nfs",
+      "source": "Frozen yogurt, NFS"
+    },
+    {
+      "key": "m:frozen yogurt vanilla",
+      "name": "frozen yogurt vanilla",
+      "source": "Frozen yogurt, vanilla"
+    },
+    {
+      "key": "m:frozen yogurt chocolate",
+      "name": "frozen yogurt chocolate",
+      "source": "Frozen yogurt, chocolate"
+    },
+    {
+      "key": "m:frozen yogurt soft serve vanilla",
+      "name": "frozen yogurt soft serve vanilla",
+      "source": "Frozen yogurt, soft serve, vanilla"
+    },
+    {
+      "key": "m:frozen yogurt soft serve chocolate",
+      "name": "frozen yogurt soft serve chocolate",
+      "source": "Frozen yogurt, soft serve, chocolate"
+    }
+  ]
+}

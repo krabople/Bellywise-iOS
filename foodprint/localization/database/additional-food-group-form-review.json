@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "candidateSha256": "66af68bccd9822184c912921a2954b828f600f3dcec1d9a4d3d01a2347f842dd",
+  "reviewedGroups": 15,
+  "method": "Fifteen explicitly reviewed complete food-group names using existing closed native ingredient-form vocabulary and frozen actual ingredient roots. Same whole material and form; no ingredient/exposure merge, no runtime parsing. Curry paste/powder, frying oil, concentration attachment, bergamot plant ambiguity and mustard condiment/seed ambiguity excluded. Source root required in each language; unknown native roots remain held. Existing743-record original candidate hash/snapshot unchanged, these additions have their own pinned review.",
+  "rows": [
+    {
+      "key": "g:wheat flour",
+      "kind": "group",
+      "name": "wheat flour",
+      "source": "wheat flour",
+      "baseRecord": "i:wheat",
+      "recordName": "Wheat",
+      "recordSource": "Wheat",
+      "form": "flour"
+    },
+    {
+      "key": "g:rapeseed oil",
+      "kind": "group",
+      "name": "rapeseed oil",
+      "source": "rapeseed oil",
+      "baseRecord": "i:off-rapeseed",
+      "recordName": "rapeseed",
+      "recordSource": "rapeseed",
+      "form": "oil"
+    },
+    {
+      "key": "g:rice flour",
+      "kind": "group",
+      "name": "rice flour",
+      "source": "rice flour",
+      "baseRecord": "i:rice",
+      "recordName": "Rice",
+      "recordSource": "Rice",
+      "form": "flour"
+    },
+    {
+      "key": "g:cocoa powder",
+      "kind": "group",
+      "name": "cocoa powder",
+      "source": "cocoa powder",
+      "baseRecord": "i:cocoa",
+      "recordName": "Cocoa",
+      "recordSource": "Cocoa",
+      "form": "powder"
+    },
+    {
+      "key": "g:sunflower oil",
+      "kind": "group",
+      "name": "sunflower oil",
+      "source": "sunflower oil",
+      "baseRecord": "i:off-sunflower",
+      "recordName": "sunflower",
+      "recordSource": "sunflower",
+      "form": "oil"
+    },
+    {
+      "key": "g:lemon juice",
+      "kind": "group",
+      "name": "lemon juice",
+      "source": "lemon juice",
+      "baseRecord": "i:lemon",
+      "recordName": "Lemon",
+      "recordSource": "Lemon",
+      "form": "juice"
+    },
+    {
+      "key": "g:malt extract",
+      "kind": "group",
+      "name": "malt extract",
+      "source": "malt extract",
+      "baseRecord": "i:off-malt",
+      "recordName": "malt",
+      "recordSource": "malt",
+      "form": "extract"
+    },
+    {
+      "key": "g:coconut oil",
+      "kind": "group",
+      "name": "coconut oil",
+      "source": "coconut oil",
+      "baseRecord": "i:coconut",
+      "recordName": "Coconut",
+      "recordSource": "Coconut",
+      "form": "oil"
+    },
+    {
+      "key": "g:chicory fibre",
+      "kind": "group",
+      "name": "chicory fibre",
+      "source": "chicory fibre",
+      "baseRecord": "i:off-chicory",
+      "recordName": "chicory",
+      "recordSource": "chicory",
+      "form": "fibre"
+    },
+    {
+      "key": "g:whey powder",
+      "kind": "group",
+      "name": "whey powder",
+      "source": "whey powder",
+      "baseRecord": "i:whey",
+      "recordName": "Whey",
+      "recordSource": "Whey",
+      "form": "powder"
+    },
+    {
+      "key": "g:wholemeal rye flakes",
+      "kind": "group",
+      "name": "wholemeal rye flakes",
+      "source": "wholemeal rye flakes",
+      "baseRecord": "i:off-wholemeal-rye",
+      "recordName": "wholemeal rye",
+      "recordSource": "wholemeal rye",
+      "form": "flakes"
+    },
+    {
+      "key": "g:potato starch",
+      "kind": "group",
+      "name": "potato starch",
+      "source": "potato starch",
+      "baseRecord": "i:potato",
+      "recordName": "Potato",
+      "recordSource": "Potato",
+      "form": "starch"
+    },
+    {
+      "key": "g:tapioca starch",
+      "kind": "group",
+      "name": "tapioca starch",
+      "source": "tapioca starch",
+      "baseRecord": "i:tapioca",
+      "recordName": "Tapioca",
+      "recordSource": "Tapioca",
+      "form": "starch"
+    },
+    {
+      "key": "g:milk powder",
+      "kind": "group",
+      "name": "milk powder",
+      "source": "milk powder",
+      "baseRecord": "i:milk",
+      "recordName": "Milk",
+      "recordSource": "Milk",
+      "form": "powder"
+    },
+    {
+      "key": "g:whole wheat flour",
+      "kind": "group",
+      "name": "whole wheat flour",
+      "source": "whole wheat flour",
+      "baseRecord": "i:off-whole-wheat",
+      "recordName": "whole wheat",
+      "recordSource": "whole wheat",
+      "form": "flour"
+    }
+  ]
+}

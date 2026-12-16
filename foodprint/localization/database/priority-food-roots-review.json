@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "method": "Whole reviewed root names. Turkey means poultry meat, veal means calf meat, green bean means edible pods, mustard greens means leaves; no species merging or recipe ingredient inference.",
+  "rows": [
+    [
+      "sl",
+      "i:turkey",
+      "Turkey",
+      "puranje meso"
+    ],
+    [
+      "ms",
+      "i:turkey",
+      "Turkey",
+      "daging ayam belanda"
+    ],
+    [
+      "sk",
+      "i:off-veal",
+      "veal",
+      "teľacie mäso"
+    ],
+    [
+      "ms",
+      "i:off-veal",
+      "veal",
+      "daging anak lembu"
+    ],
+    [
+      "th",
+      "i:off-veal",
+      "veal",
+      "เนื้อลูกวัว"
+    ],
+    [
+      "vi",
+      "i:off-veal",
+      "veal",
+      "thịt bê"
+    ],
+    [
+      "ml",
+      "i:off-asparagus",
+      "asparagus",
+      "അസ്പാരഗസ്"
+    ],
+    [
+      "sk",
+      "i:off-green-bean",
+      "green bean",
+      "zelené fazuľové struky"
+    ],
+    [
+      "no",
+      "i:off-okra",
+      "okra",
+      "okra"
+    ],
+    [
+      "sk",
+      "i:off-okra",
+      "okra",
+      "okra"
+    ],
+    [
+      "hu",
+      "i:off-okra",
+      "okra",
+      "okra"
+    ],
+    [
+      "id",
+      "i:off-beetroot",
+      "beetroot",
+      "bit merah"
+    ],
+    [
+      "id",
+      "i:off-okra",
+      "okra",
+      "okra"
+    ],
+    [
+      "kn",
+      "i:off-beetroot",
+      "beetroot",
+      "ಬೀಟ್ರೂಟ್"
+    ],
+    [
+      "ml",
+      "i:off-beetroot",
+      "beetroot",
+      "ബീറ്റ്റൂട്ട്"
+    ],
+    [
+      "mr",
+      "i:off-beetroot",
+      "beetroot",
+      "बीट"
+    ],
+    [
+      "pa",
+      "i:off-beetroot",
+      "beetroot",
+      "ਚੁਕੰਦਰ"
+    ],
+    [
+      "ur",
+      "i:off-okra",
+      "okra",
+      "بھنڈی"
+    ],
+    [
+      "es",
+      "i:off-mustard-greens",
+      "mustard greens",
+      "hojas de mostaza"
+    ],
+    [
+      "it",
+      "i:off-mustard-greens",
+      "mustard greens",
+      "foglie di senape"
+    ]
+  ]
+}

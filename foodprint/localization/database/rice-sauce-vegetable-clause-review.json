@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Complete finite rice/mixed-meal descriptors. Preserves and/or rather than requiring both cheese+cream or tomato+tomato sauce. Carrots and dark-green vegetables remain separately included where explicitly named; other vegetables not replaced by a species. Soy-based sauce is not forced to one soy-sauce product, gluten-free status or recipe. No-potato caption is not starch-free or allergy-free. Unknown ingredients/qualifiers remain held; no recipe, ingredient/exposure or OCR changes.",
+  "mappings": [
+    {
+      "prefix": "beef",
+      "field": "soy-based sauce",
+      "value": "soyBasedSauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes",
+      "value": [
+        "mixedVegetablesInclude",
+        "withoutPotatoes"
+      ]
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes",
+      "value": [
+        "mixedVegetablesExclude",
+        "withoutPotatoes"
+      ]
+    },
+    {
+      "prefix": "pork",
+      "field": "soy-base sauce",
+      "value": "soyBasedSauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes",
+      "value": [
+        "mixedVegetablesInclude",
+        "withoutPotatoes"
+      ]
+    },
+    {
+      "prefix": "pork",
+      "field": "soy-based sauce",
+      "value": "soyBasedSauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables, excluding carrots, broccoli, and dark-green leafy; no potatoes",
+      "value": [
+        "mixedVegetablesExclude",
+        "withoutPotatoes"
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with dark green vegetables",
+      "value": "darkGreenVegetables"
+    },
+    {
+      "prefix": "rice",
+      "field": "with carrots and tomatoes and/or tomato-based sauce",
+      "value": [
+        {
+          "ingredientRecord": "i:carrot",
+          "recordName": "Carrot",
+          "prefixTerm": "includes"
+        },
+        "tomatoesAndOrTomatoSauce"
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with dark green vegetables and tomatoes and/or tomato-based sauce",
+      "value": [
+        "darkGreenVegetables",
+        "tomatoesAndOrTomatoSauce"
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with carrots and dark green vegetables",
+      "value": [
+        {
+          "ingredientRecord": "i:carrot",
+          "recordName": "Carrot",
+          "prefixTerm": "includes"
+        },
+        "darkGreenVegetables"
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with other vegetables",
+      "value": "otherVegetables"
+    },
+    {
+      "prefix": "rice",
+      "field": "with cheese and/or cream based sauce",
+      "value": "cheeseAndOrCreamSauce"
+    },
+    {
+      "prefix": "rice",
+      "field": "with soy-based sauce",
+      "value": "soyBasedSauce"
+    },
+    {
+      "prefix": "rice",
+      "field": "cheese and/or cream based sauce",
+      "value": "cheeseAndOrCreamSauce"
+    },
+    {
+      "prefix": "rice",
+      "field": "soy-based sauce",
+      "value": "soyBasedSauce"
+    }
+  ]
+}

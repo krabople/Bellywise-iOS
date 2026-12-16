@@ -1,0 +1,4787 @@
+{
+  "schema": 1,
+  "candidateSha256": "51e02b9cbd1ff70999c5ca909d77ff5953962915c99108fb4537b87304b09652",
+  "method": "Reviewed whole-source native reuse, frozen to each food owner and its equivalent aliases. Root corrections applied before snapshot. Group-name transfers and six unresolved terminology cases held. No partial words, brands, free-from claims, identity merges or source qualifier omissions.",
+  "selected": [
+    {
+      "language": "es",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "aceite de germen de trigo",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "aceite de germen de trigo"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "sumo de aipo",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "sumo de aipo"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "sumo de aipo"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "óleo de amêndoa",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "óleo de amêndoa"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "óleo de gérmen de trigo",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "óleo de gérmen de trigo"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "farinha de batata",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "farinha de batata"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "pó de tomate",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "pó de tomate"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "farinha de milhete",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "farinha de milhete"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "farinha de milhete"
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "olio di germe di grano",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "olio di germe di grano"
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "polvere di pomodoro",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "polvere di pomodoro"
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Selleri · juice",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Selleri · juice"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Selleri · juice"
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "Safrantistel · olje",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "Safrantistel · olje"
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "hvetekim · olje",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "hvetekim · olje"
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "tomat · pulver",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "tomat · pulver"
+        }
+      ]
+    },
+    {
+      "language": "no",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "hirse · mel",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "hirse · mel"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "hirse · mel"
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Selleri · juice",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Selleri · juice"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Selleri · juice"
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "Safflor · olja",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "Safflor · olja"
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "vetegroddar, kornets groddel · olja",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "vetegroddar, kornets groddel · olja"
+        }
+      ]
+    },
+    {
+      "language": "sv",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "hirs · mjöl",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "hirs · mjöl"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "hirs · mjöl"
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "zarodki pszenne · olej",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "zarodki pszenne · olej"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "Mandľa · pasta",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "Mandľa · pasta"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "Mandľa · pasta"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Zeler voňavý · šťava",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Zeler voňavý · šťava"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Zeler voňavý · šťava"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "Mandľa · olej",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "Mandľa · olej"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "vlašské orechy · olej",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "vlašské orechy · olej"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "pšeničné klíčky, zárodok zrna · olej",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "pšeničné klíčky, zárodok zrna · olej"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "zemiak · múka",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "zemiak · múka"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "paradajky · prášok",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "paradajky · prášok"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "proso · múka",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "proso · múka"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "proso · múka"
+        }
+      ]
+    },
+    {
+      "language": "sk",
+      "key": "m:okara",
+      "name": "okara",
+      "source": "Okara",
+      "aliasSources": {
+        "okara": "Okara"
+      },
+      "label": "okara",
+      "donors": [
+        {
+          "key": "i:off-okara",
+          "name": "Okara",
+          "source": "Okara",
+          "label": "okara"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "mandlji · pasta",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "mandlji · pasta"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "mandlji · pasta"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Navadna zelena · sok",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Navadna zelena · sok"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Navadna zelena · sok"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "bombažno seme · olje",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "bombažno seme · olje"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "bombažno seme · olje"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "pšenični kalčki, kalček v zrnu · olje",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "pšenični kalčki, kalček v zrnu · olje"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "krompir · moka",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "krompir · moka"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "paradižnik · prah",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "paradižnik · prah"
+        }
+      ]
+    },
+    {
+      "language": "sl",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "proso · moka",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "proso · moka"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "proso · moka"
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Zeller · lé",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Zeller · lé"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Zeller · lé"
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "búzacsíra, a mag csírarésze · olaj",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "búzacsíra, a mag csírarésze · olaj"
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "burgonya · liszt",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "burgonya · liszt"
+        }
+      ]
+    },
+    {
+      "language": "hu",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "paradicsom · por",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "paradicsom · por"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Țelină · suc",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Țelină · suc"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Țelină · suc"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "nucă · ulei",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "nucă · ulei"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "germeni de grâu, embrionul bobului · ulei",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "germeni de grâu, embrionul bobului · ulei"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "cartof · făină",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "cartof · făină"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "roșii pudră",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "roșii pudră"
+        }
+      ]
+    },
+    {
+      "language": "ro",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "mei · făină",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "mei · făină"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "mei · făină"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Kereviz · öz suyu",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Kereviz · öz suyu"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Kereviz · öz suyu"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "ceviz · yağ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "ceviz · yağ"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "buğday ruşeymi · yağ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "buğday ruşeymi · yağ"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "patates · un",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "patates · un"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "domates · toz",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "domates · toz"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "darı · un",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "darı · un"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "darı · un"
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "καρυδέλαιο",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "καρυδέλαιο"
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "φύτρο του κόκκου του σιταριού · έλαιο",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "φύτρο του κόκκου του σιταριού · έλαιο"
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "πατάτα · αλεύρι",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "πατάτα · αλεύρι"
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ντομάτα σε σκόνη",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ντομάτα σε σκόνη"
+        }
+      ]
+    },
+    {
+      "language": "el",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "κεχρί · αλεύρι",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "κεχρί · αλεύρι"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "κεχρί · αλεύρι"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Сельдерей пахучий · сок",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Сельдерей пахучий · сок"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Сельдерей пахучий · сок"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "зародыш пшеничного зерна · масло",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "зародыш пшеничного зерна · масло"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "картофель · мука",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "картофель · мука"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "томат · порошок",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "томат · порошок"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "пшено · мука",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "пшено · мука"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "пшено · мука"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "мигдаль · паста",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "мигдаль · паста"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "мигдаль · паста"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "селера · сік",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "селера · сік"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "селера · сік"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "зародок пшеничної зернівки · олія",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "зародок пшеничної зернівки · олія"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "картопля · борошно",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "картопля · борошно"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "помідор · порошок",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "помідор · порошок"
+        }
+      ]
+    },
+    {
+      "language": "uk",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "пшоно · борошно",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "пшоно · борошно"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "пшоно · борошно"
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "שמן חריע",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "שמן חריע"
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "שמן אגוזי מלך",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "שמן אגוזי מלך"
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "שמן נבט חיטה, העובר שבגרגר",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "שמן נבט חיטה, העובר שבגרגר"
+        }
+      ]
+    },
+    {
+      "language": "he",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "אבקה עגבנייה",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "אבקה עגבנייה"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "セロリジュース",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "セロリジュース"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "セロリジュース"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "アーモンド油",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "アーモンド油"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "小麦胚芽油",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "小麦胚芽油"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ジャガイモ粉",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ジャガイモ粉"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "トマト粉末",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "トマト粉末"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ミレット粉",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ミレット粉"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ミレット粉"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "아몬드 페이스트",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "아몬드 페이스트"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "아몬드 페이스트"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "셀러리 주스",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "셀러리 주스"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "셀러리 주스"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "아몬드 오일",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "아몬드 오일"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "밀 배아 오일",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "밀 배아 오일"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "감자 가루",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "감자 가루"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "토마토 분말",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "토마토 분말"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "밀릿 가루",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "밀릿 가루"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "밀릿 가루"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "buah badam · pasta",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "buah badam · pasta"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "buah badam · pasta"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Seledri · sari",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Seledri · sari"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Seledri · sari"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "buah badam · minyak",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "buah badam · minyak"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "lembaga biji gandum · minyak",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "lembaga biji gandum · minyak"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "kentang · tepung",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "kentang · tepung"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "tomat · bubuk",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "tomat · bubuk"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "milet · tepung",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "milet · tepung"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "milet · tepung"
+        }
+      ]
+    },
+    {
+      "language": "id",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "Vanili · ekstrak",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "Vanili · ekstrak"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "Vanili · ekstrak"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "badam · pes",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "badam · pes"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "badam · pes"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "badam · minyak",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "badam · minyak"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "biji kapas · minyak",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "biji kapas · minyak"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "biji kapas · minyak"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "jauzah · minyak",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "jauzah · minyak"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "germa biji gandum · minyak",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "germa biji gandum · minyak"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "kentang · tepung",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "kentang · tepung"
+        }
+      ]
+    },
+    {
+      "language": "ms",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "rangam · serbuk",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "rangam · serbuk"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "อัลมอนด์ · เพสต์",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "อัลมอนด์ · เพสต์"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "อัลมอนด์ · เพสต์"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "ขึ้นฉ่าย · น้ำคั้น",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ขึ้นฉ่าย · น้ำคั้น"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ขึ้นฉ่าย · น้ำคั้น"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "อัลมอนด์ · น้ำมัน",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "อัลมอนด์ · น้ำมัน"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "จมูกข้าวสาลี · น้ำมัน",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "จมูกข้าวสาลี · น้ำมัน"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "มันฝรั่ง · แป้ง",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "มันฝรั่ง · แป้ง"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "มะเขือเทศ · ผง",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "มะเขือเทศ · ผง"
+        }
+      ]
+    },
+    {
+      "language": "th",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "วานิลลา · สารสกัด",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "วานิลลา · สารสกัด"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "วานิลลา · สารสกัด"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "hạnh nhân · dạng nhão",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "hạnh nhân · dạng nhão"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "hạnh nhân · dạng nhão"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Cần tây · nước ép",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Cần tây · nước ép"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Cần tây · nước ép"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "hạnh nhân · dầu",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "hạnh nhân · dầu"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "hạt bông · dầu",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "hạt bông · dầu"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "hạt bông · dầu"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "Hồng hoa · dầu",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "Hồng hoa · dầu"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "quả óc chó · dầu",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "quả óc chó · dầu"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "mầm phôi trong hạt lúa mì · dầu",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "mầm phôi trong hạt lúa mì · dầu"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "củ khoai tây · bột",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "củ khoai tây · bột"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "cà chua · bột",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "cà chua · bột"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "kê · bột",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "kê · bột"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "kê · bột"
+        }
+      ]
+    },
+    {
+      "language": "vi",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "va ni · chiết xuất",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "va ni · chiết xuất"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "va ni · chiết xuất"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "बादाम का पेस्ट",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "बादाम का पेस्ट"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "बादाम का पेस्ट"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "बादाम का तेल",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "बादाम का तेल"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "अखरोट का तेल",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "अखरोट का तेल"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "गेहूँ के दाने का भ्रूण भाग का तेल",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "गेहूँ के दाने का भ्रूण भाग का तेल"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "आलू का आटा",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "आलू का आटा"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "टमाटर का पाउडर",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "टमाटर का पाउडर"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "मिलेट अनाज का आटा",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "मिलेट अनाज का आटा"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "मिलेट अनाज का आटा"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:orange juice",
+      "name": "orange juice",
+      "source": "orange juice",
+      "aliasSources": {
+        "orange juice": "orange juice"
+      },
+      "label": "સંતરુનો રસ",
+      "donors": [
+        {
+          "key": "i:off-orange-juice",
+          "name": "orange juice",
+          "source": "orange juice",
+          "label": "સંતરુનો રસ"
+        },
+        {
+          "key": "g:orange juice",
+          "name": "orange juice",
+          "source": "orange juice",
+          "label": "સંતરુનો રસ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:mango juice",
+      "name": "mango juice",
+      "source": "mango juice",
+      "aliasSources": {
+        "mango juice": "mango juice"
+      },
+      "label": "કેરીનો રસ",
+      "donors": [
+        {
+          "key": "i:off-mango-juice",
+          "name": "mango juice",
+          "source": "mango juice",
+          "label": "કેરીનો રસ"
+        },
+        {
+          "key": "g:mango juice",
+          "name": "mango juice",
+          "source": "mango juice",
+          "label": "કેરીનો રસ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:sesame seeds",
+      "name": "sesame seeds",
+      "source": "Sesame seeds",
+      "aliasSources": {
+        "sesame seeds": "Sesame seeds"
+      },
+      "label": "તલનાં બીજ",
+      "donors": [
+        {
+          "key": "g:sesame seeds",
+          "name": "sesame seeds",
+          "source": "sesame seeds",
+          "label": "તલનાં બીજ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:lychee",
+      "name": "lychee",
+      "source": "Lychee",
+      "aliasSources": {
+        "lychee": "Lychee"
+      },
+      "label": "લીચી",
+      "donors": [
+        {
+          "key": "i:off-lychee",
+          "name": "lychee",
+          "source": "lychee",
+          "label": "લીચી"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "સેલરીનો રસ",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "સેલરીનો રસ"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "સેલરીનો રસ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:coconut oil",
+      "name": "coconut oil",
+      "source": "Coconut oil",
+      "aliasSources": {
+        "coconut oil": "Coconut oil"
+      },
+      "label": "નાળિયેરનું તેલ",
+      "donors": [
+        {
+          "key": "g:coconut oil",
+          "name": "coconut oil",
+          "source": "coconut oil",
+          "label": "નાળિયેરનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "કપાસિયાંનું તેલ",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "કપાસિયાંનું તેલ"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "કપાસિયાંનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "કસુંબોનું તેલ",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "કસુંબોનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:sunflower oil",
+      "name": "sunflower oil",
+      "source": "Sunflower oil",
+      "aliasSources": {
+        "sunflower oil": "Sunflower oil"
+      },
+      "label": "સુર્યમુખીનું તેલ",
+      "donors": [
+        {
+          "key": "g:sunflower oil",
+          "name": "sunflower oil",
+          "source": "sunflower oil",
+          "label": "સુર્યમુખીનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "અખરોટનું તેલ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "અખરોટનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "ઘઉંના દાણાનો ભ્રૂણભાગનું તેલ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "ઘઉંના દાણાનો ભ્રૂણભાગનું તેલ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "બટાટાનો લોટ",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "બટાટાનો લોટ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ટમેટાનો પાવડર",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ટમેટાનો પાવડર"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "મિલેટ અનાજનો લોટ",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "મિલેટ અનાજનો લોટ"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "મિલેટ અનાજનો લોટ"
+        }
+      ]
+    },
+    {
+      "language": "gu",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "વેનીલાનો અર્ક",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "વેનીલાનો અર્ક"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "વેનીલાનો અર્ક"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "ಬಾದಾಮಿ · ಪೇಸ್ಟ್",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ಬಾದಾಮಿ · ಪೇಸ್ಟ್"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ಬಾದಾಮಿ · ಪೇಸ್ಟ್"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "ಸೆಲರಿ · ರಸ",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ಸೆಲರಿ · ರಸ"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ಸೆಲರಿ · ರಸ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "ಬಾದಾಮಿ · ಎಣ್ಣೆ",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "ಬಾದಾಮಿ · ಎಣ್ಣೆ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "ಕುಸುಬಿ · ಎಣ್ಣೆ",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "ಕುಸುಬಿ · ಎಣ್ಣೆ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "ಅಖ್ರೋಟ್ · ಎಣ್ಣೆ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "ಅಖ್ರೋಟ್ · ಎಣ್ಣೆ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "ಗೋಧಿ ಕಾಳಿನ ಭ್ರೂಣಭಾಗ · ಎಣ್ಣೆ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "ಗೋಧಿ ಕಾಳಿನ ಭ್ರೂಣಭಾಗ · ಎಣ್ಣೆ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ಆಲೂಗಡ್ಡೆ · ಹಿಟ್ಟು",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ಆಲೂಗಡ್ಡೆ · ಹಿಟ್ಟು"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ಟೊಮಾಟೋ · ಪುಡಿ",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ಟೊಮಾಟೋ · ಪುಡಿ"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ಮಿಲೆಟ್ ಧಾನ್ಯ · ಹಿಟ್ಟು",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ಮಿಲೆಟ್ ಧಾನ್ಯ · ಹಿಟ್ಟು"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ಮಿಲೆಟ್ ಧಾನ್ಯ · ಹಿಟ್ಟು"
+        }
+      ]
+    },
+    {
+      "language": "kn",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "ವನಿಲಾ · ಸಾರ",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ವನಿಲಾ · ಸಾರ"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ವನಿಲಾ · ಸಾರ"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "പരുത്തിവിത്ത് · എണ്ണ",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "പരുത്തിവിത്ത് · എണ്ണ"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "പരുത്തിവിത്ത് · എണ്ണ"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "സാഫ്ലവർ · എണ്ണ",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "സാഫ്ലവർ · എണ്ണ"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "വാൽനട്ട് · എണ്ണ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "വാൽനട്ട് · എണ്ണ"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "ഗോതമ്പുമണിയുടെ ഭ്രൂണഭാഗം · എണ്ണ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "ഗോതമ്പുമണിയുടെ ഭ്രൂണഭാഗം · എണ്ണ"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ഉരുളക്കിഴങ്ങ് · മാവ്",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ഉരുളക്കിഴങ്ങ് · മാവ്"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "തക്കാളി · പൊടി",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "തക്കാളി · പൊടി"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "മില്ലറ്റ് ധാന്യം · മാവ്",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "മില്ലറ്റ് ധാന്യം · മാവ്"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "മില്ലറ്റ് ധാന്യം · മാവ്"
+        }
+      ]
+    },
+    {
+      "language": "ml",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "വാനില · സത്ത്",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "വാനില · സത്ത്"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "വാനില · സത്ത്"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "बदाम · पेस्ट",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "बदाम · पेस्ट"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "बदाम · पेस्ट"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "अजमोदा · रस",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "अजमोदा · रस"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "अजमोदा · रस"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "बदाम · तेल",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "बदाम · तेल"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "कापसाच्या बिया · तेल",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "कापसाच्या बिया · तेल"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "कापसाच्या बिया · तेल"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "करडई · तेल",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "करडई · तेल"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "अक्रोड · तेल",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "अक्रोड · तेल"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "गव्हाच्या दाण्यातील भ्रूणभाग · तेल",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "गव्हाच्या दाण्यातील भ्रूणभाग · तेल"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "बटाटा · पीठ",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "बटाटा · पीठ"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "टोमॅटो · पूड",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "टोमॅटो · पूड"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "भरड धान्य · पीठ",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "भरड धान्य · पीठ"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "भरड धान्य · पीठ"
+        }
+      ]
+    },
+    {
+      "language": "mr",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "व्हॅनिला · अर्क",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "व्हॅनिला · अर्क"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "व्हॅनिला · अर्क"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:apple juice",
+      "name": "apple juice",
+      "source": "apple juice",
+      "aliasSources": {
+        "apple juice": "apple juice"
+      },
+      "label": "ସେଓର ରସ",
+      "donors": [
+        {
+          "key": "i:off-apple-juice",
+          "name": "apple juice",
+          "source": "apple juice",
+          "label": "ସେଓର ରସ"
+        },
+        {
+          "key": "g:apple juice",
+          "name": "apple juice",
+          "source": "apple juice",
+          "label": "ସେଓର ରସ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:orange juice",
+      "name": "orange juice",
+      "source": "orange juice",
+      "aliasSources": {
+        "orange juice": "orange juice"
+      },
+      "label": "କମଳାର ରସ",
+      "donors": [
+        {
+          "key": "i:off-orange-juice",
+          "name": "orange juice",
+          "source": "orange juice",
+          "label": "କମଳାର ରସ"
+        },
+        {
+          "key": "g:orange juice",
+          "name": "orange juice",
+          "source": "orange juice",
+          "label": "କମଳାର ରସ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:mango juice",
+      "name": "mango juice",
+      "source": "mango juice",
+      "aliasSources": {
+        "mango juice": "mango juice"
+      },
+      "label": "ଆମ୍ବର ରସ",
+      "donors": [
+        {
+          "key": "i:off-mango-juice",
+          "name": "mango juice",
+          "source": "mango juice",
+          "label": "ଆମ୍ବର ରସ"
+        },
+        {
+          "key": "g:mango juice",
+          "name": "mango juice",
+          "source": "mango juice",
+          "label": "ଆମ୍ବର ରସ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "ବାଦାମର ପେଷ୍ଟ",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ବାଦାମର ପେଷ୍ଟ"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ବାଦାମର ପେଷ୍ଟ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:sesame seeds",
+      "name": "sesame seeds",
+      "source": "Sesame seeds",
+      "aliasSources": {
+        "sesame seeds": "Sesame seeds"
+      },
+      "label": "ରାଶିର ମଞ୍ଜି",
+      "donors": [
+        {
+          "key": "g:sesame seeds",
+          "name": "sesame seeds",
+          "source": "sesame seeds",
+          "label": "ରାଶିର ମଞ୍ଜି"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:raisins",
+      "name": "raisins",
+      "source": "Raisins",
+      "aliasSources": {
+        "raisins": "Raisins"
+      },
+      "label": "କିଶମିଶ",
+      "donors": [
+        {
+          "key": "i:raisin",
+          "name": "Raisins",
+          "source": "Raisins",
+          "label": "କିଶମିଶ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:lychee",
+      "name": "lychee",
+      "source": "Lychee",
+      "aliasSources": {
+        "lychee": "Lychee"
+      },
+      "label": "ଲିଚୁ",
+      "donors": [
+        {
+          "key": "i:off-lychee",
+          "name": "lychee",
+          "source": "lychee",
+          "label": "ଲିଚୁ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "ସେଲେରିର ରସ",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ସେଲେରିର ରସ"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "ସେଲେରିର ରସ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "ବାଦାମର ତେଲ",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "ବାଦାମର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:coconut oil",
+      "name": "coconut oil",
+      "source": "Coconut oil",
+      "aliasSources": {
+        "coconut oil": "Coconut oil"
+      },
+      "label": "ନଡ଼ିଆର ତେଲ",
+      "donors": [
+        {
+          "key": "g:coconut oil",
+          "name": "coconut oil",
+          "source": "coconut oil",
+          "label": "ନଡ଼ିଆର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "କପା ମଞ୍ଜିର ତେଲ",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "କପା ମଞ୍ଜିର ତେଲ"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "କପା ମଞ୍ଜିର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "କୁସୁମର ତେଲ",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "କୁସୁମର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:sunflower oil",
+      "name": "sunflower oil",
+      "source": "Sunflower oil",
+      "aliasSources": {
+        "sunflower oil": "Sunflower oil"
+      },
+      "label": "ସୂର୍ଯ୍ୟମୁଖୀର ତେଲ",
+      "donors": [
+        {
+          "key": "g:sunflower oil",
+          "name": "sunflower oil",
+          "source": "sunflower oil",
+          "label": "ସୂର୍ଯ୍ୟମୁଖୀର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "ଅଖରୋଟର ତେଲ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "ଅଖରୋଟର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "ଗହମ ଦାନାର ଭ୍ରୂଣ ଅଂଶର ତେଲ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "ଗହମ ଦାନାର ଭ୍ରୂଣ ଅଂଶର ତେଲ"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ଆଳୁର ଅଟା",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ଆଳୁର ଅଟା"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ଟମାଟର ପାଉଡର",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ଟମାଟର ପାଉଡର"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ମିଲେଟ୍ ଶସ୍ୟର ଅଟା",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ମିଲେଟ୍ ଶସ୍ୟର ଅଟା"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ମିଲେଟ୍ ଶସ୍ୟର ଅଟା"
+        }
+      ]
+    },
+    {
+      "language": "or",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "ଭାନିଲାର ନିର୍ଯାସ",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ଭାନିଲାର ନିର୍ଯାସ"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ଭାନିଲାର ନିର୍ଯାସ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "ਬਦਾਮ · ਪੇਸਟ",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ਬਦਾਮ · ਪੇਸਟ"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "ਬਦਾਮ · ਪੇਸਟ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "ਕਪਾਹ ਦੇ ਬੀਜ · ਤੇਲ",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "ਕਪਾਹ ਦੇ ਬੀਜ · ਤੇਲ"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "ਕਪਾਹ ਦੇ ਬੀਜ · ਤੇਲ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "ਕਸੁੰਭ · ਤੇਲ",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "ਕਸੁੰਭ · ਤੇਲ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "ਅਖਰੋਟ · ਤੇਲ",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "ਅਖਰੋਟ · ਤੇਲ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "ਕਣਕ ਦੇ ਦਾਣੇ ਦਾ ਭਰੂਣ ਭਾਗ · ਤੇਲ",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "ਕਣਕ ਦੇ ਦਾਣੇ ਦਾ ਭਰੂਣ ਭਾਗ · ਤੇਲ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ਆਲੂ · ਆਟਾ",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ਆਲੂ · ਆਟਾ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ਟਮਾਟਰ · ਪਾਊਡਰ",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ਟਮਾਟਰ · ਪਾਊਡਰ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ਮਿਲੇਟ ਅਨਾਜ · ਆਟਾ",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ਮਿਲੇਟ ਅਨਾਜ · ਆਟਾ"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ਮਿਲੇਟ ਅਨਾਜ · ਆਟਾ"
+        }
+      ]
+    },
+    {
+      "language": "pa",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "ਵਨੀਲਾ · ਅਰਕ",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ਵਨੀਲਾ · ਅਰਕ"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ਵਨੀਲਾ · ਅਰਕ"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "பாதாம் பருப்பு பசை வடிவம்",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "பாதாம் பருப்பு பசை வடிவம்"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "பாதாம் பருப்பு பசை வடிவம்"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "சிவரிக்கீரை சாறு",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "சிவரிக்கீரை சாறு"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "சிவரிக்கீரை சாறு"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "பாதாம் பருப்பு எண்ணெய்",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "பாதாம் பருப்பு எண்ணெய்"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "குசும்பா எண்ணெய்",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "குசும்பா எண்ணெய்"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "அக்கரோட்டு எண்ணெய்",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "அக்கரோட்டு எண்ணெய்"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "கோதுமை மணியின் கருப்பகுதி எண்ணெய்",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "கோதுமை மணியின் கருப்பகுதி எண்ணெய்"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "உருளைக்கிழங்கு மாவு",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "உருளைக்கிழங்கு மாவு"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "தக்காளி பொடி",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "தக்காளி பொடி"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "மில்லெட் தானியம் மாவு",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "மில்லெட் தானியம் மாவு"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "மில்லெட் தானியம் மாவு"
+        }
+      ]
+    },
+    {
+      "language": "ta",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "வெனிலா சாறு எடுத்த பொருள்",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "வெனிலா சாறு எடுத்த பொருள்"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "வெனிலா சாறு எடுத்த பொருள்"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "కుసుమ · నూనె",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "కుసుమ · నూనె"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "అక్రోటుకాయ · నూనె",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "అక్రోటుకాయ · నూనె"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "గోధుమ గింజలోని భ్రూణ భాగం · నూనె",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "గోధుమ గింజలోని భ్రూణ భాగం · నూనె"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "ఆలుగడ్డ · పిండి",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "ఆలుగడ్డ · పిండి"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "మొలక్కాయ · పొడి",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "మొలక్కాయ · పొడి"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "చిరుధాన్యం · పిండి",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "చిరుధాన్యం · పిండి"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "చిరుధాన్యం · పిండి"
+        }
+      ]
+    },
+    {
+      "language": "te",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "వనిల్లా · సారం",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "వనిల్లా · సారం"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "వనిల్లా · సారం"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:almond paste",
+      "name": "almond paste",
+      "source": "Almond paste",
+      "aliasSources": {
+        "almond paste": "Almond paste"
+      },
+      "label": "بادام · پیسٹ",
+      "donors": [
+        {
+          "key": "i:off-almond-paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "بادام · پیسٹ"
+        },
+        {
+          "key": "g:almond paste",
+          "name": "almond paste",
+          "source": "almond paste",
+          "label": "بادام · پیسٹ"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:almond oil",
+      "name": "almond oil",
+      "source": "Almond oil",
+      "aliasSources": {
+        "almond oil": "Almond oil"
+      },
+      "label": "بادام · تیل",
+      "donors": [
+        {
+          "key": "i:off-almond-oil",
+          "name": "almond oil",
+          "source": "almond oil",
+          "label": "بادام · تیل"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:cottonseed oil",
+      "name": "cottonseed oil",
+      "source": "Cottonseed oil",
+      "aliasSources": {
+        "cottonseed oil": "Cottonseed oil"
+      },
+      "label": "کپاس کے بیج · تیل",
+      "donors": [
+        {
+          "key": "i:off-cottonseed-oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "کپاس کے بیج · تیل"
+        },
+        {
+          "key": "g:cottonseed oil",
+          "name": "cottonseed oil",
+          "source": "cottonseed oil",
+          "label": "کپاس کے بیج · تیل"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "گلرنگ · تیل",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "گلرنگ · تیل"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "اخروٹ · تیل",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "اخروٹ · تیل"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:wheat germ oil",
+      "name": "wheat germ oil",
+      "source": "Wheat germ oil",
+      "aliasSources": {
+        "wheat germ oil": "Wheat germ oil"
+      },
+      "label": "گندم کے دانے کا جنینی حصہ · تیل",
+      "donors": [
+        {
+          "key": "i:off-wheat-germ-oil",
+          "name": "wheat germ oil",
+          "source": "wheat germ oil",
+          "label": "گندم کے دانے کا جنینی حصہ · تیل"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:potato flour",
+      "name": "potato flour",
+      "source": "Potato flour",
+      "aliasSources": {
+        "potato flour": "Potato flour"
+      },
+      "label": "آلُو · آٹا",
+      "donors": [
+        {
+          "key": "i:off-potato-flour",
+          "name": "potato flour",
+          "source": "potato flour",
+          "label": "آلُو · آٹا"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:tomato powder",
+      "name": "tomato powder",
+      "source": "Tomato powder",
+      "aliasSources": {
+        "tomato powder": "Tomato powder"
+      },
+      "label": "ٹَماٹَر · پاؤڈر",
+      "donors": [
+        {
+          "key": "i:off-tomato-powder",
+          "name": "tomato powder",
+          "source": "tomato powder",
+          "label": "ٹَماٹَر · پاؤڈر"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ملیٹ اناج · آٹا",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ملیٹ اناج · آٹا"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ملیٹ اناج · آٹا"
+        }
+      ]
+    },
+    {
+      "language": "ur",
+      "key": "m:vanilla extract",
+      "name": "vanilla extract",
+      "source": "Vanilla extract",
+      "aliasSources": {
+        "vanilla extract": "Vanilla extract"
+      },
+      "label": "ونیلا · عرق",
+      "donors": [
+        {
+          "key": "i:off-vanilla-extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ونیلا · عرق"
+        },
+        {
+          "key": "g:vanilla extract",
+          "name": "vanilla extract",
+          "source": "vanilla extract",
+          "label": "ونیلا · عرق"
+        }
+      ]
+    }
+  ],
+  "held": [
+    {
+      "language": "id",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "Kesumba · minyak",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "Kesumba · minyak"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "id",
+      "key": "m:walnut oil",
+      "name": "walnut oil",
+      "source": "Walnut oil",
+      "aliasSources": {
+        "walnut oil": "Walnut oil"
+      },
+      "label": "Kacang kenari · minyak",
+      "donors": [
+        {
+          "key": "i:off-walnut-oil",
+          "name": "walnut oil",
+          "source": "walnut oil",
+          "label": "Kacang kenari · minyak"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "ms",
+      "key": "m:celery juice",
+      "name": "celery juice",
+      "source": "Celery juice",
+      "aliasSources": {
+        "celery juice": "Celery juice"
+      },
+      "label": "Daun Saderi · jus",
+      "donors": [
+        {
+          "key": "i:off-celery-juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Daun Saderi · jus"
+        },
+        {
+          "key": "g:celery juice",
+          "name": "celery juice",
+          "source": "celery juice",
+          "label": "Daun Saderi · jus"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "ms",
+      "key": "m:safflower oil",
+      "name": "safflower oil",
+      "source": "Safflower oil",
+      "aliasSources": {
+        "safflower oil": "Safflower oil"
+      },
+      "label": "Kesumba · minyak",
+      "donors": [
+        {
+          "key": "i:off-safflower-oil",
+          "name": "safflower oil",
+          "source": "safflower oil",
+          "label": "Kesumba · minyak"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "ms",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "sekoi · tepung",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "sekoi · tepung"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "sekoi · tepung"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "th",
+      "key": "m:millet flour",
+      "name": "millet flour",
+      "source": "Millet flour",
+      "aliasSources": {
+        "millet flour": "Millet flour"
+      },
+      "label": "ข้าวฟ่าง · แป้ง",
+      "donors": [
+        {
+          "key": "i:off-millet-flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ข้าวฟ่าง · แป้ง"
+        },
+        {
+          "key": "g:millet flour",
+          "name": "millet flour",
+          "source": "millet flour",
+          "label": "ข้าวฟ่าง · แป้ง"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "gu",
+      "key": "g:algae",
+      "name": "algae",
+      "source": "algae",
+      "aliasSources": {},
+      "label": "લીલ",
+      "donors": [
+        {
+          "key": "i:off-algae",
+          "name": "algae",
+          "source": "algae",
+          "label": "લીલ"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "gu",
+      "key": "g:persimmon",
+      "name": "persimmon",
+      "source": "persimmon",
+      "aliasSources": {},
+      "label": "ટીમરુ",
+      "donors": [
+        {
+          "key": "i:off-persimmon",
+          "name": "persimmon",
+          "source": "persimmon",
+          "label": "ટીમરુ"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "or",
+      "key": "m:pesto",
+      "name": "pesto",
+      "source": "pesto",
+      "aliasSources": {
+        "pesto": "pesto",
+        "pesto pasta": "pesto pasta"
+      },
+      "label": "ପେସ୍ତୋ",
+      "donors": [
+        {
+          "key": "i:off-pesto",
+          "name": "pesto",
+          "source": "pesto",
+          "label": "ପେସ୍ତୋ"
+        }
+      ],
+      "reason": "Alias is not a verified complete equivalent of this source name"
+    },
+    {
+      "language": "or",
+      "key": "g:nut",
+      "name": "nut",
+      "source": "nut",
+      "aliasSources": {},
+      "label": "ବାଦାମ",
+      "donors": [
+        {
+          "key": "i:off-nut",
+          "name": "nut",
+          "source": "nut",
+          "label": "ବାଦାମ"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "or",
+      "key": "g:dill",
+      "name": "dill",
+      "source": "dill",
+      "aliasSources": {},
+      "label": "ସୋୟା",
+      "donors": [
+        {
+          "key": "i:off-dill",
+          "name": "dill",
+          "source": "dill",
+          "label": "ସୋୟା"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "or",
+      "key": "g:thyme",
+      "name": "thyme",
+      "source": "thyme",
+      "aliasSources": {},
+      "label": "ଦଅଣା",
+      "donors": [
+        {
+          "key": "i:off-thyme",
+          "name": "thyme",
+          "source": "thyme",
+          "label": "ଦଅଣା"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    },
+    {
+      "language": "or",
+      "key": "g:tomato sauce",
+      "name": "tomato sauce",
+      "source": "tomato sauce",
+      "aliasSources": {},
+      "label": "ଟମାଟ ଚଟଣୀ",
+      "donors": [
+        {
+          "key": "i:off-tomato-sauce",
+          "name": "tomato sauce",
+          "source": "tomato sauce",
+          "label": "ଟମାଟ ଚଟଣୀ"
+        }
+      ],
+      "reason": "Group scope or native terminology requires a separate review"
+    }
+  ]
+}

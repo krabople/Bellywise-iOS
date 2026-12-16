@@ -1,0 +1,1383 @@
+{
+  "schema": 1,
+  "nativeWholeNames": 172,
+  "method": "Complete frozen generic fruit-drink names. Nectar is retained as a drink category, not renamed as pure juice, honey or a flower secretion. Tangerine retains its specific citrus identity rather than arbitrary orange, clementine or kinnow. Pear is not guava. No added sugar, honey, water ratio, fruit proportion, colour, cultivar or processing recipe inferred. Real culinary loanwords/source category identifiers retained where a local umbrella word is broader. Existing explicitly authored whole names preserved. Published brands, actual barcode ingredient lists and food/exposure IDs unchanged.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "نكتار الكمثرى",
+      "appliedLabel": "نكتار الكمثرى",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "عصير اليوسفي (tangerine)",
+      "appliedLabel": "عصير اليوسفي (tangerine)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "عصير فاكهة الباشن فروت",
+      "appliedLabel": "عصير فاكهة الباشن فروت",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "عصير الفراولة",
+      "appliedLabel": "عصير الفراولة",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "নাশপাতির নেকটার",
+      "appliedLabel": "নাশপাতির নেকটার",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ট্যানজারিনের রস",
+      "appliedLabel": "ট্যানজারিনের রস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "প্যাশন ফ্রুটের রস",
+      "appliedLabel": "প্যাশন ফ্রুটের রস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "স্ট্রবেরির রস",
+      "appliedLabel": "স্ট্রবেরির রস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nèctar de pera",
+      "appliedLabel": "nèctar de pera",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "suc de mandarina (tangerine)",
+      "appliedLabel": "suc de mandarina (tangerine)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "suc de fruita de la passió",
+      "appliedLabel": "suc de fruita de la passió",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "suc de maduixa",
+      "appliedLabel": "suc de maduixa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "梨汁饮料（nectar）",
+      "appliedLabel": "梨汁饮料（nectar）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "橘子汁（tangerine）",
+      "appliedLabel": "橘子汁（tangerine）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "百香果汁",
+      "appliedLabel": "百香果汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "草莓汁",
+      "appliedLabel": "草莓汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "梨汁飲料（nectar）",
+      "appliedLabel": "梨汁飲料（nectar）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "橘子汁（tangerine）",
+      "appliedLabel": "橘子汁（tangerine）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "百香果汁",
+      "appliedLabel": "百香果汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "草莓汁",
+      "appliedLabel": "草莓汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nektar od kruške",
+      "appliedLabel": "nektar od kruške",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "sok od mandarine (tangerine)",
+      "appliedLabel": "sok od mandarine (tangerine)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "sok od marakuje",
+      "appliedLabel": "sok od marakuje",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "sok od jagode",
+      "appliedLabel": "sok od jagode",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "hruškový nektar",
+      "appliedLabel": "hruškový nektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "šťáva z mandarinky typu tangerine",
+      "appliedLabel": "šťáva z mandarinky typu tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "šťáva z mučenky",
+      "appliedLabel": "šťáva z mučenky",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jahodová šťáva",
+      "appliedLabel": "jahodová šťáva",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "pærenektar",
+      "appliedLabel": "pærenektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerinjuice",
+      "appliedLabel": "tangerinjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "passionsfrugtjuice",
+      "appliedLabel": "passionsfrugtjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jordbærjuice",
+      "appliedLabel": "jordbærjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "perennectar",
+      "appliedLabel": "perennectar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerinesap",
+      "appliedLabel": "tangerinesap",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "passievruchtensap",
+      "appliedLabel": "passievruchtensap",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "aardbeiensap",
+      "appliedLabel": "aardbeiensap",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "päärynänektari",
+      "appliedLabel": "päärynänektari",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangeriinimehu",
+      "appliedLabel": "tangeriinimehu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "passiohedelmämehu",
+      "appliedLabel": "passiohedelmämehu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "mansikkamehu",
+      "appliedLabel": "mansikkamehu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nectar de poire",
+      "appliedLabel": "nectar de poire",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "jus de mandarine (tangerine)",
+      "appliedLabel": "jus de mandarine (tangerine)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "jus de fruit de la passion",
+      "appliedLabel": "jus de fruit de la passion",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jus de fraise",
+      "appliedLabel": "jus de fraise",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "Birnennektar",
+      "appliedLabel": "Birnennektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "Tangerinensaft",
+      "appliedLabel": "Tangerinensaft",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "Passionsfruchtsaft",
+      "appliedLabel": "Passionsfruchtsaft",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "Erdbeersaft",
+      "appliedLabel": "Erdbeersaft",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "νέκταρ αχλαδιού",
+      "appliedLabel": "νέκταρ αχλαδιού",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "χυμός μανταρινιού τύπου tangerine",
+      "appliedLabel": "χυμός μανταρινιού τύπου tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "χυμός φρούτου του πάθους",
+      "appliedLabel": "χυμός φρούτου του πάθους",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "χυμός φράουλας",
+      "appliedLabel": "χυμός φράουλας",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "નાશપતીનું નેક્ટર",
+      "appliedLabel": "નાશપતીનું નેક્ટર",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ટૅન્જરીનનો રસ",
+      "appliedLabel": "ટૅન્જરીનનો રસ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "પૅશન ફ્રૂટનો રસ",
+      "appliedLabel": "પૅશન ફ્રૂટનો રસ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "સ્ટ્રોબેરીનો રસ",
+      "appliedLabel": "સ્ટ્રોબેરીનો રસ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "נקטר אגסים",
+      "appliedLabel": "נקטר אגסים",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "מיץ טנג'רינה",
+      "appliedLabel": "מיץ טנג'רינה",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "מיץ פסיפלורה",
+      "appliedLabel": "מיץ פסיפלורה",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "מיץ תות שדה",
+      "appliedLabel": "מיץ תות שדה",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "नाशपाती का नेक्टर",
+      "appliedLabel": "नाशपाती का नेक्टर",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "टैंजरीन का रस",
+      "appliedLabel": "टैंजरीन का रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "पैशन फ्रूट का रस",
+      "appliedLabel": "पैशन फ्रूट का रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "स्ट्रॉबेरी का रस",
+      "appliedLabel": "स्ट्रॉबेरी का रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "körtenektár",
+      "appliedLabel": "körtenektár",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerinlé",
+      "appliedLabel": "tangerinlé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "maracujalé",
+      "appliedLabel": "maracujalé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "eperlé",
+      "appliedLabel": "eperlé",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nektar pir",
+      "appliedLabel": "nektar pir",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "jus tangerin",
+      "appliedLabel": "jus tangerin",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "jus markisa",
+      "appliedLabel": "jus markisa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jus stroberi",
+      "appliedLabel": "jus stroberi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nettare di pera",
+      "appliedLabel": "nettare di pera",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "succo di mandarino di tipo tangerine",
+      "appliedLabel": "succo di mandarino di tipo tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "succo di frutto della passione",
+      "appliedLabel": "succo di frutto della passione",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "succo di fragola",
+      "appliedLabel": "succo di fragola",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "ナシのネクター",
+      "appliedLabel": "ナシのネクター",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "タンジェリン果汁",
+      "appliedLabel": "タンジェリン果汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "パッションフルーツ果汁",
+      "appliedLabel": "パッションフルーツ果汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "イチゴ果汁",
+      "appliedLabel": "イチゴ果汁",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "ಪಿಯರ್ ಹಣ್ಣಿನ ನೆಕ್ಟರ್",
+      "appliedLabel": "ಪಿಯರ್ ಹಣ್ಣಿನ ನೆಕ್ಟರ್",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ಟ್ಯಾಂಜರಿನ್ ಹಣ್ಣಿನ ರಸ",
+      "appliedLabel": "ಟ್ಯಾಂಜರಿನ್ ಹಣ್ಣಿನ ರಸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "ಪ್ಯಾಶನ್ ಫ್ರೂಟ್ ಹಣ್ಣಿನ ರಸ",
+      "appliedLabel": "ಪ್ಯಾಶನ್ ಫ್ರೂಟ್ ಹಣ್ಣಿನ ರಸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "ಸ್ಟ್ರಾಬೆರಿ ರಸ",
+      "appliedLabel": "ಸ್ಟ್ರಾಬೆರಿ ರಸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "배 넥타르",
+      "appliedLabel": "배 넥타르",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "탠저린 주스",
+      "appliedLabel": "탠저린 주스",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "패션프루트 주스",
+      "appliedLabel": "패션프루트 주스",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "딸기 주스",
+      "appliedLabel": "딸기 주스",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nektar pir",
+      "appliedLabel": "nektar pir",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "jus tangerin",
+      "appliedLabel": "jus tangerin",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "jus buah markisa",
+      "appliedLabel": "jus buah markisa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jus strawberi",
+      "appliedLabel": "jus strawberi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "नाशपतीचे नेक्टर",
+      "appliedLabel": "नाशपतीचे नेक्टर",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "टॅन्जरीनचा रस",
+      "appliedLabel": "टॅन्जरीनचा रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "पॅशन फ्रूटचा रस",
+      "appliedLabel": "पॅशन फ्रूटचा रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "स्ट्रॉबेरीचा रस",
+      "appliedLabel": "स्ट्रॉबेरीचा रस",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "pærenektar",
+      "appliedLabel": "pærenektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerinjuice",
+      "appliedLabel": "tangerinjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "pasjonsfruktjuice",
+      "appliedLabel": "pasjonsfruktjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jordbærjuice",
+      "appliedLabel": "jordbærjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "ନାସପାତି ନେକ୍ଟର୍",
+      "appliedLabel": "ନାସପାତି ନେକ୍ଟର୍",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ଟାଞ୍ଜେରିନ୍ ରସ",
+      "appliedLabel": "ଟାଞ୍ଜେରିନ୍ ରସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "ପ୍ୟାସନ୍ ଫ୍ରୁଟ୍ ରସ",
+      "appliedLabel": "ପ୍ୟାସନ୍ ଫ୍ରୁଟ୍ ରସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "ଷ୍ଟ୍ରବେରି ରସ",
+      "appliedLabel": "ଷ୍ଟ୍ରବେରି ରସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nektar gruszkowy",
+      "appliedLabel": "nektar gruszkowy",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "sok z mandarynki typu tangerine",
+      "appliedLabel": "sok z mandarynki typu tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "sok z marakui",
+      "appliedLabel": "sok z marakui",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "sok truskawkowy",
+      "appliedLabel": "sok truskawkowy",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "néctar de pera",
+      "appliedLabel": "néctar de pera",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "sumo de tangerina",
+      "appliedLabel": "sumo de tangerina",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "sumo de maracujá",
+      "appliedLabel": "sumo de maracujá",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "sumo de morango",
+      "appliedLabel": "sumo de morango",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nectar de pere",
+      "appliedLabel": "nectar de pere",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "suc de tangerine",
+      "appliedLabel": "suc de tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "suc de fructul pasiunii",
+      "appliedLabel": "suc de fructul pasiunii",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "suc de căpșuni",
+      "appliedLabel": "suc de căpșuni",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "грушевый нектар",
+      "appliedLabel": "грушевый нектар",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "сок танжерина",
+      "appliedLabel": "сок танжерина",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "сок маракуйи",
+      "appliedLabel": "сок маракуйи",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "клубничный сок",
+      "appliedLabel": "клубничный сок",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "hruškový nektár",
+      "appliedLabel": "hruškový nektár",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "šťava z mandarínky typu tangerine",
+      "appliedLabel": "šťava z mandarínky typu tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "šťava z marakuje",
+      "appliedLabel": "šťava z marakuje",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jahodová šťava",
+      "appliedLabel": "jahodová šťava",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "hruškov nektar",
+      "appliedLabel": "hruškov nektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "sok tangerine",
+      "appliedLabel": "sok tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "sok pasijonke",
+      "appliedLabel": "sok pasijonke",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jagodni sok",
+      "appliedLabel": "jagodni sok",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "néctar de pera",
+      "appliedLabel": "néctar de pera",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "zumo de mandarina tipo tangerina",
+      "appliedLabel": "zumo de mandarina tipo tangerina",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "zumo de maracuyá",
+      "appliedLabel": "zumo de maracuyá",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "zumo de fresa",
+      "appliedLabel": "zumo de fresa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "päronnektar",
+      "appliedLabel": "päronnektar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerinjuice",
+      "appliedLabel": "tangerinjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "passionsfruktsjuice",
+      "appliedLabel": "passionsfruktsjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "jordgubbsjuice",
+      "appliedLabel": "jordgubbsjuice",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "പിയർ പഴത്തിന്റെ നെക്ടർ",
+      "appliedLabel": "പിയർ പഴത്തിന്റെ നെക്ടർ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ടാൻജറിൻ ജ്യൂസ്",
+      "appliedLabel": "ടാൻജറിൻ ജ്യൂസ്",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "പാഷൻ ഫ്രൂട്ട് ജ്യൂസ്",
+      "appliedLabel": "പാഷൻ ഫ്രൂട്ട് ജ്യൂസ്",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "സ്ട്രോബെറി ജ്യൂസ്",
+      "appliedLabel": "സ്ട്രോബെറി ജ്യൂസ്",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "ਨਾਸ਼ਪਾਤੀ ਦਾ ਨੈਕਟਰ",
+      "appliedLabel": "ਨਾਸ਼ਪਾਤੀ ਦਾ ਨੈਕਟਰ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ਟੈਂਜਰੀਨ ਦਾ ਰਸ",
+      "appliedLabel": "ਟੈਂਜਰੀਨ ਦਾ ਰਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "ਪੈਸ਼ਨ ਫਰੂਟ ਦਾ ਰਸ",
+      "appliedLabel": "ਪੈਸ਼ਨ ਫਰੂਟ ਦਾ ਰਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "ਸਟ੍ਰਾਬੇਰੀ ਦਾ ਰਸ",
+      "appliedLabel": "ਸਟ੍ਰਾਬੇਰੀ ਦਾ ਰਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "பேரிக்காய் நெக்டர்",
+      "appliedLabel": "பேரிக்காய் நெக்டர்",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "டேன்ஜரின் சாறு",
+      "appliedLabel": "டேன்ஜரின் சாறு",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "பேஷன் ஃப்ரூட் சாறு",
+      "appliedLabel": "பேஷன் ஃப்ரூட் சாறு",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "ஸ்ட்ராபெர்ரி சாறு",
+      "appliedLabel": "ஸ்ட்ராபெர்ரி சாறு",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "పియర్ పండు నెక్టార్",
+      "appliedLabel": "పియర్ పండు నెక్టార్",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "టాంజరిన్ రసం",
+      "appliedLabel": "టాంజరిన్ రసం",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "ప్యాషన్ ఫ్రూట్ రసం",
+      "appliedLabel": "ప్యాషన్ ఫ్రూట్ రసం",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "స్ట్రాబెర్రీ రసం",
+      "appliedLabel": "స్ట్రాబెర్రీ రసం",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "น้ำแพร์เนคทาร์",
+      "appliedLabel": "น้ำแพร์เนคทาร์",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "น้ำส้มแทนเจอรีน",
+      "appliedLabel": "น้ำส้มแทนเจอรีน",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "น้ำเสาวรส",
+      "appliedLabel": "น้ำเสาวรส",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "น้ำสตรอว์เบอร์รี",
+      "appliedLabel": "น้ำสตรอว์เบอร์รี",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "armut nektarı",
+      "appliedLabel": "armut nektarı",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "tangerin mandalina suyu",
+      "appliedLabel": "tangerin mandalina suyu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "çarkıfelek meyvesi suyu",
+      "appliedLabel": "çarkıfelek meyvesi suyu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "çilek suyu",
+      "appliedLabel": "çilek suyu",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "грушевий нектар",
+      "appliedLabel": "грушевий нектар",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "сік танжерина",
+      "appliedLabel": "сік танжерина",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "сік маракуї",
+      "appliedLabel": "сік маракуї",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "полуничний сік",
+      "appliedLabel": "полуничний сік",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "ناشپاتی کا نیکٹر",
+      "appliedLabel": "ناشپاتی کا نیکٹر",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "ٹینجرین کا رس",
+      "appliedLabel": "ٹینجرین کا رس",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "پیشن فروٹ کا رس",
+      "appliedLabel": "پیشن فروٹ کا رس",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "اسٹرابیری کا رس",
+      "appliedLabel": "اسٹرابیری کا رس",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-pear-nectar",
+      "source": "pear nectar",
+      "authoredLabel": "nectar lê",
+      "appliedLabel": "nectar lê",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-tangerine-juice",
+      "source": "tangerine juice",
+      "authoredLabel": "nước quýt tangerine",
+      "appliedLabel": "nước quýt tangerine",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-passion-fruit-juice",
+      "source": "passion fruit juice",
+      "authoredLabel": "nước chanh dây",
+      "appliedLabel": "nước chanh dây",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-strawberry-juice",
+      "source": "strawberry juice",
+      "authoredLabel": "nước dâu tây",
+      "appliedLabel": "nước dâu tây",
+      "keptExistingReviewedLabel": false
+    }
+  ]
+}

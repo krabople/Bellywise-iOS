@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "nativeTerms": 215,
+  "method": "Complete source preparation and fortification fields in actual frozen guide families. Prepared with 2%-fat milk refers to the milk’s fat content, not milk making up2% of the food. Whole milk is retained, not a skim/non-dairy substitution. Added calcium/vitamins retain addition without inventing chemical forms, amounts, efficacy, naturally absent nutrients or clinical claims. The source with-added-D/without-added-A keeps both positive and negative clauses. Extra flavours, potassium, proportions or other unknown fields remain required. No manufacturer lists, actual ingredient/recipe graphs or exposures inferred.",
+  "mappings": [
+    {
+      "prefix": "grapefruit juice",
+      "field": "with calcium added"
+    },
+    {
+      "prefix": "orange juice",
+      "field": "with calcium added"
+    },
+    {
+      "prefix": "apple juice",
+      "field": "with calcium added"
+    },
+    {
+      "prefix": "grape juice",
+      "field": "with calcium added"
+    },
+    {
+      "prefix": "puddings",
+      "field": "prepared with 2% milk"
+    },
+    {
+      "prefix": "juice",
+      "field": "with added ascorbic acid and calcium"
+    },
+    {
+      "prefix": "grape juice",
+      "field": "with added ascorbic acid and calcium"
+    },
+    {
+      "prefix": "puddings",
+      "field": "prepared with whole milk"
+    },
+    {
+      "prefix": "wheat flour",
+      "field": "calcium-fortified"
+    },
+    {
+      "prefix": "orange juice",
+      "field": "with added calcium"
+    },
+    {
+      "prefix": "milk",
+      "field": "with added vitamin d and without added vitamin a"
+    },
+    {
+      "prefix": "milk",
+      "field": "without added vitamin a"
+    },
+    {
+      "prefix": "milk",
+      "field": "with added vitamin a"
+    },
+    {
+      "prefix": "grapefruit juice",
+      "field": "with added calcium"
+    },
+    {
+      "prefix": "milk",
+      "field": "with added calcium"
+    },
+    {
+      "prefix": "rolls",
+      "field": "calcium-fortified"
+    },
+    {
+      "prefix": "bread",
+      "field": "prepared with 2% milk"
+    }
+  ]
+}

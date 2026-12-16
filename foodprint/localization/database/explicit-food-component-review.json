@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "added": 23,
+  "method": "Finite reviewed complete with-food fields in the frozen generic food guide only, scoped to actually occurring family/field pairs. Explicit AND retains every named component. OR, and/or, sauce-base, other-than, flavouring and negative fields are not rewritten. All remaining source fields still required. No product ingredient inference, OCR, diary parsing or recipe graph changes.",
+  "rows": [
+    {
+      "prefix": "cheese, cottage",
+      "field": "with vegetables",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ]
+      ]
+    },
+    {
+      "prefix": "cheese",
+      "field": "with vegetables",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ]
+      ]
+    },
+    {
+      "prefix": "stew",
+      "field": "with pasta",
+      "foods": [
+        [
+          "i:off-pasta",
+          "pasta"
+        ]
+      ]
+    },
+    {
+      "prefix": "beef",
+      "field": "with egg and onion",
+      "foods": [
+        [
+          "i:egg",
+          "Egg"
+        ],
+        [
+          "i:onion",
+          "Onion"
+        ]
+      ]
+    },
+    {
+      "prefix": "soup",
+      "field": "with meat",
+      "foods": [
+        [
+          "i:off-meat",
+          "meat"
+        ]
+      ]
+    },
+    {
+      "prefix": "taco",
+      "field": "with beans",
+      "foods": [
+        [
+          "i:bean",
+          "Beans"
+        ]
+      ]
+    },
+    {
+      "prefix": "burrito",
+      "field": "with rice",
+      "foods": [
+        [
+          "i:rice",
+          "Rice"
+        ]
+      ]
+    },
+    {
+      "prefix": "burrito",
+      "field": "with beans",
+      "foods": [
+        [
+          "i:bean",
+          "Beans"
+        ]
+      ]
+    },
+    {
+      "prefix": "burrito",
+      "field": "with beans and rice",
+      "foods": [
+        [
+          "i:bean",
+          "Beans"
+        ],
+        [
+          "i:rice",
+          "Rice"
+        ]
+      ]
+    },
+    {
+      "prefix": "nachos",
+      "field": "with beans",
+      "foods": [
+        [
+          "i:bean",
+          "Beans"
+        ]
+      ]
+    },
+    {
+      "prefix": "pizza",
+      "field": "with vegetables",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ]
+      ]
+    },
+    {
+      "prefix": "pizza",
+      "field": "with meat",
+      "foods": [
+        [
+          "i:off-meat",
+          "meat"
+        ]
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with vegetables",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ]
+      ]
+    },
+    {
+      "prefix": "rice",
+      "field": "with vegetables and gravy",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ],
+        [
+          "i:gravy",
+          "Gravy"
+        ]
+      ]
+    },
+    {
+      "prefix": "potato",
+      "field": "with meat",
+      "foods": [
+        [
+          "i:off-meat",
+          "meat"
+        ]
+      ]
+    },
+    {
+      "prefix": "potato",
+      "field": "with vegetables",
+      "foods": [
+        [
+          "i:off-vegetable",
+          "vegetable"
+        ]
+      ]
+    },
+    {
+      "prefix": "potato",
+      "field": "with sour cream",
+      "foods": [
+        [
+          "i:off-sour-cream",
+          "sour cream"
+        ]
+      ]
+    },
+    {
+      "prefix": "mayonnaise",
+      "field": "with olive oil",
+      "foods": [
+        [
+          "i:olive-oil",
+          "Olive oil"
+        ]
+      ]
+    },
+    {
+      "prefix": "rhubarb",
+      "field": "with sugar",
+      "foods": [
+        [
+          "i:sugar",
+          "Sugar"
+        ]
+      ]
+    },
+    {
+      "prefix": "chicken",
+      "field": "with broth",
+      "foods": [
+        [
+          "i:off-broth",
+          "broth"
+        ]
+      ]
+    },
+    {
+      "prefix": "turkey",
+      "field": "with broth",
+      "foods": [
+        [
+          "i:off-broth",
+          "broth"
+        ]
+      ]
+    },
+    {
+      "prefix": "soup",
+      "field": "with water",
+      "foods": [
+        [
+          "i:water",
+          "Water"
+        ]
+      ]
+    },
+    {
+      "prefix": "beverages, coffee",
+      "field": "with chicory",
+      "foods": [
+        [
+          "i:off-chicory",
+          "chicory"
+        ]
+      ]
+    }
+  ]
+}

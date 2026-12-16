@@ -1,0 +1,1728 @@
+{
+  "schema": 1,
+  "nativeMuffinNames": 43,
+  "rootEntries": 215,
+  "method": "Whole generic baked-food names and real culinary loanwords/transliterations. A waffle is not translated as a wafer; generic muffins remain distinct from English-muffin bread. No branded product is translated, no syrup/filling/icing/cacao/flour/milk ingredient graph inferred, and no canonical IDs or recipe graphs modified. Existing explicitly authored whole native names are retained where already present. The independently authored full chocolate-chip name is reused only for its identical frozen source food.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "وافل",
+      "appliedLabel": "وافل",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "بان كيك",
+      "appliedLabel": "بان كيك",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "سكون (مخبوز)",
+      "appliedLabel": "سكون (مخبوز)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "براوني",
+      "appliedLabel": "براوني",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ar",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "حبيبات الشوكولاتة",
+      "appliedLabel": "حبيبات الشوكولاتة",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ওয়াফল",
+      "appliedLabel": "ওয়াফল",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "প্যানকেক",
+      "appliedLabel": "প্যানকেক",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "স্কোন",
+      "appliedLabel": "স্কোন",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ব্রাউনি",
+      "appliedLabel": "ব্রাউনি",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "bn",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "চকোলেট চিপস",
+      "appliedLabel": "চকোলেট চিপস",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "gofra",
+      "appliedLabel": "gofra",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ca",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "gotes de xocolata",
+      "appliedLabel": "gotes de xocolata",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "华夫饼",
+      "appliedLabel": "华夫饼",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "松饼（pancake）",
+      "appliedLabel": "松饼（pancake）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "司康",
+      "appliedLabel": "司康",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "布朗尼",
+      "appliedLabel": "布朗尼",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "巧克力碎粒",
+      "appliedLabel": "巧克力碎粒",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "鬆餅（waffle）",
+      "appliedLabel": "鬆餅（waffle）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "煎鬆餅（pancake）",
+      "appliedLabel": "煎鬆餅（pancake）",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "司康",
+      "appliedLabel": "司康",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "布朗尼",
+      "appliedLabel": "布朗尼",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "巧克力碎粒",
+      "appliedLabel": "巧克力碎粒",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vafl",
+      "appliedLabel": "vafl",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "palačinka tipa pancake",
+      "appliedLabel": "palačinka tipa pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hr",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "komadići čokolade",
+      "appliedLabel": "komadići čokolade",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vafle",
+      "appliedLabel": "vafle",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake, druh lívance",
+      "appliedLabel": "pancake, druh lívance",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "cs",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "kousky čokolády",
+      "appliedLabel": "kousky čokolády",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vaffel",
+      "appliedLabel": "vaffel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pandekage",
+      "appliedLabel": "pandekage",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "da",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "chokoladestykker",
+      "appliedLabel": "chokoladestykker",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "wafel",
+      "appliedLabel": "wafel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "nl",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "chocoladestukjes",
+      "appliedLabel": "chocoladestukjes",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vohveli",
+      "appliedLabel": "vohveli",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pannukakku",
+      "appliedLabel": "pannukakku",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "skonssi",
+      "appliedLabel": "skonssi",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fi",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "suklaahiput",
+      "appliedLabel": "suklaahiput",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "gaufre",
+      "appliedLabel": "gaufre",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "fr",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "pépites de chocolat",
+      "appliedLabel": "pépites de chocolat",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "Waffel",
+      "appliedLabel": "Waffel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "Pancake",
+      "appliedLabel": "Pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "Scone",
+      "appliedLabel": "Scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "Brownie",
+      "appliedLabel": "Brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "de",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "Schokostückchen",
+      "appliedLabel": "Schokostückchen",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "βάφλα",
+      "appliedLabel": "βάφλα",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "πάνκεϊκ",
+      "appliedLabel": "πάνκεϊκ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "σκόουν",
+      "appliedLabel": "σκόουν",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "μπράουνι",
+      "appliedLabel": "μπράουνι",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "el",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "σταγόνες σοκολάτας",
+      "appliedLabel": "σταγόνες σοκολάτας",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "વૉફલ",
+      "appliedLabel": "વૉફલ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "પૅનકેક",
+      "appliedLabel": "પૅનકેક",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "સ્કોન",
+      "appliedLabel": "સ્કોન",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "બ્રાઉની",
+      "appliedLabel": "બ્રાઉની",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "gu",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ચોકલેટ ચિપ્સ",
+      "appliedLabel": "ચોકલેટ ચિપ્સ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ופל (waffle)",
+      "appliedLabel": "ופל (waffle)",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "פנקייק",
+      "appliedLabel": "פנקייק",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "סקון",
+      "appliedLabel": "סקון",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "בראוני",
+      "appliedLabel": "בראוני",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "he",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "שוקולד צ’יפס",
+      "appliedLabel": "שוקולד צ’יפס",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "वॉफल",
+      "appliedLabel": "वॉफल",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "पैनकेक",
+      "appliedLabel": "पैनकेक",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "स्कोन",
+      "appliedLabel": "स्कोन",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ब्राउनी",
+      "appliedLabel": "ब्राउनी",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hi",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "चॉकलेट चिप्स",
+      "appliedLabel": "चॉकलेट चिप्स",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "gofri",
+      "appliedLabel": "gofri",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "hu",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "csokoládédarabkák",
+      "appliedLabel": "csokoládédarabkák",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "wafel",
+      "appliedLabel": "wafel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "panekuk",
+      "appliedLabel": "panekuk",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "id",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "keping cokelat",
+      "appliedLabel": "keping cokelat",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "waffle",
+      "appliedLabel": "waffle",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "it",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "gocce di cioccolato",
+      "appliedLabel": "gocce di cioccolato",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ワッフル",
+      "appliedLabel": "ワッフル",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "パンケーキ",
+      "appliedLabel": "パンケーキ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "スコーン",
+      "appliedLabel": "スコーン",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ブラウニー",
+      "appliedLabel": "ブラウニー",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ja",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "チョコチップ",
+      "appliedLabel": "チョコチップ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ವಾಫಲ್",
+      "appliedLabel": "ವಾಫಲ್",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "ಪ್ಯಾನ್‌ಕೇಕ್",
+      "appliedLabel": "ಪ್ಯಾನ್‌ಕೇಕ್",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "ಸ್ಕೋನ್",
+      "appliedLabel": "ಸ್ಕೋನ್",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ಬ್ರೌನಿ",
+      "appliedLabel": "ಬ್ರೌನಿ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "kn",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ಚಾಕೊಲೇಟ್ ಚಿಪ್ಸ್",
+      "appliedLabel": "ಚಾಕೊಲೇಟ್ ಚಿಪ್ಸ್",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "와플",
+      "appliedLabel": "와플",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "팬케이크",
+      "appliedLabel": "팬케이크",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "스콘",
+      "appliedLabel": "스콘",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "브라우니",
+      "appliedLabel": "브라우니",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ko",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "초콜릿 칩",
+      "appliedLabel": "초콜릿 칩",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "wafel",
+      "appliedLabel": "wafel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pankek",
+      "appliedLabel": "pankek",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ms",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "cip coklat",
+      "appliedLabel": "cip coklat",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "वॉफल",
+      "appliedLabel": "वॉफल",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "पॅनकेक",
+      "appliedLabel": "पॅनकेक",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "स्कोन",
+      "appliedLabel": "स्कोन",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ब्राउनी",
+      "appliedLabel": "ब्राउनी",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "mr",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "चॉकलेट चिप्स",
+      "appliedLabel": "चॉकलेट चिप्स",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vaffel",
+      "appliedLabel": "vaffel",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pannekake",
+      "appliedLabel": "pannekake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "no",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "sjokoladebiter",
+      "appliedLabel": "sjokoladebiter",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ୱାଫଲ୍",
+      "appliedLabel": "ୱାଫଲ୍",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "ପାନ୍‌କେକ୍",
+      "appliedLabel": "ପ୍ୟାନ୍‌କେକ୍",
+      "keptExistingReviewedLabel": true
+    },
+    {
+      "lang": "or",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "ସ୍କୋନ୍",
+      "appliedLabel": "ସ୍କୋନ୍",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ବ୍ରାଉନି",
+      "appliedLabel": "ବ୍ରାଉନି",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "or",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ଚକୋଲେଟ୍ ଚିପ୍ସ",
+      "appliedLabel": "ଚକୋଲେଟ୍ ଚିପ୍ସ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "gofr",
+      "appliedLabel": "gofr",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pl",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "kawałki czekolady",
+      "appliedLabel": "kawałki czekolady",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "waffle",
+      "appliedLabel": "waffle",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "panqueca",
+      "appliedLabel": "panqueca",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pt",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "pepitas de chocolate",
+      "appliedLabel": "pepitas de chocolate",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vafă",
+      "appliedLabel": "vafă",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ro",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "bucățele de ciocolată",
+      "appliedLabel": "bucățele de ciocolată",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "вафля",
+      "appliedLabel": "вафля",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "панкейк",
+      "appliedLabel": "панкейк",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "скон",
+      "appliedLabel": "скон",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "брауни",
+      "appliedLabel": "брауни",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ru",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "шоколадная крошка",
+      "appliedLabel": "шоколадная крошка",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vafľa",
+      "appliedLabel": "vafľa",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake, druh lievanca",
+      "appliedLabel": "pancake, druh lievanca",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sk",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "kúsky čokolády",
+      "appliedLabel": "kúsky čokolády",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "vafelj",
+      "appliedLabel": "vafelj",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "palačinka vrste pancake",
+      "appliedLabel": "palačinka vrste pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sl",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "koščki čokolade",
+      "appliedLabel": "koščki čokolade",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "gofre",
+      "appliedLabel": "gofre",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pancake",
+      "appliedLabel": "pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "es",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "pepitas de chocolate",
+      "appliedLabel": "pepitas de chocolate",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "våffla",
+      "appliedLabel": "våffla",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pannkaka",
+      "appliedLabel": "pannkaka",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "sv",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "chokladbitar",
+      "appliedLabel": "chokladbitar",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "വാഫിൾ",
+      "appliedLabel": "വാഫിൾ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "പാൻകേക്ക്",
+      "appliedLabel": "പാൻകേക്ക്",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "സ്കോൺ",
+      "appliedLabel": "സ്കോൺ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ബ്രൗണി",
+      "appliedLabel": "ബ്രൗണി",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ml",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ചോക്ലേറ്റ് ചിപ്സ്",
+      "appliedLabel": "ചോക്ലേറ്റ് ചിപ്സ്",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "ਵਾਫਲ",
+      "appliedLabel": "ਵਾਫਲ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "ਪੈਨਕੇਕ",
+      "appliedLabel": "ਪੈਨਕੇਕ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "ਸਕੋਨ",
+      "appliedLabel": "ਸਕੋਨ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "ਬ੍ਰਾਊਨੀ",
+      "appliedLabel": "ਬ੍ਰਾਊਨੀ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "pa",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ਚਾਕਲੇਟ ਚਿੱਪਸ",
+      "appliedLabel": "ਚਾਕਲੇਟ ਚਿੱਪਸ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "வாஃபிள்",
+      "appliedLabel": "வாஃபிள்",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "பான்கேக்",
+      "appliedLabel": "பான்கேக்",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "ஸ்கோன்",
+      "appliedLabel": "ஸ்கோன்",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "பிரவுனி",
+      "appliedLabel": "பிரவுனி",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ta",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "சாக்லேட் சிப்ஸ்",
+      "appliedLabel": "சாக்லேட் சிப்ஸ்",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "వాఫిల్",
+      "appliedLabel": "వాఫిల్",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "పాన్‌కేక్",
+      "appliedLabel": "పాన్‌కేక్",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "స్కోన్",
+      "appliedLabel": "స్కోన్",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "బ్రౌనీ",
+      "appliedLabel": "బ్రౌనీ",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "te",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "చాక్లెట్ చిప్స్",
+      "appliedLabel": "చాక్లెట్ చిప్స్",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "วาฟเฟิล",
+      "appliedLabel": "วาฟเฟิล",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "แพนเค้ก",
+      "appliedLabel": "แพนเค้ก",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "สโคน",
+      "appliedLabel": "สโคน",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "บราวนี",
+      "appliedLabel": "บราวนี",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "th",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "ช็อกโกแลตชิป",
+      "appliedLabel": "ช็อกโกแลตชิป",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "waffle",
+      "appliedLabel": "waffle",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "pankek",
+      "appliedLabel": "pankek",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "scone",
+      "appliedLabel": "scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "brownie",
+      "appliedLabel": "brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "tr",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "çikolata parçacıkları",
+      "appliedLabel": "çikolata parçacıkları",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "вафля",
+      "appliedLabel": "вафля",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "панкейк",
+      "appliedLabel": "панкейк",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "скон",
+      "appliedLabel": "скон",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "брауні",
+      "appliedLabel": "брауні",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "uk",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "шоколадні крихти",
+      "appliedLabel": "шоколадні крихти",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "وافل",
+      "appliedLabel": "وافل",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "پین کیک",
+      "appliedLabel": "پین کیک",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "اسکون",
+      "appliedLabel": "اسکون",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "براؤنی",
+      "appliedLabel": "براؤنی",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "ur",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "چاکلیٹ چپس",
+      "appliedLabel": "چاکلیٹ چپس",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-waffle",
+      "source": "waffle",
+      "authoredLabel": "bánh waffle",
+      "appliedLabel": "bánh waffle",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "m:pancake",
+      "source": "pancake",
+      "authoredLabel": "bánh pancake",
+      "appliedLabel": "bánh pancake",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "m:scone",
+      "source": "scone",
+      "authoredLabel": "bánh scone",
+      "appliedLabel": "bánh scone",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "m:brownie",
+      "source": "brownie",
+      "authoredLabel": "bánh brownie",
+      "appliedLabel": "bánh brownie",
+      "keptExistingReviewedLabel": false
+    },
+    {
+      "lang": "vi",
+      "key": "m:chocolate chips",
+      "source": "Chocolate chips",
+      "authoredLabel": "hạt sô-cô-la nhỏ",
+      "appliedLabel": "hạt sô-cô-la nhỏ",
+      "keptExistingReviewedLabel": false
+    }
+  ]
+}

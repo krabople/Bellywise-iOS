@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "nativeTerms": 258,
+  "method": "Finite whole catalogue fields only. Ripe tomatoes are not cooked tomatoes; dehydrated does not specify freeze-drying/heat/moisture percentage. Chunky soup does not select chunk ingredients. Fortified means added nutrients without choosing vitamin/mineral/protein type or quantity. Roasting/stewing chicken are intended-use bird classes, NOT already cooked methods and no age, weight, sex or breed is assumed. Unknown remaining fields hold the entire row. No ingredient/exposure, recipe or OCR changes.",
+  "mappings": [
+    {
+      "prefix": "potatoes",
+      "field": "dehydrated",
+      "term": "dehydratedForm"
+    },
+    {
+      "prefix": "tomatoes",
+      "field": "ripe",
+      "term": "ripeFruit"
+    },
+    {
+      "prefix": "soup",
+      "field": "chunky",
+      "term": "chunkyTexture"
+    },
+    {
+      "prefix": "cereals",
+      "field": "fortified",
+      "term": "nutrientFortified"
+    },
+    {
+      "prefix": "chicken",
+      "field": "roasting",
+      "term": "roastingBirdType"
+    },
+    {
+      "prefix": "chicken",
+      "field": "stewing",
+      "term": "stewingBirdType"
+    },
+    {
+      "prefix": "cereals ready-to-eat",
+      "field": "fortified",
+      "term": "nutrientFortified"
+    },
+    {
+      "prefix": "noodles",
+      "field": "dehydrated",
+      "term": "dehydratedForm"
+    }
+  ]
+}

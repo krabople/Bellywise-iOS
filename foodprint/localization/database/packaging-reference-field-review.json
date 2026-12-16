@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "method": "Finite whole reference-food fields. Composite is a source-reference classification, not a claim about ingredients or one brand. Stick/tub retain product form without a serving weight, volume or container material. Literal80%fat retained unchanged using existing trusted fat term. Whole-wheat keeps BOTH wheat and whole-grain identity, not generic whole grain. Cooked-with-water retains both cooked state and water, not milk-free. Fish stick is explicitly excluded from a mere shape interpretation. No recipe, ingredients, exposures or actual scanned-label parsing changes.",
+  "mappings": [
+    {
+      "prefix": "butter",
+      "field": "stick",
+      "value": "stickProductForm"
+    },
+    {
+      "prefix": "margarine",
+      "field": "stick",
+      "value": "stickProductForm"
+    },
+    {
+      "prefix": "margarine",
+      "field": "tub",
+      "value": "tubProductForm"
+    },
+    {
+      "prefix": "crackers",
+      "field": "whole-wheat",
+      "value": [
+        {
+          "ingredientRecord": "i:wheat",
+          "recordName": "Wheat"
+        },
+        "wholeGrain"
+      ]
+    },
+    {
+      "prefix": "pasta",
+      "field": "whole-wheat",
+      "value": [
+        {
+          "ingredientRecord": "i:wheat",
+          "recordName": "Wheat"
+        },
+        "wholeGrain"
+      ]
+    },
+    {
+      "prefix": "margarine",
+      "field": "80% fat",
+      "value": {
+        "ingredientRecord": "i:off-fat",
+        "recordName": "fat",
+        "suffix": "80%"
+      }
+    },
+    {
+      "prefix": "margarine",
+      "field": "composite",
+      "value": "compositeReference"
+    },
+    {
+      "prefix": "cereals",
+      "field": "cooked with water",
+      "value": [
+        "cooked",
+        "preparedWithWater"
+      ]
+    },
+    {
+      "prefix": "rolls",
+      "field": "whole-wheat",
+      "value": [
+        {
+          "ingredientRecord": "i:wheat",
+          "recordName": "Wheat"
+        },
+        "wholeGrain"
+      ]
+    },
+    {
+      "prefix": "shortening",
+      "field": "composite",
+      "value": "compositeReference"
+    },
+    {
+      "prefix": "pancakes",
+      "field": "whole-wheat",
+      "value": [
+        {
+          "ingredientRecord": "i:wheat",
+          "recordName": "Wheat"
+        },
+        "wholeGrain"
+      ]
+    }
+  ]
+}

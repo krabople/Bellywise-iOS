@@ -1,3 +1,4 @@
+import { literal } from '../i18n';
 import {t, tx } from '../i18n';
 import React, { useState } from 'react';
 import { Alert, Platform, Pressable } from 'react-native';
@@ -10,12 +11,12 @@ export function PatternComparisonLabel({ label, pattern, exposed }: { label: str
   const total = exposed ? pattern.exposedDays : pattern.unexposedDays;
   const hits = exposed ? pattern.exposedSymptomDays : pattern.unexposedSymptomDays;
   const denominator = exposed
-    ? t('The number after the slash ({0}) is the number of days when you logged {1} and there was enough information for this comparison.', [total, pattern.ingredientName])
-    : t('The number after the slash ({0}) is the number of days when you did not log {1} and there was enough information for this comparison.', [total, pattern.ingredientName]);
+    ? t('The number after the slash ({0}) is the number of days when you logged {1} and there was enough information for this comparison.', [total, literal(pattern.ingredientName)])
+    : t('The number after the slash ({0}) is the number of days when you did not log {1} and there was enough information for this comparison.', [total, literal(pattern.ingredientName)]);
   const numerator = pattern.window === 'next-day'
     ? t('The number before the slash ({0}) shows how many of those days were followed by a day when you logged {1}.', [hits, pattern.symptomName])
     : exposed
-      ? t('The number before the slash ({0}) shows how many of those days you logged {1} after eating {2}.', [hits, pattern.symptomName, pattern.ingredientName])
+      ? t('The number before the slash ({0}) shows how many of those days you logged {1} after eating {2}.', [hits, pattern.symptomName, literal(pattern.ingredientName)])
       : t('The number before the slash ({0}) shows how many of those days you logged {1}.', [hits, pattern.symptomName]);
   const explanation = [denominator, numerator,
     t('So {0}/{1} means the symptom was logged in {0} of the {1} comparison days.', [hits, total]),

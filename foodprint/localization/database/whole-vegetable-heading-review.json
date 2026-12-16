@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mappings": [
+    [
+      "squash, summer, zucchini",
+      "zucchini",
+      "i:courgette",
+      "Courgette"
+    ],
+    [
+      "squash, winter, spaghetti",
+      "spaghetti squash",
+      "i:off-spaghetti-squash",
+      "spaghetti squash"
+    ],
+    [
+      "squash, winter, butternut",
+      "pumpkin",
+      "i:off-butternut-squash",
+      "butternut squash"
+    ],
+    [
+      "squash, winter, acorn",
+      "pumpkin",
+      "i:off-acorn-squash",
+      "acorn squash"
+    ],
+    [
+      "cabbage, chinese",
+      "cabbage",
+      "i:off-chinese-cabbage",
+      "Chinese cabbage"
+    ]
+  ],
+  "method": "Whole named vegetable headings, frozen to actual catalogue records. No arbitrary category stripping, no acorn nut substitution, no summer/winter cooking or harvesting season inference. Unreviewed varieties, compound recipes and cooking alternatives remain held. Only native catalogue labels, no recipe/ingredient graph changes."
+}

@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "added": 66,
+  "method": "Complete generic food/plant names used by the already reviewed frozen ingredient-form graph. Vanilla is not vanilla flavouring; spearmint is not generic mint or peppermint; hemp is not hemp seed, hemp oil or a drug preparation. Native international loan names are retained where a vernacular could identify another plant. Existing reviewed whole labels retained. No arbitrary input parsing, source IDs, ingredient exposures or recipe assumptions changed.",
+  "rows": [
+    {
+      "lang": "or",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "ପନିପରିବା"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "શાકભાજી"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "rau củ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "ತರಕಾರಿ"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "भाजीपाला"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "ਸਬਜ਼ੀ"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-vegetable",
+      "source": "vegetable",
+      "label": "కూరగాయ"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "વેનીલા"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "വാനില"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "व्हॅनिला"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "ଭାନିଲା"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "ਵਨੀਲਾ"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-vanilla",
+      "source": "vanilla",
+      "label": "వనిల్లా"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "plody bazy"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "엘더베리"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "elderberi"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "beri elder"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "เอลเดอร์เบอร์รี"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "quả cơm cháy"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "एल्डरबेरी"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "એલ્ડરબેરી"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "ಎಲ್ಡರ್‌ಬೆರಿ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "എൽഡർബെറി"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "एल्डरबेरी"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "ଏଲ୍ଡରବେରି"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "ਐਲਡਰਬੈਰੀ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "எல்டர்பெர்ரி"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "ఎల్డర్‌బెర్రీ"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-elderberry",
+      "source": "elderberry",
+      "label": "ایلڈر بیری"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "pudina spearmint"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "स्पीयरमिंट"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "સ્પિયરમિન્ટ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "ಸ್ಪಿಯರ್‌ಮಿಂಟ್"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "സ്പിയർമിന്റ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "स्पिअरमिंट"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "ସ୍ପିଅରମିଣ୍ଟ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "ਸਪੀਅਰਮਿੰਟ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "ஸ்பியர்மின்ட்"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-spearmint",
+      "source": "spearmint",
+      "label": "اسپیئرمنٹ"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "cânhamo"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "hamp"
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "hampa"
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "konopie"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "konopa"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "konoplja"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "kender"
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "cânepă"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "kenevir"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "конопля"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "коноплі"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ヘンプ"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "헴프"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "hemp"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "hem"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "กัญชง"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "gai dầu"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "हेम्प"
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "હેમ્પ"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ಹೆಂಪ್"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ഹെംപ്"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "हेम्प"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ହେମ୍ପ"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ਹੈਂਪ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ஹெம்ப்"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "హెంప్"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-hemp",
+      "source": "hemp",
+      "label": "ہیمپ"
+    }
+  ]
+}

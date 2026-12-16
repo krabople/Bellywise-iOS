@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import {selectPublishedDescriptions} from './database-published-descriptions.mjs';
+const root='localization/database';
+const inventory=JSON.parse(await fs.readFile(root+'/inventory.json','utf8'));
+const taxonomy=await fs.readFile(root+'/cache/ingredients-taxonomy.txt','utf8');
+const review=JSON.parse(await fs.readFile(root+'/published-description-review.json','utf8'));
+const targets=new Set(JSON.parse(await fs.readFile(root+'/coverage.json','utf8')).reports.map(r=>r.target));
+const records=selectPublishedDescriptions(inventory,taxonomy,review,targets);
+await fs.writeFile(root+'/published-descriptions.json',JSON.stringify({schema:1,license:'ODbL-1.0',source:'https://world.openfoodfacts.org/data',taxonomySource:'https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/ingredients.txt',taxonomySha256:review.taxonomySha256,method:'Published native background paragraphs selected by explicit text review, matching both the complete ingredient name and English description. No exposure or manufacturer-ingredient inference.',records})+'\n');
+console.log(JSON.stringify({records:Object.keys(records).length,paragraphs:Object.values(records).reduce((n,r)=>n+Object.keys(r.labels).length,0)}));

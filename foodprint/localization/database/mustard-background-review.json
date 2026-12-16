@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "method": "Complete frozen ingredient background translated into each database language. Powder/paste and condiment/spice alternatives retained. No new symptom, treatment or constituent claims.",
+  "added": 43,
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "مسحوق أو معجون مصنوع من بذور نبات الخردل، يُستخدم للتتبيل أو كنوع من التوابل."
+    },
+    {
+      "lang": "bn",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "সরিষাগাছের বীজ থেকে তৈরি গুঁড়ো বা পেস্ট, যা খাবারের সঙ্গে বা মসলা হিসেবে ব্যবহার করা হয়।"
+    },
+    {
+      "lang": "ca",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pols o pasta feta amb llavors de la planta de la mostassa, que s’utilitza com a condiment o espècia."
+    },
+    {
+      "lang": "zh-CN",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "由芥菜植物的种子制成的粉末或糊状物，用作佐料或香辛料。"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "由芥菜植物的種子製成的粉末或糊狀物，用作佐料或香辛料。"
+    },
+    {
+      "lang": "hr",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Prah ili pasta od sjemenki gorušice, koji se koriste kao dodatak jelima ili začin."
+    },
+    {
+      "lang": "cs",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Prášek nebo pasta ze semen hořčice, používané jako dochucovadlo nebo koření."
+    },
+    {
+      "lang": "da",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pulver eller pasta fremstillet af sennepsplantens frø og brugt som tilbehør eller krydderi."
+    },
+    {
+      "lang": "nl",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Poeder of pasta gemaakt van de zaden van de mosterdplant, gebruikt als smaakmaker of specerij."
+    },
+    {
+      "lang": "fi",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Sinappikasvin siemenistä valmistettu jauhe tai tahna, jota käytetään ruokien maustamiseen tai mausteena."
+    },
+    {
+      "lang": "fr",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Poudre ou pâte fabriquée à partir des graines de la plante de moutarde, utilisée comme condiment ou comme épice."
+    },
+    {
+      "lang": "de",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pulver oder Paste aus den Samen der Senfpflanze, verwendet als Würzmittel oder Gewürz."
+    },
+    {
+      "lang": "el",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Σκόνη ή πάστα από σπόρους του φυτού της μουστάρδας, που χρησιμοποιείται ως άρτυμα ή μπαχαρικό."
+    },
+    {
+      "lang": "gu",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "રાઈના છોડનાં બીજમાંથી બનાવેલો પાવડર અથવા પેસ્ટ, જેનો ઉપયોગ ભોજન સાથેના સ્વાદવર્ધક તરીકે અથવા મસાલા તરીકે થાય છે."
+    },
+    {
+      "lang": "he",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "אבקה או ממרח המיוצרים מזרעי צמח החרדל ומשמשים כתוספת לתיבול או כתבלין."
+    },
+    {
+      "lang": "hi",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "सरसों के पौधे के बीजों से बना चूर्ण या पेस्ट, जिसका उपयोग खाने के साथ परोसे जाने वाले स्वादवर्धक या मसाले के रूप में होता है।"
+    },
+    {
+      "lang": "hu",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "A mustárnövény magjából készült por vagy paszta, amelyet ételízesítőként vagy fűszerként használnak."
+    },
+    {
+      "lang": "id",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Bubuk atau pasta yang dibuat dari biji tanaman moster dan digunakan sebagai penyedap atau rempah."
+    },
+    {
+      "lang": "it",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Polvere o pasta ottenuta dai semi della pianta di senape, usata come condimento o spezia."
+    },
+    {
+      "lang": "ja",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "マスタードの原料となる植物の種子から作られる粉末またはペーストで、調味料や香辛料として使われます。"
+    },
+    {
+      "lang": "kn",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "ಸಾಸಿವೆ ಗಿಡದ ಬೀಜಗಳಿಂದ ತಯಾರಿಸಿದ ಪುಡಿ ಅಥವಾ ಪೇಸ್ಟ್; ಇದನ್ನು ಆಹಾರದೊಂದಿಗೆ ನೀಡುವ ರುಚಿವರ್ಧಕವಾಗಿ ಅಥವಾ ಮಸಾಲೆಯಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "lang": "ko",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "겨자 식물의 씨앗으로 만든 가루나 페이스트로, 조미료나 향신료로 사용합니다."
+    },
+    {
+      "lang": "ms",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Serbuk atau pes yang dibuat daripada biji pokok mustard dan digunakan sebagai perasa atau rempah."
+    },
+    {
+      "lang": "ml",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "കടുകുചെടിയുടെ വിത്തുകളിൽ നിന്നുണ്ടാക്കുന്ന പൊടി അല്ലെങ്കിൽ പേസ്റ്റ്; ഭക്ഷണത്തോടൊപ്പം രുചിക്കൂട്ടായോ മസാലയായോ ഉപയോഗിക്കുന്നു."
+    },
+    {
+      "lang": "mr",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "मोहरीच्या झाडाच्या बियांपासून बनवलेली पूड किंवा पेस्ट, जी जेवणासोबत चव वाढवण्यासाठी किंवा मसाला म्हणून वापरतात."
+    },
+    {
+      "lang": "no",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pulver eller pasta laget av sennepsplantens frø, brukt som smakstilsetning eller krydder."
+    },
+    {
+      "lang": "or",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "ସୋରିଷ ଗଛର ମଞ୍ଜିରୁ ତିଆରି ଗୁଣ୍ଡ କିମ୍ବା ପେଷ୍ଟ, ଯାହାକୁ ଖାଦ୍ୟ ସହିତ ସ୍ୱାଦବର୍ଦ୍ଧକ ଭାବେ କିମ୍ବା ମସଲା ଭାବେ ବ୍ୟବହାର କରାଯାଏ।"
+    },
+    {
+      "lang": "pl",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Proszek lub pasta z nasion gorczycy, używane jako dodatek do potraw lub przyprawa."
+    },
+    {
+      "lang": "pt",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pó ou pasta feitos a partir das sementes da planta da mostarda, usados como condimento ou especiaria."
+    },
+    {
+      "lang": "pa",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "ਸਰ੍ਹੋਂ ਦੇ ਬੂਟੇ ਦੇ ਬੀਜਾਂ ਤੋਂ ਬਣਿਆ ਪਾਊਡਰ ਜਾਂ ਪੇਸਟ, ਜੋ ਖਾਣੇ ਨਾਲ ਸੁਆਦ ਵਧਾਉਣ ਲਈ ਜਾਂ ਮਸਾਲੇ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    {
+      "lang": "ro",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pudră sau pastă obținută din semințele plantei de muștar, folosită ca adaos la mâncare sau condiment."
+    },
+    {
+      "lang": "ru",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Порошок или паста из семян горчицы, используемые как приправа или пряность."
+    },
+    {
+      "lang": "sk",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Prášok alebo pasta zo semien horčice, používané ako dochucovadlo alebo korenie."
+    },
+    {
+      "lang": "sl",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Prah ali pasta iz semen gorjušice, ki se uporablja kot dodatek jedem ali začimba."
+    },
+    {
+      "lang": "es",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Polvo o pasta elaborados con semillas de la planta de la mostaza, que se utilizan como condimento o especia."
+    },
+    {
+      "lang": "sv",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Pulver eller pasta av senapsväxtens frön, som används som tillbehör eller krydda."
+    },
+    {
+      "lang": "ta",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "கடுகுச் செடியின் விதைகளிலிருந்து தயாரிக்கப்படும் பொடி அல்லது விழுது; உணவுடன் சேர்க்கும் சுவையூட்டியாகவோ மசாலாவாகவோ பயன்படுத்தப்படுகிறது."
+    },
+    {
+      "lang": "te",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "ఆవాల మొక్క గింజలతో తయారుచేసిన పొడి లేదా పేస్ట్; దీనిని ఆహారానికి రుచిని జోడించడానికి లేదా మసాలాగా ఉపయోగిస్తారు."
+    },
+    {
+      "lang": "th",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "ผงหรือเนื้อบดข้นที่ทำจากเมล็ดของต้นมัสตาร์ด ใช้เป็นเครื่องปรุงรสหรือเครื่องเทศ"
+    },
+    {
+      "lang": "tr",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Hardal bitkisinin tohumlarından yapılan, çeşni veya baharat olarak kullanılan toz ya da ezme."
+    },
+    {
+      "lang": "uk",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Порошок або паста з насіння гірчиці, які використовують як приправу чи пряність."
+    },
+    {
+      "lang": "ur",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "سرسوں کے پودے کے بیجوں سے بنا پاؤڈر یا پیسٹ، جسے کھانے کے ساتھ ذائقہ بڑھانے کے لیے یا مصالحے کے طور پر استعمال کیا جاتا ہے۔"
+    },
+    {
+      "lang": "vi",
+      "key": "d:mustard",
+      "source": "Powder or paste made from seeds of the mustard plant, and used as a condiment or a spice.",
+      "label": "Bột hoặc hỗn hợp sệt làm từ hạt cây mù tạt, được dùng làm gia vị ăn kèm hoặc gia vị nêm nếm."
+    }
+  ]
+}

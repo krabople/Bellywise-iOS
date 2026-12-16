@@ -1,0 +1,3878 @@
+{
+  "schema": 1,
+  "authoredNames": 430,
+  "addedExactSourceKeys": 385,
+  "method": "Complete frozen generic ingredient roots in all43 native bundles, preserving prior authored values. No plant part added to flax/chia; no fructose-free, malt grain species, vanilla extract, horseradish->wasabi/radish, starch grain source, rapeseed->certified canola, or sourdough wheat/yeast/milk assumptions. Native culinary names/type loanwords; existing IDs, recipes, exposure graph and clinical content unchanged.",
+  "rows": [
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "كتان",
+      "appliedLabel": "كتان"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "شيا",
+      "appliedLabel": "شيا"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "فركتوز",
+      "appliedLabel": "فركتوز"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "ملت",
+      "appliedLabel": "ملت"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "فانيليا طبيعية",
+      "appliedLabel": "فانيليا طبيعية"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "هندباء شيكورية",
+      "appliedLabel": "هندباء شيكورية"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "فجل حار",
+      "appliedLabel": "فجل حار"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "نشا",
+      "appliedLabel": "نشا"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "بذور اللفت الزيتي",
+      "appliedLabel": "بذور اللفت الزيتي"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "عجين ساوردو",
+      "appliedLabel": "عجين ساوردو"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "তিসি",
+      "appliedLabel": "তিসি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "চিয়া",
+      "appliedLabel": "চিয়া"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ফ্রুক্টোজ",
+      "appliedLabel": "ফ্রুক্টোজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "মল্ট",
+      "appliedLabel": "মল্ট"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "প্রাকৃতিক ভ্যানিলা",
+      "appliedLabel": "প্রাকৃতিক ভ্যানিলা"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "চিকোরি",
+      "appliedLabel": "চিকোরি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "হর্সর‍্যাডিশ",
+      "appliedLabel": "হর্সর‍্যাডিশ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "স্টার্চ",
+      "appliedLabel": "স্টার্চ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "রেপসিড",
+      "appliedLabel": "রেপসিড"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "সাওয়ারডো",
+      "appliedLabel": "সাওয়ারডো"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lli",
+      "appliedLabel": "lli"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "xia",
+      "appliedLabel": "xia"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructosa",
+      "appliedLabel": "fructosa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vainilla natural",
+      "appliedLabel": "vainilla natural"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "xicoira",
+      "appliedLabel": "xicoira"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "rave picant",
+      "appliedLabel": "rave picant"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "midó",
+      "appliedLabel": "midó"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "llavor de colza",
+      "appliedLabel": "llavor de colza"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "massa mare",
+      "appliedLabel": "massa mare"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "亚麻",
+      "appliedLabel": "亚麻"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "奇亚（chia）",
+      "appliedLabel": "奇亚（chia）"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "果糖",
+      "appliedLabel": "果糖"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "麦芽",
+      "appliedLabel": "麦芽"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "天然香草",
+      "appliedLabel": "天然香草"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "菊苣",
+      "appliedLabel": "菊苣"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "辣根",
+      "appliedLabel": "辣根"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "淀粉",
+      "appliedLabel": "淀粉"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "油菜籽",
+      "appliedLabel": "油菜籽"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "酸面团",
+      "appliedLabel": "酸面团"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "亞麻",
+      "appliedLabel": "亞麻"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "奇亞（chia）",
+      "appliedLabel": "奇亞（chia）"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "果糖",
+      "appliedLabel": "果糖"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "麥芽",
+      "appliedLabel": "麥芽"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "天然香草",
+      "appliedLabel": "天然香草"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "菊苣",
+      "appliedLabel": "菊苣"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "辣根",
+      "appliedLabel": "辣根"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "澱粉",
+      "appliedLabel": "澱粉"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "油菜籽",
+      "appliedLabel": "油菜籽"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "酸麵糰",
+      "appliedLabel": "酸麵糰"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lan",
+      "appliedLabel": "lan"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktoza",
+      "appliedLabel": "fruktoza"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "slad",
+      "appliedLabel": "slad"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "prirodna vanilija",
+      "appliedLabel": "prirodna vanilija"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cikorija",
+      "appliedLabel": "cikorija"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "hren",
+      "appliedLabel": "hren"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "škrob",
+      "appliedLabel": "škrob"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "sjeme uljane repice",
+      "appliedLabel": "sjeme uljane repice"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "kiselo tijesto",
+      "appliedLabel": "kiselo tijesto"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "len",
+      "appliedLabel": "len"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktóza",
+      "appliedLabel": "fruktóza"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "slad",
+      "appliedLabel": "slad"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "přírodní vanilka",
+      "appliedLabel": "přírodní vanilka"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "čekanka",
+      "appliedLabel": "čekanka"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "křen",
+      "appliedLabel": "křen"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "škrob",
+      "appliedLabel": "škrob"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "řepkové semeno",
+      "appliedLabel": "řepkové semeno"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "kváskové těsto",
+      "appliedLabel": "kváskové těsto"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "hør",
+      "appliedLabel": "hør"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktose",
+      "appliedLabel": "fruktose"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "naturlig vanilje",
+      "appliedLabel": "naturlig vanilje"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cikorie",
+      "appliedLabel": "cikorie"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "peberrod",
+      "appliedLabel": "peberrod"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "stivelse",
+      "appliedLabel": "stivelse"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "rapsfrø",
+      "appliedLabel": "rapsfrø"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "surdej",
+      "appliedLabel": "surdej"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "vlas",
+      "appliedLabel": "vlas"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructose",
+      "appliedLabel": "fructose"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "mout",
+      "appliedLabel": "mout"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "natuurlijke vanille",
+      "appliedLabel": "natuurlijke vanille"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cichorei",
+      "appliedLabel": "cichorei"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "mierikswortel",
+      "appliedLabel": "mierikswortel"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "zetmeel",
+      "appliedLabel": "zetmeel"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "koolzaad",
+      "appliedLabel": "koolzaad"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "zuurdesem",
+      "appliedLabel": "zuurdesem"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "pellava",
+      "appliedLabel": "pellava"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktoosi",
+      "appliedLabel": "fruktoosi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "mallas",
+      "appliedLabel": "mallas"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "luonnollinen vanilja",
+      "appliedLabel": "luonnollinen vanilja"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "sikuri",
+      "appliedLabel": "sikuri"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "piparjuuri",
+      "appliedLabel": "piparjuuri"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "tärkkelys",
+      "appliedLabel": "tärkkelys"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "rapsinsiemen",
+      "appliedLabel": "rapsinsiemen"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "hapanjuuritaikina",
+      "appliedLabel": "hapanjuuritaikina"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lin",
+      "appliedLabel": "lin"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructose",
+      "appliedLabel": "fructose"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vanille naturelle",
+      "appliedLabel": "vanille naturelle"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "chicorée",
+      "appliedLabel": "chicorée"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "raifort",
+      "appliedLabel": "raifort"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "amidon",
+      "appliedLabel": "amidon"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "graine de colza",
+      "appliedLabel": "graine de colza"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "pâte au levain",
+      "appliedLabel": "pâte au levain"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "Lein",
+      "appliedLabel": "Lein"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "Chia",
+      "appliedLabel": "Chia"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "Fruktose",
+      "appliedLabel": "Fruktose"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "Malz",
+      "appliedLabel": "Malz"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "natürliche Vanille",
+      "appliedLabel": "natürliche Vanille"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "Zichorie",
+      "appliedLabel": "Zichorie"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "Meerrettich",
+      "appliedLabel": "Meerrettich"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "Stärke",
+      "appliedLabel": "Stärke"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "Rapssaat",
+      "appliedLabel": "Rapssaat"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "Sauerteig",
+      "appliedLabel": "Sauerteig"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "λινάρι",
+      "appliedLabel": "λινάρι"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "τσία",
+      "appliedLabel": "τσία"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "φρουκτόζη",
+      "appliedLabel": "φρουκτόζη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "βύνη",
+      "appliedLabel": "βύνη"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "φυσική βανίλια",
+      "appliedLabel": "φυσική βανίλια"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "κιχώριο",
+      "appliedLabel": "κιχώριο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "χρένο",
+      "appliedLabel": "χρένο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "άμυλο",
+      "appliedLabel": "άμυλο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "σπόρος ελαιοκράμβης",
+      "appliedLabel": "σπόρος ελαιοκράμβης"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ζύμη με προζύμι",
+      "appliedLabel": "ζύμη με προζύμι"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "અળસી",
+      "appliedLabel": "અળસી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ચિયા",
+      "appliedLabel": "ચિયા"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ફ્રુક્ટોઝ",
+      "appliedLabel": "ફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "મૉલ્ટ",
+      "appliedLabel": "મૉલ્ટ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "કુદરતી વેનિલા",
+      "appliedLabel": "કુદરતી વેનિલા"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ચિકોરી",
+      "appliedLabel": "ચિકોરી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "હૉર્સરૅડિશ",
+      "appliedLabel": "હૉર્સરૅડિશ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "સ્ટાર્ચ",
+      "appliedLabel": "સ્ટાર્ચ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "રેપસીડ",
+      "appliedLabel": "રેપસીડ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "સાવરડો",
+      "appliedLabel": "સાવરડો"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "פשתן",
+      "appliedLabel": "פשתן"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "צ'יה",
+      "appliedLabel": "צ'יה"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "פרוקטוז",
+      "appliedLabel": "פרוקטוז"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "לתת",
+      "appliedLabel": "לתת"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "וניל טבעי",
+      "appliedLabel": "וניל טבעי"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "עולש",
+      "appliedLabel": "עולש"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "חזרת",
+      "appliedLabel": "חזרת"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "עמילן",
+      "appliedLabel": "עמילן"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "זרעי לפתית",
+      "appliedLabel": "זרעי לפתית"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "בצק מחמצת",
+      "appliedLabel": "בצק מחמצת"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "अलसी",
+      "appliedLabel": "अलसी"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "चिया",
+      "appliedLabel": "चिया"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "फ्रुक्टोज़",
+      "appliedLabel": "फ्रुक्टोज़"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "माल्ट",
+      "appliedLabel": "माल्ट"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "प्राकृतिक वनीला",
+      "appliedLabel": "प्राकृतिक वनीला"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "कासनी",
+      "appliedLabel": "कासनी"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "हॉर्सरैडिश",
+      "appliedLabel": "हॉर्सरैडिश"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "स्टार्च",
+      "appliedLabel": "स्टार्च"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "रैपसीड",
+      "appliedLabel": "रैपसीड"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "सावरडो",
+      "appliedLabel": "सावरडो"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "len",
+      "appliedLabel": "len"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktóz",
+      "appliedLabel": "fruktóz"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "maláta",
+      "appliedLabel": "maláta"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "természetes vanília",
+      "appliedLabel": "természetes vanília"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cikória",
+      "appliedLabel": "cikória"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "torma",
+      "appliedLabel": "torma"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "keményítő",
+      "appliedLabel": "keményítő"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "repcemag",
+      "appliedLabel": "repcemag"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "kovászos tészta",
+      "appliedLabel": "kovászos tészta"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "flaks",
+      "appliedLabel": "flax"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktosa",
+      "appliedLabel": "fruktosa"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vanili alami",
+      "appliedLabel": "vanili alami"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "sikori",
+      "appliedLabel": "sikori"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "horseradish",
+      "appliedLabel": "horseradish"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "pati",
+      "appliedLabel": "pati"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "biji rapa (rapeseed)",
+      "appliedLabel": "biji rapa (rapeseed)"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "adonan sourdough",
+      "appliedLabel": "adonan sourdough"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lino",
+      "appliedLabel": "lino"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruttosio",
+      "appliedLabel": "fruttosio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malto",
+      "appliedLabel": "malto"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vaniglia naturale",
+      "appliedLabel": "vaniglia naturale"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cicoria",
+      "appliedLabel": "cicoria"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "rafano",
+      "appliedLabel": "rafano"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "amido",
+      "appliedLabel": "amido"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "semi di colza",
+      "appliedLabel": "semi di colza"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "pasta madre",
+      "appliedLabel": "pasta madre"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "アマ",
+      "appliedLabel": "亜麻"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "チア",
+      "appliedLabel": "チア"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "果糖",
+      "appliedLabel": "果糖"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "麦芽",
+      "appliedLabel": "麦芽"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "天然バニラ",
+      "appliedLabel": "天然バニラ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "チコリ",
+      "appliedLabel": "チコリ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "セイヨウワサビ",
+      "appliedLabel": "セイヨウワサビ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "でんぷん",
+      "appliedLabel": "でんぷん"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "菜種",
+      "appliedLabel": "菜種"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "サワードウ",
+      "appliedLabel": "サワードウ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ಅಗಸೆ",
+      "appliedLabel": "ಅಗಸೆ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ಚಿಯಾ",
+      "appliedLabel": "ಚಿಯಾ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ಫ್ರಕ್ಟೋಸ್",
+      "appliedLabel": "ಫ್ರಕ್ಟೋಸ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "ಮಾಲ್ಟ್",
+      "appliedLabel": "ಮಾಲ್ಟ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "ನೈಸರ್ಗಿಕ ವೆನಿಲ್ಲಾ",
+      "appliedLabel": "ನೈಸರ್ಗಿಕ ವೆನಿಲ್ಲಾ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ಚಿಕೋರಿ",
+      "appliedLabel": "ಚಿಕೋರಿ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ಹಾರ್ಸ್‌ರ್ಯಾಡಿಶ್",
+      "appliedLabel": "ಹಾರ್ಸ್‌ರ್ಯಾಡಿಶ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "ಪಿಷ್ಟ",
+      "appliedLabel": "ಪಿಷ್ಟ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ರೇಪ್‌ಸೀಡ್",
+      "appliedLabel": "ರೇಪ್‌ಸೀಡ್"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ಸವರ್‌ಡೋ",
+      "appliedLabel": "ಸವರ್‌ಡೋ"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "아마",
+      "appliedLabel": "아마"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "치아 (chia)",
+      "appliedLabel": "치아 (chia)"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "과당",
+      "appliedLabel": "과당"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "맥아",
+      "appliedLabel": "맥아"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "천연 바닐라",
+      "appliedLabel": "천연 바닐라"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "치커리",
+      "appliedLabel": "치커리"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "서양고추냉이",
+      "appliedLabel": "서양고추냉이"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "전분",
+      "appliedLabel": "전분"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "유채씨",
+      "appliedLabel": "유채씨"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "사워도우",
+      "appliedLabel": "사워도우"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "flaks",
+      "appliedLabel": "flaks"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktosa",
+      "appliedLabel": "fruktosa"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vanila semula jadi",
+      "appliedLabel": "vanila semula jadi"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "sikori",
+      "appliedLabel": "sikori"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "horseradish",
+      "appliedLabel": "horseradish"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "kanji",
+      "appliedLabel": "kanji"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "biji sesawi minyak (rapeseed)",
+      "appliedLabel": "biji sesawi minyak (rapeseed)"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "doh sourdough",
+      "appliedLabel": "doh sourdough"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "जवस",
+      "appliedLabel": "जवस"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "चिया",
+      "appliedLabel": "चिया"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "फ्रुक्टोज",
+      "appliedLabel": "फ्रुक्टोज"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "माल्ट",
+      "appliedLabel": "माल्ट"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "नैसर्गिक व्हॅनिला",
+      "appliedLabel": "नैसर्गिक व्हॅनिला"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "कासनी",
+      "appliedLabel": "कासनी"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "हॉर्सरॅडिश",
+      "appliedLabel": "हॉर्सरॅडिश"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "स्टार्च",
+      "appliedLabel": "स्टार्च"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "रेपसीड",
+      "appliedLabel": "रेपसीड"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "सावरडो",
+      "appliedLabel": "सावरडो"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lin",
+      "appliedLabel": "lin"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktose",
+      "appliedLabel": "fruktose"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "naturlig vanilje",
+      "appliedLabel": "naturlig vanilje"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "sikori",
+      "appliedLabel": "sikori"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "pepperrot",
+      "appliedLabel": "pepperrot"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "stivelse",
+      "appliedLabel": "stivelse"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "rapsfrø",
+      "appliedLabel": "rapsfrø"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "surdeig",
+      "appliedLabel": "surdeig"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ଅଳସୀ",
+      "appliedLabel": "ଅଳସୀ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ଚିଆ",
+      "appliedLabel": "ଚିଆ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "ମାଲ୍ଟ",
+      "appliedLabel": "ମାଲ୍ଟ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "ପ୍ରାକୃତିକ ଭାନିଲା",
+      "appliedLabel": "ପ୍ରାକୃତିକ ଭାନିଲା"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ଚିକୋରି",
+      "appliedLabel": "ଚିକୋରି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ହର୍ସରାଡିଶ୍",
+      "appliedLabel": "ହର୍ସରାଡିଶ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "ଷ୍ଟାର୍ଚ୍ଚ",
+      "appliedLabel": "ଷ୍ଟାର୍ଚ୍ଚ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ରେପ୍‌ସିଡ୍",
+      "appliedLabel": "ରେପ୍‌ସିଡ୍"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ସାୱରଡୋ",
+      "appliedLabel": "ସାୱରଡୋ"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "len",
+      "appliedLabel": "len"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktoza",
+      "appliedLabel": "fruktoza"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "słód",
+      "appliedLabel": "słód"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "naturalna wanilia",
+      "appliedLabel": "naturalna wanilia"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cykoria",
+      "appliedLabel": "cykoria"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "chrzan",
+      "appliedLabel": "chrzan"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "skrobia",
+      "appliedLabel": "skrobia"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "nasiona rzepaku",
+      "appliedLabel": "nasiona rzepaku"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ciasto na zakwasie",
+      "appliedLabel": "ciasto na zakwasie"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "linho",
+      "appliedLabel": "linho"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "frutose",
+      "appliedLabel": "frutose"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malte",
+      "appliedLabel": "malte"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "baunilha natural",
+      "appliedLabel": "baunilha natural"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "chicória",
+      "appliedLabel": "chicória"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "rábano-picante",
+      "appliedLabel": "rábano-picante"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "amido",
+      "appliedLabel": "amido"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "sementes de colza",
+      "appliedLabel": "sementes de colza"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "massa-mãe",
+      "appliedLabel": "massa-mãe"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "in",
+      "appliedLabel": "in"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructoză",
+      "appliedLabel": "fructoză"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malț",
+      "appliedLabel": "malț"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vanilie naturală",
+      "appliedLabel": "vanilie naturală"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cicoare",
+      "appliedLabel": "cicoare"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "hrean",
+      "appliedLabel": "hrean"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "amidon",
+      "appliedLabel": "amidon"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "semințe de rapiță",
+      "appliedLabel": "semințe de rapiță"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "aluat cu maia",
+      "appliedLabel": "aluat cu maia"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "лён",
+      "appliedLabel": "лён"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "чиа",
+      "appliedLabel": "чиа"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "фруктоза",
+      "appliedLabel": "фруктоза"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "солод",
+      "appliedLabel": "солод"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "натуральная ваниль",
+      "appliedLabel": "натуральная ваниль"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "цикорий",
+      "appliedLabel": "цикорий"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "хрен",
+      "appliedLabel": "хрен"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "крахмал",
+      "appliedLabel": "крахмал"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "семена рапса",
+      "appliedLabel": "семена рапса"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "заквасочное тесто",
+      "appliedLabel": "заквасочное тесто"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ľan",
+      "appliedLabel": "ľan"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktóza",
+      "appliedLabel": "fruktóza"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "slad",
+      "appliedLabel": "slad"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "prírodná vanilka",
+      "appliedLabel": "prírodná vanilka"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "čakanka",
+      "appliedLabel": "čakanka"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "chren",
+      "appliedLabel": "chren"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "škrob",
+      "appliedLabel": "škrob"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "repkové semeno",
+      "appliedLabel": "repkové semeno"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "kváskové cesto",
+      "appliedLabel": "kváskové cesto"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lan",
+      "appliedLabel": "lan"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktoza",
+      "appliedLabel": "fruktoza"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "slad",
+      "appliedLabel": "slad"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "naravna vanilja",
+      "appliedLabel": "naravna vanilja"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cikorija",
+      "appliedLabel": "cikorija"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "hren",
+      "appliedLabel": "hren"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "škrob",
+      "appliedLabel": "škrob"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "seme oljne ogrščice",
+      "appliedLabel": "seme oljne ogrščice"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "kislo testo",
+      "appliedLabel": "kislo testo"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lino",
+      "appliedLabel": "lino"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chía",
+      "appliedLabel": "chía"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructosa",
+      "appliedLabel": "fructosa"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malta",
+      "appliedLabel": "malta"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vainilla natural",
+      "appliedLabel": "vainilla natural"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "achicoria",
+      "appliedLabel": "achicoria"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "rábano picante",
+      "appliedLabel": "rábano picante"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "almidón",
+      "appliedLabel": "almidón"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "semillas de colza",
+      "appliedLabel": "semillas de colza"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "masa madre",
+      "appliedLabel": "masa madre"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lin",
+      "appliedLabel": "lin"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktos",
+      "appliedLabel": "fruktos"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "naturlig vanilj",
+      "appliedLabel": "naturlig vanilj"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "cikoria",
+      "appliedLabel": "cikoria"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "pepparrot",
+      "appliedLabel": "pepparrot"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "stärkelse",
+      "appliedLabel": "stärkelse"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "rapsfrö",
+      "appliedLabel": "rapsfrö"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "surdeg",
+      "appliedLabel": "surdeg"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ഫ്ലാക്സ്",
+      "appliedLabel": "ഫ്ലാക്സ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ചിയ",
+      "appliedLabel": "ചിയ"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ഫ്രക്ടോസ്",
+      "appliedLabel": "ഫ്രക്ടോസ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "മാൾട്ട്",
+      "appliedLabel": "മാൾട്ട്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "സ്വാഭാവിക വാനില",
+      "appliedLabel": "സ്വാഭാവിക വാനില"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ചിക്കറി",
+      "appliedLabel": "ചിക്കറി"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ഹോഴ്സ്‌റാഡിഷ്",
+      "appliedLabel": "ഹോഴ്സ്‌റാഡിഷ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "അന്നജം",
+      "appliedLabel": "അന്നജം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "റേപ്‌സീഡ്",
+      "appliedLabel": "റേപ്‌സീഡ്"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "സവർഡോ",
+      "appliedLabel": "സവർഡോ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ਅਲਸੀ",
+      "appliedLabel": "ਅਲਸੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ਚੀਆ",
+      "appliedLabel": "ਚੀਆ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ਫਰਕਟੋਜ਼",
+      "appliedLabel": "ਫਰਕਟੋਜ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "ਮਾਲਟ",
+      "appliedLabel": "ਮਾਲਟ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "ਕੁਦਰਤੀ ਵਨੀਲਾ",
+      "appliedLabel": "ਕੁਦਰਤੀ ਵਨੀਲਾ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ਕਾਸਨੀ",
+      "appliedLabel": "ਕਾਸਨੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ਹਾਰਸਰੈਡਿਸ਼",
+      "appliedLabel": "ਹਾਰਸਰੈਡਿਸ਼"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "ਸਟਾਰਚ",
+      "appliedLabel": "ਸਟਾਰਚ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ਰੇਪਸੀਡ",
+      "appliedLabel": "ਰੇਪਸੀਡ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ਸਾਵਰਡੋ",
+      "appliedLabel": "ਸਾਵਰਡੋ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ஆளி",
+      "appliedLabel": "ஆளி"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "சியா",
+      "appliedLabel": "சியா"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ஃப்ரக்டோஸ்",
+      "appliedLabel": "ஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "மால்ட்",
+      "appliedLabel": "மால்ட்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "இயற்கை வெனிலா",
+      "appliedLabel": "இயற்கை வெனிலா"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "சிக்கோரி",
+      "appliedLabel": "சிக்கோரி"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ஹார்ஸ்ரேடிஷ்",
+      "appliedLabel": "ஹார்ஸ்ரேடிஷ்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "மாவுச்சத்து",
+      "appliedLabel": "மாவுச்சத்து"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ரேப்சீட்",
+      "appliedLabel": "ரேப்சீட்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "சவர்டோ",
+      "appliedLabel": "சவர்டோ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "అవిసె",
+      "appliedLabel": "అవిసె"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "చియా",
+      "appliedLabel": "చియా"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ఫ్రక్టోజ్",
+      "appliedLabel": "ఫ్రక్టోజ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "మాల్ట్",
+      "appliedLabel": "మాల్ట్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "సహజ వనిల్లా",
+      "appliedLabel": "సహజ వనిల్లా"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "చికోరీ",
+      "appliedLabel": "చికోరీ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "హార్స్‌రాడిష్",
+      "appliedLabel": "హార్స్‌రాడిష్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "స్టార్చ్",
+      "appliedLabel": "స్టార్చ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "రేప్‌సీడ్",
+      "appliedLabel": "రేప్‌సీడ్"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "సవర్‌డో",
+      "appliedLabel": "సవర్‌డో"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ป่านแฟลกซ์",
+      "appliedLabel": "ป่านแฟลกซ์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "เชีย",
+      "appliedLabel": "เชีย"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ฟรุกโตส",
+      "appliedLabel": "ฟรุกโตส"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "มอลต์",
+      "appliedLabel": "มอลต์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "วานิลลาธรรมชาติ",
+      "appliedLabel": "วานิลลาธรรมชาติ"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ชิโครี",
+      "appliedLabel": "ชิโครี"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ฮอร์สแรดิช",
+      "appliedLabel": "ฮอร์สแรดิช"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "แป้งสตาร์ช",
+      "appliedLabel": "แป้งสตาร์ช"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "เมล็ดเรพซีด",
+      "appliedLabel": "เมล็ดเรพซีด"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ซาวร์โดว์",
+      "appliedLabel": "ซาวร์โดว์"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "keten",
+      "appliedLabel": "keten"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fruktoz",
+      "appliedLabel": "fruktoz"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "malt",
+      "appliedLabel": "malt"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "doğal vanilya",
+      "appliedLabel": "doğal vanilya"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "hindiba",
+      "appliedLabel": "hindiba"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "yaban turpu",
+      "appliedLabel": "yaban turpu"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "nişasta",
+      "appliedLabel": "nişasta"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "kolza tohumu",
+      "appliedLabel": "kolza tohumu"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ekşi maya hamuru",
+      "appliedLabel": "ekşi maya hamuru"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "льон",
+      "appliedLabel": "льон"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "чіа",
+      "appliedLabel": "чіа"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "фруктоза",
+      "appliedLabel": "фруктоза"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "солод",
+      "appliedLabel": "солод"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "натуральна ваніль",
+      "appliedLabel": "натуральна ваніль"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "цикорій",
+      "appliedLabel": "цикорій"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "хрін",
+      "appliedLabel": "хрін"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "крохмаль",
+      "appliedLabel": "крохмаль"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "насіння ріпаку",
+      "appliedLabel": "насіння ріпаку"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "заквасне тісто",
+      "appliedLabel": "заквасне тісто"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "السی",
+      "appliedLabel": "السی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "چیا",
+      "appliedLabel": "چیا"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "فرکٹوز",
+      "appliedLabel": "فرکٹوز"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "مالٹ",
+      "appliedLabel": "مالٹ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "قدرتی ونیلا",
+      "appliedLabel": "قدرتی ونیلا"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "کاسنی",
+      "appliedLabel": "کاسنی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ہارس ریڈش",
+      "appliedLabel": "ہارس ریڈش"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "نشاستہ",
+      "appliedLabel": "نشاستہ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ریپ سیڈ",
+      "appliedLabel": "ریپ سیڈ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ساورڈو",
+      "appliedLabel": "ساورڈو"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "lanh",
+      "appliedLabel": "lanh"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "chia",
+      "appliedLabel": "chia"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "fructose",
+      "appliedLabel": "fructose"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "mạch nha",
+      "appliedLabel": "mạch nha"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "vani tự nhiên",
+      "appliedLabel": "vani tự nhiên"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "rau diếp xoăn (chicory)",
+      "appliedLabel": "rau diếp xoăn (chicory)"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "cải ngựa",
+      "appliedLabel": "cải ngựa"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "tinh bột",
+      "appliedLabel": "tinh bột"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "hạt cải dầu",
+      "appliedLabel": "hạt cải dầu"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "bột nhào men chua",
+      "appliedLabel": "bột nhào men chua"
+    }
+  ]
+}

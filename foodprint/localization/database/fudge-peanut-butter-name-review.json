@@ -1,0 +1,627 @@
+{
+  "schema": 1,
+  "nativeNames": 86,
+  "addedDirectSourceKeys": 42,
+  "method": "Whole named fudge confectionery and peanut butter foods. Fudge is not automatically chocolate, caramel, nougat or a named brand, and no dairy/nuts are inferred from its translated name. Peanut butter retains the whole peanut food type rather than dairy butter, without selecting smooth/crunchy/sweetened/100%-peanut composition. Explicit candy-source fields only; prepared-from-recipe hyphen spelling retains existing recipe provenance. Recipe ingredients/exposure IDs and actual barcode data unchanged.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "حلوى الفدج",
+      "appliedLabel": "فادج، حلوى سكرية طرية"
+    },
+    {
+      "lang": "ar",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "زبدة الفول السوداني",
+      "appliedLabel": "زبدة الفول السوداني"
+    },
+    {
+      "lang": "bn",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ফাজ মিষ্টি",
+      "appliedLabel": "ফাজ, নরম মিষ্টি"
+    },
+    {
+      "lang": "bn",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "চিনাবাদামের মাখন",
+      "appliedLabel": "চিনাবাদামের মাখন"
+    },
+    {
+      "lang": "ca",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "confiteria fudge",
+      "appliedLabel": "Fudge, dolç tou de sucre"
+    },
+    {
+      "lang": "ca",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "mantega de cacauet",
+      "appliedLabel": "mantega de cacauet"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "福吉糖（fudge）",
+      "appliedLabel": "法奇软糖"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "花生酱",
+      "appliedLabel": "花生酱"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "福吉糖（fudge）",
+      "appliedLabel": "法奇軟糖"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "花生醬",
+      "appliedLabel": "花生醬"
+    },
+    {
+      "lang": "hr",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "slastica fudge",
+      "appliedLabel": "Fudge, mekani šećerni slatkiš"
+    },
+    {
+      "lang": "hr",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "maslac od kikirikija",
+      "appliedLabel": "maslac od kikirikija"
+    },
+    {
+      "lang": "cs",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "cukrovinka fudge",
+      "appliedLabel": "Fudge, měkká cukrovinka"
+    },
+    {
+      "lang": "cs",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "arašídové máslo",
+      "appliedLabel": "arašídové máslo"
+    },
+    {
+      "lang": "da",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge",
+      "appliedLabel": "Fudge, blød sukkerslik"
+    },
+    {
+      "lang": "da",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "peanutbutter",
+      "appliedLabel": "peanutbutter"
+    },
+    {
+      "lang": "nl",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge",
+      "appliedLabel": "Fudge, zachte suikerlekkernij"
+    },
+    {
+      "lang": "nl",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "pindakaas",
+      "appliedLabel": "pindakaas"
+    },
+    {
+      "lang": "fi",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge-makeinen",
+      "appliedLabel": "Fudge, pehmeä sokerimakeinen"
+    },
+    {
+      "lang": "fi",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "maapähkinävoi",
+      "appliedLabel": "maapähkinävoi"
+    },
+    {
+      "lang": "fr",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "confiserie fudge",
+      "appliedLabel": "Fudge, confiserie fondante"
+    },
+    {
+      "lang": "fr",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "beurre de cacahuète",
+      "appliedLabel": "beurre de cacahuète"
+    },
+    {
+      "lang": "de",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "Fudge-Konfekt",
+      "appliedLabel": "Fudge, weiche Zuckersüßware"
+    },
+    {
+      "lang": "de",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "Erdnussbutter",
+      "appliedLabel": "Erdnussbutter"
+    },
+    {
+      "lang": "el",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "γλύκισμα φάτζ",
+      "appliedLabel": "Φατζ, μαλακό ζαχαρένιο γλύκισμα"
+    },
+    {
+      "lang": "el",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "φυστικοβούτυρο",
+      "appliedLabel": "φυστικοβούτυρο"
+    },
+    {
+      "lang": "gu",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ફજ મીઠાઈ",
+      "appliedLabel": "ફજ, નરમ મીઠાઈ"
+    },
+    {
+      "lang": "gu",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "મગફળીનું બટર",
+      "appliedLabel": "મગફળીનું બટર"
+    },
+    {
+      "lang": "he",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ממתק פאדג׳",
+      "appliedLabel": "פאדג׳, ממתק סוכר רך"
+    },
+    {
+      "lang": "he",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "חמאת בוטנים",
+      "appliedLabel": "חמאת בוטנים"
+    },
+    {
+      "lang": "hi",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "फज मिठाई",
+      "appliedLabel": "फ़ज, नरम मिठाई"
+    },
+    {
+      "lang": "hi",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "मूँगफली का मक्खन",
+      "appliedLabel": "मूँगफली का मक्खन"
+    },
+    {
+      "lang": "hu",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge édesség",
+      "appliedLabel": "Fudge, puha cukorédesség"
+    },
+    {
+      "lang": "hu",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "földimogyoróvaj",
+      "appliedLabel": "földimogyoróvaj"
+    },
+    {
+      "lang": "id",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "permen fudge",
+      "appliedLabel": "Fudge, manisan gula lembut"
+    },
+    {
+      "lang": "id",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "selai kacang tanah",
+      "appliedLabel": "selai kacang tanah"
+    },
+    {
+      "lang": "it",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "dolce fudge",
+      "appliedLabel": "Fudge, dolce morbido di zucchero"
+    },
+    {
+      "lang": "it",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "burro di arachidi",
+      "appliedLabel": "burro di arachidi"
+    },
+    {
+      "lang": "ja",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ファッジ菓子",
+      "appliedLabel": "ファッジ菓子"
+    },
+    {
+      "lang": "ja",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "ピーナッツバター",
+      "appliedLabel": "ピーナッツバター"
+    },
+    {
+      "lang": "kn",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ಫಡ್ಜ್ ಸಿಹಿತಿಂಡಿ",
+      "appliedLabel": "ಫಡ್ಜ್, ಮೃದುವಾದ ಸಿಹಿತಿಂಡಿ"
+    },
+    {
+      "lang": "kn",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "ಕಡಲೆಕಾಯಿ ಬೆಣ್ಣೆ",
+      "appliedLabel": "ಕಡಲೆಕಾಯಿ ಬೆಣ್ಣೆ"
+    },
+    {
+      "lang": "ko",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "퍼지 과자",
+      "appliedLabel": "퍼지 과자"
+    },
+    {
+      "lang": "ko",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "땅콩버터",
+      "appliedLabel": "땅콩버터"
+    },
+    {
+      "lang": "ms",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "manisan fudge",
+      "appliedLabel": "Fudge, manisan gula lembut"
+    },
+    {
+      "lang": "ms",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "mentega kacang tanah",
+      "appliedLabel": "mentega kacang tanah"
+    },
+    {
+      "lang": "mr",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "फज मिठाई",
+      "appliedLabel": "फज, मऊ मिठाई"
+    },
+    {
+      "lang": "mr",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "शेंगदाणा बटर",
+      "appliedLabel": "शेंगदाणा बटर"
+    },
+    {
+      "lang": "no",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge",
+      "appliedLabel": "Fudge, mykt sukkergodteri"
+    },
+    {
+      "lang": "no",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "peanøttsmør",
+      "appliedLabel": "peanøttsmør"
+    },
+    {
+      "lang": "or",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ଫଜ୍ ମିଠା",
+      "appliedLabel": "ଫଜ୍, ନରମ ମିଠା"
+    },
+    {
+      "lang": "or",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "ଚିନାବାଦାମ ବଟର",
+      "appliedLabel": "ଚିନାବାଦାମ ବଟର"
+    },
+    {
+      "lang": "pl",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "słodycz fudge",
+      "appliedLabel": "Fudge, miękki słodycz cukrowy"
+    },
+    {
+      "lang": "pl",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "masło orzechowe z orzeszków ziemnych",
+      "appliedLabel": "masło orzechowe z orzeszków ziemnych"
+    },
+    {
+      "lang": "pt",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "doce fudge",
+      "appliedLabel": "Fudge, doce macio de açúcar"
+    },
+    {
+      "lang": "pt",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "manteiga de amendoim",
+      "appliedLabel": "manteiga de amendoim"
+    },
+    {
+      "lang": "ro",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "dulce fudge",
+      "appliedLabel": "Fudge, bomboană moale din zahăr"
+    },
+    {
+      "lang": "ro",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "unt de arahide",
+      "appliedLabel": "unt de arahide"
+    },
+    {
+      "lang": "ru",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "сладость фадж",
+      "appliedLabel": "Фадж, мягкая сахарная сладость"
+    },
+    {
+      "lang": "ru",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "арахисовая паста",
+      "appliedLabel": "арахисовая паста"
+    },
+    {
+      "lang": "sk",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "cukrovinka fudge",
+      "appliedLabel": "Fudge, mäkká cukrovinka"
+    },
+    {
+      "lang": "sk",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "arašidové maslo",
+      "appliedLabel": "arašidové maslo"
+    },
+    {
+      "lang": "sl",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "sladica fudge",
+      "appliedLabel": "Fudge, mehka sladkorna slaščica"
+    },
+    {
+      "lang": "sl",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "arašidovo maslo",
+      "appliedLabel": "arašidovo maslo"
+    },
+    {
+      "lang": "es",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "dulce fudge",
+      "appliedLabel": "Fudge, dulce blando de azúcar"
+    },
+    {
+      "lang": "es",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "crema de cacahuete",
+      "appliedLabel": "crema de cacahuete"
+    },
+    {
+      "lang": "sv",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge",
+      "appliedLabel": "Fudge, mjukt sockergodis"
+    },
+    {
+      "lang": "sv",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "jordnötssmör",
+      "appliedLabel": "jordnötssmör"
+    },
+    {
+      "lang": "ml",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ഫഡ്ജ് മിഠായി",
+      "appliedLabel": "ഫഡ്ജ്, മൃദുവായ മിഠായി"
+    },
+    {
+      "lang": "ml",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "നിലക്കടല ബട്ടർ",
+      "appliedLabel": "നിലക്കടല ബട്ടർ"
+    },
+    {
+      "lang": "pa",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ਫੱਜ ਮਿਠਾਈ",
+      "appliedLabel": "ਫੱਜ, ਨਰਮ ਮਠਿਆਈ"
+    },
+    {
+      "lang": "pa",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "ਮੂੰਗਫਲੀ ਦਾ ਮੱਖਣ",
+      "appliedLabel": "ਮੂੰਗਫਲੀ ਦਾ ਮੱਖਣ"
+    },
+    {
+      "lang": "ta",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ஃபட்ஜ் இனிப்பு",
+      "appliedLabel": "ஃபட்ஜ் இனிப்பு"
+    },
+    {
+      "lang": "ta",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "நிலக்கடலை வெண்ணெய்",
+      "appliedLabel": "நிலக்கடலை வெண்ணெய்"
+    },
+    {
+      "lang": "te",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ఫడ్జ్ మిఠాయి",
+      "appliedLabel": "ఫడ్జ్ మిఠాయి"
+    },
+    {
+      "lang": "te",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "వేరుశనగ వెన్న",
+      "appliedLabel": "వేరుశనగ వెన్న"
+    },
+    {
+      "lang": "th",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "ขนมฟัดจ์",
+      "appliedLabel": "ฟัดจ์ ขนมหวานเนื้อนุ่ม"
+    },
+    {
+      "lang": "th",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "เนยถั่วลิสง",
+      "appliedLabel": "เนยถั่วลิสง"
+    },
+    {
+      "lang": "tr",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "fudge şekerlemesi",
+      "appliedLabel": "Fudge, yumuşak şekerleme"
+    },
+    {
+      "lang": "tr",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "yer fıstığı ezmesi",
+      "appliedLabel": "yer fıstığı ezmesi"
+    },
+    {
+      "lang": "uk",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "солодощі фадж",
+      "appliedLabel": "Фадж, м’які цукрові солодощі"
+    },
+    {
+      "lang": "uk",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "арахісова паста",
+      "appliedLabel": "арахісова паста"
+    },
+    {
+      "lang": "ur",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "فج مٹھائی",
+      "appliedLabel": "فج، نرم مٹھائی"
+    },
+    {
+      "lang": "ur",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "مونگ پھلی کا مکھن",
+      "appliedLabel": "مونگ پھلی کا مکھن"
+    },
+    {
+      "lang": "vi",
+      "key": "m:fudge",
+      "source": "Fudge confectionery",
+      "authoredLabel": "kẹo fudge",
+      "appliedLabel": "Kẹo fudge mềm"
+    },
+    {
+      "lang": "vi",
+      "key": "m:peanut butter",
+      "source": "peanut butter",
+      "authoredLabel": "bơ đậu phộng",
+      "appliedLabel": "bơ đậu phộng"
+    }
+  ],
+  "mappings": [
+    {
+      "prefix": "candies",
+      "field": "peanut butter",
+      "value": "peanutButterFood"
+    },
+    {
+      "prefix": "candies",
+      "field": "fudge",
+      "value": "fudgeConfectionery"
+    },
+    {
+      "prefix": "candies",
+      "field": "prepared-from-recipe",
+      "value": "fromRecipe"
+    }
+  ]
+}

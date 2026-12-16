@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "nativeNames": 43,
+  "method": "Whole plain tofu food name, preserving the source food rather than displaying generic soy. Used for the frozen tofu group and explicit bare-tofu components of beef/pork mixed meals. Does not select firm/silken/dried/fermented/sweetened tofu or alter the existing soy exposure identity/recipe. Other source qualifiers remain mandatory; no actual diary/product ingredient inference.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "توفو",
+      "appliedLabel": "توفو"
+    },
+    {
+      "lang": "bn",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "টোফু",
+      "appliedLabel": "টোফু"
+    },
+    {
+      "lang": "ca",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "zh-CN",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "豆腐",
+      "appliedLabel": "豆腐"
+    },
+    {
+      "lang": "zh-TW",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "豆腐",
+      "appliedLabel": "豆腐"
+    },
+    {
+      "lang": "hr",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "cs",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "da",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "nl",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "fi",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "fr",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "de",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "Tofu",
+      "appliedLabel": "Tofu"
+    },
+    {
+      "lang": "el",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "τόφου",
+      "appliedLabel": "τόφου"
+    },
+    {
+      "lang": "gu",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ટોફુ",
+      "appliedLabel": "ટોફુ"
+    },
+    {
+      "lang": "he",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "טופו",
+      "appliedLabel": "טופו"
+    },
+    {
+      "lang": "hi",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "टोफू",
+      "appliedLabel": "टोफू"
+    },
+    {
+      "lang": "hu",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "id",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tahu",
+      "appliedLabel": "tahu"
+    },
+    {
+      "lang": "it",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "ja",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "豆腐",
+      "appliedLabel": "豆腐"
+    },
+    {
+      "lang": "kn",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ಟೋಫು",
+      "appliedLabel": "ಟೋಫು"
+    },
+    {
+      "lang": "ko",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "두부",
+      "appliedLabel": "두부"
+    },
+    {
+      "lang": "ms",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tauhu",
+      "appliedLabel": "tauhu"
+    },
+    {
+      "lang": "mr",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "टोफू",
+      "appliedLabel": "टोफू"
+    },
+    {
+      "lang": "no",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "or",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ଟୋଫୁ",
+      "appliedLabel": "ଟୋଫୁ"
+    },
+    {
+      "lang": "pl",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "pt",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "ro",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "ru",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "тофу",
+      "appliedLabel": "тофу"
+    },
+    {
+      "lang": "sk",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "sl",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "es",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "sv",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "ml",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ടോഫു",
+      "appliedLabel": "ടോഫു"
+    },
+    {
+      "lang": "pa",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ਟੋਫੂ",
+      "appliedLabel": "ਟੋਫੂ"
+    },
+    {
+      "lang": "ta",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "டோஃபு",
+      "appliedLabel": "டோஃபு"
+    },
+    {
+      "lang": "te",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "టోఫు",
+      "appliedLabel": "టోఫు"
+    },
+    {
+      "lang": "th",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "เต้าหู้",
+      "appliedLabel": "เต้าหู้"
+    },
+    {
+      "lang": "tr",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "tofu",
+      "appliedLabel": "tofu"
+    },
+    {
+      "lang": "uk",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "тофу",
+      "appliedLabel": "тофу"
+    },
+    {
+      "lang": "ur",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "ٹوفو",
+      "appliedLabel": "ٹوفو"
+    },
+    {
+      "lang": "vi",
+      "key": "g:tofu",
+      "source": "tofu",
+      "label": "đậu phụ",
+      "appliedLabel": "đậu phụ"
+    }
+  ]
+}

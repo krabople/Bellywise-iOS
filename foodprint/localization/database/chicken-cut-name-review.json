@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "columns": [
+    [
+      "i:off-chicken-breast",
+      "chicken breast"
+    ],
+    [
+      "i:off-chicken-thigh",
+      "chicken thigh"
+    ],
+    [
+      "i:off-chicken-wing",
+      "chicken wing"
+    ]
+  ],
+  "method": "Exact whole chicken anatomy. Thigh specifies upper leg where the ordinary word might mean the whole leg or drumstick. No new ingredient inference. Preserve existing reviewed translations.",
+  "rows": [
+    "ar|صدر الدجاج|فخذ الدجاج|جناح الدجاج",
+    "bn|মুরগির বুকের মাংস|মুরগির ঊরু|মুরগির ডানা",
+    "ca|pit de pollastre|contracuixa de pollastre|ala de pollastre",
+    "zh-CN|鸡胸肉|鸡大腿肉|鸡翅",
+    "zh-TW|雞胸肉|雞大腿肉|雞翅",
+    "hr|pileća prsa|pileći zabatak|pileće krilo",
+    "cs|kuřecí prsa|horní kuřecí stehno|kuřecí křídlo",
+    "da|kyllingebryst|kyllingeoverlår|kyllingevinge",
+    "nl|kippenborst|kippendij|kippenvleugel",
+    "fi|broilerin rinta|broilerin reisiosa|broilerin siipi",
+    "fr|poitrine de poulet|haut de cuisse de poulet|aile de poulet",
+    "de|Hähnchenbrust|Hähnchenoberkeule|Hähnchenflügel",
+    "el|στήθος κοτόπουλου|πάνω μέρος μηρού κοτόπουλου|φτερούγα κοτόπουλου",
+    "gu|ચિકનની છાતીનું માંસ|ચિકનની જાંઘ|ચિકનની પાંખ",
+    "he|חזה עוף|ירך עוף|כנף עוף",
+    "hi|मुर्गी के सीने का मांस|मुर्गी की जांघ|मुर्गी का पंख",
+    "hu|csirkemell|csirkefelsőcomb|csirkeszárny",
+    "id|dada ayam|paha atas ayam|sayap ayam",
+    "it|petto di pollo|sovracoscia di pollo|ala di pollo",
+    "ja|鶏むね肉|鶏もも肉|手羽",
+    "kn|ಕೋಳಿಯ ಎದೆಯ ಮಾಂಸ|ಕೋಳಿಯ ತೊಡೆ|ಕೋಳಿಯ ರೆಕ್ಕೆ",
+    "ko|닭가슴살|닭 넓적다리살|닭날개",
+    "ms|dada ayam|bahagian atas paha ayam|kepak ayam",
+    "ml|കോഴിയുടെ നെഞ്ചിറച്ചി|കോഴിയുടെ തുട|കോഴിയുടെ ചിറക്",
+    "mr|कोंबडीच्या छातीचे मांस|कोंबडीची मांडी|कोंबडीचा पंख",
+    "no|kyllingbryst|kyllingoverlår|kyllingvinge",
+    "or|କୁକୁଡ଼ା ଛାତିର ମାଂସ|କୁକୁଡ଼ା ଜଙ୍ଘ|କୁକୁଡ଼ା ଡେଣା",
+    "pl|pierś kurczaka|udo kurczaka|skrzydło kurczaka",
+    "pt|peito de frango|sobrecoxa de frango|asa de frango",
+    "pa|ਮੁਰਗੀ ਦੀ ਛਾਤੀ ਦਾ ਮਾਸ|ਮੁਰਗੀ ਦੀ ਪੱਟ|ਮੁਰਗੀ ਦਾ ਖੰਭ",
+    "ro|piept de pui|pulpă superioară de pui|aripă de pui",
+    "ru|куриная грудка|куриное бедро|куриное крыло",
+    "sk|kuracie prsia|horné kuracie stehno|kuracie krídlo",
+    "sl|piščančje prsi|piščančje bedro|piščančje krilo",
+    "es|pechuga de pollo|contramuslo de pollo|ala de pollo",
+    "sv|kycklingbröst|kycklinglår|kycklingvinge",
+    "ta|கோழி நெஞ்சிறைச்சி|கோழித் தொடை|கோழி இறக்கை",
+    "te|కోడి ఛాతీ మాంసం|కోడి తొడ|కోడి రెక్క",
+    "th|เนื้ออกไก่|เนื้อสะโพกไก่|ปีกไก่",
+    "tr|tavuk göğsü|tavuk üst but|tavuk kanadı",
+    "uk|куряча грудка|куряче стегно|куряче крило",
+    "ur|مرغی کے سینے کا گوشت|مرغی کی ران|مرغی کا پر",
+    "vi|ức gà|đùi trên gà|cánh gà"
+  ]
+}

@@ -1,0 +1,1556 @@
+{
+  "schema": 1,
+  "authoredNames": 172,
+  "addedExactSourceKeys": 172,
+  "method": "Whole frozen generic food roots in four languages, including dependencies for existing reviewed forms. Chia is not basil seed, horseradish is not wasabi/radish, chokeberry is not chokecherry, rapeseed not automatically canola/mustard, and generic malt not assumed barley. Fructose/oligofructose/maltose/invert sugar/glucose-fructose stay separate. Named plant/food type loanwords retained where local broad names would collapse types. Existing authored translations preserved; source IDs, recipes, medical content and exposure logic unchanged.",
+  "rows": [
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sage"
+      ],
+      "source": "Sage culinary herb",
+      "authoredLabel": "રસોઈમાં વપરાતી સેજ",
+      "appliedLabel": "રસોઈમાં વપરાતી સેજ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sage"
+      ],
+      "source": "Sage culinary herb",
+      "authoredLabel": "ରୋଷେଇରେ ବ୍ୟବହୃତ ସେଜ୍",
+      "appliedLabel": "ରୋଷେଇରେ ବ୍ୟବହୃତ ସେଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sage"
+      ],
+      "source": "Sage culinary herb",
+      "authoredLabel": "சமையலுக்கான சேஜ் மூலிகை",
+      "appliedLabel": "சமையலுக்கான சேஜ் மூலிகை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sage"
+      ],
+      "source": "Sage culinary herb",
+      "authoredLabel": "వంటలో వాడే సేజ్ మూలిక",
+      "appliedLabel": "వంటలో వాడే సేజ్ మూలిక"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "સાવરડો",
+      "appliedLabel": "સાવરડો"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "ସାୱରଡୋ",
+      "appliedLabel": "ସାୱରଡୋ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "சவர்டோ",
+      "appliedLabel": "சவர்டோ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sourdough"
+      ],
+      "source": "sourdough",
+      "authoredLabel": "సవర్‌డో",
+      "appliedLabel": "సవర్‌డో"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ચિયા",
+      "appliedLabel": "ચિયા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "ଚିଆ",
+      "appliedLabel": "ଚିଆ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "சியா",
+      "appliedLabel": "சியா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chia"
+      ],
+      "source": "chia",
+      "authoredLabel": "చియా",
+      "appliedLabel": "చియా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "સિટ્રસ ફળ",
+      "appliedLabel": "સિટ્રસ ફળ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "ସିଟ୍ରସ୍ ଫଳ",
+      "appliedLabel": "ସିଟ୍ରସ୍ ଫଳ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "சிட்ரஸ் பழம்",
+      "appliedLabel": "சிட்ரஸ் பழம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "సిట్రస్ పండు",
+      "appliedLabel": "సిట్రస్ పండు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "અળસી",
+      "appliedLabel": "અળસી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ଅଳସୀ",
+      "appliedLabel": "ଅଳସୀ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "ஆளி",
+      "appliedLabel": "ஆளி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-flax"
+      ],
+      "source": "flax",
+      "authoredLabel": "అవిసె",
+      "appliedLabel": "అవిసె"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ફ્રુક્ટોઝ",
+      "appliedLabel": "ફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ஃப்ரக்டோஸ்",
+      "appliedLabel": "ஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-fructose"
+      ],
+      "source": "fructose",
+      "authoredLabel": "ఫ్రక్టోజ్",
+      "appliedLabel": "ఫ్రక్టోజ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "હૉર્સરૅડિશ",
+      "appliedLabel": "હૉર્સરૅડિશ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ହର୍ସରାଡିଶ୍",
+      "appliedLabel": "ହର୍ସରାଡିଶ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "ஹார்ஸ்ரேடிஷ்",
+      "appliedLabel": "ஹார்ஸ்ரேடிஷ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-horseradish"
+      ],
+      "source": "horseradish",
+      "authoredLabel": "హార్స్‌రాడిష్",
+      "appliedLabel": "హార్స్‌రాడిష్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "મૉલ્ટ",
+      "appliedLabel": "મૉલ્ટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "ମାଲ୍ଟ",
+      "appliedLabel": "ମାଲ୍ଟ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "மால்ட்",
+      "appliedLabel": "மால்ட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-malt"
+      ],
+      "source": "malt",
+      "authoredLabel": "మాల్ట్",
+      "appliedLabel": "మాల్ట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "કુદરતી વેનિલા",
+      "appliedLabel": "કુદરતી વેનિલા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "ପ୍ରାକୃତିକ ଭାନିଲା",
+      "appliedLabel": "ପ୍ରାକୃତିକ ଭାନିଲା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "இயற்கை வெனிலா",
+      "appliedLabel": "இயற்கை வெனிலா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-natural-vanilla"
+      ],
+      "source": "natural vanilla",
+      "authoredLabel": "సహజ వనిల్లా",
+      "appliedLabel": "సహజ వనిల్లా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ઓલિગોફ્રુક્ટોઝ",
+      "appliedLabel": "ઓલિગોફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ଓଲିଗୋଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଓଲିଗୋଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ஒலிகோஃப்ரக்டோஸ்",
+      "appliedLabel": "ஒலிகோஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-oligofructose"
+      ],
+      "source": "oligofructose",
+      "authoredLabel": "ఒలిగోఫ్రక్టోజ్",
+      "appliedLabel": "ఒలిగోఫ్రక్టోజ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-pink-grapefruit"
+      ],
+      "source": "pink grapefruit",
+      "authoredLabel": "ગુલાબી ગ્રેપફ્રૂટ",
+      "appliedLabel": "ગુલાબી ગ્રેપફ્રૂટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-pink-grapefruit"
+      ],
+      "source": "pink grapefruit",
+      "authoredLabel": "ଗୋଲାପୀ ଗ୍ରେପ୍‌ଫ୍ରୁଟ୍",
+      "appliedLabel": "ଗୋଲାପୀ ଗ୍ରେପ୍‌ଫ୍ରୁଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-pink-grapefruit"
+      ],
+      "source": "pink grapefruit",
+      "authoredLabel": "இளஞ்சிவப்பு கிரேப்ஃப்ரூட்",
+      "appliedLabel": "இளஞ்சிவப்பு கிரேப்ஃப்ரூட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-pink-grapefruit"
+      ],
+      "source": "pink grapefruit",
+      "authoredLabel": "గులాబీ రంగు గ్రేప్‌ఫ్రూట్",
+      "appliedLabel": "గులాబీ రంగు గ్రేప్‌ఫ్రూట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rye-malt"
+      ],
+      "source": "rye malt",
+      "authoredLabel": "રાઇ ધાન્યનું મૉલ્ટ (rye)",
+      "appliedLabel": "રાઇ ધાન્યનું મૉલ્ટ (rye)"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rye-malt"
+      ],
+      "source": "rye malt",
+      "authoredLabel": "ରାଇ ଧାନ୍ୟର ମାଲ୍ଟ (rye)",
+      "appliedLabel": "ରାଇ ଧାନ୍ୟର ମାଲ୍ଟ (rye)"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rye-malt"
+      ],
+      "source": "rye malt",
+      "authoredLabel": "ரை மால்ட்",
+      "appliedLabel": "ரை மால்ட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rye-malt"
+      ],
+      "source": "rye malt",
+      "authoredLabel": "రై మాల్ట్",
+      "appliedLabel": "రై మాల్ట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-wheat-sourdough"
+      ],
+      "source": "wheat sourdough",
+      "authoredLabel": "ઘઉંનો સાવરડો",
+      "appliedLabel": "ઘઉંનો સાવરડો"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-wheat-sourdough"
+      ],
+      "source": "wheat sourdough",
+      "authoredLabel": "ଗହମ ସାୱରଡୋ",
+      "appliedLabel": "ଗହମ ସାୱରଡୋ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-wheat-sourdough"
+      ],
+      "source": "wheat sourdough",
+      "authoredLabel": "கோதுமை சவர்டோ",
+      "appliedLabel": "கோதுமை சவர்டோ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-wheat-sourdough"
+      ],
+      "source": "wheat sourdough",
+      "authoredLabel": "గోధుమ సవర్‌డో",
+      "appliedLabel": "గోధుమ సవర్‌డో"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-lovage"
+      ],
+      "source": "lovage",
+      "authoredLabel": "લવેજ",
+      "appliedLabel": "લવેજ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-lovage"
+      ],
+      "source": "lovage",
+      "authoredLabel": "ଲଭେଜ୍",
+      "appliedLabel": "ଲଭେଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-lovage"
+      ],
+      "source": "lovage",
+      "authoredLabel": "லவேஜ்",
+      "appliedLabel": "லவேஜ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-lovage"
+      ],
+      "source": "lovage",
+      "authoredLabel": "లవేజ్",
+      "appliedLabel": "లవేజ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ચિકોરી",
+      "appliedLabel": "ચિકોરી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "ଚିକୋରି",
+      "appliedLabel": "ଚିକୋରି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "சிக்கோரி",
+      "appliedLabel": "சிக்கோரி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chicory"
+      ],
+      "source": "chicory",
+      "authoredLabel": "చికోరీ",
+      "appliedLabel": "చికోరీ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chokeberry"
+      ],
+      "source": "chokeberry",
+      "authoredLabel": "ચોકબેરી",
+      "appliedLabel": "ચોકબેરી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chokeberry"
+      ],
+      "source": "chokeberry",
+      "authoredLabel": "ଚୋକ୍‌ବେରି",
+      "appliedLabel": "ଚୋକ୍‌ବେରି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chokeberry"
+      ],
+      "source": "chokeberry",
+      "authoredLabel": "சோக்பெர்ரி",
+      "appliedLabel": "சோக்பெர்ரி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chokeberry"
+      ],
+      "source": "chokeberry",
+      "authoredLabel": "చోక్‌బెర్రీ",
+      "appliedLabel": "చోక్‌బెర్రీ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "કપાસિયાં",
+      "appliedLabel": "કપાસિયાં"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "କପା ମଞ୍ଜି",
+      "appliedLabel": "କପା ମଞ୍ଜି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "பருத்தி விதை",
+      "appliedLabel": "பருத்தி விதை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-cottonseed"
+      ],
+      "source": "cottonseed",
+      "authoredLabel": "పత్తి గింజ",
+      "appliedLabel": "పత్తి గింజ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ગ્લુકોઝ-ફ્રુક્ટોઝ",
+      "appliedLabel": "ગ્લુકોઝ-ફ્રુક્ટોઝ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "ଗ୍ଲୁକୋଜ୍-ଫ୍ରକ୍ଟୋଜ୍",
+      "appliedLabel": "ଗ୍ଲୁକୋଜ୍-ଫ୍ରକ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "குளுக்கோஸ்-ஃப்ரக்டோஸ்",
+      "appliedLabel": "குளுக்கோஸ்-ஃப்ரக்டோஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-glucose-fructose"
+      ],
+      "source": "glucose-fructose",
+      "authoredLabel": "గ్లూకోజ్-ఫ్రక్టోజ్",
+      "appliedLabel": "గ్లూకోజ్-ఫ్రక్టోజ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-high-oleic-sunflower"
+      ],
+      "source": "high oleic sunflower",
+      "authoredLabel": "વધુ ઓલેઇક એસિડવાળું સૂર્યમુખી",
+      "appliedLabel": "વધુ ઓલેઇક એસિડવાળું સૂર્યમુખી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-high-oleic-sunflower"
+      ],
+      "source": "high oleic sunflower",
+      "authoredLabel": "ଅଧିକ ଓଲେଇକ୍ ଆମ୍ଳ ଥିବା ସୂର୍ଯ୍ୟମୁଖୀ",
+      "appliedLabel": "ଅଧିକ ଓଲେଇକ୍ ଆମ୍ଳ ଥିବା ସୂର୍ଯ୍ୟମୁଖୀ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-high-oleic-sunflower"
+      ],
+      "source": "high oleic sunflower",
+      "authoredLabel": "ஒலேயிக் அமிலம் அதிகமுள்ள சூரியகாந்தி",
+      "appliedLabel": "ஒலேயிக் அமிலம் அதிகமுள்ள சூரியகாந்தி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-high-oleic-sunflower"
+      ],
+      "source": "high oleic sunflower",
+      "authoredLabel": "అధిక ఒలియిక్ ఆమ్లం ఉన్న పొద్దుతిరుగుడు",
+      "appliedLabel": "అధిక ఒలియిక్ ఆమ్లం ఉన్న పొద్దుతిరుగుడు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ઇન્વર્ટ સુગર",
+      "appliedLabel": "ઇન્વર્ટ સુગર"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ଇନଭର୍ଟ ଚିନି",
+      "appliedLabel": "ଇନଭର୍ଟ ଚିନି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "இன்வெர்ட் சர்க்கரை",
+      "appliedLabel": "இன்வெர்ட் சர்க்கரை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-invert-sugar"
+      ],
+      "source": "invert sugar",
+      "authoredLabel": "ఇన్వర్ట్ చక్కెర",
+      "appliedLabel": "ఇన్వర్ట్ చక్కెర"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-khorasan-wheat"
+      ],
+      "source": "khorasan wheat",
+      "authoredLabel": "ખોરાસાન ઘઉં",
+      "appliedLabel": "ખોરાસાન ઘઉં"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-khorasan-wheat"
+      ],
+      "source": "khorasan wheat",
+      "authoredLabel": "ଖୋରାସାନ୍ ଗହମ",
+      "appliedLabel": "ଖୋରାସାନ୍ ଗହମ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-khorasan-wheat"
+      ],
+      "source": "khorasan wheat",
+      "authoredLabel": "கொராசான் கோதுமை",
+      "appliedLabel": "கொராசான் கோதுமை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-khorasan-wheat"
+      ],
+      "source": "khorasan wheat",
+      "authoredLabel": "ఖొరాసాన్ గోధుమ",
+      "appliedLabel": "ఖొరాసాన్ గోధుమ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "માલ્ટોઝ",
+      "appliedLabel": "માલ્ટોઝ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "ମାଲ୍ଟୋଜ୍",
+      "appliedLabel": "ମାଲ୍ଟୋଜ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "மால்டோஸ்",
+      "appliedLabel": "மால்டோஸ்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-maltose"
+      ],
+      "source": "maltose",
+      "authoredLabel": "మాల్టోజ్",
+      "appliedLabel": "మాల్టోజ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "નારંગીનું ફૂલ",
+      "appliedLabel": "નારંગીનું ફૂલ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "କମଳା ଫୁଲ",
+      "appliedLabel": "କମଳା ଫୁଲ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "ஆரஞ்சுப் பூ",
+      "appliedLabel": "ஆரஞ்சுப் பூ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-orange-blossom"
+      ],
+      "source": "orange blossom",
+      "authoredLabel": "నారింజ పువ్వు",
+      "appliedLabel": "నారింజ పువ్వు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-palm"
+      ],
+      "source": "palm",
+      "authoredLabel": "પામ",
+      "appliedLabel": "પામ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-palm"
+      ],
+      "source": "palm",
+      "authoredLabel": "ପାମ୍",
+      "appliedLabel": "ପାମ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-palm"
+      ],
+      "source": "palm",
+      "authoredLabel": "பாம்",
+      "appliedLabel": "பாம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-palm"
+      ],
+      "source": "palm",
+      "authoredLabel": "పామ్",
+      "appliedLabel": "పామ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-piedmont-hazelnut"
+      ],
+      "source": "Piedmont hazelnut",
+      "authoredLabel": "પીડમૉન્ટ હેઝલનટ",
+      "appliedLabel": "પીડમૉન્ટ હેઝલનટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-piedmont-hazelnut"
+      ],
+      "source": "Piedmont hazelnut",
+      "authoredLabel": "ପିଏଡମଣ୍ଟ ହେଜଲନଟ୍",
+      "appliedLabel": "ପିଏଡମଣ୍ଟ ହେଜଲନଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-piedmont-hazelnut"
+      ],
+      "source": "Piedmont hazelnut",
+      "authoredLabel": "பீட்மான்ட் ஹேசல்நட்",
+      "appliedLabel": "பீட்மான்ட் ஹேசல்நட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-piedmont-hazelnut"
+      ],
+      "source": "Piedmont hazelnut",
+      "authoredLabel": "పీడ్‌మాంట్ హేజల్‌నట్",
+      "appliedLabel": "పీడ్‌మాంట్ హేజల్‌నట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "વનસ્પતિ",
+      "appliedLabel": "વનસ્પતિ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "ଉଦ୍ଭିଦ",
+      "appliedLabel": "ଉଦ୍ଭିଦ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "தாவரம்",
+      "appliedLabel": "தாவரம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "మొక్క",
+      "appliedLabel": "మొక్క"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ખાદ્ય પાળેલાં પક્ષીઓ",
+      "appliedLabel": "ખાદ્ય પાળેલાં પક્ષીઓ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ଖାଦ୍ୟ ପାଇଁ ପାଳିତ ପକ୍ଷୀ",
+      "appliedLabel": "ଖାଦ୍ୟ ପାଇଁ ପାଳିତ ପକ୍ଷୀ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "உணவுக்காக வளர்க்கப்படும் பறவைகள்",
+      "appliedLabel": "உணவுக்காக வளர்க்கப்படும் பறவைகள்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ఆహారం కోసం పెంచే పక్షులు",
+      "appliedLabel": "ఆహారం కోసం పెంచే పక్షులు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "રેપસીડ",
+      "appliedLabel": "રેપસીડ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ରେପ୍‌ସିଡ୍",
+      "appliedLabel": "ରେପ୍‌ସିଡ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "ரேப்சீட்",
+      "appliedLabel": "ரேப்சீட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rapeseed"
+      ],
+      "source": "rapeseed",
+      "authoredLabel": "రేప్‌సీడ్",
+      "appliedLabel": "రేప్‌సీడ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "લાલ દ્રાક્ષ",
+      "appliedLabel": "લાલ દ્રાક્ષ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ଲାଲ ଅଙ୍ଗୁର",
+      "appliedLabel": "ଲାଲ ଅଙ୍ଗୁର"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "சிவப்புத் திராட்சை",
+      "appliedLabel": "சிவப்புத் திராட்சை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-red-grape"
+      ],
+      "source": "red grape",
+      "authoredLabel": "ఎర్ర ద్రాక్ష",
+      "appliedLabel": "ఎర్ర ద్రాక్ష"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rum"
+      ],
+      "source": "rum",
+      "authoredLabel": "રમ",
+      "appliedLabel": "રમ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rum"
+      ],
+      "source": "rum",
+      "authoredLabel": "ରମ୍",
+      "appliedLabel": "ରମ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rum"
+      ],
+      "source": "rum",
+      "authoredLabel": "ரம்",
+      "appliedLabel": "ரம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rum"
+      ],
+      "source": "rum",
+      "authoredLabel": "రమ్",
+      "appliedLabel": "రమ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "નરમ ઘઉં",
+      "appliedLabel": "નરમ ઘઉં"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "ନରମ ଗହମ",
+      "appliedLabel": "ନରମ ଗହମ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "மென் கோதுமை",
+      "appliedLabel": "மென் கோதுமை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-soft-wheat"
+      ],
+      "source": "soft wheat",
+      "authoredLabel": "మెత్తని గోధుమ",
+      "appliedLabel": "మెత్తని గోధుమ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-spirulina"
+      ],
+      "source": "spirulina",
+      "authoredLabel": "સ્પિરુલિના",
+      "appliedLabel": "સ્પિરુલિના"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-spirulina"
+      ],
+      "source": "spirulina",
+      "authoredLabel": "ସ୍ପିରୁଲିନା",
+      "appliedLabel": "ସ୍ପିରୁଲିନା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-spirulina"
+      ],
+      "source": "spirulina",
+      "authoredLabel": "ஸ்பைருலினா",
+      "appliedLabel": "ஸ்பைருலினா"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-spirulina"
+      ],
+      "source": "spirulina",
+      "authoredLabel": "స్పిరులినా",
+      "appliedLabel": "స్పిరులినా"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-split-pea"
+      ],
+      "source": "split pea",
+      "authoredLabel": "વટાણાની દાળ",
+      "appliedLabel": "વટાણાની દાળ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-split-pea"
+      ],
+      "source": "split pea",
+      "authoredLabel": "ମଟର ଡାଲି",
+      "appliedLabel": "ମଟର ଡାଲି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-split-pea"
+      ],
+      "source": "split pea",
+      "authoredLabel": "பட்டாணிப் பருப்பு",
+      "appliedLabel": "பட்டாணிப் பருப்பு"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-split-pea"
+      ],
+      "source": "split pea",
+      "authoredLabel": "బఠాణీ పప్పు",
+      "appliedLabel": "బఠాణీ పప్పు"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "સ્ટાર્ચ",
+      "appliedLabel": "સ્ટાર્ચ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "ଷ୍ଟାର୍ଚ୍ଚ",
+      "appliedLabel": "ଷ୍ଟାର୍ଚ୍ଚ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "மாவுச்சத்து",
+      "appliedLabel": "மாவுச்சத்து"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-starch"
+      ],
+      "source": "starch",
+      "authoredLabel": "స్టార్చ్",
+      "appliedLabel": "స్టార్చ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "સુગર બીટ",
+      "appliedLabel": "સુગર બીટ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "ଚିନି ବିଟ୍",
+      "appliedLabel": "ଚିନି ବିଟ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "சர்க்கரை பீட்",
+      "appliedLabel": "சர்க்கரை பீட்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-sugar-beet"
+      ],
+      "source": "sugar beet",
+      "authoredLabel": "షుగర్ బీట్",
+      "appliedLabel": "షుగర్ బీట్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ટેફ",
+      "appliedLabel": "ટેફ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "ଟେଫ୍",
+      "appliedLabel": "ଟେଫ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "டெஃப்",
+      "appliedLabel": "டெஃப்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-teff"
+      ],
+      "source": "teff",
+      "authoredLabel": "టెఫ్",
+      "appliedLabel": "టెఫ్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-turnip-rape"
+      ],
+      "source": "turnip rape",
+      "authoredLabel": "ટર્નિપ રેપ",
+      "appliedLabel": "ટર્નિપ રેપ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-turnip-rape"
+      ],
+      "source": "turnip rape",
+      "authoredLabel": "ଟର୍ନିପ୍ ରେପ୍",
+      "appliedLabel": "ଟର୍ନିପ୍ ରେପ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-turnip-rape"
+      ],
+      "source": "turnip rape",
+      "authoredLabel": "டர்னிப் ரேப்",
+      "appliedLabel": "டர்னிப் ரேப்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-turnip-rape"
+      ],
+      "source": "turnip rape",
+      "authoredLabel": "టర్నిప్ రేప్",
+      "appliedLabel": "టర్నిప్ రేప్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-white-corn"
+      ],
+      "source": "white corn",
+      "authoredLabel": "સફેદ મકાઈ",
+      "appliedLabel": "સફેદ મકાઈ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-white-corn"
+      ],
+      "source": "white corn",
+      "authoredLabel": "ଧଳା ମକା",
+      "appliedLabel": "ଧଳା ମକା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-white-corn"
+      ],
+      "source": "white corn",
+      "authoredLabel": "வெள்ளை மக்காச்சோளம்",
+      "appliedLabel": "வெள்ளை மக்காச்சோளம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-white-corn"
+      ],
+      "source": "white corn",
+      "authoredLabel": "తెల్ల మొక్కజొన్న",
+      "appliedLabel": "తెల్ల మొక్కజొన్న"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-white-rice"
+      ],
+      "source": "white rice",
+      "authoredLabel": "સફેદ ચોખા",
+      "appliedLabel": "સફેદ ચોખા"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-white-rice"
+      ],
+      "source": "white rice",
+      "authoredLabel": "ଧଳା ଚାଉଳ",
+      "appliedLabel": "ଧଳା ଚାଉଳ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-white-rice"
+      ],
+      "source": "white rice",
+      "authoredLabel": "வெள்ளை அரிசி",
+      "appliedLabel": "வெள்ளை அரிசி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-white-rice"
+      ],
+      "source": "white rice",
+      "authoredLabel": "తెల్ల బియ్యం",
+      "appliedLabel": "తెల్ల బియ్యం"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-yellow-corn"
+      ],
+      "source": "yellow corn",
+      "authoredLabel": "પીળી મકાઈ",
+      "appliedLabel": "પીળી મકાઈ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-yellow-corn"
+      ],
+      "source": "yellow corn",
+      "authoredLabel": "ହଳଦିଆ ମକା",
+      "appliedLabel": "ହଳଦିଆ ମକା"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-yellow-corn"
+      ],
+      "source": "yellow corn",
+      "authoredLabel": "மஞ்சள் மக்காச்சோளம்",
+      "appliedLabel": "மஞ்சள் மக்காச்சோளம்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-yellow-corn"
+      ],
+      "source": "yellow corn",
+      "authoredLabel": "పసుపు రంగు మొక్కజొన్న",
+      "appliedLabel": "పసుపు రంగు మొక్కజొన్న"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-chervil"
+      ],
+      "source": "chervil",
+      "authoredLabel": "ચર્વિલ",
+      "appliedLabel": "ચર્વિલ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-chervil"
+      ],
+      "source": "chervil",
+      "authoredLabel": "ଚେର୍ଭିଲ୍",
+      "appliedLabel": "ଚେର୍ଭିଲ୍"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-chervil"
+      ],
+      "source": "chervil",
+      "authoredLabel": "செர்வில்",
+      "appliedLabel": "செர்வில்"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-chervil"
+      ],
+      "source": "chervil",
+      "authoredLabel": "చెర్విల్",
+      "appliedLabel": "చెర్విల్"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-rosemary"
+      ],
+      "source": "rosemary",
+      "authoredLabel": "રોઝમેરી",
+      "appliedLabel": "રોઝમેરી"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-rosemary"
+      ],
+      "source": "rosemary",
+      "authoredLabel": "ରୋଜମେରି",
+      "appliedLabel": "ରୋଜମେରି"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-rosemary"
+      ],
+      "source": "rosemary",
+      "authoredLabel": "ரோஸ்மேரி",
+      "appliedLabel": "ரோஸ்மேரி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-rosemary"
+      ],
+      "source": "rosemary",
+      "authoredLabel": "రోజ్‌మేరీ",
+      "appliedLabel": "రోజ్‌మేరీ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-lamb-leg"
+      ],
+      "source": "lamb leg",
+      "authoredLabel": "લૅમ્બનો પગ",
+      "appliedLabel": "લૅમ્બનો પગ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-lamb-leg"
+      ],
+      "source": "lamb leg",
+      "authoredLabel": "ମେଣ୍ଢାଛୁଆର ଗୋଡ଼ ମାଂସ",
+      "appliedLabel": "ମେଣ୍ଢାଛୁଆର ଗୋଡ଼ ମାଂସ"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-lamb-leg"
+      ],
+      "source": "lamb leg",
+      "authoredLabel": "செம்மறி ஆட்டுக்குட்டியின் கால்பகுதி",
+      "appliedLabel": "செம்மறி ஆட்டுக்குட்டியின் கால்பகுதி"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-lamb-leg"
+      ],
+      "source": "lamb leg",
+      "authoredLabel": "గొర్రెపిల్ల కాలు భాగం",
+      "appliedLabel": "గొర్రెపిల్ల కాలు భాగం"
+    }
+  ]
+}

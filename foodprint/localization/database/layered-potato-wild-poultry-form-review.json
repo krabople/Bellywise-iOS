@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "nativeTerms": 258,
+  "method": "Finite exact reference-food descriptors only. Scalloped retains the named layered potato-slice dish type without substituting a cheese gratin or selecting dairy/sauce ingredients, and does not assert already cooked. Wild-growing plant and wild animal captions stay distinct, without a species, organic/free-range or capture claim. Slow-roasted keeps the pace without time/temperature/equipment. Poultry skin and giblets remain source-animal components, not vegetable peel or one chosen organ; complete meat+skin+giblets+neck lists retain all parts. Extra source qualifiers remain required; no recipe/exposure/ingredient/OCR changes.",
+  "mappings": [
+    {
+      "prefix": "goose",
+      "field": "wild",
+      "value": "wildAnimal"
+    },
+    {
+      "prefix": "potato",
+      "field": "scalloped",
+      "value": "scallopedPotatoType"
+    },
+    {
+      "prefix": "blueberries",
+      "field": "wild",
+      "value": "wildPlant"
+    },
+    {
+      "prefix": "rhubarb",
+      "field": "wild",
+      "value": "wildPlant"
+    },
+    {
+      "prefix": "potatoes",
+      "field": "scalloped",
+      "value": "scallopedPotatoType"
+    },
+    {
+      "prefix": "chicken",
+      "field": "meat and skin and giblets and neck",
+      "value": [
+        "meatAndSkin",
+        "poultryGiblets",
+        "neck"
+      ]
+    },
+    {
+      "prefix": "chicken",
+      "field": "skin only",
+      "value": "poultrySkinOnly"
+    },
+    {
+      "prefix": "chicken",
+      "field": "giblets",
+      "value": "poultryGiblets"
+    },
+    {
+      "prefix": "turkey",
+      "field": "giblets",
+      "value": "poultryGiblets"
+    },
+    {
+      "prefix": "turkey",
+      "field": "skin only",
+      "value": "poultrySkinOnly"
+    },
+    {
+      "prefix": "chicken",
+      "field": "meat and skin, and giblets and neck",
+      "value": [
+        "meatAndSkin",
+        "poultryGiblets",
+        "neck"
+      ]
+    },
+    {
+      "prefix": "lamb",
+      "field": "slow roasted",
+      "value": "slowRoasted"
+    },
+    {
+      "prefix": "duck",
+      "field": "wild",
+      "value": "wildAnimal"
+    },
+    {
+      "prefix": "beef",
+      "field": "slow roasted",
+      "value": "slowRoasted"
+    }
+  ]
+}

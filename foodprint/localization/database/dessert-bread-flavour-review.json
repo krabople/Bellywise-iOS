@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "method": "Whole fixed flavour/type fields with explicit family scope. A lemon/blueberry dessert or meat-style gravy flavour does not prove that a manufactured product contains the real fruit/meat. Creme-type filling does not prove dairy cream. Plain wheat does not prove wholegrain, and wheat OR cracked wheat stays OR without assuming parboiled bulgur, semolina or cooked porridge. Subsequent filling, flavour, preparation, milk/fat/sugar and serving fields remain mandatory. No manufacturer ingredient list, stored recipe, source identity or exposure graph changes.",
+  "mappings": [
+    {
+      "prefix": "gravy",
+      "field": "beef"
+    },
+    {
+      "prefix": "bread",
+      "field": "wheat or cracked wheat"
+    },
+    {
+      "prefix": "muffin, english",
+      "field": "wheat or cracked wheat"
+    },
+    {
+      "prefix": "muffin",
+      "field": "wheat"
+    },
+    {
+      "prefix": "cookie",
+      "field": "with creme filling"
+    },
+    {
+      "prefix": "pie",
+      "field": "blueberry"
+    },
+    {
+      "prefix": "puddings",
+      "field": "lemon"
+    },
+    {
+      "prefix": "pudding",
+      "field": "lemon"
+    },
+    {
+      "prefix": "gravy",
+      "field": "chicken"
+    },
+    {
+      "prefix": "gravy",
+      "field": "turkey"
+    },
+    {
+      "prefix": "cookies",
+      "field": "with creme filling"
+    },
+    {
+      "prefix": "beverages, tea",
+      "field": "lemon"
+    }
+  ]
+}

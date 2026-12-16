@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "nativeTerms": 43,
+  "sources": [
+    "https://www.beefitswhatsfordinner.com/cuts/cut/2793/sirloin-tip",
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf",
+    "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/meat-cuts/beef"
+  ],
+  "method": "Beef-only frozen tip-round field. Beef Checkoff identifies Round Tip / Sirloin Tip / Knuckle as IMPS167, at the front of the rear leg. USDA167 and CFIA sirloin-tip anatomy distinguish it from the actual loin and from eye-round. Native anatomical wording plus the original industry identifier avoids claiming equivalence to a differently cut national butcher name. Source steak/roast, bone, fat trim, grade and raw/cooked fields remain separate; no additional bone removal or cooking assumptions are introduced."
+}

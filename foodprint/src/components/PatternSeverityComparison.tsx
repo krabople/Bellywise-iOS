@@ -1,3 +1,4 @@
+import { literal } from '../i18n';
 import {t, formatNumber } from '../i18n';
 import React from 'react';
 import { View } from 'react-native';
@@ -11,7 +12,7 @@ export function PatternSeverityComparison({ pattern: p, compact = false }: { pat
   const describeDifference = (value: number) => Math.abs(value) < .05 ? 'there was no average rating difference with and without this ingredient' : t("the average rating was {0} points {1} with this ingredient", [formatNumber(Math.abs(value), { minimumFractionDigits: 1, maximumFractionDigits: 1 }), value < 0 ? 'lower' : 'higher']);
   const content = <View style={{ gap: compact ? 10 : 16 }}>
     <T style={{ fontFamily: F.semi, fontSize: compact ? 12 : 14 }}>{t("{0} · average out of 5", [positive ? 'Strength of this feeling' : 'Symptom intensity'])}</T>
-    {[{ label: t("With {0}", [p.ingredientName]), average: s.exposedAverage, days: s.exposedDays, color: C.green },
+    {[{ label: t("With {0}", [literal(p.ingredientName)]), average: s.exposedAverage, days: s.exposedDays, color: C.green },
       { label: 'Without it', average: s.unexposedAverage, days: s.unexposedDays, color: '#AEBEA2' }].map(row => <View key={row.label} style={{ gap: 7 }}>
       <Row style={{ justifyContent: 'space-between', gap: 8 }}>
         <T style={{ fontSize: compact ? 11 : 13, flex: 1 }}>{row.label}</T>

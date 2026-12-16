@@ -1,0 +1,3491 @@
+{
+  "schema": 1,
+  "authoredNames": 387,
+  "addedExactSourceKeys": 0,
+  "method": "Complete frozen generic food classes. Poultry remains broader than chicken; generic meat/vegetable/fruit do not select a species. Citrus not any sour fruit; spice/herb not any medicine; culinary herb not vanilla; legume not split lentils only, nor the French/Romanian vegetable false friend. Existing authored labels preserved; no inference of food consumed, composition, nutritional sufficiency or symptom causality, and no IDs/recipes/exposure changes.",
+  "rows": [
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "لحوم الدواجن",
+      "appliedLabel": "لحوم الدواجن"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "لحم",
+      "appliedLabel": "لحم"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "خضار",
+      "appliedLabel": "خضار"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "فاكهة حمضية",
+      "appliedLabel": "فاكهة حمضية"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "نبات",
+      "appliedLabel": "نبات"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "تابل",
+      "appliedLabel": "تابل"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "عشبة للطهي",
+      "appliedLabel": "عشبة للطهي"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "فاكهة",
+      "appliedLabel": "فاكهة"
+    },
+    {
+      "lang": "ar",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "بقوليات",
+      "appliedLabel": "بقوليات"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "পোলট্রি",
+      "appliedLabel": "পোলট্রি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "মাংস",
+      "appliedLabel": "মাংস"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "সবজি",
+      "appliedLabel": "সবজি"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "সাইট্রাস ফল",
+      "appliedLabel": "সাইট্রাস ফল"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "উদ্ভিদ",
+      "appliedLabel": "উদ্ভিদ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "মসলা",
+      "appliedLabel": "মসলা"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "রান্নায় ব্যবহৃত সুগন্ধি ভেষজ",
+      "appliedLabel": "রান্নায় ব্যবহৃত সুগন্ধি ভেষজ"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ফল",
+      "appliedLabel": "ফল"
+    },
+    {
+      "lang": "bn",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "শুঁটিজাতীয় খাদ্য (legume)",
+      "appliedLabel": "শুঁটিজাতীয় খাদ্য (legume)"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "aviram",
+      "appliedLabel": "aviram"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "carn",
+      "appliedLabel": "carn"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "hortalissa",
+      "appliedLabel": "hortalissa"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "cítric",
+      "appliedLabel": "cítric"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "planta",
+      "appliedLabel": "planta"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "espècia",
+      "appliedLabel": "espècia"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "herba aromàtica",
+      "appliedLabel": "herba aromàtica"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruita",
+      "appliedLabel": "fruita"
+    },
+    {
+      "lang": "ca",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "lleguminosa",
+      "appliedLabel": "lleguminosa"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "禽肉",
+      "appliedLabel": "禽肉"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "肉类",
+      "appliedLabel": "肉类"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "蔬菜",
+      "appliedLabel": "蔬菜"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "柑橘类水果",
+      "appliedLabel": "柑橘类水果"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "植物",
+      "appliedLabel": "植物"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "香辛料",
+      "appliedLabel": "香辛料"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "烹调用香草",
+      "appliedLabel": "烹调用香草"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "水果",
+      "appliedLabel": "水果"
+    },
+    {
+      "lang": "zh-CN",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "豆科食物",
+      "appliedLabel": "豆科食物"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "禽肉",
+      "appliedLabel": "禽肉"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "肉類",
+      "appliedLabel": "肉類"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "蔬菜",
+      "appliedLabel": "蔬菜"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "柑橘類水果",
+      "appliedLabel": "柑橘類水果"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "植物",
+      "appliedLabel": "植物"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "香辛料",
+      "appliedLabel": "香辛料"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "烹調用香草",
+      "appliedLabel": "烹調用香草"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "水果",
+      "appliedLabel": "水果"
+    },
+    {
+      "lang": "zh-TW",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "豆科食物",
+      "appliedLabel": "豆科食物"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "meso peradi",
+      "appliedLabel": "meso peradi"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "meso",
+      "appliedLabel": "meso"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "povrće",
+      "appliedLabel": "povrće"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusno voće",
+      "appliedLabel": "citrusno voće"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "biljka",
+      "appliedLabel": "biljka"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "začin",
+      "appliedLabel": "začin"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "kulinarska začinska biljka",
+      "appliedLabel": "kulinarska začinska biljka"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "voće",
+      "appliedLabel": "voće"
+    },
+    {
+      "lang": "hr",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "mahunarka",
+      "appliedLabel": "mahunarka"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "drůbež",
+      "appliedLabel": "drůbež"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "maso",
+      "appliedLabel": "maso"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "zelenina",
+      "appliedLabel": "zelenina"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusové ovoce",
+      "appliedLabel": "citrusové ovoce"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "rostlina",
+      "appliedLabel": "rostlina"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "koření",
+      "appliedLabel": "koření"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "kuchyňská bylinka",
+      "appliedLabel": "kuchyňská bylinka"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ovoce",
+      "appliedLabel": "ovoce"
+    },
+    {
+      "lang": "cs",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "luštěnina",
+      "appliedLabel": "luštěnina"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "fjerkræ",
+      "appliedLabel": "fjerkræ"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "kød",
+      "appliedLabel": "kød"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "grøntsag",
+      "appliedLabel": "grøntsag"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusfrugt",
+      "appliedLabel": "citrusfrugt"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "plante",
+      "appliedLabel": "plante"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "krydderi",
+      "appliedLabel": "krydderi"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "krydderurt",
+      "appliedLabel": "krydderurt"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "frugt",
+      "appliedLabel": "frugt"
+    },
+    {
+      "lang": "da",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "bælgfrugt",
+      "appliedLabel": "bælgfrugt"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "gevogelte",
+      "appliedLabel": "gevogelte"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "vlees",
+      "appliedLabel": "vlees"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "groente",
+      "appliedLabel": "groente"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusfruit",
+      "appliedLabel": "citrusfruit"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "plant",
+      "appliedLabel": "plant"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "specerij",
+      "appliedLabel": "specerij"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "keukenkruid",
+      "appliedLabel": "keukenkruid"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruit",
+      "appliedLabel": "fruit"
+    },
+    {
+      "lang": "nl",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "peulvrucht",
+      "appliedLabel": "peulvrucht"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "siipikarjanliha",
+      "appliedLabel": "siipikarjanliha"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "liha",
+      "appliedLabel": "liha"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "vihannes",
+      "appliedLabel": "vihannes"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "sitrushedelmä",
+      "appliedLabel": "sitrushedelmä"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "kasvi",
+      "appliedLabel": "kasvi"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "mauste",
+      "appliedLabel": "mauste"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "mausteyrtti",
+      "appliedLabel": "mausteyrtti"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "hedelmä",
+      "appliedLabel": "hedelmä"
+    },
+    {
+      "lang": "fi",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "palkokasvi",
+      "appliedLabel": "palkokasvi"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "volaille",
+      "appliedLabel": "volaille"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "viande",
+      "appliedLabel": "viande"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "légume",
+      "appliedLabel": "légume"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "agrume",
+      "appliedLabel": "agrume"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "plante",
+      "appliedLabel": "plante"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "épice",
+      "appliedLabel": "épice"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "herbe aromatique",
+      "appliedLabel": "herbe aromatique"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruit",
+      "appliedLabel": "fruit"
+    },
+    {
+      "lang": "fr",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "légumineuse",
+      "appliedLabel": "légumineuse"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "Geflügel",
+      "appliedLabel": "Geflügel"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "Fleisch",
+      "appliedLabel": "Fleisch"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "Gemüse",
+      "appliedLabel": "Gemüse"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "Zitrusfrucht",
+      "appliedLabel": "Zitrusfrucht"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "Pflanze",
+      "appliedLabel": "Pflanze"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "Gewürz",
+      "appliedLabel": "Gewürz"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "Küchenkraut",
+      "appliedLabel": "Küchenkraut"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "Obst",
+      "appliedLabel": "Obst"
+    },
+    {
+      "lang": "de",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "Hülsenfrucht",
+      "appliedLabel": "Hülsenfrucht"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "πουλερικά",
+      "appliedLabel": "πουλερικά"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "κρέας",
+      "appliedLabel": "κρέας"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "λαχανικό",
+      "appliedLabel": "λαχανικό"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "εσπεριδοειδές",
+      "appliedLabel": "εσπεριδοειδές"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "φυτό",
+      "appliedLabel": "φυτό"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "μπαχαρικό",
+      "appliedLabel": "μπαχαρικό"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "μαγειρικό βότανο",
+      "appliedLabel": "Αρωματικό βότανο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "φρούτο",
+      "appliedLabel": "φρούτο"
+    },
+    {
+      "lang": "el",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "όσπριο",
+      "appliedLabel": "όσπριο"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ખાદ્ય પાળેલાં પક્ષીઓ",
+      "appliedLabel": "ખાદ્ય પાળેલાં પક્ષીઓ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "માંસ",
+      "appliedLabel": "માંસ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "શાકભાજી",
+      "appliedLabel": "શાકભાજી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "સિટ્રસ ફળ",
+      "appliedLabel": "સિટ્રસ ફળ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "વનસ્પતિ",
+      "appliedLabel": "વનસ્પતિ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "મસાલો",
+      "appliedLabel": "મસાલો"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "રસોઈની જડીબુટ્ટી",
+      "appliedLabel": "રસોઈની જડીબુટ્ટી"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ફળ",
+      "appliedLabel": "ફળ"
+    },
+    {
+      "lang": "gu",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "કઠોળવર્ગ",
+      "appliedLabel": "કઠોળવર્ગ"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "בשר עופות",
+      "appliedLabel": "בשר עופות"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "בשר",
+      "appliedLabel": "בשר"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ירק",
+      "appliedLabel": "ירק"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "פרי הדר",
+      "appliedLabel": "פרי הדר"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "צמח",
+      "appliedLabel": "צמח"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "תבלין",
+      "appliedLabel": "תבלין"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "עשב תיבול",
+      "appliedLabel": "עשב תיבול"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "פרי",
+      "appliedLabel": "פרי"
+    },
+    {
+      "lang": "he",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "קטנית",
+      "appliedLabel": "קטנית"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "पोल्ट्री",
+      "appliedLabel": "पोल्ट्री"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "मांस",
+      "appliedLabel": "मांस"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "सब्ज़ी",
+      "appliedLabel": "सब्ज़ी"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "सिट्रस फल",
+      "appliedLabel": "सिट्रस फल"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "पौधा",
+      "appliedLabel": "पौधा"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "मसाला",
+      "appliedLabel": "मसाला"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "खाने में इस्तेमाल होने वाली जड़ी-बूटी",
+      "appliedLabel": "खाने में इस्तेमाल होने वाली जड़ी-बूटी"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "फल",
+      "appliedLabel": "फल"
+    },
+    {
+      "lang": "hi",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "शिम्बी वर्ग का खाद्य (legume)",
+      "appliedLabel": "शिम्बी वर्ग का खाद्य (legume)"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "baromfi",
+      "appliedLabel": "baromfi"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "hús",
+      "appliedLabel": "hús"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "zöldség",
+      "appliedLabel": "zöldség"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusféle",
+      "appliedLabel": "citrusféle"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "növény",
+      "appliedLabel": "növény"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "fűszer",
+      "appliedLabel": "fűszer"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "konyhai fűszernövény",
+      "appliedLabel": "konyhai fűszernövény"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "gyümölcs",
+      "appliedLabel": "gyümölcs"
+    },
+    {
+      "lang": "hu",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "hüvelyes",
+      "appliedLabel": "hüvelyes"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "unggas",
+      "appliedLabel": "unggas"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "daging",
+      "appliedLabel": "daging"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "sayuran",
+      "appliedLabel": "sayuran"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "buah sitrus",
+      "appliedLabel": "buah sitrus"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "tumbuhan",
+      "appliedLabel": "tumbuhan"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "rempah",
+      "appliedLabel": "rempah"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "herba kuliner",
+      "appliedLabel": "herba kuliner"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "buah",
+      "appliedLabel": "buah"
+    },
+    {
+      "lang": "id",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "legum",
+      "appliedLabel": "legum"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "pollame",
+      "appliedLabel": "pollame"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "carne",
+      "appliedLabel": "carne"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ortaggio",
+      "appliedLabel": "ortaggio"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "agrume",
+      "appliedLabel": "agrume"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "pianta",
+      "appliedLabel": "pianta"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "spezia",
+      "appliedLabel": "spezia"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "erba aromatica",
+      "appliedLabel": "erba aromatica"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "frutta",
+      "appliedLabel": "frutta"
+    },
+    {
+      "lang": "it",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "legume",
+      "appliedLabel": "legume"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "家禽肉",
+      "appliedLabel": "家禽肉"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "食肉",
+      "appliedLabel": "食肉"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "野菜",
+      "appliedLabel": "野菜"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "柑橘類の果物",
+      "appliedLabel": "柑橘類の果物"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "植物",
+      "appliedLabel": "植物"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "香辛料",
+      "appliedLabel": "香辛料"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "料理用ハーブ",
+      "appliedLabel": "料理用ハーブ"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "果物",
+      "appliedLabel": "果物"
+    },
+    {
+      "lang": "ja",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "マメ科の食品",
+      "appliedLabel": "マメ科の食品"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ಕೋಳಿಜಾತಿ ಪಕ್ಷಿಗಳ ಮಾಂಸ",
+      "appliedLabel": "ಕೋಳಿಜಾತಿ ಪಕ್ಷಿಗಳ ಮಾಂಸ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "ಮಾಂಸ",
+      "appliedLabel": "ಮಾಂಸ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ತರಕಾರಿ",
+      "appliedLabel": "ತರಕಾರಿ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "ಸಿಟ್ರಸ್ ಹಣ್ಣು",
+      "appliedLabel": "ಸಿಟ್ರಸ್ ಹಣ್ಣು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "ಸಸ್ಯ",
+      "appliedLabel": "ಸಸ್ಯ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "ಮಸಾಲೆ",
+      "appliedLabel": "ಮಸಾಲೆ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "ಅಡುಗೆಯಲ್ಲಿ ಬಳಸುವ ಸುಗಂಧ ಮೂಲಿಕೆ",
+      "appliedLabel": "ಅಡುಗೆಯಲ್ಲಿ ಬಳಸುವ ಸುಗಂಧ ಮೂಲಿಕೆ"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ಹಣ್ಣು",
+      "appliedLabel": "ಹಣ್ಣು"
+    },
+    {
+      "lang": "kn",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "ದ್ವಿದಳ ಧಾನ್ಯ ವರ್ಗ (legume)",
+      "appliedLabel": "ದ್ವಿದಳ ಧಾನ್ಯ ವರ್ಗ (legume)"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "가금육",
+      "appliedLabel": "가금육"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "육류",
+      "appliedLabel": "육류"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "채소",
+      "appliedLabel": "채소"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "감귤류 과일",
+      "appliedLabel": "감귤류 과일"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "식물",
+      "appliedLabel": "식물"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "향신료",
+      "appliedLabel": "향신료"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "요리용 허브",
+      "appliedLabel": "요리용 허브"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "과일",
+      "appliedLabel": "과일"
+    },
+    {
+      "lang": "ko",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "콩과 식품",
+      "appliedLabel": "콩과 식품"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "unggas",
+      "appliedLabel": "unggas"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "daging",
+      "appliedLabel": "daging"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "sayuran",
+      "appliedLabel": "sayuran"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "buah sitrus",
+      "appliedLabel": "buah sitrus"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "tumbuhan",
+      "appliedLabel": "tumbuhan"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "rempah",
+      "appliedLabel": "rempah"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "herba masakan",
+      "appliedLabel": "herba masakan"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "buah",
+      "appliedLabel": "buah"
+    },
+    {
+      "lang": "ms",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "legum",
+      "appliedLabel": "legum"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "पाळीव खाद्य पक्षी",
+      "appliedLabel": "पाळीव खाद्य पक्षी"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "मांस",
+      "appliedLabel": "मांस"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "भाजी",
+      "appliedLabel": "भाजीपाला"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "सिट्रस फळ",
+      "appliedLabel": "सिट्रस फळ"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "वनस्पती",
+      "appliedLabel": "वनस्पती"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "मसाला",
+      "appliedLabel": "मसाला"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "स्वयंपाकातील सुगंधी वनस्पती",
+      "appliedLabel": "स्वयंपाकातील सुगंधी वनस्पती"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "फळ",
+      "appliedLabel": "फळ"
+    },
+    {
+      "lang": "mr",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "शेंगवर्गीय अन्न",
+      "appliedLabel": "शेंगवर्गीय अन्न"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "fjørfe",
+      "appliedLabel": "fjørfe"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "kjøtt",
+      "appliedLabel": "kjøtt"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "grønnsak",
+      "appliedLabel": "grønnsak"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "sitrusfrukt",
+      "appliedLabel": "sitrusfrukt"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "plante",
+      "appliedLabel": "plante"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "krydder",
+      "appliedLabel": "krydder"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "krydderurt",
+      "appliedLabel": "krydderurt"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "frukt",
+      "appliedLabel": "frukt"
+    },
+    {
+      "lang": "no",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "belgfrukt",
+      "appliedLabel": "belgfrukt"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ଖାଦ୍ୟ ପାଇଁ ପାଳିତ ପକ୍ଷୀ",
+      "appliedLabel": "ଖାଦ୍ୟ ପାଇଁ ପାଳିତ ପକ୍ଷୀ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "ମାଂସ",
+      "appliedLabel": "ମାଂସ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ପନିପରିବା",
+      "appliedLabel": "ପନିପରିବା"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "ସିଟ୍ରସ୍ ଫଳ",
+      "appliedLabel": "ସିଟ୍ରସ୍ ଫଳ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "ଉଦ୍ଭିଦ",
+      "appliedLabel": "ଉଦ୍ଭିଦ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "ମସଲା",
+      "appliedLabel": "ମସଲା"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "ରୋଷେଇରେ ବ୍ୟବହୃତ ଜଡ଼ିବୁଟି",
+      "appliedLabel": "ରୋଷେଇରେ ବ୍ୟବହୃତ ଜଡ଼ିବୁଟି"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ଫଳ",
+      "appliedLabel": "ଫଳ"
+    },
+    {
+      "lang": "or",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "ଶିମ୍ବଜାତୀୟ ଖାଦ୍ୟ",
+      "appliedLabel": "ଶିମ୍ବଜାତୀୟ ଖାଦ୍ୟ"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "drób",
+      "appliedLabel": "drób"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "mięso",
+      "appliedLabel": "mięso"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "warzywo",
+      "appliedLabel": "warzywo"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "owoc cytrusowy",
+      "appliedLabel": "owoc cytrusowy"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "roślina",
+      "appliedLabel": "roślina"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "przyprawa",
+      "appliedLabel": "przyprawa"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "zioło kulinarne",
+      "appliedLabel": "zioło kulinarne"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "owoc",
+      "appliedLabel": "owoc"
+    },
+    {
+      "lang": "pl",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "żywność z roślin strączkowych",
+      "appliedLabel": "żywność z roślin strączkowych"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "aves de capoeira",
+      "appliedLabel": "aves de capoeira"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "carne",
+      "appliedLabel": "carne"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "hortaliça",
+      "appliedLabel": "hortaliça"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrino",
+      "appliedLabel": "citrino"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "planta",
+      "appliedLabel": "planta"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "especiaria",
+      "appliedLabel": "especiaria"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "erva aromática",
+      "appliedLabel": "erva aromática"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruta",
+      "appliedLabel": "fruta"
+    },
+    {
+      "lang": "pt",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "leguminosa",
+      "appliedLabel": "leguminosa"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "carne de pasăre",
+      "appliedLabel": "carne de pasăre"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "carne",
+      "appliedLabel": "carne"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "legumă",
+      "appliedLabel": "legumă"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "fruct citric",
+      "appliedLabel": "fruct citric"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "plantă",
+      "appliedLabel": "plantă"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "mirodenie",
+      "appliedLabel": "mirodenie"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "plantă aromatică pentru gătit",
+      "appliedLabel": "plantă aromatică pentru gătit"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruct",
+      "appliedLabel": "fruct"
+    },
+    {
+      "lang": "ro",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "leguminoasă",
+      "appliedLabel": "leguminoasă"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "мясо птицы",
+      "appliedLabel": "мясо птицы"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "мясо",
+      "appliedLabel": "мясо"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "овощ",
+      "appliedLabel": "овощ"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "цитрусовый фрукт",
+      "appliedLabel": "цитрусовый фрукт"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "растение",
+      "appliedLabel": "растение"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "пряность",
+      "appliedLabel": "пряность"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "кулинарная пряная трава",
+      "appliedLabel": "кулинарная пряная трава"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "фрукт",
+      "appliedLabel": "фрукт"
+    },
+    {
+      "lang": "ru",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "бобовая культура",
+      "appliedLabel": "бобовая культура"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "hydina",
+      "appliedLabel": "hydina"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "mäso",
+      "appliedLabel": "mäso"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "zelenina",
+      "appliedLabel": "zelenina"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusové ovocie",
+      "appliedLabel": "citrusové ovocie"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "rastlina",
+      "appliedLabel": "rastlina"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "korenie",
+      "appliedLabel": "korenie"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "kuchynská bylinka",
+      "appliedLabel": "kuchynská bylinka"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ovocie",
+      "appliedLabel": "ovocie"
+    },
+    {
+      "lang": "sk",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "strukovina",
+      "appliedLabel": "strukovina"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "perutnina",
+      "appliedLabel": "perutnina"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "meso",
+      "appliedLabel": "meso"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "zelenjava",
+      "appliedLabel": "zelenjava"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrus",
+      "appliedLabel": "citrus"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "rastlina",
+      "appliedLabel": "rastlina"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "začimba",
+      "appliedLabel": "začimba"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "kulinarično zelišče",
+      "appliedLabel": "kulinarično zelišče"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "sadje",
+      "appliedLabel": "sadje"
+    },
+    {
+      "lang": "sl",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "stročnica",
+      "appliedLabel": "stročnica"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "aves de corral",
+      "appliedLabel": "aves de corral"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "carne",
+      "appliedLabel": "carne"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "hortaliza",
+      "appliedLabel": "hortaliza"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "fruta cítrica",
+      "appliedLabel": "fruta cítrica"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "planta",
+      "appliedLabel": "planta"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "especia",
+      "appliedLabel": "especia"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "hierba culinaria",
+      "appliedLabel": "hierba culinaria"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "fruta",
+      "appliedLabel": "fruta"
+    },
+    {
+      "lang": "es",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "leguminosa",
+      "appliedLabel": "leguminosa"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "fågelkött",
+      "appliedLabel": "fågelkött"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "kött",
+      "appliedLabel": "kött"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "grönsak",
+      "appliedLabel": "grönsak"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "citrusfrukt",
+      "appliedLabel": "citrusfrukt"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "växt",
+      "appliedLabel": "växt"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "krydda",
+      "appliedLabel": "krydda"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "kryddört",
+      "appliedLabel": "kryddört"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "frukt",
+      "appliedLabel": "frukt"
+    },
+    {
+      "lang": "sv",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "baljväxt",
+      "appliedLabel": "baljväxt"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "വളർത്തുപക്ഷികളുടെ മാംസം",
+      "appliedLabel": "വളർത്തുപക്ഷികളുടെ മാംസം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "മാംസം",
+      "appliedLabel": "മാംസം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "പച്ചക്കറി",
+      "appliedLabel": "പച്ചക്കറി"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "സിട്രസ് പഴം",
+      "appliedLabel": "സിട്രസ് പഴം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "സസ്യം",
+      "appliedLabel": "സസ്യം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "സുഗന്ധവ്യഞ്ജനം",
+      "appliedLabel": "സുഗന്ധവ്യഞ്ജനം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "പാചകത്തിനുള്ള സുഗന്ധസസ്യം",
+      "appliedLabel": "പാചകത്തിനുള്ള സുഗന്ധസസ്യം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "പഴം",
+      "appliedLabel": "പഴം"
+    },
+    {
+      "lang": "ml",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "പയർവർഗം",
+      "appliedLabel": "പയർവർഗം"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ਖਾਣ ਲਈ ਪਾਲੇ ਜਾਂਦੇ ਪੰਛੀ",
+      "appliedLabel": "ਖਾਣ ਲਈ ਪਾਲੇ ਜਾਂਦੇ ਪੰਛੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "ਮਾਸ",
+      "appliedLabel": "ਮਾਸ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ਸਬਜ਼ੀ",
+      "appliedLabel": "ਸਬਜ਼ੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "ਸਿਟ੍ਰਸ ਫਲ",
+      "appliedLabel": "ਸਿਟ੍ਰਸ ਫਲ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "ਬੂਟਾ",
+      "appliedLabel": "ਬੂਟਾ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "ਮਸਾਲਾ",
+      "appliedLabel": "ਮਸਾਲਾ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "ਖਾਣੇ ਵਿੱਚ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਜੜੀ-ਬੂਟੀ",
+      "appliedLabel": "ਖਾਣੇ ਵਿੱਚ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਜੜੀ-ਬੂਟੀ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ਫਲ",
+      "appliedLabel": "ਫਲ"
+    },
+    {
+      "lang": "pa",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "ਫਲੀਦਾਰ ਖੁਰਾਕ (legume)",
+      "appliedLabel": "ਫਲੀਦਾਰ ਖੁਰਾਕ (legume)"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "உணவுக்காக வளர்க்கப்படும் பறவைகள்",
+      "appliedLabel": "உணவுக்காக வளர்க்கப்படும் பறவைகள்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "இறைச்சி",
+      "appliedLabel": "இறைச்சி"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "காய்கறி",
+      "appliedLabel": "காய்கறி"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "சிட்ரஸ் பழம்",
+      "appliedLabel": "சிட்ரஸ் பழம்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "தாவரம்",
+      "appliedLabel": "தாவரம்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "மசாலா",
+      "appliedLabel": "மசாலாப் பொருள்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "சமையலுக்கான நறுமண மூலிகை",
+      "appliedLabel": "சமையலுக்கான நறுமண மூலிகை"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "பழம்",
+      "appliedLabel": "பழம்"
+    },
+    {
+      "lang": "ta",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "பயறு வகை",
+      "appliedLabel": "பயறு வகை"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "ఆహారం కోసం పెంచే పక్షులు",
+      "appliedLabel": "ఆహారం కోసం పెంచే పక్షులు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "మాంసం",
+      "appliedLabel": "మాంసం"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "కూరగాయ",
+      "appliedLabel": "కూరగాయ"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "సిట్రస్ పండు",
+      "appliedLabel": "సిట్రస్ పండు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "మొక్క",
+      "appliedLabel": "మొక్క"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "మసాలా",
+      "appliedLabel": "మసాలా దినుసు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "వంటలో వాడే సుగంధ మూలిక",
+      "appliedLabel": "వంటలో వాడే సుగంధ మూలిక"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "పండు",
+      "appliedLabel": "పండు"
+    },
+    {
+      "lang": "te",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "పప్పుజాతి ఆహారం (legume)",
+      "appliedLabel": "పప్పుజాతి ఆహారం (legume)"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "เนื้อสัตว์ปีก",
+      "appliedLabel": "เนื้อสัตว์ปีก"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "เนื้อสัตว์",
+      "appliedLabel": "เนื้อสัตว์"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "ผัก",
+      "appliedLabel": "ผัก"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "ผลไม้ตระกูลส้ม",
+      "appliedLabel": "ผลไม้ตระกูลส้ม"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "พืช",
+      "appliedLabel": "พืช"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "เครื่องเทศ",
+      "appliedLabel": "เครื่องเทศ"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "สมุนไพรสำหรับปรุงอาหาร",
+      "appliedLabel": "สมุนไพรสำหรับปรุงอาหาร"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "ผลไม้",
+      "appliedLabel": "ผลไม้"
+    },
+    {
+      "lang": "th",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "อาหารจากพืชตระกูลถั่ว",
+      "appliedLabel": "อาหารจากพืชตระกูลถั่ว"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "kümes hayvanları",
+      "appliedLabel": "kümes hayvanları"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "et",
+      "appliedLabel": "et"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "sebze",
+      "appliedLabel": "sebze"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "turunçgil",
+      "appliedLabel": "turunçgil"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "bitki",
+      "appliedLabel": "bitki"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "baharat",
+      "appliedLabel": "baharat"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "mutfakta kullanılan ot",
+      "appliedLabel": "mutfakta kullanılan ot"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "meyve",
+      "appliedLabel": "meyve"
+    },
+    {
+      "lang": "tr",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "baklagil",
+      "appliedLabel": "baklagil"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "м’ясо птиці",
+      "appliedLabel": "м’ясо птиці"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "м’ясо",
+      "appliedLabel": "м’ясо"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "овоч",
+      "appliedLabel": "овоч"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "цитрусовий фрукт",
+      "appliedLabel": "цитрусовий фрукт"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "рослина",
+      "appliedLabel": "рослина"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "пряність",
+      "appliedLabel": "пряність"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "кулінарна пряна трава",
+      "appliedLabel": "кулінарна пряна трава"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "фрукт",
+      "appliedLabel": "фрукт"
+    },
+    {
+      "lang": "uk",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "бобова культура",
+      "appliedLabel": "бобова культура"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "پولٹری",
+      "appliedLabel": "پولٹری"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "گوشت",
+      "appliedLabel": "گوشت"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "سبزی",
+      "appliedLabel": "سبزی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "سِٹرس پھل",
+      "appliedLabel": "سِٹرس پھل"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "پودا",
+      "appliedLabel": "پودا"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "مصالحہ",
+      "appliedLabel": "مصالحہ"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "کھانے میں استعمال ہونے والی جڑی بوٹی",
+      "appliedLabel": "کھانے میں استعمال ہونے والی جڑی بوٹی"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "پھل",
+      "appliedLabel": "پھل"
+    },
+    {
+      "lang": "ur",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "پھلی دار غذا (legume)",
+      "appliedLabel": "پھلی دار غذا (legume)"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-poultry"
+      ],
+      "source": "poultry",
+      "authoredLabel": "gia cầm",
+      "appliedLabel": "gia cầm"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-meat"
+      ],
+      "source": "meat",
+      "authoredLabel": "thịt",
+      "appliedLabel": "thịt"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-vegetable"
+      ],
+      "source": "vegetable",
+      "authoredLabel": "rau",
+      "appliedLabel": "rau củ"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-citrus-fruit"
+      ],
+      "source": "citrus fruit",
+      "authoredLabel": "trái cây họ cam quýt",
+      "appliedLabel": "trái cây họ cam quýt"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-plant"
+      ],
+      "source": "plant",
+      "authoredLabel": "thực vật",
+      "appliedLabel": "thực vật"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-spice"
+      ],
+      "source": "spice",
+      "authoredLabel": "gia vị",
+      "appliedLabel": "gia vị"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-herb"
+      ],
+      "source": "herb",
+      "authoredLabel": "thảo mộc nấu ăn",
+      "appliedLabel": "thảo mộc nấu ăn"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-fruit"
+      ],
+      "source": "fruit",
+      "authoredLabel": "trái cây",
+      "appliedLabel": "trái cây"
+    },
+    {
+      "lang": "vi",
+      "keys": [
+        "i:off-legume"
+      ],
+      "source": "legume",
+      "authoredLabel": "thực phẩm họ đậu",
+      "appliedLabel": "thực phẩm họ đậu"
+    }
+  ]
+}

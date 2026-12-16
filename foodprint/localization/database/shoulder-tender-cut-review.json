@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "nativeTerms": 129,
+  "sources": [
+    "https://www.ams.usda.gov/sites/default/files/media/IMPS100SeriesDraft2020.pdf"
+  ],
+  "sourceMuscleWordingSha256": "7ade882f06714e7f11686e6eeeb3c9a24d2e4a5dd827a5de3a75ddb3a620f2c8",
+  "method": "Beef only. Shoulder clod retains its named muscle-group cut. Shoulder tender is M. teres major (USDA114F), not the supraspinatus mock/chuck tender (116B). The already reviewed generic shoulder-muscle phrase is reused with a frozen Latin identifier slot only in37 languages; six languages with explicit native supraspinatus anatomy receive independently authored teres-major names. Medallion keeps its cut form; no dimensions, grade, fat, bone or cooking state inferred. All remaining source fields required. Source US cut identifier is retained where local systems have no guaranteed equivalent. No recipe/exposure graph changes."
+}

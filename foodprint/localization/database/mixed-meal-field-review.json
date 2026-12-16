@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "method": "Finite complete mixed-meal clauses in the frozen generic guide. Comma-separated lists are consumed as whole clauses; and/or, excluded vegetables and no-sauce states are never dropped. A sauce choice stays OR. General soy/tomato-based sauces are not replaced by one particular product. Bare potatoes/rice/noodles are limited to the reviewed meat-meal families. Extra no-potatoes and other unreviewed qualifiers remain held. No diary input, OCR, product parsing, actual recipe ingredients or exposure IDs changed.",
+  "mappings": [
+    {
+      "prefix": "beef",
+      "field": "potatoes"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; gravy"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; gravy"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; cream sauce, white sauce, or mushroom sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; cream sauce, white sauce, or mushroom sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; cheese sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; cheese sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "noodles"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; mushroom sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; mushroom sauce"
+    },
+    {
+      "prefix": "beef",
+      "field": "rice"
+    },
+    {
+      "prefix": "pork",
+      "field": "potatoes"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "sausage",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "sausage",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "sausage",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; gravy"
+    },
+    {
+      "prefix": "sausage",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; gravy"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; gravy"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; gravy"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "rice"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "pork",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "potatoes"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; no sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; gravy"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; gravy"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; cream sauce, white sauce, or mushroom sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; cream sauce, white sauce, or mushroom sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; cheese sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; cheese sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; tomato-based sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "noodles"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "rice"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; soy-based sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark green leafy; no sauce"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables including carrots, broccoli, and/or dark green leafy; gravy"
+    },
+    {
+      "prefix": "chicken or turkey",
+      "field": "and vegetables excluding carrots, broccoli, and dark green leafy; gravy"
+    },
+    {
+      "prefix": "fish",
+      "field": "noodles"
+    },
+    {
+      "prefix": "fish",
+      "field": "and vegetables including carrots, broccoli, and/or dark green leafy; cheese sauce"
+    },
+    {
+      "prefix": "fish",
+      "field": "and vegetables excluding carrots, broccoli, and dark-green leafy; cheese sauce"
+    },
+    {
+      "prefix": "ravioli",
+      "field": "no sauce"
+    }
+  ]
+}

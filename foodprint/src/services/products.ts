@@ -2,6 +2,8 @@ import { t, getLocale, offLanguage } from '../i18n';
 import { isPackagingText, ingredientPrefix } from '../domain/ingredientTextPolicy';
 import { matchIngredientPhrases, findIngredientRecord, labelIngredientName, ingredientExclusions } from '../domain/ingredients';
 import { brandInQuery } from '../domain/brands';
+import { isSearchableCatalogueQuery, normalizeDatabaseName } from '../i18n/database';
+import {catalogueSearchQueries} from '../domain/catalogueSearch';
 /** Public product records only. Diary entries, symptoms and photographs never enter this API. */
 export interface CatalogProduct {
   id?: string;
@@ -157,9 +159,9 @@ export async function lookupBarcode(barcode: string): Promise<CatalogProduct | n
 }
 
 /** OFF v2 does not support plain-text search; use its documented legacy search endpoint. */
-export async function searchProducts(query: string, options: { page?: number; country?: string } = {}): Promise<CatalogProduct[]> {
+async function searchPublishedProducts(query: string, options: { page?: number; country?: string } = {}): Promise<CatalogProduct[]> {
   const terms = query.replace(/\s+/g, ' ').trim();
-  if (terms.length < 2 || terms.length > 120) throw new CatalogError('invalid-input', 'Enter a product name between 2 and 120 characters.');
+  if (!isSearchableCatalogueQuery(terms) || terms.length > 120) throw new CatalogError('invalid-input', 'Enter a product name between 2 and 120 characters.');
   const page = options.page ?? 1, brand = brandInQuery(terms);
   if (!Number.isInteger(page) || page < 1 || page > 100) throw new CatalogError('invalid-input', 'Choose a valid product page.');
   return cachedRequest(`search:${terms.toLocaleLowerCase()}:${page}:${options.country ?? ''}:${getLocale()}`, 'search', async () => {
@@ -170,6 +172,18 @@ export async function searchProducts(query: string, options: { page?: number; co
     if (!Array.isArray(body.products)) throw new CatalogError('unavailable', 'The catalog could not return product results. Try again later.');
     return body.products.map(product => normalizeCatalogProduct(product)).filter((product): product is CatalogProduct => product !== null);
   });
+}
+
+/** Names always come from source records. Only a known generic query may fall back to English. */
+export async function searchProducts(query: string, options: { page?: number; country?: string } = {}): Promise<CatalogProduct[]> {
+  const products = await searchPublishedProducts(query, options);
+  if (products.length || getLocale().startsWith('en')) return products;
+  const brand = brandInQuery(query), descriptor = brand?.remaining ?? query;
+  const fallback = catalogueSearchQueries(descriptor, false).find(text => text !== normalizeDatabaseName(descriptor));
+  if (!fallback) return products;
+  const terms = brand ? `${brand.brand.name} ${fallback}` : fallback;
+  if (terms.length > 120) return products;
+  return searchPublishedProducts(terms, options);
 }
 
 export const productSearchDelay = () => Math.max(0, nextRequestAt.search - Date.now());

@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "added": 42,
+  "method": "Whole food names. Acerola is not azerole/hawthorn or an ordinary cherry; international/native-script acerola names retained. Bourbon vanilla is the named vanilla category, not bourbon whiskey or a claim of alcohol. No geographical origin beyond the source food name, product brand translation or ingredient inference.",
+  "rows": [
+    {
+      "lang": "no",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "acerola"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "acerola"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "acerola"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "acerola"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "aserola"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "아세롤라"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "aserola"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "aserola"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "อะเซโรลา"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "sơ ri acerola"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "एसेरोला"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "ಅಸೆರೋಲಾ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "അസെറോള"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "असेरोला"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "ଆସେରୋଲା"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "ਐਸੇਰੋਲਾ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "அசெரோலா"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "అసెరోలా"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-acerola",
+      "source": "acerola",
+      "label": "ایسرولا"
+    },
+    {
+      "lang": "no",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "bourbonvanilje"
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "bourbonská vanilka"
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "burbonska vanilja"
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "Bourbon vanilyası"
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "бурбонська ваніль"
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "ブルボンバニラ"
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "버번 바닐라"
+    },
+    {
+      "lang": "id",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "vanili Bourbon"
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "vanila Bourbon"
+    },
+    {
+      "lang": "th",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "วานิลลาบูร์บง"
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "vani Bourbon"
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "बोर्बोन वनीला"
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "ಬೋರ್ಬನ್ ವೆನಿಲ್ಲಾ"
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "ബർബൺ വാനില"
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "बोर्बोन व्हॅनिला"
+    },
+    {
+      "lang": "or",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "ବର୍ବନ୍ ଭାନିଲା"
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "ਬੋਰਬਨ ਵਨੀਲਾ"
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "போர்பன் வெனிலா"
+    },
+    {
+      "lang": "te",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "బోర్బన్ వెనిల్లా"
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "بوربن ونیلا"
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "baunilha Bourbon"
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "Bourbon vanília"
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-bourbon-vanilla",
+      "source": "Bourbon vanilla",
+      "label": "бурбонская ваниль"
+    }
+  ]
+}

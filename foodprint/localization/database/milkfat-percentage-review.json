@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "nativeTerms": 43,
+  "method": "Finite actual Milk source fields only, not an arbitrary input parser. Milk fat content remains separate from reduced-fat/whole descriptors and from added protein or vitamins. The original numeric percentage is retained exactly, with no assumed legal fat classification, conversion, quantity, nutrient threshold or manufacturer ingredient inference.",
+  "fields": [
+    "2% milkfat",
+    "1% milkfat",
+    "3.25% milkfat",
+    "3.7% milkfat"
+  ]
+}

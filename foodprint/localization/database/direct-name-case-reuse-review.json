@@ -1,0 +1,1369 @@
+{
+  "schema": 1,
+  "candidateSha256": "d9e4563f626dba4ee7e122ce7fa0e0a85565d1f6349029924ce306572317984d",
+  "reviewedRows": 170,
+  "wholeFoodNames": 56,
+  "method": "Only the170 explicitly reviewed frozen candidates. Reuses an already authored complete food name when the canonical English name and full source differ only by case or repeated whitespace. No punctuation, qualifiers, words, ingredient forms, quantities or free-from claims are removed. All authored case variants must agree; conflicting translations hold. Published product names and background paragraphs are excluded. This adds exact source keys to the existing direct dictionary; no builder fallback, release gate, canonical IDs, recipes or exposure graph changed.",
+  "rows": [
+    {
+      "english": "pork sausage",
+      "lang": "zh-CN",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "猪肉香肠"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "zh-TW",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "豬肉香腸"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "hr",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "svinjska kobasica"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "fi",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "sianlihamakkara"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "gu",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "ડુક્કરના માંસનું સૉસેજ"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "el",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "χοιρινό λουκάνικο"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "fr",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "saucisse de porc"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "de",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "Wurst aus Schweinefleisch"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "es",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "salchicha de cerdo"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "it",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "salsiccia di maiale"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "pt",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "salsicha de porco"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "nl",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "varkensworst"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "da",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "svinekødspølse"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "sv",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "korv av fläskkött"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "no",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "svinekjøttpølse"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "bn",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "শূকরের মাংসের সসেজ"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "hi",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "सूअर के मांस का सॉसेज"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "mr",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "डुकराच्या मांसाचे सॉसेज"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "pa",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "ਸੂਰ ਦੇ ਮਾਸ ਦਾ ਸੌਸੇਜ"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ur",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "سور کے گوشت کا ساسیج"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "kn",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "ಹಂದಿ ಮಾಂಸದ ಸಾಸೇಜ್"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ml",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "പന്നിയിറച്ചി സോസേജ്"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "or",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "ଘୁଷୁରି ମାଂସ ସସେଜ୍"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ta",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "பன்றி இறைச்சி சாசேஜ்"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "te",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "పంది మాంసం సాసేజ్"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ca",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "salsitxa de porc"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "cs",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "vepřová klobása"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "hu",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "sertéskolbász"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "pl",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "kiełbasa wieprzowa"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ro",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "cârnat de porc"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ru",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "свиная колбаса"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "sk",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "bravčová klobása"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "sl",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "svinjska klobasa"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "tr",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "domuz eti sosisi"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "uk",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "свиняча ковбаса"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ar",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "نقانق لحم الخنزير"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "he",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "נקניקיית חזיר"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "id",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "sosis babi"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ja",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "豚肉ソーセージ"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ko",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "돼지고기 소시지"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "ms",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "sosej daging babi"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "th",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "ไส้กรอกหมู"
+    },
+    {
+      "english": "pork sausage",
+      "lang": "vi",
+      "key": "m:pork sausage",
+      "source": "Pork sausage",
+      "from": "pork sausage",
+      "label": "xúc xích thịt lợn"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "zh-CN",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "梨汁饮料（nectar）"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "zh-TW",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "梨汁飲料（nectar）"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "hr",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nektar od kruške"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "fi",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "päärynänektari"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "gu",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "નાશપતીનું નેક્ટર"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "el",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "νέκταρ αχλαδιού"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "fr",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nectar de poire"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "de",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "Birnennektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "es",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "néctar de pera"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "it",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nettare di pera"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "pt",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "néctar de pera"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "nl",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "perennectar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "da",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "pærenektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "sv",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "päronnektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "no",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "pærenektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "bn",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "নাশপাতির নেকটার"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "hi",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "नाशपाती का नेक्टर"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "mr",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "नाशपतीचे नेक्टर"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "pa",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "ਨਾਸ਼ਪਾਤੀ ਦਾ ਨੈਕਟਰ"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ur",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "ناشپاتی کا نیکٹر"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "kn",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "ಪಿಯರ್ ಹಣ್ಣಿನ ನೆಕ್ಟರ್"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ml",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "പിയർ പഴത്തിന്റെ നെക്ടർ"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "or",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "ନାସପାତି ନେକ୍ଟର୍"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ta",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "பேரிக்காய் நெக்டர்"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "te",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "పియర్ పండు నెక్టార్"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ca",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nèctar de pera"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "cs",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "hruškový nektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "hu",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "körtenektár"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "pl",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nektar gruszkowy"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ro",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nectar de pere"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ru",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "грушевый нектар"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "sk",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "hruškový nektár"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "sl",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "hruškov nektar"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "tr",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "armut nektarı"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "uk",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "грушевий нектар"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ar",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "نكتار الكمثرى"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "he",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "נקטר אגסים"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "id",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nektar pir"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ja",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "ナシのネクター"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ko",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "배 넥타르"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "ms",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nektar pir"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "th",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "น้ำแพร์เนคทาร์"
+    },
+    {
+      "english": "pear nectar",
+      "lang": "vi",
+      "key": "m:pear nectar",
+      "source": "Pear nectar",
+      "from": "pear nectar",
+      "label": "nectar lê"
+    },
+    {
+      "english": "aubergine",
+      "lang": "gu",
+      "key": "i:aubergine",
+      "source": "Aubergine",
+      "from": "aubergine",
+      "label": "રીંગણ"
+    },
+    {
+      "english": "buffalo wings",
+      "lang": "gu",
+      "key": "m:buffalo wings",
+      "source": "buffalo wings",
+      "from": "Buffalo wings",
+      "label": "બફેલો વિંગ્સ"
+    },
+    {
+      "english": "chilli sauce",
+      "lang": "gu",
+      "key": "m:chilli sauce",
+      "source": "chilli sauce",
+      "from": "Chilli sauce",
+      "label": "ચીલી સોસ"
+    },
+    {
+      "english": "guacamole",
+      "lang": "gu",
+      "key": "m:guacamole",
+      "source": "guacamole",
+      "from": "Guacamole",
+      "label": "ગ્વાકામોલે"
+    },
+    {
+      "english": "guacamole",
+      "lang": "or",
+      "key": "m:guacamole",
+      "source": "guacamole",
+      "from": "Guacamole",
+      "label": "ଗୁଆକାମୋଲେ"
+    },
+    {
+      "english": "french toast",
+      "lang": "gu",
+      "key": "m:french toast",
+      "source": "french toast",
+      "from": "French toast",
+      "label": "ફ્રેન્ચ ટોસ્ટ"
+    },
+    {
+      "english": "french toast",
+      "lang": "or",
+      "key": "m:french toast",
+      "source": "french toast",
+      "from": "French toast",
+      "label": "ଫ୍ରେଞ୍ଚ ଟୋଷ୍ଟ"
+    },
+    {
+      "english": "yoghurt",
+      "lang": "gu",
+      "key": "m:yoghurt",
+      "source": "yoghurt",
+      "from": "Yoghurt",
+      "label": "દહીં"
+    },
+    {
+      "english": "mozzarella",
+      "lang": "gu",
+      "key": "m:mozzarella",
+      "source": "mozzarella",
+      "from": "Mozzarella",
+      "label": "મોઝેરેલા"
+    },
+    {
+      "english": "mozzarella",
+      "lang": "gu",
+      "key": "g:mozzarella",
+      "source": "mozzarella",
+      "from": "Mozzarella",
+      "label": "મોઝેરેલા"
+    },
+    {
+      "english": "cheese sauce",
+      "lang": "gu",
+      "key": "m:cheese sauce",
+      "source": "Cheese sauce",
+      "from": "cheese sauce",
+      "label": "ચીઝ સૉસ"
+    },
+    {
+      "english": "cheese sauce",
+      "lang": "or",
+      "key": "m:cheese sauce",
+      "source": "Cheese sauce",
+      "from": "cheese sauce",
+      "label": "ଚିଜ୍ ସସ୍"
+    },
+    {
+      "english": "beaver",
+      "lang": "gu",
+      "key": "m:beaver",
+      "source": "Beaver",
+      "from": "beaver",
+      "label": "બીવર"
+    },
+    {
+      "english": "abalone",
+      "lang": "gu",
+      "key": "m:abalone",
+      "source": "Abalone",
+      "from": "abalone",
+      "label": "એબાલોન"
+    },
+    {
+      "english": "teriyaki sauce",
+      "lang": "gu",
+      "key": "m:teriyaki sauce",
+      "source": "Teriyaki sauce",
+      "from": "teriyaki sauce",
+      "label": "ટેરિયાકી સૉસ"
+    },
+    {
+      "english": "teriyaki sauce",
+      "lang": "or",
+      "key": "m:teriyaki sauce",
+      "source": "Teriyaki sauce",
+      "from": "teriyaki sauce",
+      "label": "ଟେରିୟାକି ସସ୍"
+    },
+    {
+      "english": "almond paste",
+      "lang": "gu",
+      "key": "m:almond paste",
+      "source": "Almond paste",
+      "from": "almond paste",
+      "label": "બદામની પેસ્ટ"
+    },
+    {
+      "english": "millet",
+      "lang": "gu",
+      "key": "m:millet",
+      "source": "Millet",
+      "from": "millet",
+      "label": "મિલેટ અનાજ"
+    },
+    {
+      "english": "millet",
+      "lang": "or",
+      "key": "m:millet",
+      "source": "Millet",
+      "from": "millet",
+      "label": "ମିଲେଟ୍ ଶସ୍ୟ"
+    },
+    {
+      "english": "blueberry juice",
+      "lang": "gu",
+      "key": "m:blueberry juice",
+      "source": "Blueberry juice",
+      "from": "blueberry juice",
+      "label": "બ્લુબેરીનો રસ"
+    },
+    {
+      "english": "barbecue sauce",
+      "lang": "gu",
+      "key": "m:barbecue sauce",
+      "source": "Barbecue sauce",
+      "from": "barbecue sauce",
+      "label": "બાર્બેક્યુ સોસ"
+    },
+    {
+      "english": "artichoke",
+      "lang": "gu",
+      "key": "m:artichoke",
+      "source": "Artichoke",
+      "from": "artichoke",
+      "label": "આર્ટિચોક"
+    },
+    {
+      "english": "almond oil",
+      "lang": "gu",
+      "key": "m:almond oil",
+      "source": "Almond oil",
+      "from": "almond oil",
+      "label": "બદામનું તેલ"
+    },
+    {
+      "english": "almond oil",
+      "lang": "es",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "aceite de almendra"
+    },
+    {
+      "english": "almond oil",
+      "lang": "no",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "mandelolje"
+    },
+    {
+      "english": "almond oil",
+      "lang": "pl",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "olej migdałowy"
+    },
+    {
+      "english": "almond oil",
+      "lang": "ru",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "миндальное масло"
+    },
+    {
+      "english": "almond oil",
+      "lang": "sl",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "mandljevo olje"
+    },
+    {
+      "english": "almond oil",
+      "lang": "tr",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "badem yağı"
+    },
+    {
+      "english": "almond oil",
+      "lang": "uk",
+      "key": "i:off-almond-oil",
+      "source": "almond oil",
+      "from": "Almond oil",
+      "label": "мигдалева олія"
+    },
+    {
+      "english": "barley malt flour",
+      "lang": "gu",
+      "key": "m:barley malt flour",
+      "source": "Barley malt flour",
+      "from": "barley malt flour",
+      "label": "જવ માલ્ટનો લોટ"
+    },
+    {
+      "english": "vegetable oil",
+      "lang": "gu",
+      "key": "g:vegetable oil",
+      "source": "vegetable oil",
+      "from": "Vegetable oil",
+      "label": "વનસ્પતિ તેલ"
+    },
+    {
+      "english": "pork",
+      "lang": "gu",
+      "key": "g:pork",
+      "source": "pork",
+      "from": "Pork",
+      "label": "પોર્ક (ડુક્કરનું માંસ)"
+    },
+    {
+      "english": "pork",
+      "lang": "or",
+      "key": "g:pork",
+      "source": "pork",
+      "from": "Pork",
+      "label": "ଘୁଷୁରି ମାଂସ"
+    },
+    {
+      "english": "almond",
+      "lang": "gu",
+      "key": "g:almond",
+      "source": "almond",
+      "from": "Almond",
+      "label": "બદામ"
+    },
+    {
+      "english": "mustard",
+      "lang": "gu",
+      "key": "g:mustard",
+      "source": "mustard",
+      "from": "Mustard",
+      "label": "મસ્ટર્ડ"
+    },
+    {
+      "english": "asiago",
+      "lang": "gu",
+      "key": "g:asiago",
+      "source": "asiago",
+      "from": "Asiago",
+      "label": "એસિઆગો ચીઝ"
+    },
+    {
+      "english": "cucumber",
+      "lang": "gu",
+      "key": "g:cucumber",
+      "source": "cucumber",
+      "from": "Cucumber",
+      "label": "કાકડી"
+    },
+    {
+      "english": "cucumber",
+      "lang": "or",
+      "key": "g:cucumber",
+      "source": "cucumber",
+      "from": "Cucumber",
+      "label": "କାକୁଡ଼ି"
+    },
+    {
+      "english": "gluten",
+      "lang": "gu",
+      "key": "g:gluten",
+      "source": "gluten",
+      "from": "Gluten",
+      "label": "ગ્લુટેન"
+    },
+    {
+      "english": "beans",
+      "lang": "gu",
+      "key": "g:beans",
+      "source": "beans",
+      "from": "Beans",
+      "label": "બીન્સ"
+    },
+    {
+      "english": "beans",
+      "lang": "or",
+      "key": "g:beans",
+      "source": "beans",
+      "from": "Beans",
+      "label": "ବିନ୍ସ"
+    },
+    {
+      "english": "quinoa",
+      "lang": "gu",
+      "key": "g:quinoa",
+      "source": "quinoa",
+      "from": "Quinoa",
+      "label": "ક્વિનોઆ"
+    },
+    {
+      "english": "quinoa",
+      "lang": "or",
+      "key": "g:quinoa",
+      "source": "quinoa",
+      "from": "Quinoa",
+      "label": "କ୍ୱିନୋଆ"
+    },
+    {
+      "english": "walnut",
+      "lang": "gu",
+      "key": "g:walnut",
+      "source": "walnut",
+      "from": "Walnut",
+      "label": "અખરોટ"
+    },
+    {
+      "english": "hazelnut",
+      "lang": "gu",
+      "key": "g:hazelnut",
+      "source": "hazelnut",
+      "from": "Hazelnut",
+      "label": "હેઝલનટ"
+    },
+    {
+      "english": "hazelnut",
+      "lang": "or",
+      "key": "g:hazelnut",
+      "source": "hazelnut",
+      "from": "Hazelnut",
+      "label": "ହେଜେଲନଟ୍"
+    },
+    {
+      "english": "cream",
+      "lang": "gu",
+      "key": "g:cream",
+      "source": "cream",
+      "from": "Cream",
+      "label": "ક્રીમ"
+    },
+    {
+      "english": "broccoli",
+      "lang": "gu",
+      "key": "g:broccoli",
+      "source": "broccoli",
+      "from": "Broccoli",
+      "label": "બ્રોકોલી"
+    },
+    {
+      "english": "broccoli",
+      "lang": "or",
+      "key": "g:broccoli",
+      "source": "broccoli",
+      "from": "Broccoli",
+      "label": "ବ୍ରକୋଲି"
+    },
+    {
+      "english": "cabbage",
+      "lang": "gu",
+      "key": "g:cabbage",
+      "source": "cabbage",
+      "from": "Cabbage",
+      "label": "કોબીજ"
+    },
+    {
+      "english": "cabbage",
+      "lang": "or",
+      "key": "g:cabbage",
+      "source": "cabbage",
+      "from": "Cabbage",
+      "label": "ବନ୍ଧାକୋବି"
+    },
+    {
+      "english": "buckwheat",
+      "lang": "gu",
+      "key": "g:buckwheat",
+      "source": "buckwheat",
+      "from": "Buckwheat",
+      "label": "બકવ્હીટ"
+    },
+    {
+      "english": "buckwheat",
+      "lang": "or",
+      "key": "g:buckwheat",
+      "source": "buckwheat",
+      "from": "Buckwheat",
+      "label": "କୁଟୁ"
+    },
+    {
+      "english": "maple syrup",
+      "lang": "gu",
+      "key": "g:maple syrup",
+      "source": "maple syrup",
+      "from": "Maple syrup",
+      "label": "મેપલ સીરપ"
+    },
+    {
+      "english": "cauliflower",
+      "lang": "gu",
+      "key": "g:cauliflower",
+      "source": "cauliflower",
+      "from": "Cauliflower",
+      "label": "ફૂલકોબી"
+    },
+    {
+      "english": "cauliflower",
+      "lang": "or",
+      "key": "g:cauliflower",
+      "source": "cauliflower",
+      "from": "Cauliflower",
+      "label": "ଫୁଲକୋବି"
+    },
+    {
+      "english": "celery",
+      "lang": "gu",
+      "key": "g:celery",
+      "source": "celery",
+      "from": "Celery",
+      "label": "સેલરી"
+    },
+    {
+      "english": "celery",
+      "lang": "or",
+      "key": "g:celery",
+      "source": "celery",
+      "from": "Celery",
+      "label": "ସେଲେରି"
+    },
+    {
+      "english": "chicken",
+      "lang": "gu",
+      "key": "g:chicken",
+      "source": "chicken",
+      "from": "Chicken",
+      "label": "ચિકન (મરઘીનું માંસ)"
+    },
+    {
+      "english": "chicken",
+      "lang": "or",
+      "key": "g:chicken",
+      "source": "chicken",
+      "from": "Chicken",
+      "label": "କୁକୁଡ଼ା ମାଂସ"
+    },
+    {
+      "english": "cocoa",
+      "lang": "gu",
+      "key": "g:cocoa",
+      "source": "cocoa",
+      "from": "Cocoa",
+      "label": "કોકો"
+    },
+    {
+      "english": "cocoa",
+      "lang": "or",
+      "key": "g:cocoa",
+      "source": "cocoa",
+      "from": "Cocoa",
+      "label": "କୋକୋ"
+    },
+    {
+      "english": "coconut",
+      "lang": "gu",
+      "key": "g:coconut",
+      "source": "coconut",
+      "from": "Coconut",
+      "label": "નાળિયેર"
+    },
+    {
+      "english": "leek",
+      "lang": "gu",
+      "key": "g:leek",
+      "source": "leek",
+      "from": "Leek",
+      "label": "લીક"
+    },
+    {
+      "english": "peppermint",
+      "lang": "gu",
+      "key": "g:peppermint",
+      "source": "peppermint",
+      "from": "Peppermint",
+      "label": "પેપરમિન્ટ"
+    },
+    {
+      "english": "peppermint",
+      "lang": "or",
+      "key": "g:peppermint",
+      "source": "peppermint",
+      "from": "Peppermint",
+      "label": "ପେପରମିଣ୍ଟ"
+    },
+    {
+      "english": "lamb",
+      "lang": "gu",
+      "key": "g:lamb",
+      "source": "lamb",
+      "from": "Lamb",
+      "label": "લેમ્બ (નાના ઘેટાનું માંસ)"
+    },
+    {
+      "english": "lamb",
+      "lang": "or",
+      "key": "g:lamb",
+      "source": "lamb",
+      "from": "Lamb",
+      "label": "ମେଣ୍ଢାଛୁଆର ମାଂସ"
+    },
+    {
+      "english": "oregano",
+      "lang": "gu",
+      "key": "g:oregano",
+      "source": "oregano",
+      "from": "Oregano",
+      "label": "ઓરેગાનો"
+    },
+    {
+      "english": "tapioca",
+      "lang": "gu",
+      "key": "g:tapioca",
+      "source": "tapioca",
+      "from": "Tapioca",
+      "label": "ટેપીઓકા (કસાવાનો સ્ટાર્ચ)"
+    },
+    {
+      "english": "cream cheese",
+      "lang": "gu",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "from": "Cream cheese",
+      "label": "ક્રીમ ચીઝ"
+    },
+    {
+      "english": "cream cheese",
+      "lang": "or",
+      "key": "g:cream cheese",
+      "source": "cream cheese",
+      "from": "Cream cheese",
+      "label": "କ୍ରିମ୍ ଚିଜ୍"
+    },
+    {
+      "english": "baker's yeast",
+      "lang": "gu",
+      "key": "g:Baker's yeast",
+      "source": "Baker's yeast",
+      "from": "baker's yeast",
+      "label": "બેકર્સ યીસ્ટ"
+    },
+    {
+      "english": "lettuce",
+      "lang": "gu",
+      "key": "g:lettuce",
+      "source": "lettuce",
+      "from": "Lettuce",
+      "label": "લેટ્યુસ"
+    },
+    {
+      "english": "lettuce",
+      "lang": "or",
+      "key": "g:lettuce",
+      "source": "lettuce",
+      "from": "Lettuce",
+      "label": "ଲେଟୁସ୍"
+    },
+    {
+      "english": "lactose",
+      "lang": "gu",
+      "key": "g:lactose",
+      "source": "lactose",
+      "from": "Lactose",
+      "label": "લેક્ટોઝ"
+    },
+    {
+      "english": "rye",
+      "lang": "gu",
+      "key": "g:rye",
+      "source": "rye",
+      "from": "Rye",
+      "label": "ર્યે અનાજ"
+    },
+    {
+      "english": "rye",
+      "lang": "or",
+      "key": "g:rye",
+      "source": "rye",
+      "from": "Rye",
+      "label": "ରାଇ ଶସ୍ୟ"
+    },
+    {
+      "english": "husked sesame seed",
+      "lang": "el",
+      "key": "g:Husked sesame seed",
+      "source": "Husked sesame seed",
+      "from": "husked sesame seed",
+      "label": "Αποφλοιωμένος σπόρος σουσαμιού"
+    },
+    {
+      "english": "konjac",
+      "lang": "el",
+      "key": "g:konjac",
+      "source": "konjac",
+      "from": "Konjac",
+      "label": "Κόντζακ"
+    },
+    {
+      "english": "fish",
+      "lang": "or",
+      "key": "i:fish",
+      "source": "Fish",
+      "from": "fish",
+      "label": "ମାଛ"
+    },
+    {
+      "english": "yeast",
+      "lang": "or",
+      "key": "g:yeast",
+      "source": "yeast",
+      "from": "Yeast",
+      "label": "ଇଷ୍ଟ"
+    },
+    {
+      "english": "beef",
+      "lang": "or",
+      "key": "g:beef",
+      "source": "beef",
+      "from": "Beef",
+      "label": "ଗୋମାଂସ"
+    }
+  ]
+}

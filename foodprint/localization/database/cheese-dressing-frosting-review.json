@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "nativeTerms": 172,
+  "method": "Finite whole catalogue fields only. No cheese is not dairy-free; no salad dressing is not unseasoned or no other sauce. Frosting captions mean dessert coating, not freezing or a specific milk/butter/sugar recipe. Prepared-from-recipe and no-frosting remain separate descriptors. Sweet bread-roll style reuses reviewed sweet-taste caption without assuming sweetener identity, cinnamon or frosting. Other source ingredients and unknown details retained; no product/diary extraction, exposure rules or allergy claims changed.",
+  "mappings": [
+    {
+      "prefix": "chicken or turkey",
+      "field": "no dressing",
+      "value": "withoutSaladDressing"
+    },
+    {
+      "prefix": "roll",
+      "field": "no frosting",
+      "value": "withoutFrosting"
+    },
+    {
+      "prefix": "roll",
+      "field": "frosted",
+      "value": "withFrosting"
+    },
+    {
+      "prefix": "cookie",
+      "field": "without icing",
+      "value": "withoutFrosting"
+    },
+    {
+      "prefix": "taco",
+      "field": "no cheese",
+      "value": "withoutCheese"
+    },
+    {
+      "prefix": "burrito",
+      "field": "no cheese",
+      "value": "withoutCheese"
+    },
+    {
+      "prefix": "pizza",
+      "field": "no cheese",
+      "value": "withoutCheese"
+    },
+    {
+      "prefix": "lettuce",
+      "field": "no dressing",
+      "value": "withoutSaladDressing"
+    },
+    {
+      "prefix": "cake",
+      "field": "prepared from recipe without frosting",
+      "value": [
+        "fromRecipe",
+        "withoutFrosting"
+      ]
+    },
+    {
+      "prefix": "roll",
+      "field": "sweet",
+      "value": "sweetTaste"
+    }
+  ]
+}

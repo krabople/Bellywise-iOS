@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "nativeTerms": 86,
+  "addedFamilyFieldMappings": 55,
+  "method": "Whole fixed generic catalogue fields only. Batter coating does not assert egg, milk or any particular grain. Flour coating preserves flour without assuming wheat. Oil roasting is scoped to nuts and seeds, and does not guess the oil. Existing family-specific fields take priority. Oatmeal bread describes oats, not a prepared porridge ingredient. No manufacturer-text parsing or recipe graph changes."
+}

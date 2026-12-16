@@ -1,0 +1,471 @@
+{
+  "en": {
+    "No added gluten": [
+      "no added gluten",
+      "no gluten added",
+      "without added gluten",
+      "without gluten added"
+    ],
+    "No added lactose": [
+      "no added lactose",
+      "no lactose added",
+      "without added lactose",
+      "without lactose added"
+    ]
+  },
+  "fr": {
+    "No added gluten": [
+      "sans gluten ajouté",
+      "sans gluten ajoutés",
+      "sans ajout de gluten"
+    ],
+    "No added lactose": [
+      "sans lactose ajouté",
+      "sans ajout de lactose"
+    ]
+  },
+  "de": {
+    "No added gluten": [
+      "ohne zugesetztes Gluten",
+      "ohne Glutenzusatz"
+    ],
+    "No added lactose": [
+      "ohne zugesetzte Laktose",
+      "ohne Laktosezusatz"
+    ]
+  },
+  "gu": {
+    "Gluten free": [
+      "ગ્લુટેનમુક્ત",
+      "ગ્લુટેન-મુક્ત",
+      "ગ્લુટેન મુક્ત",
+      "ગ્લૂટેન-મુક્ત",
+      "ગ્લૂટેન મુક્ત",
+      "ગ્લુટેન વિના"
+    ],
+    "Lactose free": [
+      "લેક્ટોઝમુક્ત",
+      "લેક્ટોઝ-મુક્ત",
+      "લેક્ટોઝ મુક્ત",
+      "લેક્ટોઝ વિના"
+    ],
+    "No added gluten": [
+      "ગ્લુટેન ઉમેર્યા વગર",
+      "ગ્લુટેન ઉમેર્યા વિના",
+      "ગ્લુટેન ઉમેરેલું નથી"
+    ],
+    "No added lactose": [
+      "લેક્ટોઝ ઉમેર્યા વગર",
+      "લેક્ટોઝ ઉમેર્યા વિના",
+      "લેક્ટોઝ ઉમેરેલું નથી"
+    ]
+  },
+  "hi": {
+    "Gluten free": [
+      "ग्लूटेन मुक्त",
+      "ग्लूटेन-मुक्त",
+      "ग्लूटेन रहित",
+      "ग्लूटेन-रहित"
+    ],
+    "Lactose free": [
+      "लैक्टोज मुक्त",
+      "लैक्टोज-मुक्त",
+      "लैक्टोज रहित",
+      "लैक्टोज-रहित"
+    ],
+    "No added gluten": [
+      "ग्लूटेन नहीं मिलाया गया",
+      "बिना ग्लूटेन मिलाए",
+      "बिना ग्लूटेन डाले"
+    ],
+    "No added lactose": [
+      "लैक्टोज नहीं मिलाया गया",
+      "बिना लैक्टोज मिलाए",
+      "बिना लैक्टोज डाले"
+    ]
+  },
+  "bn": {
+    "Gluten free": [
+      "গ্লুটেন মুক্ত",
+      "গ্লুটেন-মুক্ত",
+      "গ্লুটেনমুক্ত"
+    ],
+    "Lactose free": [
+      "ল্যাকটোজ মুক্ত",
+      "ল্যাকটোজ-মুক্ত",
+      "ল্যাক্টোজ মুক্ত",
+      "ল্যাক্টোজ-মুক্ত"
+    ],
+    "No added gluten": [
+      "গ্লুটেন যোগ করা হয়নি"
+    ],
+    "No added lactose": [
+      "ল্যাকটোজ যোগ করা হয়নি"
+    ]
+  },
+  "or": {
+    "Gluten free": [
+      "ଗ୍ଲୁଟେନ୍ ମୁକ୍ତ",
+      "ଗ୍ଲୁଟେନ୍-ମୁକ୍ତ",
+      "ଗ୍ଲୁଟେନ୍‌ମୁକ୍ତ"
+    ],
+    "Lactose free": [
+      "ଲାକ୍ଟୋଜ୍ ମୁକ୍ତ",
+      "ଲାକ୍ଟୋଜ୍-ମୁକ୍ତ",
+      "ଲାକ୍ଟୋଜ୍‌ମୁକ୍ତ"
+    ],
+    "No added gluten": [
+      "ଗ୍ଲୁଟେନ୍ ମିଶାଯାଇନାହିଁ"
+    ],
+    "No added lactose": [
+      "ଲାକ୍ଟୋଜ୍ ମିଶାଯାଇନାହିଁ"
+    ]
+  },
+  "ar": {
+    "Gluten free": [
+      "بدون غلوتين",
+      "بدون الغلوتين",
+      "بدون جلوتين",
+      "بدون الجلوتين",
+      "لا يحتوي على الغلوتين",
+      "لا يحتوي على الجلوتين"
+    ],
+    "Lactose free": [
+      "بدون لاكتوز",
+      "بدون اللاكتوز",
+      "لا يحتوي على اللاكتوز"
+    ],
+    "No added gluten": [
+      "بدون غلوتين مضاف",
+      "بدون جلوتين مضاف",
+      "بدون الغلوتين المضاف",
+      "بدون الجلوتين المضاف",
+      "خال من الغلوتين المضاف",
+      "خالي من الغلوتين المضاف",
+      "خالية من الغلوتين المضاف",
+      "خال من الجلوتين المضاف",
+      "خالي من الجلوتين المضاف",
+      "خالية من الجلوتين المضاف",
+      "لا يحتوي على الغلوتين المضاف",
+      "لا يحتوي على الجلوتين المضاف",
+      "بدون إضافة الغلوتين"
+    ],
+    "No added lactose": [
+      "بدون لاكتوز مضاف",
+      "بدون اللاكتوز المضاف",
+      "خال من اللاكتوز المضاف",
+      "خالي من اللاكتوز المضاف",
+      "خالية من اللاكتوز المضاف",
+      "لا يحتوي على اللاكتوز المضاف",
+      "بدون إضافة اللاكتوز"
+    ]
+  },
+  "ur": {
+    "Gluten free": [
+      "گلوٹین سے پاک",
+      "گلوٹن سے پاک"
+    ],
+    "Lactose free": [
+      "لیکٹوز سے پاک",
+      "لیکٹوس سے پاک"
+    ],
+    "No added gluten": [
+      "گلوٹین شامل نہیں کیا گیا"
+    ],
+    "No added lactose": [
+      "لیکٹوز شامل نہیں کیا گیا"
+    ]
+  },
+  "ko": {
+    "Gluten free": [
+      "글루텐 프리",
+      "글루텐프리"
+    ],
+    "Lactose free": [
+      "유당 프리",
+      "유당프리",
+      "락토 프리",
+      "락토프리"
+    ],
+    "No added gluten": [
+      "글루텐 무첨가",
+      "글루텐무첨가"
+    ],
+    "No added lactose": [
+      "유당 무첨가",
+      "유당무첨가"
+    ]
+  },
+  "es": {
+    "No added gluten": [
+      "sin gluten añadido"
+    ],
+    "No added lactose": [
+      "sin lactosa añadida"
+    ]
+  },
+  "pt": {
+    "No added gluten": [
+      "sem glúten adicionado"
+    ],
+    "No added lactose": [
+      "sem lactose adicionada"
+    ]
+  },
+  "it": {
+    "No added gluten": [
+      "senza glutine aggiunto"
+    ],
+    "No added lactose": [
+      "senza lattosio aggiunto"
+    ]
+  },
+  "nl": {
+    "No added gluten": [
+      "zonder toegevoegd gluten"
+    ],
+    "No added lactose": [
+      "zonder toegevoegde lactose"
+    ]
+  },
+  "da": {
+    "No added gluten": [
+      "uden tilsat gluten"
+    ],
+    "No added lactose": [
+      "uden tilsat laktose"
+    ]
+  },
+  "no": {
+    "No added gluten": [
+      "uten tilsatt gluten"
+    ],
+    "No added lactose": [
+      "uten tilsatt laktose"
+    ]
+  },
+  "sv": {
+    "No added gluten": [
+      "utan tillsatt gluten"
+    ],
+    "No added lactose": [
+      "utan tillsatt laktos"
+    ]
+  },
+  "fi": {
+    "No added gluten": [
+      "ei lisättyä gluteenia"
+    ],
+    "No added lactose": [
+      "ei lisättyä laktoosia"
+    ]
+  },
+  "ca": {
+    "No added gluten": [
+      "sense gluten afegit"
+    ],
+    "No added lactose": [
+      "sense lactosa afegida"
+    ]
+  },
+  "pl": {
+    "No added gluten": [
+      "bez dodatku glutenu"
+    ],
+    "No added lactose": [
+      "bez dodatku laktozy"
+    ]
+  },
+  "cs": {
+    "No added gluten": [
+      "bez přidaného lepku"
+    ],
+    "No added lactose": [
+      "bez přidané laktózy"
+    ]
+  },
+  "sk": {
+    "No added gluten": [
+      "bez pridaného lepku"
+    ],
+    "No added lactose": [
+      "bez pridanej laktózy"
+    ]
+  },
+  "sl": {
+    "No added gluten": [
+      "brez dodanega glutena"
+    ],
+    "No added lactose": [
+      "brez dodane laktoze"
+    ]
+  },
+  "hr": {
+    "No added gluten": [
+      "bez dodanog glutena"
+    ],
+    "No added lactose": [
+      "bez dodane laktoze"
+    ]
+  },
+  "hu": {
+    "No added gluten": [
+      "hozzáadott glutén nélkül"
+    ],
+    "No added lactose": [
+      "hozzáadott laktóz nélkül"
+    ]
+  },
+  "ro": {
+    "No added gluten": [
+      "fără gluten adăugat"
+    ],
+    "No added lactose": [
+      "fără lactoză adăugată"
+    ]
+  },
+  "tr": {
+    "No added gluten": [
+      "gluten ilave edilmemiş"
+    ],
+    "No added lactose": [
+      "laktoz ilave edilmemiş"
+    ]
+  },
+  "el": {
+    "No added gluten": [
+      "χωρίς προσθήκη γλουτένης"
+    ],
+    "No added lactose": [
+      "χωρίς προσθήκη λακτόζης"
+    ]
+  },
+  "ru": {
+    "No added gluten": [
+      "без добавления глютена"
+    ],
+    "No added lactose": [
+      "без добавления лактозы"
+    ]
+  },
+  "uk": {
+    "No added gluten": [
+      "без додавання глютену"
+    ],
+    "No added lactose": [
+      "без додавання лактози"
+    ]
+  },
+  "he": {
+    "No added gluten": [
+      "ללא גלוטן מוסף"
+    ],
+    "No added lactose": [
+      "ללא לקטוז מוסף"
+    ]
+  },
+  "zh-CN": {
+    "No added gluten": [
+      "未添加麸质"
+    ],
+    "No added lactose": [
+      "未添加乳糖"
+    ]
+  },
+  "zh-TW": {
+    "No added gluten": [
+      "未添加麩質"
+    ],
+    "No added lactose": [
+      "未添加乳糖"
+    ]
+  },
+  "ja": {
+    "No added gluten": [
+      "グルテン無添加"
+    ],
+    "No added lactose": [
+      "乳糖無添加"
+    ]
+  },
+  "id": {
+    "No added gluten": [
+      "tanpa gluten tambahan"
+    ],
+    "No added lactose": [
+      "tanpa laktosa tambahan"
+    ]
+  },
+  "ms": {
+    "No added gluten": [
+      "tanpa gluten tambahan"
+    ],
+    "No added lactose": [
+      "tanpa laktosa tambahan"
+    ]
+  },
+  "th": {
+    "No added gluten": [
+      "ไม่เติมกลูเตน"
+    ],
+    "No added lactose": [
+      "ไม่เติมแลคโตส"
+    ]
+  },
+  "vi": {
+    "No added gluten": [
+      "không bổ sung gluten"
+    ],
+    "No added lactose": [
+      "không bổ sung lactose"
+    ]
+  },
+  "kn": {
+    "No added gluten": [
+      "ಗ್ಲೂಟೆನ್ ಸೇರಿಸಿಲ್ಲ"
+    ],
+    "No added lactose": [
+      "ಲ್ಯಾಕ್ಟೋಸ್ ಸೇರಿಸಿಲ್ಲ"
+    ]
+  },
+  "ml": {
+    "No added gluten": [
+      "ഗ്ലൂട്ടൻ ചേർത്തിട്ടില്ല"
+    ],
+    "No added lactose": [
+      "ലാക്ടോസ് ചേർത്തിട്ടില്ല"
+    ]
+  },
+  "mr": {
+    "No added gluten": [
+      "ग्लूटेन मिसळलेले नाही"
+    ],
+    "No added lactose": [
+      "लॅक्टोज मिसळलेले नाही"
+    ]
+  },
+  "pa": {
+    "No added gluten": [
+      "ਗਲੂਟਨ ਨਹੀਂ ਮਿਲਾਇਆ ਗਿਆ"
+    ],
+    "No added lactose": [
+      "ਲੈਕਟੋਜ਼ ਨਹੀਂ ਮਿਲਾਇਆ ਗਿਆ"
+    ]
+  },
+  "ta": {
+    "No added gluten": [
+      "குளூட்டன் சேர்க்கப்படவில்லை"
+    ],
+    "No added lactose": [
+      "லாக்டோஸ் சேர்க்கப்படவில்லை"
+    ]
+  },
+  "te": {
+    "No added gluten": [
+      "గ్లూటెన్ జోడించలేదు"
+    ],
+    "No added lactose": [
+      "లాక్టోస్ జోడించలేదు"
+    ]
+  }
+}

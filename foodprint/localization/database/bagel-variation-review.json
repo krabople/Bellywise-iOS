@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "method": "Whole-field bakery preparation and grain descriptors reused from existing reviewed English-muffin rules. No recipe changes or qualifier omission; unknown fields reject the entire label.",
+  "mappings": [
+    {
+      "family": "bagel",
+      "field": "wheat",
+      "donorFamily": "muffins, english",
+      "descriptor": {
+        "ingredientRecord": "i:wheat"
+      }
+    },
+    {
+      "family": "bagel",
+      "field": "whole wheat",
+      "donorFamily": "muffins, english",
+      "descriptor": [
+        "wholeGrain",
+        {
+          "ingredientRecord": "i:wheat"
+        }
+      ]
+    },
+    {
+      "family": "bagel",
+      "field": "multigrain",
+      "donorFamily": "muffins, english",
+      "descriptor": "multigrain"
+    },
+    {
+      "family": "bagel",
+      "field": "oat bran",
+      "donorFamily": "muffins, english",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran"
+      }
+    },
+    {
+      "family": "bagels",
+      "field": "wheat",
+      "donorFamily": "muffins, english",
+      "descriptor": {
+        "ingredientRecord": "i:wheat"
+      }
+    },
+    {
+      "family": "bagels",
+      "field": "multigrain",
+      "donorFamily": "muffins, english",
+      "descriptor": "multigrain"
+    },
+    {
+      "family": "bagels",
+      "field": "oat bran",
+      "donorFamily": "muffins, english",
+      "descriptor": {
+        "ingredientRecord": "i:off-oat-bran"
+      }
+    },
+    {
+      "family": "bagels",
+      "field": "egg",
+      "donorFamily": "muffins, english",
+      "descriptor": {
+        "ingredientRecord": "i:egg"
+      }
+    }
+  ]
+}

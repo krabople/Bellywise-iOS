@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "englishRecords": [
+    {
+      "key": "i:basil",
+      "name": "Basil",
+      "source": "Basil"
+    },
+    {
+      "key": "i:off-tulsi",
+      "name": "tulsi",
+      "source": "tulsi"
+    }
+  ],
+  "terms": {
+    "hi": {
+      "basil": [
+        "बेसिल"
+      ],
+      "tulsi": [
+        "तुलसी"
+      ]
+    },
+    "gu": {
+      "basil": [
+        "બેઝિલ",
+        "બેઝીલ",
+        "બેસિલ"
+      ],
+      "tulsi": [
+        "તુલસી"
+      ]
+    },
+    "mr": {
+      "basil": [
+        "बेसिल"
+      ],
+      "tulsi": [
+        "तुळस",
+        "तुलसी"
+      ]
+    },
+    "kn": {
+      "basil": [
+        "ಬೇಸಿಲ್"
+      ],
+      "tulsi": [
+        "ತುಳಸಿ"
+      ]
+    },
+    "bn": {
+      "basil": [
+        "বেসিল"
+      ],
+      "tulsi": [
+        "তুলসী",
+        "তুলসি"
+      ]
+    },
+    "pa": {
+      "basil": [
+        "ਬੇਸਿਲ"
+      ],
+      "tulsi": [
+        "ਤੁਲਸੀ"
+      ]
+    },
+    "or": {
+      "basil": [
+        "ବେସିଲ୍"
+      ],
+      "tulsi": [
+        "ତୁଳସୀ",
+        "ତୁଳସି"
+      ]
+    },
+    "ta": {
+      "basil": [
+        "பேஸில்"
+      ],
+      "tulsi": [
+        "துளசி"
+      ]
+    },
+    "te": {
+      "basil": [
+        "బేసిల్"
+      ],
+      "tulsi": [
+        "తులసి"
+      ]
+    },
+    "ml": {
+      "basil": [
+        "ബേസിൽ"
+      ],
+      "tulsi": [
+        "തുളസി"
+      ]
+    },
+    "ur": {
+      "basil": [
+        "بیسل"
+      ],
+      "tulsi": [
+        "تلسی"
+      ]
+    }
+  },
+  "references": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A452874-1/general-information",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A453130-1/general-information",
+    "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=8037"
+  ],
+  "review": "Reviewed whole source plant identities and native names. Removed bare tulsi aliases from legacy culinary basil records; retained other existing names. No medicinal efficacy or symptom claim is added; stored IDs and analyses are unchanged."
+}

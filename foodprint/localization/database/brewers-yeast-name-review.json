@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "nativeNames": 43,
+  "method": "Actual native search audit found public dictionary labels naming the shared Saccharomyces cerevisiae species and several brewer-name queries returning baker/nutritional yeast only. Whole culinary brewer yeast names now take precedence for this precise source ID, with exact frozen alias scope, no forced preferred aliases and no inheritance of broad/wrong species-name synonyms as specific product names. Public homographs can remain choices; neither brewer nor baker/nutritional yeast is silently merged. No live/inactive, probiotic, beer alcohol, gluten or B12 assumptions; no ingredient/exposure IDs changed.",
+  "rows": [
+    {
+      "lang": "ar",
+      "key": "i:off-brewers-yeast",
+      "label": "خميرة البيرة",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "bn",
+      "key": "i:off-brewers-yeast",
+      "label": "বিয়ার তৈরির ইস্ট",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ca",
+      "key": "i:off-brewers-yeast",
+      "label": "llevat de cervesa",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "zh-CN",
+      "key": "i:off-brewers-yeast",
+      "label": "啤酒酵母",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "zh-TW",
+      "key": "i:off-brewers-yeast",
+      "label": "啤酒酵母",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "hr",
+      "key": "i:off-brewers-yeast",
+      "label": "pivski kvasac",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "cs",
+      "key": "i:off-brewers-yeast",
+      "label": "pivovarské kvasnice",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "da",
+      "key": "i:off-brewers-yeast",
+      "label": "ølgær",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "nl",
+      "key": "i:off-brewers-yeast",
+      "label": "biergist",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "fi",
+      "key": "i:off-brewers-yeast",
+      "label": "oluthiiva",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "fr",
+      "key": "i:off-brewers-yeast",
+      "label": "levure de bière",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "de",
+      "key": "i:off-brewers-yeast",
+      "label": "Bierhefe",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "el",
+      "key": "i:off-brewers-yeast",
+      "label": "μαγιά μπύρας",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "gu",
+      "key": "i:off-brewers-yeast",
+      "label": "બીયર બનાવવાનું યીસ્ટ",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "he",
+      "key": "i:off-brewers-yeast",
+      "label": "שמרי בירה",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "hi",
+      "key": "i:off-brewers-yeast",
+      "label": "बीयर बनाने का यीस्ट",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "hu",
+      "key": "i:off-brewers-yeast",
+      "label": "sörélesztő",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "id",
+      "key": "i:off-brewers-yeast",
+      "label": "ragi bir",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "it",
+      "key": "i:off-brewers-yeast",
+      "label": "lievito di birra",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ja",
+      "key": "i:off-brewers-yeast",
+      "label": "ビール酵母",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "kn",
+      "key": "i:off-brewers-yeast",
+      "label": "ಬಿಯರ್ ತಯಾರಿಕೆಯ ಈಸ್ಟ್",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ko",
+      "key": "i:off-brewers-yeast",
+      "label": "맥주 효모",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ms",
+      "key": "i:off-brewers-yeast",
+      "label": "yis bir",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "mr",
+      "key": "i:off-brewers-yeast",
+      "label": "बिअर बनवण्याचे यीस्ट",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "no",
+      "key": "i:off-brewers-yeast",
+      "label": "ølgjær",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "or",
+      "key": "i:off-brewers-yeast",
+      "label": "ବିୟର ତିଆରି ପାଇଁ ଇଷ୍ଟ",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "pl",
+      "key": "i:off-brewers-yeast",
+      "label": "drożdże piwowarskie",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "pt",
+      "key": "i:off-brewers-yeast",
+      "label": "levedura de cerveja",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ro",
+      "key": "i:off-brewers-yeast",
+      "label": "drojdie de bere",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ru",
+      "key": "i:off-brewers-yeast",
+      "label": "пивные дрожжи",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "sk",
+      "key": "i:off-brewers-yeast",
+      "label": "pivovarské kvasnice",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "sl",
+      "key": "i:off-brewers-yeast",
+      "label": "pivski kvas",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "es",
+      "key": "i:off-brewers-yeast",
+      "label": "levadura de cerveza",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "sv",
+      "key": "i:off-brewers-yeast",
+      "label": "öljäst",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ml",
+      "key": "i:off-brewers-yeast",
+      "label": "ബിയർ നിർമ്മാണത്തിലെ യീസ്റ്റ്",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "pa",
+      "key": "i:off-brewers-yeast",
+      "label": "ਬੀਅਰ ਬਣਾਉਣ ਵਾਲਾ ਖਮੀਰ",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ta",
+      "key": "i:off-brewers-yeast",
+      "label": "பீர் தயாரிப்புக்கான ஈஸ்ட்",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "te",
+      "key": "i:off-brewers-yeast",
+      "label": "బీరు తయారీ ఈస్ట్",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "th",
+      "key": "i:off-brewers-yeast",
+      "label": "ยีสต์เบียร์",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "tr",
+      "key": "i:off-brewers-yeast",
+      "label": "bira mayası",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "uk",
+      "key": "i:off-brewers-yeast",
+      "label": "пивні дріжджі",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "ur",
+      "key": "i:off-brewers-yeast",
+      "label": "بیئر بنانے والا خمیر",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    },
+    {
+      "lang": "vi",
+      "key": "i:off-brewers-yeast",
+      "label": "men bia",
+      "sourceAliases": [
+        "brewers yeast"
+      ]
+    }
+  ]
+}
