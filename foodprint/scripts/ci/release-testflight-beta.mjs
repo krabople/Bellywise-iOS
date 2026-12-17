@@ -14,6 +14,25 @@ const required = (env, name) => {
 
 const linkage = (type, id) => ({ type, id });
 
+// Confirm both relationships independently of Apple's external review queue.
+export async function verifyAssignedBuild(api, buildId, internalGroupId, groupId, betaDetailId) {
+  const groupHasBuild = async id => {
+    const builds = await api.request(`/v1/betaGroups/${encodeURIComponent(id)}/relationships/builds?limit=200`);
+    return builds.data?.some(item => item.type === 'builds' && item.id === buildId) === true;
+  };
+  const [internal, external, detail] = await Promise.all([
+    groupHasBuild(internalGroupId), groupHasBuild(groupId),
+    api.request(`/v1/buildBetaDetails/${encodeURIComponent(betaDetailId)}`),
+  ]);
+  if (!internal || !external) throw new Error('Apple did not confirm both testing groups for this build.');
+  return {
+    buildId, buildAssignedToInternalGroup: internal, buildAssignedToExternalGroup: external,
+    internalBuildState: detail.data?.attributes?.internalBuildState,
+    externalBuildState: detail.data?.attributes?.externalBuildState,
+    autoNotifyEnabled: detail.data?.attributes?.autoNotifyEnabled,
+  };
+}
+
 export function classifyTesterInvitationError(error) {
   const message = String(error?.message || '');
   if (message.includes('STATE_ERROR.TESTER_INVITE.NO_INSTALLABLE_BUILDS')) return 'deferred';
@@ -77,6 +96,7 @@ export async function releaseExternalBeta({ api, appId, buildId, groupId, tester
     });
   }
 
+  console.log(JSON.stringify(await verifyAssignedBuild(api, buildId, internalGroupId, groupId, betaDetailId)));
   let submissions = await api.request(`/v1/betaAppReviewSubmissions?filter[build]=${encodeURIComponent(buildId)}&limit=10`);
   let submission = submissions.data?.[0];
   if (!submission) {
