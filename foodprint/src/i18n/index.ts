@@ -1,4 +1,8 @@
-import catalogs from './messages.json';
+const defaultMessages: Record<string,string> = {};
+function messages(language: AppLocale): Record<string,string> {
+  if (language === 'en-GB' || language === 'en-AU') return defaultMessages;
+  return require('./messages.json')[language] ?? defaultMessages;
+}
 import overrides from '../../localization/terminology-overrides.json';
 import { normalizeTranslation } from './terminology';
 import { resolveLocale, isAppLocale, type AppLocale } from './locales';
@@ -24,14 +28,15 @@ export interface LiteralTranslationValue { readonly literal: string }
 /** Already translated names and user text must not become English message keys. */
 export const literal = (text: string): LiteralTranslationValue => ({literal:text});
 export function t(source: string, values: readonly (string | number | undefined | LiteralTranslationValue)[] = []): string {
-  let translated = (overrides as Record<string, Record<string, string>>)[locale]?.[source] ?? (catalogs as Record<string, Record<string, string>>)[locale]?.[source] ?? source;
+  const catalog = messages(locale);
+  let translated = (overrides as Record<string, Record<string, string>>)[locale]?.[source] ?? catalog[source] ?? source;
   translated = normalizeTranslation(locale, source, translated);
   if (translated !== source) translated = (source.match(/^\s*/)?.[0] ?? '') + translated.trim() + (source.match(/\s*$/)?.[0] ?? '');
   return translated.replace(/\{(\d+)\}/g, (token, index) => {
     if (Number(index) >= values.length) return token;
     const value = values[Number(index)];
     if (typeof value === 'object' && value !== null) return value.literal;
-    return typeof value === 'number' ? formatNumber(value) : ((catalogs as Record<string, Record<string, string>>)[locale]?.[String(value ?? '')] ?? String(value ?? ''));
+    return typeof value === 'number' ? formatNumber(value) : (catalog[String(value ?? '')] ?? String(value ?? ''));
   });
 }
 export function tx(value: string): string;

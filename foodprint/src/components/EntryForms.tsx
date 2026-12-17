@@ -6,7 +6,7 @@ import {t, getRegion, tx } from '../i18n';
 import { countryForRegion } from '../i18n/regions';
 import { MarketPicker } from './MarketPicker';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Linking, Platform, Pressable, Switch, View } from 'react-native';
+import { Linking, Platform, Pressable, Switch, View, type ScrollView, type TextInput } from 'react-native';
 import { Camera, Check, CheckCheck, FileText, Plus, Search, Trash2, X, Image as ImageIcon, ScanLine } from 'lucide-react-native';
 import * as ImagePicker from 'expo-image-picker';
 import * as Haptics from 'expo-haptics';
@@ -25,8 +25,7 @@ import type { CustomIngredientDefinition, IngredientExposure, Level, Meal, Sympt
 import { expandIngredientNames, parseIngredientLabel } from '../services/labelParser';
 import { isIngredientOcrAvailable, recognizeIngredientImage } from '../services/ocr';
 import { lookupBarcode, searchProducts, type CatalogProduct } from '../services/products';
-import { searchLocalProducts } from '../services/localProducts';
-import { suggestBrands } from '../domain/brands';
+import { searchLocalProducts, suggestBrands } from '../services/productLookup';
 
 export const uid = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 11)}`;
 export function defaultEntryDate(selectedDay?: string): Date {
@@ -42,6 +41,11 @@ export function MealForm({ initial, selectedDay, customIngredients = [], onAddCu
   const [mode, setMode] = useState<MealEntryMode>(initial ? initial.source === 'label' ? 'scan' : 'type' : initialMode);
   const [kind, setKind] = useState<'food' | 'drink'>(initial?.kind || 'food');
   const [name, setName] = useState(initial?.name || '');
+  const sheetScroll = useRef<ScrollView>(null);
+  const nameInput = useRef<TextInput>(null);
+  const nameTop = useRef(0);
+  const [nameMissing, setNameMissing] = useState(false);
+  const nameError = nameMissing && !name.trim() ? t("Give this food or drink a name.") : undefined;
   const [date, setDate] = useState(() => initial ? new Date(initial.eatenAt) : defaultEntryDate(selectedDay));
   const [notes, setNotes] = useState(initial?.notes || '');
   const [variant, setVariant] = useState('');
@@ -82,7 +86,7 @@ export function MealForm({ initial, selectedDay, customIngredients = [], onAddCu
   const scanLock = useRef(false);
   useEffect(() => () => { ++currentOperation.current; }, []);
   useEffect(() => () => { if (photo) { try { const file = new File(photo.uri); if (file.exists) file.delete(); } catch {} } }, [photo]);
-  const resetReview = () => { ++currentOperation.current; setBusy(false); setReview(false); setError(''); setWarnings([]); setScannerOpen(false); setCatalogProduct(false); setCatalogSource(undefined); setProductCode(undefined); setExcludedComponents([]); setBarcodeNeedsLabel(false); scanLock.current = false; };
+  const resetReview = () => { setNameMissing(false); ++currentOperation.current; setBusy(false); setReview(false); setError(''); setWarnings([]); setScannerOpen(false); setCatalogProduct(false); setCatalogSource(undefined); setProductCode(undefined); setExcludedComponents([]); setBarcodeNeedsLabel(false); scanLock.current = false; };
   const showTyped = () => { setIngredients(ingredientsForMealEntry(resolution)); setReview(true); setWarnings(resolution.matched ? [] : ['This food or drink is not in the offline recipe guide. Add its ingredients, or save the entry without ingredient assumptions.']); setSource('typed');  };
   const parseLabel = (text = label, confidence?: number, product?: CatalogProduct) => {
     const parsed = parseIngredientLabel(text, { source: product ? 'catalog' : 'ocr', ocrConfidence: confidence, customIngredients: personalCatalog });
@@ -215,7 +219,14 @@ export function MealForm({ initial, selectedDay, customIngredients = [], onAddCu
   };
   const save = async (keepAdding = false) => {
     setError('');
-    if (!name.trim()) { setError(t("Give this food or drink a name.")); return; }
+    if (!name.trim()) {
+      setNameMissing(true);
+      requestAnimationFrame(() => {
+        nameInput.current?.focus();
+        sheetScroll.current?.scrollTo({ y: Math.max(0, nameTop.current - 16), animated: true });
+      });
+      return;
+    }
     if (!Number.isFinite(date.getTime()) || date.getTime() > Date.now()) { setError(t("Choose a valid time in the past.")); return; }
     if (!review) { setError(t("Review the ingredients before saving.")); return; }
     setBusy(true);
@@ -223,7 +234,7 @@ export function MealForm({ initial, selectedDay, customIngredients = [], onAddCu
     catch (e) { setError(e instanceof Error ? e.message : 'Your entry could not be saved. Please try again.'); }
     finally { setBusy(false); }
   };
-  return <Sheet title={tx(contextLocked ? 'Edit copied item' : initial ? t("Edit {0}", [kind]) : 'What did you eat or drink?')} subtitle={tx(contextLocked ? 'Check the ingredients and portion for this new serving.' : 'A little detail now makes your patterns more useful.')} onClose={onClose}>
+  return <Sheet scrollRef={sheetScroll} title={tx(contextLocked ? 'Edit copied item' : initial ? t("Edit {0}", [kind]) : 'What did you eat or drink?')} subtitle={tx(contextLocked ? 'Check the ingredients and portion for this new serving.' : 'A little detail now makes your patterns more useful.')} onClose={onClose}>
     {!contextLocked && <><T style={{ fontFamily: F.semi }}>{t("Add to a meal")}</T><Row style={{ flexWrap: 'wrap', gap: 7 }}>{['Ungrouped', 'Breakfast', 'Lunch', 'Dinner', 'Snack'].map(group => <Chip key={group} label={tx(group)} selected={groupName === group} onPress={() => setGroupName(group)} />)}</Row></>}<Row style={{ gap: 8 }}><Chip label={t("Food")} selected={kind === 'food'} onPress={() => setKind('food')} /><Chip label={t("Drink")} selected={kind === 'drink'} onPress={() => setKind('drink')} /></Row>
     {!initial && <Row style={{ flexWrap: 'wrap', gap: 8 }}>{(['barcode', 'type', 'scan', 'product'] as const).map(m => <Chip key={m} label={tx(m === 'barcode' ? 'Scan barcode' : m === 'type' ? 'Log manually' : m === 'scan' ? 'Scan ingredients' : 'Search by brand')} selected={mode === m} onPress={() => { setMode(m); resetReview(); }} />)}</Row>}
     {mode === 'barcode' && !review && <>
@@ -253,7 +264,18 @@ export function MealForm({ initial, selectedDay, customIngredients = [], onAddCu
       <T muted style={{ fontSize: 11 }}>{t("Saved products: USDA FoodData Central. Online results: Open Food Facts contributors · ODbL. Ingredient lists can change; check your exact product.")}</T>
     </>}
     {(mode !== 'product' || review) && <>
-      {(mode !== 'barcode' || review) && <Field label={tx(kind === 'drink' ? 'Drink' : 'Food or meal')} value={name} onChangeText={v => { setName(v); if (mode === 'type' && !contextLocked) { setVariant(''); resetReview(); } }} placeholder={tx(kind === 'drink' ? 'e.g. oat latte, beer, orange juice' : 'e.g. bread, spaghetti bolognese')} maxLength={300} />}
+      {(mode !== 'barcode' || review) && <View onLayout={event => { nameTop.current = event.nativeEvent.layout.y; }} style={{ gap: 6 }}>
+        <Field inputRef={nameInput} label={tx(kind === 'drink' ? 'Drink' : 'Food or meal')} value={name}
+          accessibilityHint={nameError}
+          style={nameError ? { borderWidth: 2, borderColor: C.red, backgroundColor: '#FFF5F3' } : undefined}
+          onChangeText={v => {
+            setName(v);
+            if (v.trim()) setNameMissing(false);
+            if (mode === 'type' && !contextLocked) { setVariant(''); resetReview(); }
+          }}
+          placeholder={tx(kind === 'drink' ? 'e.g. oat latte, beer, orange juice' : 'e.g. bread, spaghetti bolognese')} maxLength={300} />
+        {nameError && <T accessibilityRole="alert" style={{ color: C.red, fontFamily: F.semi, fontSize: 13 }}>{nameError}</T>}
+      </View>}
       {mode === 'type' && !review && <>{foodSuggestions.length > 0 && <View style={{ gap: 8 }}><T muted>{t("Did you mean?")}</T><Row style={{ flexWrap: 'wrap' }}>{foodSuggestions.map(suggestion => <Chip verbatim key={suggestion} label={suggestion} onPress={() => { setName(suggestion); setVariant(''); }} />)}</Row></View>}{resolution.questions.map(q => <View key={q.id} style={{ gap: 9 }}><T style={{ fontFamily: F.medium }}>{q.prompt}</T><Row style={{ flexWrap: 'wrap', gap: 8 }}>{q.options.map(o => <Chip key={o.id} label={tx(o.label)} selected={variant === o.id} onPress={() => setVariant(o.id)} />)}</Row></View>)}{name.length > 1 && <T muted style={{ fontSize: 12 }}>{resolution.description}</T>}<Button label={t("Review ingredients")} icon={CheckCheck} disabled={!name.trim()} onPress={showTyped} /></>}
       {mode === 'scan' && !catalogProduct && <><Row><Button label={t("Take photo")} icon={Camera} onPress={() => scan(true)} busy={busy} style={{ flex: 1 }} /><Button label={t("Choose photo")} icon={ImageIcon} variant="secondary" onPress={() => scan(false)} disabled={busy} style={{ flex: 1 }} /></Row><T muted style={{ fontSize: 12 }}>{t("After taking a photo, draw a box around just the ingredients list.")}</T></>}
       {mode === 'scan' && !catalogProduct && <T muted style={{ fontSize: 11 }}>{t('Camera text recognition depends on the languages supported by your version of iOS. You can always scan a barcode or enter ingredients manually.')}</T>}

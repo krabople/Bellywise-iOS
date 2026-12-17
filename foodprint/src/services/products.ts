@@ -1,7 +1,7 @@
 import { t, getLocale, offLanguage } from '../i18n';
 import { isPackagingText, ingredientPrefix } from '../domain/ingredientTextPolicy';
 import { matchIngredientPhrases, findIngredientRecord, labelIngredientName, ingredientExclusions } from '../domain/ingredients';
-import { brandInQuery } from '../domain/brands';
+import { brandInQuery } from './productLookup';
 import { isSearchableCatalogueQuery, normalizeDatabaseName } from '../i18n/database';
 import {catalogueSearchQueries} from '../domain/catalogueSearch';
 /** Public product records only. Diary entries, symptoms and photographs never enter this API. */

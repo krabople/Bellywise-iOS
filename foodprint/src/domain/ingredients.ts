@@ -1,7 +1,6 @@
 import { t, getLocale, offLanguage, literal } from '../i18n';
 import taxonomy from '../data/openFoodFactsIngredients.json';
 import aliasCorrections from '../data/catalogueAliasCorrections.json';
-import international from '../data/internationalIngredients.json';
 import { canonicalLabelContext } from '../i18n/labelContext';
 import { databaseLabel, databaseExactKeys, databaseSuggestions, databaseMaxWords, isSearchableCatalogueQuery, normalizeCatalogueDigits } from '../i18n/database';
 import { isPackagingText } from './ingredientTextPolicy';
@@ -107,9 +106,11 @@ for (const record of core) for (const alias of record.aliases) coreAliasOwner.se
 const aliasOwner = new Map<string, IngredientRecord>();
 for (const record of core) for (const alias of record.aliases) aliasOwner.set(alias, record);
 const combined: IngredientRecord[] = [...core];
+// The pinned taxonomy is screened by catalogueStartup.test.ts. Never run
+// the multilingual packet parser thousands of times on the launch path.
 for (const raw of taxonomy.records as IngredientRecord[]) {
-  if (isPackagingText(raw.name)) continue;
-  const aliases = [...new Set([raw.name, ...raw.aliases].filter(alias => !isPackagingText(alias)).map(normalizeIngredientText).filter(Boolean))];
+  if (raw.id === 'off-mango-imported-by-boat') continue;
+  const aliases = [...new Set([raw.name, ...raw.aliases].map(normalizeIngredientText).filter(Boolean))];
   const owner = aliases.map(alias => aliasOwner.get(alias)).find(Boolean);
   if (owner) {
     owner.aliases = [...new Set([...owner.aliases, ...aliases])];
@@ -150,21 +151,6 @@ const FAMILY_MODIFIERS = new Set([
 // two substances merely because a translated alias is ambiguous.
 const ambiguousAliases = new Set<string>();
 const localDisplayNames = new Map<string, string>();
-for (const row of international.records as { id: string; names: Record<string, string[]> }[]) {
-  const owner = byId.get(row.id) ?? legacyIngredientIds.get(row.id); if (!owner) continue;
-  for (const [language, names] of Object.entries(row.names)) if (names[0] && !localDisplayNames.has(`${language}:${owner.id}`)) localDisplayNames.set(`${language}:${owner.id}`, names[0]);
-  for (const names of Object.values(row.names)) for (const name of names) {
-    const alias = normalizeIngredientText(name); if (!alias || ambiguousAliases.has(alias)) continue;
-    const existing = aliasOwner.get(alias);
-    if (existing && canonicalFamily(existing).id !== canonicalFamily(owner).id) {
-      // English aliases retain their established meaning. Other collisions
-      // are omitted and the user can choose a more specific ingredient.
-      if (!coreAliasOwner.has(alias) && !existing.aliases.includes(alias)) aliasOwner.delete(alias);
-      ambiguousAliases.add(alias); continue;
-    }
-    if (!existing) aliasOwner.set(alias, owner);
-  }
-}
 // Apply corrections after taxonomy folding so existing record IDs stay stable.
 const rejectedIngredientNames = new Set<string>();
 for (const {key, alias} of aliasCorrections) {
@@ -177,11 +163,34 @@ for (const {key, alias} of aliasCorrections) {
   }
 }
 const searchableAliases = new Map<string, IngredientRecord>();
-for (const record of ingredientCatalog) for (const alias of record.aliases) {
-  if (alias.length >= 2 && !rejectedIngredientNames.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
+let maxAliasWords = 1;
+let multilingualIndexReady = false;
+function ensureMultilingualIndex() {
+  if (multilingualIndexReady) return;
+  const international = require('../data/internationalIngredients.json');
+  for (const row of international.records as { id: string; names: Record<string, string[]> }[]) {
+    const owner = byId.get(row.id) ?? legacyIngredientIds.get(row.id); if (!owner) continue;
+    for (const [language, names] of Object.entries(row.names)) if (names[0] && !localDisplayNames.has(`${language}:${owner.id}`)) localDisplayNames.set(`${language}:${owner.id}`, names[0]);
+    for (const names of Object.values(row.names)) for (const name of names) {
+      const alias = normalizeIngredientText(name); if (!alias || rejectedIngredientNames.has(alias) || ambiguousAliases.has(alias)) continue;
+      const existing = aliasOwner.get(alias);
+      if (existing && canonicalFamily(existing).id !== canonicalFamily(owner).id) {
+        // English aliases retain their established meaning. Other collisions
+        // are omitted and the user can choose a more specific ingredient.
+        if (!coreAliasOwner.has(alias) && !existing.aliases.includes(alias)) aliasOwner.delete(alias);
+        ambiguousAliases.add(alias); continue;
+      }
+      if (!existing) aliasOwner.set(alias, owner);
+    }
+  }
+  for (const record of ingredientCatalog) for (const alias of record.aliases) {
+    if (alias.length >= 2 && !rejectedIngredientNames.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
+  }
+  for (const [alias, record] of aliasOwner) if (alias.length >= 2 && !ambiguousAliases.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
+  for (const alias of searchableAliases.keys()) maxAliasWords = Math.max(maxAliasWords, alias.split(' ').length);
+  multilingualIndexReady = true;
 }
-for (const [alias, record] of aliasOwner) if (alias.length >= 2 && !ambiguousAliases.has(alias) && !searchableAliases.has(alias)) searchableAliases.set(alias, record);
-const maxAliasWords = Math.max(...[...searchableAliases.keys()].map(alias => alias.split(' ').length));
+
 
 // These preparation/appearance words do not turn a food into a different
 // substance for diary correlation. The parent relationship must also point to
@@ -265,6 +274,7 @@ export function findIngredientRecord(value: string, custom: IngredientRecord[] =
   const local = localizedIngredientOwner(original) ?? localizedIngredientOwner(value);
   if (!customMatch && !local && rejectedIngredientNames.has(normalized)) return undefined;
   if (!customMatch && !local && (databaseExactKeys('i', original).length || databaseExactKeys('i', value).length)) return undefined;
+  if (!customMatch && !local && !aliasOwner.has(clean)) ensureMultilingualIndex();
   const specific = [normalized, ...inflectionCandidates(normalized)]
     .map(candidate => aliasOwner.get(candidate))
     .find(record => record && retainExactIngredientOwner.has(record.id));
@@ -288,6 +298,7 @@ export function matchIngredientPhrases(value: string, custom: IngredientRecord[]
   // choice intact rather than inventing ingredients from its individual words.
   if (databaseExactKeys('i', original).length || databaseExactKeys('i', value).length) return [];
   const words = stripQualifiers(value).split(' ').filter(Boolean);
+  ensureMultilingualIndex();
   const matches: { record: IngredientRecord; words: number }[] = [];
   let matchedWords = 0;
   for (let index = 0; index < words.length;) {
@@ -321,6 +332,7 @@ function diceSimilarity(a: string, b: string): number {
 export function suggestIngredientRecords(value: string, limit = 5, custom: IngredientRecord[] = []): IngredientRecord[] {
   const query = normalizeIngredientText(value);
   if (!isSearchableCatalogueQuery(value)) return [];
+  ensureMultilingualIndex();
   const ranked = [...custom, ...ingredientCatalog].map(record => {
     const score = Math.max(...[record.name, ...record.aliases.filter(alias=>!rejectedIngredientNames.has(alias))].map(alias => {
       const candidate = normalizeIngredientText(alias);
@@ -356,6 +368,7 @@ export function ingredientDisplayName(id: string, fallback: string): string {
   const translated = t(record.name); if (translated !== record.name) return translated;
   const language = offLanguage(getLocale());
   if (language === 'en') return record.name;
+  ensureMultilingualIndex();
   return localDisplayNames.get(`${language}:${record.id}`) ?? record.name;
 }
 
